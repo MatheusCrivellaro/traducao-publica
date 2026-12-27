@@ -71,7 +71,7 @@ def arquivos():
         livro["curto"] = nome.capitalize()
         for i, capitulo in enumerate(livro["capitulos"]):
             yield RAIZ / f"texto/{nome}/{capitulo['numero']:02}.md", markdown(livro, i)
-        dados = {"traducao": "Tradução Livre", "versao": "0.3-rascunho", "licenca": "CC0 1.0",
+        dados = {"traducao": "Tradução Livre", "versao": "0.4-rascunho", "licenca": "CC0 1.0",
                  "idioma": "pt-BR", "livro": livro["curto"], "titulo": livro["titulo"],
                  "versiculos": versiculos(livro)}
         yield RAIZ / f"json/{nome}.json", json.dumps(dados, ensure_ascii=False, indent=1) + "\n"

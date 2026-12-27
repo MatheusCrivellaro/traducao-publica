@@ -34,7 +34,7 @@ Definido antes da tradução, a partir do grego e dos domínios de Louw-Nida (L&
 | σῶμα | 8.1 | corpo | | |
 | ἐπιθυμία | 25.20 | desejo | cobiça (7:7-8) | No cap. 7 Paulo cita o mandamento "não cobice" |
 | νοῦς | 26.14 | mente | | |
-| φρονέω, φρόνημα | 26.16; 31.1 | ter a mente em, mentalidade | pensar (12:3, 16; 15:5), "ter em mente" (8:27), guardar (o dia, 14:6) | Família importante em 8, 12, 14 e 15 |
+| φρονέω, φρόνημα | 26.16; 31.1 | ter a mente em, mentalidade | pensar (12:3, 16; 15:5), "ter em mente" (8:27), guardar (o dia, 14:6) | Família importante em 8, 12, 14 e 15. Com ὑψηλά: "pensamentos de grandeza" (11:20; 12:16) |
 | ὀργή | 88.173; 38.10 | ira | | |
 
 ## Lei e povo
@@ -46,7 +46,7 @@ Definido antes da tradução, a partir do grego e dos domínios de Louw-Nida (L&
 | ἔργα νόμου | | obras da lei | | |
 | Ἰουδαῖος, Ἕλλην | 93.172; 11.40 | judeu, grego | | "Grego" representa o não judeu |
 | ἔθνη | 11.37; 11.55 | gentios | nações (4:17-18; 10:19) | |
-| περιτομή, ἀκροβυστία | 53.51; 11.52-53 | circuncisão, incircuncisão | circuncidados, incircuncisos | |
+| περιτομή, ἀκροβυστία | 53.51; 11.52-53 | circuncisão, incircuncisão | circuncidados, incircuncisos | Em 4:9-12 a repetição conduz o argumento e fica |
 | λεῖμμα, ὑπόλειμμα | 63.22 | remanescente | | |
 | ἐκλογή, ἐκλεκτός | 30.92-93 | escolha, escolhido | | Palavra corrente, mesmo sentido de "eleição" |
 

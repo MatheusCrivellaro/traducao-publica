@@ -16,10 +16,12 @@ Esta tradução foi feita a partir do SBLGNT, com as exceções descritas em `do
 
 **MACULA Greek Linguistic Datasets** © 2022-2024 Biblica, Inc. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). <https://github.com/Clear-Bible/macula-greek/>
 
-**Levinsohn Greek New Testament Discourse Features** © SIL International. Anotação de foco e estrutura do discurso, de Stephen H. Levinsohn. Consultada na análise; nada foi copiado para este repositório.
+**Levinsohn Greek New Testament Discourse Features** © SIL International. Anotação de foco e estrutura do discurso, de Stephen H. Levinsohn. Tem licença própria, não aberta. Consultada na análise; nada foi copiado para este repositório.
+
+**SIL Open Translator's Notes** e **unfoldingWord Translation Notes**. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). <https://github.com/BibleAquifer/SILOpenTranslatorsNotes>, <https://github.com/BibleAquifer/UWTranslationNotes>. Serviram como lista de passagens com mais de uma interpretação. A decisão e a redação de cada nota são nossas.
 
 ## Como citar
 
 Citar não é obrigatório, mas ajuda o leitor a saber que texto está lendo:
 
-> Tradução Livre da Bíblia, Romanos, rascunho 0.3. CC0 1.0. https://github.com/MatheusCrivellaro/traducao-livre
+> Tradução Livre da Bíblia, Romanos, rascunho 0.4. CC0 1.0. https://github.com/MatheusCrivellaro/traducao-livre

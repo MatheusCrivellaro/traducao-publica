@@ -2,7 +2,7 @@
 
 Uma tradução da Bíblia para o português brasileiro, feita a partir do grego, que qualquer pessoa pode ler, copiar, imprimir, adaptar e até vender, sem pedir licença.
 
-> **Rascunho 0.3.** Texto produzido por inteligência artificial e **ainda sem revisão humana**. Não use como edição final.
+> **Rascunho 0.4.** Texto produzido por inteligência artificial e **ainda sem revisão humana**. Não use como edição final.
 
 ## Ler Romanos
 
@@ -22,6 +22,8 @@ Licença [CC0 1.0](LICENSE): uso livre, sem condições. O texto grego em `fonte
 - [Texto grego](docs/texto-grego.md): por que o SBLGNT
 - [Estudo dos métodos de tradução](docs/estudo-dos-metodos.md)
 - [Nosso método](docs/metodo.md): *tão próximo da forma quanto o português permitir, tão livre quanto o sentido exigir*
+- [Refino do português](docs/refino-do-portugues.md): nossa técnica para a leitura fluir sem mudar o sentido
+- [Teste com leitores](docs/teste-com-leitores.md): pronto para aplicar, ainda não feito
 - [Glossário](docs/glossario.md)
 - Romanos: [decisões textuais](docs/romanos/decisoes-textuais.md) e [decisões de tradução](docs/romanos/decisoes-de-traducao.md)
 

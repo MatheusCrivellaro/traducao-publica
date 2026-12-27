@@ -3,9 +3,11 @@
 
 Uso: python3 ferramentas/verificar.py              verificações obrigatórias
      python3 ferramentas/verificar.py --relatorio  também lista versículos a conferir
+     python3 ferramentas/verificar.py --relatorio --raras  inclui as palavras gregas raras
 
 Com o pacote usfm-grammar instalado, valida também a sintaxe USFM.
 """
+import csv
 import re
 import statistics
 import sys
@@ -36,6 +38,72 @@ CONECTIVOS = {
     "διο": r"\b(por isso|daí|foi isso)\b",
     "ωστε": r"\b(assim|portanto|modo|de jerusalém)\b",
 }
+
+# Palavras gregas que apoiam um conectivo de causa ou conclusão em português.
+APOIO = r"\b(γαρ|οτι|διοτι|ουν|αρα|διο|ωστε|επει|ειπερ|εφ|δι|δια|τουτου|ενεκεν|χαριν)\b"
+NEGACAO = (r"\b(ου|ουκ|ουχ|μη|ουδε|μηδε|ουδεν|ουδεις|μηδεις|μηδεν|μηδενι|μηκετι|ουκετι|ουτε|μητε|ουχι)\b",
+           r"\b(não|nem|ninguém|nada|nenhum|nenhuma|nunca|jamais|sem|já não)\b")
+TODO = (r"\b(πας|πασα|παν|παντος|παντι|παντα|παντες|παντων|πασιν|πασι|παντας|πασαν|πασης|παση|πασαι|πασας|οσοι|οσα|ολον|ολην|ολης|ολη|παντοτε)\b",
+        r"\b(tod[oa]s?|tudo|qualquer|quem quer|quaisquer)\b|complet")
+FRASE_LONGA = 35
+
+
+def frases(texto):
+    return [f for f in re.split(r"(?<=[.!?…])[”’)]*\s+", texto) if f]
+
+
+def auditar_portugues(traducao, grego):
+    """Alertas de leitura e de fidelidade. Nenhum é erro: cada um pede que se olhe."""
+    todas = [(ref, f) for ref, v in sorted(traducao.items()) for f in frases(v["texto"])]
+    pois = [bool(re.match(r"[“‘(]*Pois\b", f)) for _, f in todas]
+    por_capitulo = Counter(ref[0] for (ref, _), p in zip(todas, pois) if p)
+    print(f"\nFrases que abrem com \"Pois\": {sum(pois)} de {len(todas)}."
+          f" Por capítulo: {dict(por_capitulo)}")
+    seguidos = [_ref(b[0]) for a, b, x, y in zip(todas, todas[1:], pois, pois[1:]) if x and y]
+    print("  seguidas:", ", ".join(seguidos) or "nenhuma")
+    # Frases podem atravessar versículos: junta até a pontuação final.
+    longas, inicio, conta = [], None, 0
+    for ref, f in todas:
+        inicio = inicio or ref
+        conta += len(f.split())
+        if re.search(r"[.!?…][”’)]*$", f):
+            if conta > FRASE_LONGA:
+                longas.append(f"{_ref(inicio)} ({conta})")
+            inicio, conta = None, 0
+    print(f"Frases com mais de {FRASE_LONGA} palavras:", ", ".join(longas) or "nenhuma")
+    dobradas = [_ref(r) for r, v in traducao.items() if re.search(r"\b(\w+) \1\b", v["texto"], re.I)]
+    print("Palavra repetida em seguida:", ", ".join(dobradas) or "nenhuma")
+
+    def compara(titulo, padrao_grego, padrao_portugues, falta_no_portugues=True):
+        achados = []
+        for ref, g in grego.items():
+            if ref in traducao:
+                no_grego = bool(re.search(padrao_grego, limpo(g)))
+                no_portugues = bool(re.search(padrao_portugues, traducao[ref]["texto"], re.I))
+                if no_grego != no_portugues and no_grego == falta_no_portugues:
+                    achados.append(_ref(ref))
+        print(f"{titulo}:", ", ".join(achados) or "nenhum")
+
+    compara("Conectivo português sem apoio no grego", APOIO, r"\b(pois|porque|portanto|por isso)\b", False)
+    compara("Negação grega sem negação em português", *NEGACAO)
+    compara("Negação só no português", *NEGACAO, False)
+    compara("\"Todo\" grego sem correspondência", *TODO)
+    compara("\"Todo\" só no português", *TODO, False)
+    dados = RAIZ / ".cache/macula.tsv"
+    if dados.exists():
+        with dados.open(encoding="utf-8") as arquivo:
+            linhas = [l for l in csv.DictReader(arquivo, delimiter="\t", quoting=csv.QUOTE_NONE)
+                      if l["ref"].startswith("ROM ")]
+        total = Counter(l["lemma"] for l in linhas)
+        unicas = [f"{l['ref'][4:].split('!')[0]} {l['lemma']}" for l in linhas
+                  if total[l["lemma"]] == 1 and l["class"] != "" and not l["lemma"][0].isupper()]
+        print(f"Palavras que ocorrem uma só vez em Romanos: {len(unicas)} (lista com --raras)")
+        if "--raras" in sys.argv:
+            print("  " + "; ".join(unicas))
+
+
+def _ref(ref):
+    return f"{ref[0]}:{ref[1]}"
 
 
 def sem_acentos(texto):
@@ -124,6 +192,7 @@ def main():
                 and not re.search(r"\bδι(α|ʼ|’) (τον|την|το|τους|τας|τα)\b", limpo(g))
                 and "por causa d" in traducao[c, v]["texto"].lower()]
         print(f"\n\"Por causa de\" onde o grego tem διά + genitivo: {', '.join(meio) or 'nenhum'}")
+        auditar_portugues(traducao, grego)
 
     print(f"{len(traducao)} versículos em {len({r[0] for r in traducao})} capítulos")
     if erros:

@@ -26,26 +26,26 @@ As permissões das editoras não ajudam aqui. A da NVI e a impressa em uma ediç
 
 | Versão | Sequências em comum |
 |---|---|
-| Nova Almeida Atualizada | 10,5% |
-| Almeida Século 21 | 9,5% |
-| Bíblia Livre (livre) | 9,4% |
-| Almeida Atualizada (JFAA) | 8,1% |
-| Tradução Brasileira (livre) | 8,0% |
-| NVI (edição da coletânea) | 8,0% |
-| Almeida Revista e Atualizada | 7,0% |
-| Almeida Revista e Corrigida | 6,3% |
-| Almeida Corrigida Fiel | 6,2% |
+| Nova Almeida Atualizada | 10,9% |
+| Almeida Século 21 | 9,8% |
+| Bíblia Livre (livre) | 9,3% |
+| Almeida Atualizada (JFAA) | 8,4% |
+| NVI (edição da coletânea) | 8,2% |
+| Tradução Brasileira (livre) | 8,1% |
+| Almeida Revista e Atualizada | 7,3% |
+| Almeida Revista e Corrigida | 6,7% |
+| Almeida Corrigida Fiel | 6,5% |
 | King James Atualizada | 6,0% |
 | Nova Versão Transformadora | 3,2% |
-| Nova Bíblia Viva | 3,0% |
+| Nova Bíblia Viva | 3,1% |
+| Almeida 1911 (livre) | 3,0% |
 | Versão Fácil de Ler | 2,8% |
-| Almeida 1911 (livre) | 2,7% |
 | NTLH | 2,6% |
-| O Livro | 1,6% |
+| O Livro | 1,7% |
 
 O que os números significam:
 
-- **O grego comum explica uma parte.** Duas traduções do mesmo texto coincidem em alguma medida. As versões livres ou em domínio público, cujo reuso é permitido, chegam a 9,4%.
+- **O grego comum explica uma parte.** Duas traduções do mesmo texto coincidem em alguma medida. As versões livres ou em domínio público, cujo reuso é permitido, chegam a 9,3%.
 - **Alguns versículos curtos são idênticos** aos de outras versões: 1:22, 3:10, 3:14, 10:13. São frases quase literais, várias delas citações do Antigo Testamento.
 - **O índice é um alarme, não uma prova.** Ele não garante que um juiz ou perito chegaria à mesma conclusão, e não mede ritmo, estrutura ou escolhas raras em comum.
 
@@ -76,6 +76,7 @@ Consequências:
 | SBL Greek New Testament | CC BY 4.0 | `fontes/sblgnt/`, com crédito |
 | MACULA Greek | CC BY 4.0 | Só consulta; não está no repositório |
 | Dicionário das Sociedades Bíblicas Unidas | CC BY-SA 4.0 | Só consulta; citamos números de domínio |
+| Notas para tradutores da SIL e da unfoldingWord | CC BY-SA 4.0 | Só consulta, como lista de dúvidas; nada foi copiado |
 
 A CC0 **não** se aplica a esses materiais. Detalhes em [ATRIBUICOES.md](../ATRIBUICOES.md).
 

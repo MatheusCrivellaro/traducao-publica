@@ -17,7 +17,7 @@ Cada frase começa no nível 1 e só desce se for preciso.
 **Nível 1: manter.** Se o português aceita, a forma fica. Vale para imagens, repetições, termos-chave, ordem do argumento, conectivos e ambiguidades reais.
 > 6:12: "Que o pecado, então, não reine em seu corpo mortal". A imagem do rei fica.
 
-**Nível 2: ajustar a gramática.** Muda a construção, não a ideia. Motivos aceitos:
+**Nível 2: ajustar a gramática.** Muda a construção, não a ideia. Antes, uma pergunta: o português **exige** a mudança ou eu apenas a prefiro? Preferência não basta. Motivos aceitos:
 - *a.* o português não tem a construção (genitivo absoluto, infinitivo com artigo)
 - *b.* a ordem grega confunde quem faz o quê
 - *c.* a frase é longa demais para ser entendida ao ouvir
@@ -33,7 +33,7 @@ Cada frase começa no nível 1 e só desce se for preciso.
 - **Explicar no texto.** Explicação é nota.
 - **Resolver disputa em silêncio.** Quando a escolha muda a doutrina ou o argumento, a outra leitura vai em nota.
 - **Embelezar** ou elevar o tom.
-- **Suavizar** o que é duro ou estranho no original.
+- **Suavizar** o que é duro ou estranho no original, nem **complicar** o que é comum. O marcado fica marcado; o não marcado, não marcado.
 - **Acrescentar ideia.** O acréscimo permitido é gramatical: o que o leitor grego recuperava da própria frase.
 
 ## Desempate
@@ -51,22 +51,35 @@ Quando as regras apontam para lados diferentes, vence a que vier primeiro:
 | Fenômeno | Regra |
 |---|---|
 | **Termo-chave** | Uma palavra portuguesa por **sentido**, conforme o [glossário](glossario.md). Se o argumento joga com a repetição, repetimos |
-| **Conectivo** | Todo conectivo é considerado. Γάρ, οὖν, ἄρα, διό e ἀλλά normalmente aparecem, com variação ("pois", "porque", "de fato", "é que"). Só ficam implícitos se a ligação se perceber sem eles, por exemplo com dois-pontos. Δέ e καί podem virar pontuação |
-| **Preposição** | O caso decide. Διά com genitivo é meio ("por meio de"); com acusativo é causa ("por causa de"). O mesmo vale para as demais |
+| **Repetição no trecho** | Palavra que conduz o parágrafo se repete em português: "circuncidado" e "incircunciso" em 4:9-12 |
+| **Conectivo** | Todo conectivo é considerado. Γάρ, οὖν, ἄρα, διό e ἀλλά normalmente aparecem, com variação ("porque", "pois", "de fato", "é que"). Nunca duas frases seguidas com "Pois". Só ficam implícitos se a ligação se perceber sem eles, por exemplo com dois-pontos. Δέ e καί podem virar pontuação |
+| **Preposição** | Decidem o caso e o contexto. Διά com genitivo é meio ("por meio de"); com acusativo é causa ("por causa de"). Διά com genitivo também pode indicar circunstância (8:25, "com perseverança") |
 | **Frase longa** | Pode ser dividida, sem que se perca a ligação. O fio principal fica na oração principal |
 | **Particípio** | Relação clara: conjunção. Relação aberta: gerúndio |
-| **Aoristo** | Pretérito simples, sem "de uma vez por todas" |
+| **Aoristo** | No indicativo, pretérito simples, sem "de uma vez por todas" |
 | **Perfeito** | Estado atual, se o contexto pedir: "está escrito", "nos mantemos firmes" |
-| **Passivo** | Fica passivo, e o meio não vira agente: "reconciliados pela morte do Filho", não "a morte do Filho nos reconciliou" (5:10). Não acrescentamos "por Deus" |
+| **Passivo** | Fica passivo, e o meio não vira agente: "reconciliados pela morte do Filho", não "a morte do Filho nos reconciliou" (5:10). Não acrescentamos "por Deus". Formas em -θη- com sentido médio não contam como passivas |
+| **Finalidade ou resultado** | Εἰς τό pode ser os dois. O contexto escolhe; se a diferença pesa, nota (1:20) |
+| **Condição** | "Se" continua "se". Não vira "já que" só porque Paulo concorda com a hipótese |
+| **Marcas da conversa** | Vocativo, "isto:" e "não só… mas também" ficam (2:1; 2:3; 5:3) |
 | **Pronome** | Se "ele" ou "seu" puder apontar para a pessoa errada em português, usamos "dele" ou o nome (1:3; 2:4; 6:12) |
 | **Paralelo** | Construções iguais em grego ficam iguais em português: "por causa de vocês… por causa dos patriarcas" (11:28) |
 | **Genitivo** | "De", se a relação for clara ou aberta de propósito. Se "de" enganar, explicitamos e anotamos |
-| **Ordem de destaque** | Preservada quando natural, ou expressa com "é… que" |
+| **Ordem de destaque** | Preservada quando natural, ou expressa com "é… que". Sem destaque em grego, sem "é que" de destaque em português |
 | **Pergunta com μή** | O português deve mostrar que se espera "não" |
 | **Frase interrompida** | Fica interrompida (2:17-21; 5:12; 9:22-24) |
 | **Idiotismo semítico** | "Toda carne" vira "ninguém" ou "ser humano" se a literalidade enganar |
-| **Trocadilho** | Recriado se couber sem esforço (12:3); senão, nota |
+| **Trocadilho e som** | Recriado no lugar (12:3) ou **compensado** perto dali, sem acrescentar ideia (1:31); senão, nota |
 | **Citação do Antigo Testamento** | Traduz-se o grego **de Paulo**, mesmo que difira do hebraico |
+
+## Regras para o português
+
+- **Pronome** antes do verbo sempre que a norma aceitar: "nos gloriamos".
+- **Futuro:** "vai" na conversa com o leitor (2:3; 8:13); "-rá" em promessa, declaração e citação.
+- **Infinitivo flexionado** quando o sujeito puder se perder: "para com ele sermos glorificados" (8:17).
+- **Frase com mais de 35 palavras** pede nova leitura. Fica se for lista, fórmula ou quebra do próprio Paulo.
+
+Depois do sentido vem a leitura. A técnica está em [refino do português](refino-do-portugues.md).
 
 ## Convenções
 
@@ -91,16 +104,18 @@ Curtas e só destes tipos:
 1. **Análise** do grego: morfologia, sentidos, conectivos, foco.
 2. **Esboço literal** do bloco inteiro.
 3. **Redação** a partir do esboço, nível por nível.
-4. **Auditoria por programa:** `verificar.py --relatorio` aponta termos fora do glossário, conectivos sem marca e διά trocado. Cada alerta é decidido à mão.
+4. **Auditoria por programa:** `verificar.py --relatorio` aponta termos fora do glossário, conectivos sem marca, διά trocado, negação ou "todo" sem correspondência, "Pois" seguidos e frases longas. Cada alerta é decidido à mão.
 5. **Três revisões separadas**, por quem não redigiu e sem ver as conclusões uns dos outros:
    - o grego contra o português: nada faltando, nada sobrando
    - só o português, como quem ouve
-   - retrotradução, sem consultar o grego, para achar o que o leitor entenderia errado
+   - retrotradução, sem consultar o grego: acha omissões e ambiguidades, mas não prova que o texto é bom
 6. **Decisão:** nenhum apontamento é aceito sem conferir o grego. Se clareza e fidelidade brigam, vale a ordem de desempate.
-7. **Conferência de independência:** `semelhanca.py` compara com várias versões, mostrando só referências e números. Trecho longo sem explicação volta ao passo 2. Não se muda um versículo fiel só para baixar o número.
-8. **Nova leitura integral**, porque toda correção pode criar outro problema.
+7. **Refino do português**, em cinco passadas, com volta ao grego em cada mudança ([técnica](refino-do-portugues.md)).
+8. **Conferência de independência:** `semelhanca.py` compara com várias versões, mostrando só referências e números. Trecho longo sem explicação volta ao passo 2. Não se muda um versículo fiel só para baixar o número.
+9. **Nova leitura integral**, porque toda correção pode criar outro problema.
+10. **[Teste com leitores](teste-com-leitores.md)**, ainda por fazer.
 
-No rascunho 0.3 as três revisões foram feitas por IA. Continuam faltando pessoas: especialistas em grego, leitores comuns e alguém de fora para a retrotradução.
+Até o rascunho 0.4, todas as revisões foram feitas por IA. Mesmo separadas, não valem como opiniões independentes. Continuam faltando pessoas: especialistas em grego, leitores comuns e alguém de fora para a retrotradução.
 
 ## Checagem
 
@@ -111,6 +126,7 @@ Antes de aceitar um versículo:
 - [ ] Clarifiquei, alonguei ou enobreci sem necessidade?
 - [ ] O leitor consegue seguir o argumento pelos conectivos?
 - [ ] As palavras que Paulo repete continuam repetidas?
-- [ ] As preposições seguem o caso grego? Os passivos continuam passivos?
+- [ ] Virou frase feita de igreja? Só está aqui porque o grego tem?
+- [ ] As preposições seguem o caso e o contexto? Os passivos continuam passivos?
 - [ ] Cada "ele" e "seu" tem um só dono possível?
 - [ ] Entende-se ouvindo uma vez?
