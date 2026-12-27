@@ -1,0 +1,116 @@
+# Método de tradução
+
+> **Tão próximo da forma quanto o português permitir, tão livre quanto o sentido exigir.**
+
+O método busca o equilíbrio entre equivalência formal e dinâmica. Ele parte do [estudo das abordagens](estudo-dos-metodos.md), mas as regras abaixo são nossas. Damos a ele o nome de **equivalência por necessidade**: manter a forma é o normal; mudar precisa de um motivo desta lista.
+
+## Para quem e para quê
+
+- **Leitor:** adulto brasileiro, com ou sem formação religiosa.
+- **Uso:** leitura pessoal, leitura em voz alta e estudo.
+- **Língua:** português brasileiro atual, sóbrio, sem gíria e sem arcaísmo.
+
+## Os três níveis
+
+Cada frase começa no nível 1 e só desce se for preciso.
+
+**Nível 1: manter.** Se o português aceita, a forma fica. Vale para imagens, repetições, termos-chave, ordem do argumento, conectivos e ambiguidades reais.
+> 6:12: "Que o pecado, então, não reine em seu corpo mortal". A imagem do rei fica.
+
+**Nível 2: ajustar a gramática.** Muda a construção, não a ideia. Motivos aceitos:
+- *a.* o português não tem a construção (genitivo absoluto, infinitivo com artigo)
+- *b.* a ordem grega confunde quem faz o quê
+- *c.* a frase é longa demais para ser entendida ao ouvir
+- *d.* falta uma palavra que o grego dispensa e o português exige
+
+> 5:6: "quando ainda éramos fracos" traduz um particípio com sujeito próprio.
+
+**Nível 3: reformular.** A forma literal comunicaria **outro** sentido, ou nenhum. Se a imagem perdida importa, a forma grega vai em nota.
+> 16:4: "puseram o próprio pescoço debaixo" (da lâmina) vira "arriscaram o pescoço": a imagem sobrevive na expressão brasileira.
+
+## O que não fazemos
+
+- **Explicar no texto.** Explicação é nota.
+- **Resolver disputa em silêncio.** Quando a escolha muda a doutrina ou o argumento, a outra leitura vai em nota.
+- **Embelezar** ou elevar o tom.
+- **Suavizar** o que é duro ou estranho no original.
+- **Acrescentar ideia.** O acréscimo permitido é gramatical: o que o leitor grego recuperava da própria frase.
+
+## Desempate
+
+Quando as regras apontam para lados diferentes, vence a que vier primeiro:
+
+1. sentido da frase no contexto
+2. coerência do argumento (conectivos e palavras repetidas)
+3. clareza para quem ouve
+4. forma do original
+5. estilo em português
+
+## Regras para o grego
+
+| Fenômeno | Regra |
+|---|---|
+| **Termo-chave** | Uma palavra portuguesa por **sentido**, conforme o [glossário](glossario.md). Se o argumento joga com a repetição, repetimos |
+| **Conectivo** | Todo conectivo é considerado. Γάρ, οὖν, ἄρα, διό e ἀλλά normalmente aparecem, com variação ("pois", "porque", "de fato", "é que"). Só ficam implícitos se a ligação se perceber sem eles, por exemplo com dois-pontos. Δέ e καί podem virar pontuação |
+| **Preposição** | O caso decide. Διά com genitivo é meio ("por meio de"); com acusativo é causa ("por causa de"). O mesmo vale para as demais |
+| **Frase longa** | Pode ser dividida, sem que se perca a ligação. O fio principal fica na oração principal |
+| **Particípio** | Relação clara: conjunção. Relação aberta: gerúndio |
+| **Aoristo** | Pretérito simples, sem "de uma vez por todas" |
+| **Perfeito** | Estado atual, se o contexto pedir: "está escrito", "nos mantemos firmes" |
+| **Passivo** | Fica passivo, e o meio não vira agente: "reconciliados pela morte do Filho", não "a morte do Filho nos reconciliou" (5:10). Não acrescentamos "por Deus" |
+| **Pronome** | Se "ele" ou "seu" puder apontar para a pessoa errada em português, usamos "dele" ou o nome (1:3; 2:4; 6:12) |
+| **Paralelo** | Construções iguais em grego ficam iguais em português: "por causa de vocês… por causa dos patriarcas" (11:28) |
+| **Genitivo** | "De", se a relação for clara ou aberta de propósito. Se "de" enganar, explicitamos e anotamos |
+| **Ordem de destaque** | Preservada quando natural, ou expressa com "é… que" |
+| **Pergunta com μή** | O português deve mostrar que se espera "não" |
+| **Frase interrompida** | Fica interrompida (2:17-21; 5:12; 9:22-24) |
+| **Idiotismo semítico** | "Toda carne" vira "ninguém" ou "ser humano" se a literalidade enganar |
+| **Trocadilho** | Recriado se couber sem esforço (12:3); senão, nota |
+| **Citação do Antigo Testamento** | Traduz-se o grego **de Paulo**, mesmo que difira do hebraico |
+
+## Convenções
+
+- **Pessoas.** "Vocês" e "você". O singular grego fica singular (2:1; 11:17; 14:4). "Tu" só quando se fala com Deus.
+- **Gênero.** Linguagem tradicional: "irmãos", masculino genérico. Usamos "ser humano", "pessoa" ou "todos" quando forem naturais e ἄνθρωπος não for "homem" em contraste com mulher.
+- **"Lei" sempre com minúscula.** O grego não distingue a lei de Moisés de outras leis, e às vezes a dúvida é real. A maiúscula decidiria pelo leitor. Única exceção: “a Lei e os Profetas” (3:21), nome das Escrituras.
+- **"Espírito"** com maiúscula quando entendemos que é o Espírito de Deus; nota onde a dúvida importa.
+- **Pronomes de Deus** com minúscula.
+- **Títulos de seção** são nossos e descrevem o assunto; não fazem parte do texto.
+
+## Notas
+
+Curtas e só destes tipos:
+
+- **Ou:** outra tradução possível
+- **Gr.:** forma literal do grego
+- **Alguns/Muitos manuscritos:** variante que muda o sentido
+- **Contexto** ou termo indispensável, em uma frase
+
+## Processo
+
+1. **Análise** do grego: morfologia, sentidos, conectivos, foco.
+2. **Esboço literal** do bloco inteiro.
+3. **Redação** a partir do esboço, nível por nível.
+4. **Auditoria por programa:** `verificar.py --relatorio` aponta termos fora do glossário, conectivos sem marca e διά trocado. Cada alerta é decidido à mão.
+5. **Três revisões separadas**, por quem não redigiu e sem ver as conclusões uns dos outros:
+   - o grego contra o português: nada faltando, nada sobrando
+   - só o português, como quem ouve
+   - retrotradução, sem consultar o grego, para achar o que o leitor entenderia errado
+6. **Decisão:** nenhum apontamento é aceito sem conferir o grego. Se clareza e fidelidade brigam, vale a ordem de desempate.
+7. **Conferência de independência:** `semelhanca.py` compara com várias versões, mostrando só referências e números. Trecho longo sem explicação volta ao passo 2. Não se muda um versículo fiel só para baixar o número.
+8. **Nova leitura integral**, porque toda correção pode criar outro problema.
+
+No rascunho 0.3 as três revisões foram feitas por IA. Continuam faltando pessoas: especialistas em grego, leitores comuns e alguém de fora para a retrotradução.
+
+## Checagem
+
+Antes de aceitar um versículo:
+
+- [ ] Fiquei no nível mais alto que o português permitia?
+- [ ] Se desci, sei dizer o motivo?
+- [ ] Clarifiquei, alonguei ou enobreci sem necessidade?
+- [ ] O leitor consegue seguir o argumento pelos conectivos?
+- [ ] As palavras que Paulo repete continuam repetidas?
+- [ ] As preposições seguem o caso grego? Os passivos continuam passivos?
+- [ ] Cada "ele" e "seu" tem um só dono possível?
+- [ ] Entende-se ouvindo uma vez?

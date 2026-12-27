@@ -1,0 +1,97 @@
+"""Leitor mínimo do subconjunto de USFM usado neste projeto."""
+import re
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parent.parent
+LIVROS = {"romanos": RAIZ / "usfm/46-ROM.usfm"}
+BLOCOS = {"p", "m", "q1", "q2"}
+CABECALHO = {"id", "usfm", "ide", "h", "toc1", "toc2", "toc3", "mt1", "mt2"}
+NOTA = re.compile(r"\\(f|x) [+-] (.*?)\\\1\*")
+
+
+def texto_da_nota(conteudo):
+    """Retorna (texto, texto com as palavras citadas entre asteriscos)."""
+    partes = re.split(r"\\(fr|ft|fqa|xo|xt) ", conteudo)[1:]
+    simples, marcado = "", ""
+    for marca, trecho in zip(partes[::2], partes[1::2]):
+        if marca in ("fr", "xo"):
+            continue
+        simples += trecho
+        if marca == "fqa" and trecho.strip():
+            nucleo = trecho.strip()
+            trecho = trecho.replace(nucleo, f"*{nucleo}*")
+        marcado += trecho
+    return simples.strip(), marcado.strip()
+
+
+def ler(caminho):
+    """Converte o USFM em {'titulo', 'capitulos': [{'numero', 'blocos'}]}.
+
+    Cada bloco tem 'tipo' (s1, p, m, q1, q2) e 'partes': tuplas
+    ('versiculo', n), ('texto', t), ('nota', simples, marcado) e ('ref', t).
+    """
+    livro, capitulo = {"titulo": "", "capitulos": []}, None
+    for n, linha in enumerate(caminho.read_text("utf-8").splitlines(), 1):
+        achado = re.match(r"\\([a-z]+\d?)(?: (.*))?$", linha)
+        if not achado:
+            raise ValueError(f"linha {n}: sem marcador reconhecido: {linha[:60]}")
+        marca, resto = achado[1], achado[2] or ""
+        if marca in CABECALHO:
+            if marca == "toc1":
+                livro["titulo"] = resto
+        elif marca == "c":
+            capitulo = {"numero": int(resto), "blocos": []}
+            livro["capitulos"].append(capitulo)
+        elif marca == "s1":
+            capitulo["blocos"].append({"tipo": "s1", "partes": [("texto", resto)]})
+        elif marca in BLOCOS:
+            capitulo["blocos"].append({"tipo": marca, "partes": partes_do_texto(resto)})
+        elif marca == "v":
+            numero, texto = resto.split(" ", 1)
+            capitulo["blocos"][-1]["partes"] += [("versiculo", int(numero)),
+                                                 *partes_do_texto(texto)]
+        else:
+            raise ValueError(f"linha {n}: marcador não previsto \\{marca}")
+    return livro
+
+
+def partes_do_texto(texto):
+    texto = re.sub(r"\\tl (.*?)\\tl\*", r"\1", texto)
+    partes, fim = [], 0
+    for nota in NOTA.finditer(texto):
+        if nota.start() > fim:
+            partes.append(("texto", texto[fim:nota.start()]))
+        simples, marcado = texto_da_nota(nota[2])
+        partes.append(("nota", simples, marcado) if nota[1] == "f" else ("ref", simples))
+        fim = nota.end()
+    if texto[fim:]:
+        partes.append(("texto", texto[fim:]))
+    if any("\\" in p[1] for p in partes if p[0] != "versiculo"):
+        raise ValueError(f"marcador não fechado ou não previsto: {texto[:80]}")
+    return partes
+
+
+def versiculos(livro):
+    """Lista de {'capitulo', 'versiculo', 'texto', 'notas', 'referencias'}."""
+    saida, atual = [], None
+    for capitulo in livro["capitulos"]:
+        for bloco in capitulo["blocos"]:
+            if bloco["tipo"] == "s1":
+                continue
+            novo_bloco = True
+            for parte in bloco["partes"]:
+                if parte[0] == "versiculo":
+                    atual = {"capitulo": capitulo["numero"], "versiculo": parte[1],
+                             "texto": "", "notas": [], "referencias": []}
+                    saida.append(atual)
+                elif parte[0] == "texto":
+                    espaco = " " if novo_bloco and atual["texto"] else ""
+                    atual["texto"] += espaco + parte[1]
+                    novo_bloco = False
+                elif parte[0] == "nota":
+                    atual["notas"].append(parte[1])
+                else:
+                    atual["referencias"].append(parte[1])
+    for v in saida:
+        v["texto"] = re.sub(r"\s+", " ", v["texto"]).strip()
+    return saida

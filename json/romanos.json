@@ -1,0 +1,3281 @@
+{
+ "traducao": "Tradução Livre",
+ "versao": "0.3-rascunho",
+ "licenca": "CC0 1.0",
+ "idioma": "pt-BR",
+ "livro": "Romanos",
+ "titulo": "Carta aos Romanos",
+ "versiculos": [
+  {
+   "capitulo": 1,
+   "versiculo": 1,
+   "texto": "Paulo, escravo de Cristo Jesus, chamado para ser apóstolo e separado para o evangelho de Deus,",
+   "notas": [
+    "O grego doulos é a palavra comum para escravo. No Antigo Testamento, “escravo de Deus” é também título de honra, dado a Moisés e aos profetas."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 2,
+   "texto": "evangelho que ele já havia prometido, por meio dos seus profetas, nas Escrituras Sagradas.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 3,
+   "texto": "Esse evangelho fala do Filho de Deus, que, segundo a carne, nasceu da descendência de Davi",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 4,
+   "texto": "e, segundo o Espírito de santidade, foi designado Filho de Deus com poder a partir da ressurreição dos mortos: Jesus Cristo, nosso Senhor.",
+   "notas": [
+    "Ou: segundo o seu espírito santo"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 5,
+   "texto": "Foi por ele que recebemos graça e apostolado, para que em todas as nações, por causa do seu nome, haja a obediência da fé.",
+   "notas": [
+    "Isto é, a obediência que nasce da fé, ou a que consiste em crer."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 6,
+   "texto": "Entre elas estão também vocês, chamados para pertencer a Jesus Cristo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 7,
+   "texto": "A todos os que estão em Roma, amados de Deus e chamados para ser santos: graça e paz a vocês, da parte de Deus, nosso Pai, e do Senhor Jesus Cristo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 8,
+   "texto": "Em primeiro lugar, dou graças ao meu Deus, por Jesus Cristo, por todos vocês, porque no mundo inteiro se fala da sua fé.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 9,
+   "texto": "Pois Deus, a quem presto culto em meu espírito anunciando o evangelho do seu Filho, é minha testemunha: não paro de mencionar vocês.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 10,
+   "texto": "Em todas as minhas orações peço que, se for da vontade de Deus, eu enfim encontre o caminho aberto para chegar até aí.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 11,
+   "texto": "É que tenho saudade de vê-los e quero repartir com vocês algum dom espiritual que os fortaleça,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 12,
+   "texto": "ou melhor, quero que, estando juntos, nos encorajemos uns aos outros pela fé que temos em comum, a de vocês e a minha.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 13,
+   "texto": "Não quero que vocês ignorem, irmãos: muitas vezes fiz planos de ir até aí, mas até agora fui impedido. Eu queria colher algum fruto também entre vocês, como colhi entre os outros gentios.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 14,
+   "texto": "Tenho uma dívida com gregos e com bárbaros, com sábios e com ignorantes.",
+   "notas": [
+    "“Bárbaro” era quem não falava grego."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 15,
+   "texto": "Daí a minha disposição de anunciar o evangelho também a vocês, em Roma.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 16,
+   "texto": "Pois não me envergonho do evangelho: ele é poder de Deus para salvar todo aquele que crê, o judeu em primeiro lugar, mas também o grego.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 17,
+   "texto": "É que nele se revela a justiça de Deus, de fé em fé, como está escrito: “O justo viverá pela fé”.",
+   "notas": [
+    "A expressão pode indicar a justiça que Deus tem, a que ele concede ou a sua ação para salvar.",
+    "Ou: “Quem é justo pela fé viverá”"
+   ],
+   "referencias": [
+    "Habacuque 2:4"
+   ]
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 18,
+   "texto": "Pois do céu se revela a ira de Deus contra toda impiedade e injustiça dos que, pela injustiça, sufocam a verdade.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 19,
+   "texto": "Porque o que se pode conhecer de Deus está à vista deles: o próprio Deus o mostrou.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 20,
+   "texto": "Desde que o mundo foi criado, o que em Deus é invisível, seu poder eterno e sua divindade, pode ser visto com clareza por quem reflete sobre as coisas criadas. Por isso eles não têm desculpa,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 21,
+   "texto": "porque conheceram a Deus, mas não lhe deram glória como a Deus, nem gratidão. Em vez disso, perderam-se em raciocínios vazios, e o seu coração sem entendimento ficou às escuras.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 22,
+   "texto": "Dizendo-se sábios, tornaram-se tolos:",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 23,
+   "texto": "trocaram a glória do Deus que não perece por imagens à semelhança do ser humano, que perece, e de aves, quadrúpedes e répteis.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 24,
+   "texto": "Por isso Deus os entregou, nos desejos do seu coração, à impureza, para que desonrassem entre si o próprio corpo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 25,
+   "texto": "Eles trocaram a verdade de Deus pela mentira. Adoraram a criatura e lhe prestaram culto, deixando de lado o Criador, que é bendito eternamente. Amém.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 26,
+   "texto": "Foi por isso que Deus os entregou a paixões que desonram. As mulheres deles trocaram a relação natural pela que é contra a natureza.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 27,
+   "texto": "Do mesmo modo os homens, abandonando a relação natural com a mulher, arderam de desejo uns pelos outros. Homens com homens praticaram o que é vergonhoso e receberam em si mesmos o pagamento devido pelo seu desvio.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 28,
+   "texto": "E, como não aprovaram a ideia de levar Deus em conta, ele os entregou a uma mente reprovada, para fazerem o que não se deve.",
+   "notas": [
+    "Em grego há um jogo de palavras entre “não aprovaram” e “reprovada”."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 29,
+   "texto": "Estão cheios de todo tipo de injustiça, perversidade, ganância e maldade, transbordando de inveja, homicídio, briga, traição e malícia. São fofoqueiros,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 30,
+   "texto": "difamadores, gente que odeia a Deus, insolentes, arrogantes, presunçosos, inventores de maldades, desobedientes aos pais,",
+   "notas": [
+    "Ou: gente odiada por Deus"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 31,
+   "texto": "sem entendimento, sem lealdade, sem afeto, sem misericórdia.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 32,
+   "texto": "Conhecem o decreto de Deus, segundo o qual merecem a morte os que praticam tais coisas; mesmo assim, não só as fazem como ainda aplaudem quem as pratica.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 1,
+   "texto": "Por isso, você que julga, seja quem for, não tem desculpa. Ao julgar o outro, você se condena, porque você, que julga, pratica as mesmas coisas.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 2,
+   "texto": "Ora, sabemos que Deus julga segundo a verdade os que praticam tais coisas.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 3,
+   "texto": "E você, que julga os que fazem isso e faz o mesmo, acha que vai escapar do julgamento de Deus?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 4,
+   "texto": "Ou será que despreza a bondade de Deus, tão rica, a sua tolerância e a sua paciência, sem reconhecer que é ao arrependimento que essa bondade conduz você?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 5,
+   "texto": "Com a sua dureza e o seu coração que não se arrepende, você está juntando para si um tesouro de ira, para o dia da ira, quando se revelará o justo julgamento de Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 6,
+   "texto": "Ele “retribuirá a cada um segundo as suas obras”:",
+   "notas": [],
+   "referencias": [
+    "Salmos 62:12; Provérbios 24:12"
+   ]
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 7,
+   "texto": "aos que, com perseverança na prática do bem, procuram glória, honra e uma vida que não se corrompe, ele dará vida eterna;",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 8,
+   "texto": "mas haverá ira e furor para os que, por ambição egoísta, não obedecem à verdade, e sim à injustiça.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 9,
+   "texto": "Aflição e angústia virão sobre todo ser humano que faz o mal, sobre o judeu em primeiro lugar, mas também sobre o grego.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 10,
+   "texto": "Glória, honra e paz virão para todo aquele que faz o bem, para o judeu em primeiro lugar, mas também para o grego.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 11,
+   "texto": "Porque Deus não tem favoritos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 12,
+   "texto": "Pois todos os que pecaram sem a lei, sem a lei também perecerão; e todos os que pecaram tendo a lei, pela lei serão julgados.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 13,
+   "texto": "Porque não são os ouvintes da lei que são justos diante de Deus; os praticantes da lei é que serão declarados justos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 14,
+   "texto": "De fato, sempre que gentios, que não têm a lei, fazem por natureza o que ela pede, esses, mesmo sem ter a lei, são lei para si mesmos.",
+   "notas": [
+    "Ou: gentios que por natureza não têm a lei fazem"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 15,
+   "texto": "Mostram assim que a obra exigida pela lei está escrita no seu coração. Disso também a sua consciência dá testemunho, e os seus pensamentos, entre si, ora os acusam, ora até os defendem.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 16,
+   "texto": "É o que se verá no dia em que, como diz o meu evangelho, Deus julgar por meio de Cristo Jesus aquilo que as pessoas escondem.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 17,
+   "texto": "Mas, se você se chama judeu, descansa na lei e se gloria em Deus;",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 18,
+   "texto": "se conhece a vontade dele e, instruído pela lei, sabe distinguir o que é melhor;",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 19,
+   "texto": "se tem certeza de ser guia de cegos, luz para quem está na escuridão,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 20,
+   "texto": "educador de ignorantes, mestre de crianças, por ter, na lei, conhecimento e verdade em forma concreta…",
+   "notas": [
+    "Em grego, a frase iniciada no versículo 17 fica sem conclusão."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 21,
+   "texto": "Você, então, que ensina o outro, a si mesmo não ensina? Você, que proclama que não se deve roubar, rouba?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 22,
+   "texto": "Você, que diz para não cometer adultério, comete adultério? Você, que tem horror aos ídolos, saqueia templos?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 23,
+   "texto": "Você, que na lei se gloria, desonra a Deus ao quebrar a lei!",
+   "notas": [
+    "Ou, como pergunta: desonra a Deus quebrando a lei?"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 24,
+   "texto": "Pois, como está escrito, “por culpa de vocês o nome de Deus é insultado entre os gentios”.",
+   "notas": [],
+   "referencias": [
+    "Isaías 52:5; Ezequiel 36:22"
+   ]
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 25,
+   "texto": "Pois a circuncisão é útil, sim, se você põe a lei em prática; mas, se é transgressor da lei, a sua circuncisão já se tornou incircuncisão.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 26,
+   "texto": "Então, se um incircunciso guarda as exigências da lei, não será a incircuncisão dele contada como circuncisão?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 27,
+   "texto": "Aquele que não é circuncidado no corpo, mas cumpre a lei, julgará você, que tem a letra da lei e a circuncisão e, ainda assim, transgride a lei.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 28,
+   "texto": "Pois ser judeu não é algo que se vê por fora, nem a circuncisão é a que se vê por fora, na carne.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 29,
+   "texto": "Judeu é quem o é por dentro, e circuncisão é a do coração, feita pelo Espírito, não pela letra. O louvor de quem é assim não vem dos homens, vem de Deus.",
+   "notas": [
+    "Ou: no espírito"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 1,
+   "texto": "Que vantagem, então, tem o judeu? Ou para que serve a circuncisão?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 2,
+   "texto": "Há muita vantagem, de todos os pontos de vista. Antes de tudo, foi aos judeus que Deus confiou as suas palavras.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 3,
+   "texto": "E se alguns não foram fiéis? Será que a infidelidade deles vai anular a fidelidade de Deus?",
+   "notas": [
+    "As palavras gregas para “não foram fiéis”, “infidelidade” e “fidelidade” são da mesma família de “crer” e “fé”."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 4,
+   "texto": "Longe disso! Que Deus seja verdadeiro, ainda que todo ser humano seja mentiroso, como está escrito: “Para que sejas reconhecido como justo nas tuas palavras e venças quando fores julgado”.",
+   "notas": [
+    "Ou: quando julgares"
+   ],
+   "referencias": [
+    "Salmos 51:4"
+   ]
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 5,
+   "texto": "Mas, se a nossa injustiça faz aparecer a justiça de Deus, o que diremos? Por acaso é injusto o Deus que faz cair a sua ira? (Falo em termos humanos.)",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 6,
+   "texto": "Longe disso! Se fosse assim, como Deus julgaria o mundo?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 7,
+   "texto": "Alguém dirá: “Se a minha mentira faz sobressair a verdade de Deus, para a glória dele, por que ainda sou, eu também, julgado como pecador?”",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 8,
+   "texto": "Por que, então, não dizer: “Façamos o mal para que venha o bem”? É isso que alguns, caluniando-nos, afirmam que ensinamos. A condenação deles é justa.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 9,
+   "texto": "E então? Levamos alguma vantagem? De maneira nenhuma! Pois já acusamos judeus e gregos: todos estão debaixo do pecado.",
+   "notas": [
+    "Ou: Estamos em desvantagem?",
+    "Ou: Não em tudo."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 10,
+   "texto": "Como está escrito: “Não há justo, nem um sequer;",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 11,
+   "texto": "não há quem entenda, não há quem procure a Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 12,
+   "texto": "Todos se desviaram, juntos se tornaram inúteis; não há quem faça o bem, não há nem mesmo um”.",
+   "notas": [],
+   "referencias": [
+    "Salmos 14:1-3; 53:1-3; Eclesiastes 7:20"
+   ]
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 13,
+   "texto": "“Sepulcro aberto é a garganta deles; com a língua enganavam”; “debaixo dos seus lábios há veneno de víbora”;",
+   "notas": [],
+   "referencias": [
+    "Salmos 5:9; 140:3"
+   ]
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 14,
+   "texto": "“sua boca está cheia de maldição e amargura”.",
+   "notas": [],
+   "referencias": [
+    "Salmos 10:7"
+   ]
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 15,
+   "texto": "“Seus pés correm para derramar sangue;",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 16,
+   "texto": "por onde passam, deixam destruição e miséria,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 17,
+   "texto": "e o caminho da paz eles não conheceram”.",
+   "notas": [],
+   "referencias": [
+    "Isaías 59:7-8"
+   ]
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 18,
+   "texto": "“Diante dos seus olhos não há temor de Deus”.",
+   "notas": [],
+   "referencias": [
+    "Salmos 36:1"
+   ]
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 19,
+   "texto": "Sabemos que a lei, em tudo o que diz, fala aos que vivem sob ela, a fim de que toda boca se feche e o mundo inteiro fique como réu diante de Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 20,
+   "texto": "Porque por obras da lei ninguém será justificado diante dele: o que a lei traz é o conhecimento do pecado.",
+   "notas": [
+    "Gr.: nenhuma carne"
+   ],
+   "referencias": [
+    "Salmos 143:2"
+   ]
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 21,
+   "texto": "Agora, porém, sem depender da lei, a justiça de Deus se manifestou, e dela dão testemunho a Lei e os Profetas.",
+   "notas": [
+    "Aqui, “a Lei e os Profetas” é o nome das Escrituras."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 22,
+   "texto": "É a justiça de Deus que, pela fé em Jesus Cristo, chega a todos os que creem. Pois não há diferença:",
+   "notas": [
+    "Ou: pela fidelidade de Jesus Cristo. O mesmo vale para o versículo 26."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 23,
+   "texto": "todos pecaram e carecem da glória de Deus,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 24,
+   "texto": "e são justificados gratuitamente, pela graça dele, mediante o resgate que está em Cristo Jesus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 25,
+   "texto": "Deus o expôs diante de todos como lugar de expiação, mediante a fé, em seu sangue. Com isso demonstrou a sua justiça, porque tinha deixado passar os pecados cometidos antes,",
+   "notas": [
+    "Ou: Deus o destinou para ser",
+    "O grego hilastērion é também o nome da tampa da arca, onde se aspergia o sangue no Dia da Expiação (Levítico 16). Ou: sacrifício que afasta a ira",
+    "Ou: mediante a fé em seu sangue"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 26,
+   "texto": "em sua tolerância. No tempo presente, ele demonstrou a sua justiça, para ser ele próprio justo e justificar quem tem fé em Jesus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 27,
+   "texto": "Onde fica, então, o orgulho? Foi excluído. Por qual lei? A das obras? Não, pela lei da fé.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 28,
+   "texto": "Pois sustentamos que a pessoa é justificada pela fé, sem obras da lei.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 29,
+   "texto": "Ou será Deus somente dos judeus, e não também dos gentios? Sim, também dos gentios,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 30,
+   "texto": "já que Deus é um só, e ele justificará pela fé os circuncidados e, por meio da fé, os incircuncisos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 31,
+   "texto": "Então, por meio da fé, anulamos a lei? Longe disso! Pelo contrário, mantemos a lei de pé.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 1,
+   "texto": "O que diremos, então, que Abraão, nosso antepassado segundo a carne, alcançou?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 2,
+   "texto": "Pois, se Abraão foi justificado por obras, tem motivo de orgulho, mas não diante de Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 3,
+   "texto": "O que diz, afinal, a Escritura? “Abraão creu em Deus, e isso lhe foi contado como justiça”.",
+   "notas": [],
+   "referencias": [
+    "Gênesis 15:6"
+   ]
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 4,
+   "texto": "Para quem trabalha, o salário não é contado como graça, mas como dívida.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 5,
+   "texto": "Já para quem não trabalha, mas crê naquele que justifica o ímpio, a fé que ele tem é contada como justiça.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 6,
+   "texto": "É também o que diz Davi, ao chamar feliz a pessoa a quem Deus conta justiça sem obras:",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 7,
+   "texto": "“Felizes aqueles que tiveram perdoadas as suas maldades e cobertos os seus pecados!",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 8,
+   "texto": "Feliz o homem cujo pecado o Senhor jamais levará em conta!”",
+   "notas": [],
+   "referencias": [
+    "Salmos 32:1-2"
+   ]
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 9,
+   "texto": "Essa felicidade é só para os circuncidados ou é também para os incircuncisos? Pois dizemos: a fé de Abraão lhe foi contada como justiça.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 10,
+   "texto": "Mas em que situação ela foi contada? Quando ele já era circuncidado ou quando ainda não era? Não foi depois da circuncisão, foi antes!",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 11,
+   "texto": "E recebeu o sinal da circuncisão, selo da justiça da fé que já tinha enquanto incircunciso. Assim ele seria pai de todos os que creem sem ser circuncidados, e a eles seria contada a justiça.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 12,
+   "texto": "E é pai também dos circuncidados, dos que não têm só a circuncisão, mas seguem as pegadas da fé que o nosso pai Abraão tinha quando ainda era incircunciso.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 13,
+   "texto": "De fato, não foi por meio da lei que Abraão, ou a sua descendência, recebeu a promessa de herdar o mundo; foi por meio da justiça da fé.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 14,
+   "texto": "Pois, se os herdeiros são os que dependem da lei, a fé fica vazia e a promessa, anulada,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 15,
+   "texto": "porque a lei produz ira; e onde não há lei também não há transgressão.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 16,
+   "texto": "É por isso que a promessa vem pela fé: para ser por graça e ficar firme para toda a descendência, não só a que é da lei, mas também a que é da fé de Abraão. Ele é pai de todos nós,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 17,
+   "texto": "como está escrito: “Coloquei você como pai de muitas nações”. É nosso pai diante daquele em quem creu, o Deus que faz viver os mortos e chama à existência o que não existe.",
+   "notas": [
+    "Ou: chama as coisas que não existem como se existissem"
+   ],
+   "referencias": [
+    "Gênesis 17:5"
+   ]
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 18,
+   "texto": "Esperando contra a esperança, Abraão creu, e assim se tornou pai de muitas nações, conforme lhe tinha sido dito: “Assim será a sua descendência”.",
+   "notas": [
+    "Ou: creu que se tornaria pai de muitas nações"
+   ],
+   "referencias": [
+    "Gênesis 15:5"
+   ]
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 19,
+   "texto": "Sem fraquejar na fé, ele olhou para o próprio corpo, que estava como morto, pois tinha uns cem anos, e para o ventre de Sara, também sem vida.",
+   "notas": [
+    "Muitos manuscritos posteriores trazem o contrário: não olhou para o próprio corpo"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 20,
+   "texto": "Diante da promessa de Deus, não vacilou por falta de fé; ao contrário, foi fortalecido na fé e deu glória a Deus,",
+   "notas": [
+    "Ou: pela fé"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 21,
+   "texto": "plenamente convencido de que Deus é poderoso para fazer o que prometeu.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 22,
+   "texto": "Por isso a fé “lhe foi contada como justiça”.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 23,
+   "texto": "Mas essas palavras, “lhe foi contada”, não foram escritas só por causa dele,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 24,
+   "texto": "mas também por nossa causa. A fé será contada a nós, que cremos em quem ressuscitou Jesus, nosso Senhor, dentre os mortos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 25,
+   "texto": "Ele foi entregue por causa das nossas ofensas e ressuscitou por causa da nossa justificação.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 1,
+   "texto": "Justificados, então, pela fé, estamos em paz com Deus por nosso Senhor Jesus Cristo.",
+   "notas": [
+    "Muitos manuscritos: estejamos em paz"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 2,
+   "texto": "Por meio dele também temos, pela fé, o acesso a esta graça na qual nos mantemos firmes, e nos gloriamos na esperança da glória de Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 3,
+   "texto": "E não só na esperança: gloriamo-nos também nas aflições, sabendo que a aflição produz perseverança;",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 4,
+   "texto": "a perseverança, firmeza comprovada; e a firmeza comprovada, esperança.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 5,
+   "texto": "E a esperança não nos deixa envergonhados, porque em nosso coração foi derramado o amor de Deus, por meio do Espírito Santo, que nos foi dado.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 6,
+   "texto": "Pois Cristo, quando ainda éramos fracos, morreu no tempo certo em favor de ímpios.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 7,
+   "texto": "Dificilmente alguém morreria por uma pessoa justa. Por uma pessoa boa, talvez alguém até tivesse coragem de morrer.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 8,
+   "texto": "Mas é assim que Deus mostra o amor que tem por nós: éramos ainda pecadores, e Cristo morreu por nós.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 9,
+   "texto": "Se, então, já agora fomos justificados pelo sangue dele, com muito mais razão seremos, por meio dele, salvos da ira.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 10,
+   "texto": "Pois, se fomos reconciliados com Deus pela morte do seu Filho quando éramos inimigos, com muito mais razão, já reconciliados, seremos salvos pela vida dele.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 11,
+   "texto": "E não é só isso: nós também nos gloriamos em Deus, por nosso Senhor Jesus Cristo, por meio de quem já recebemos a reconciliação.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 12,
+   "texto": "Por isso, assim como por um só homem o pecado entrou no mundo, e pelo pecado, a morte, e assim a morte se espalhou por toda a humanidade, porque todos pecaram…",
+   "notas": [
+    "Ou: por isso todos pecaram. Outros entendem: em quem todos pecaram",
+    "A comparação é interrompida aqui e só se completa no versículo 18."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 13,
+   "texto": "Pois já havia pecado no mundo antes da lei, mas o pecado não é lançado em conta quando não há lei.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 14,
+   "texto": "Mesmo assim a morte reinou de Adão até Moisés, inclusive sobre os que não pecaram do mesmo modo que Adão, que transgrediu uma ordem. E Adão é figura daquele que havia de vir.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 15,
+   "texto": "Mas com o dom não acontece o mesmo que com a ofensa. Pois, se pela ofensa de um só morreram os muitos, muito mais transbordou para os muitos a graça de Deus, com o presente dado pela graça de um só homem, Jesus Cristo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 16,
+   "texto": "E o presente não é como o que veio pelo pecado de um só: o julgamento veio de uma só ofensa e trouxe condenação; o dom veio depois de muitas ofensas e trouxe justificação.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 17,
+   "texto": "Pois, se foi pela ofensa de um só, e por meio dele, que a morte reinou, com muito mais razão reinarão em vida, por meio de um só, Jesus Cristo, os que recebem com fartura a graça e o presente da justiça.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 18,
+   "texto": "Assim, uma só ofensa trouxe condenação para todos; da mesma forma, um só ato de justiça trouxe para todos a justificação que dá vida.",
+   "notas": [
+    "Ou: a ofensa de um só; do mesmo modo, o ato de justiça de um só"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 19,
+   "texto": "Pois, como pela desobediência de um só homem os muitos foram feitos pecadores, assim também pela obediência de um só os muitos serão feitos justos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 20,
+   "texto": "A lei entrou depois, para que a ofensa crescesse. Mas, onde cresceu o pecado, a graça transbordou ainda mais,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 21,
+   "texto": "para que, do modo como o pecado reinou na morte, a graça reine pela justiça, rumo à vida eterna, por meio de Jesus Cristo, nosso Senhor.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 1,
+   "texto": "O que diremos, então? Vamos continuar no pecado para que a graça cresça?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 2,
+   "texto": "Longe disso! Nós, que morremos para o pecado, como ainda viveríamos nele?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 3,
+   "texto": "Ou vocês não sabem que todos nós, ao sermos batizados em Cristo Jesus, fomos batizados na morte dele?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 4,
+   "texto": "Pelo batismo, então, fomos sepultados com ele na morte, para que, como Cristo foi ressuscitado dos mortos pela glória do Pai, também nós andemos em uma vida nova.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 5,
+   "texto": "Pois, se nos tornamos um com ele por uma morte como a dele, também o seremos por uma ressurreição como a dele.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 6,
+   "texto": "Sabemos isto: o nosso velho homem foi crucificado com Cristo, para que o corpo do pecado perdesse a força e já não servíssemos ao pecado como escravos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 7,
+   "texto": "Pois quem morreu está livre do pecado.",
+   "notas": [
+    "Gr.: está justificado do pecado"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 8,
+   "texto": "E, se morremos com Cristo, cremos que também com ele viveremos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 9,
+   "texto": "Sabemos que Cristo, ressuscitado dos mortos, não morre mais: a morte já não o domina.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 10,
+   "texto": "Ao morrer, ele morreu para o pecado, uma vez por todas; ao viver, vive para Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 11,
+   "texto": "Do mesmo modo, contem-se vocês também como mortos para o pecado, mas como vivos para Deus em Cristo Jesus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 12,
+   "texto": "Que o pecado, então, não reine em seu corpo mortal, fazendo vocês obedecerem aos desejos do corpo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 13,
+   "texto": "Não ponham os membros do seu corpo à disposição do pecado, como armas da injustiça. Ponham-se à disposição de Deus, como quem voltou dos mortos e vive, e ponham os seus membros à disposição dele, como armas da justiça.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 14,
+   "texto": "Pois o pecado não dominará vocês: vocês não estão debaixo da lei, mas debaixo da graça.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 15,
+   "texto": "E então? Vamos pecar, já que não é debaixo da lei que estamos, mas debaixo da graça? Longe disso!",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 16,
+   "texto": "Vocês não sabem? Quando se põem à disposição de alguém para lhe obedecer como escravos, é desse que vocês são escravos: ou do pecado, para a morte, ou da obediência, para a justiça.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 17,
+   "texto": "Mas, graças a Deus, vocês, que eram escravos do pecado, obedeceram de coração ao modelo de ensino a que foram entregues.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 18,
+   "texto": "Libertados do pecado, tornaram-se escravos da justiça.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 19,
+   "texto": "Uso uma comparação humana porque a carne de vocês é fraca. Assim como puseram os seus membros, como escravos, à disposição da impureza e da maldade, que levava a mais maldade, ponham agora os seus membros, como escravos, à disposição da justiça, que leva à santificação.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 20,
+   "texto": "Pois, quando eram escravos do pecado, vocês estavam livres em relação à justiça.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 21,
+   "texto": "E que fruto colhiam naquele tempo? Coisas de que hoje se envergonham, porque o fim delas é a morte.",
+   "notas": [
+    "Ou: E que fruto colhiam, naquele tempo, das coisas de que hoje se envergonham?"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 22,
+   "texto": "Agora, porém, libertados do pecado e feitos escravos de Deus, vocês colhem o fruto que leva à santificação, e o fim é a vida eterna.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 23,
+   "texto": "Pois o pagamento que o pecado dá é a morte, mas o dom de Deus é a vida eterna em Cristo Jesus, nosso Senhor.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 1,
+   "texto": "Ou vocês não sabem, irmãos (falo a quem conhece a lei), que a lei só domina a pessoa enquanto ela vive?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 2,
+   "texto": "A mulher casada, por exemplo, está ligada por lei ao marido enquanto ele vive; mas, se ele morre, ela fica desligada da lei que a prendia ao marido.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 3,
+   "texto": "Assim, se ela se une a outro homem com o marido ainda vivo, será chamada adúltera. Mas, se o marido morre, está livre dessa lei e não é adúltera por se unir a outro homem.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 4,
+   "texto": "Assim também vocês, meus irmãos: pelo corpo de Cristo foram mortos em relação à lei e passaram a ser de outro, daquele que foi ressuscitado dentre os mortos, para darmos fruto a Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 5,
+   "texto": "Pois, quando vivíamos na carne, as paixões dos pecados, despertadas pela lei, agiam em nossos membros, e o fruto que dávamos era para a morte.",
+   "notas": [
+    "Nos capítulos 7 e 8, “carne” é a condição humana frágil e dominada pelo pecado, não apenas o corpo."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 6,
+   "texto": "Mas agora fomos desligados da lei, pois morremos para aquilo que nos prendia, de modo que servimos na novidade do Espírito, e não na velhice da letra.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 7,
+   "texto": "O que diremos, então? Que a lei é pecado? Longe disso! Mas foi por meio da lei, e só por ela, que conheci o pecado. Da cobiça, por exemplo, eu nada saberia, se a lei não dissesse: “Não cobice”.",
+   "notas": [],
+   "referencias": [
+    "Êxodo 20:17; Deuteronômio 5:21"
+   ]
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 8,
+   "texto": "E o pecado, aproveitando a ocasião, usou o mandamento para produzir em mim toda espécie de cobiça; pois, sem lei, o pecado está morto.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 9,
+   "texto": "Houve um tempo em que eu vivia sem lei. Mas veio o mandamento, o pecado ganhou vida,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 10,
+   "texto": "e eu morri. Descobri que o mandamento dado para a vida, esse mesmo, me levava à morte.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 11,
+   "texto": "Pois o pecado, aproveitando a ocasião, usou o mandamento para me enganar e, por meio dele, me matou.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 12,
+   "texto": "De modo que a lei é santa; e santo, justo e bom é o mandamento.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 13,
+   "texto": "Então o que é bom se tornou morte para mim? Longe disso! Foi o pecado: para que se visse que é pecado, ele se serviu do que é bom e produziu em mim a morte, a fim de que, por meio do mandamento, se mostrasse pecaminoso ao extremo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 14,
+   "texto": "Pois sabemos que a lei é espiritual. Eu, porém, sou de carne, vendido como escravo ao pecado.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 15,
+   "texto": "Nem entendo o que faço: o que eu quero, isso não pratico; o que odeio, é isso que faço.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 16,
+   "texto": "Ora, se o que faço é o que não quero, reconheço com isso que a lei é boa.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 17,
+   "texto": "Nesse caso, quem faz isso já não sou eu; é o pecado que mora em mim.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 18,
+   "texto": "Pois sei que em mim, isto é, em minha carne, não mora o bem. Querer o bem está ao meu alcance; realizá-lo, não.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 19,
+   "texto": "O bem que quero, não faço; o mal que não quero, é esse que pratico.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 20,
+   "texto": "E, se faço justamente o que não quero, quem o realiza já não sou eu; é o pecado que mora em mim.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 21,
+   "texto": "Descubro, então, esta lei: quando quero fazer o bem, é o mal que está ao meu alcance.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 22,
+   "texto": "Pois, no meu íntimo, eu me alegro com a lei de Deus,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 23,
+   "texto": "mas vejo em meus membros outra lei, que guerreia contra a lei da minha mente e me faz prisioneiro da lei do pecado, essa que está em meus membros.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 24,
+   "texto": "Que homem infeliz eu sou! Quem vai me arrancar deste corpo de morte?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 25,
+   "texto": "Graças a Deus, por Jesus Cristo, nosso Senhor! Assim, eu mesmo, com a mente, sirvo como escravo à lei de Deus, mas, com a carne, à lei do pecado.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 1,
+   "texto": "Agora, então, já não pesa condenação alguma sobre os que estão em Cristo Jesus.",
+   "notas": [
+    "Muitos manuscritos posteriores acrescentam: que não andam segundo a carne, mas segundo o Espírito. Ver o versículo 4."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 2,
+   "texto": "Pois a lei do Espírito da vida libertou você, em Cristo Jesus, da lei do pecado e da morte.",
+   "notas": [
+    "Muitos manuscritos: me libertou"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 3,
+   "texto": "De fato, o que a lei não podia fazer, enfraquecida como estava pela carne, Deus fez: enviando o próprio Filho em semelhança da carne do pecado, e por causa do pecado, condenou o pecado na carne.",
+   "notas": [
+    "Ou: como sacrifício pelo pecado"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 4,
+   "texto": "Ele fez isso para que em nós se cumprisse a justa exigência da lei, em nós que andamos não segundo a carne, mas segundo o Espírito.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 5,
+   "texto": "Pois os que são da carne têm a mente nas coisas da carne; os que são do Espírito, nas coisas do Espírito.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 6,
+   "texto": "A mentalidade da carne é morte; a mentalidade do Espírito é vida e paz.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 7,
+   "texto": "Pois a mentalidade da carne é inimizade contra Deus: não se submete à lei de Deus, nem é capaz disso.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 8,
+   "texto": "Quem vive na carne não pode agradar a Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 9,
+   "texto": "Vocês, porém, não vivem na carne, mas no Espírito, se é que o Espírito de Deus mora em vocês. Quem não tem o Espírito de Cristo não é de Cristo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 10,
+   "texto": "Se, porém, Cristo está em vocês, o corpo, por causa do pecado, está morto, mas o Espírito, por causa da justiça, é vida.",
+   "notas": [
+    "Ou: o espírito de vocês está vivo"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 11,
+   "texto": "E, se o Espírito de quem ressuscitou Jesus dentre os mortos mora em vocês, aquele que ressuscitou Cristo Jesus dentre os mortos dará vida também ao corpo mortal de vocês, por causa do Espírito dele, que em vocês mora.",
+   "notas": [
+    "Muitos manuscritos: por meio do Espírito dele"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 12,
+   "texto": "Assim, irmãos, temos uma dívida, mas não com a carne, como se devêssemos viver segundo a carne.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 13,
+   "texto": "Pois, se vivem segundo a carne, vocês vão morrer; mas, se pelo Espírito matam as práticas do corpo, viverão.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 14,
+   "texto": "Todos os que são conduzidos pelo Espírito de Deus, esses é que são filhos de Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 15,
+   "texto": "O espírito que vocês receberam não é de escravidão, para voltarem ao medo; é o Espírito que faz de nós filhos adotivos, e por ele gritamos: “Abba, Pai!”",
+   "notas": [
+    "“Abba” é “pai” em aramaico, a língua de Jesus."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 16,
+   "texto": "É o próprio Espírito que, com o nosso espírito, dá testemunho de que somos filhos de Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 17,
+   "texto": "E, se somos filhos, somos também herdeiros: herdeiros de Deus e coerdeiros de Cristo, se é que sofremos com ele para também com ele ser glorificados.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 18,
+   "texto": "Pois considero que o que sofremos no tempo presente não tem peso ao lado da glória que virá e será revelada em nós.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 19,
+   "texto": "É que a criação aguarda, ansiosa, que os filhos de Deus sejam revelados.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 20,
+   "texto": "Pois a criação foi submetida ao vazio, não por vontade própria, mas por causa daquele que a submeteu, com a esperança",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 21,
+   "texto": "de que também ela, a criação, será libertada da escravidão da decadência para a liberdade da glória dos filhos de Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 22,
+   "texto": "Sabemos, de fato, que toda a criação, até agora, geme e sofre em conjunto dores de parto.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 23,
+   "texto": "E não só ela: nós mesmos, que já temos o primeiro fruto, o Espírito, também gememos em nosso íntimo, à espera da adoção, o resgate do nosso corpo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 24,
+   "texto": "Porque foi nessa esperança que fomos salvos. Mas esperança que já se vê não é esperança: quem espera o que está vendo?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 25,
+   "texto": "Se, porém, esperamos o que não vemos, é com perseverança que aguardamos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 26,
+   "texto": "Do mesmo modo, o Espírito nos socorre em nossa fraqueza. Pois não sabemos, como seria preciso, o que pedir em oração; mas o próprio Espírito intercede com gemidos sem palavras.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 27,
+   "texto": "E aquele que sonda os corações sabe o que o Espírito tem em mente, pois, ao interceder pelos santos, o Espírito age de acordo com Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 28,
+   "texto": "Sabemos que tudo coopera para o bem de quem ama a Deus, de quem foi chamado conforme o propósito dele.",
+   "notas": [
+    "Alguns manuscritos: Deus faz tudo cooperar"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 29,
+   "texto": "Pois aqueles que Deus conheceu de antemão, ele também destinou de antemão a receber a forma da imagem do seu Filho, para que este seja o primogênito entre muitos irmãos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 30,
+   "texto": "E os que destinou, também chamou; os que chamou, também justificou; os que justificou, também glorificou.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 31,
+   "texto": "O que diremos, então, diante disso? Se Deus está do nosso lado, quem estará contra nós?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 32,
+   "texto": "Ele não poupou nem o próprio Filho: entregou-o por todos nós. Como não nos dará de graça, com ele, tudo o mais?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 33,
+   "texto": "Quem fará acusação contra os escolhidos de Deus? É Deus quem justifica.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 34,
+   "texto": "Quem condenará? Cristo morreu, ou melhor, foi ressuscitado; ele está à direita de Deus e é também quem intercede por nós.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 35,
+   "texto": "Quem nos separará do amor de Cristo? Aflição? Angústia? Perseguição? Fome? Nudez? Perigo? Espada?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 36,
+   "texto": "Como está escrito: “Por tua causa enfrentamos a morte o dia todo; somos contados como ovelhas para o abate”.",
+   "notas": [],
+   "referencias": [
+    "Salmos 44:22"
+   ]
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 37,
+   "texto": "Mas em tudo isso vencemos, e mais que vencemos, por meio daquele que nos amou.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 38,
+   "texto": "Pois estou convencido disto: nem morte, nem vida, nem anjos, nem autoridades, nem coisas presentes, nem coisas futuras, nem poderes,",
+   "notas": [
+    "Provavelmente poderes espirituais."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 39,
+   "texto": "nem altura, nem profundeza, nem qualquer outra criatura terá força para nos separar do amor de Deus, que está em Cristo Jesus, nosso Senhor.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 1,
+   "texto": "O que digo em Cristo é verdade, não minto; e a minha consciência, no Espírito Santo, confirma isso comigo:",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 2,
+   "texto": "carrego uma grande tristeza, e a dor não cessa em meu coração.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 3,
+   "texto": "Pois eu mesmo chegaria a desejar ser amaldiçoado e ficar longe de Cristo em favor dos meus irmãos, os do meu povo segundo a carne.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 4,
+   "texto": "Eles são israelitas. Deles são a adoção, a glória, as alianças, a entrega da lei, o culto e as promessas.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 5,
+   "texto": "Deles são os patriarcas, e deles, segundo a carne, veio o Cristo, que está acima de tudo, Deus bendito eternamente. Amém.",
+   "notas": [
+    "Ou: veio o Cristo. Aquele que está acima de tudo, Deus, seja bendito eternamente. O grego antigo não tinha pontuação que decidisse a questão."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 6,
+   "texto": "Isso não quer dizer que a palavra de Deus caiu por terra. Pois nem todos os que vêm de Israel são Israel,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 7,
+   "texto": "nem são todos filhos de Abraão só por serem descendência dele. Ao contrário: “A descendência que levará o seu nome virá por Isaque”.",
+   "notas": [],
+   "referencias": [
+    "Gênesis 21:12"
+   ]
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 8,
+   "texto": "Quer dizer: não são os filhos da carne que são filhos de Deus; os filhos da promessa é que são contados como descendência.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 9,
+   "texto": "E a palavra da promessa foi esta: “Nesta mesma época voltarei, e Sara terá um filho”.",
+   "notas": [],
+   "referencias": [
+    "Gênesis 18:10,14"
+   ]
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 10,
+   "texto": "E há mais: também Rebeca concebeu, e de um só homem, Isaque, nosso pai.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 11,
+   "texto": "Os gêmeos ainda nem tinham nascido, nem tinham feito nada de bom ou de ruim. Mas, para que ficasse de pé o propósito de Deus segundo a sua escolha,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 12,
+   "texto": "não por causa de obras, mas de quem chama, foi dito a ela: “O mais velho será escravo do mais novo”.",
+   "notas": [],
+   "referencias": [
+    "Gênesis 25:23"
+   ]
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 13,
+   "texto": "Como está escrito: “Amei Jacó, mas odiei Esaú”.",
+   "notas": [],
+   "referencias": [
+    "Malaquias 1:2-3"
+   ]
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 14,
+   "texto": "O que diremos, então? Que em Deus há injustiça? Longe disso!",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 15,
+   "texto": "Pois a Moisés ele diz: “Terei misericórdia de quem eu tiver misericórdia e me compadecerei de quem eu me compadecer”.",
+   "notas": [],
+   "referencias": [
+    "Êxodo 33:19"
+   ]
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 16,
+   "texto": "Portanto, isso não depende de quem quer nem de quem corre; depende de Deus, que tem misericórdia.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 17,
+   "texto": "Pois a Escritura diz ao faraó: “Levantei você justamente para isto: para que em você eu mostre o meu poder e para que em toda a terra se anuncie o meu nome”.",
+   "notas": [],
+   "referencias": [
+    "Êxodo 9:16"
+   ]
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 18,
+   "texto": "Assim, ele tem misericórdia de quem quer e, a quem quer, endurece.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 19,
+   "texto": "Você vai me dizer: “Então por que ele ainda nos culpa? Quem já resistiu à sua vontade?”",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 20,
+   "texto": "Mas quem é você, ser humano, para discutir com Deus? “Por acaso a peça moldada dirá a quem a moldou: ‘Por que você me fez assim?’”",
+   "notas": [],
+   "referencias": [
+    "Isaías 29:16; 45:9"
+   ]
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 21,
+   "texto": "Ou o oleiro não tem direito sobre o barro, para fazer da mesma massa um vaso para honra e outro para desonra?",
+   "notas": [
+    "Isto é, um para uso nobre e outro para uso vil."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 22,
+   "texto": "E se Deus, querendo dar mostra da sua ira e fazer conhecer o que pode, suportou com muita paciência vasos de ira, prontos para a destruição?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 23,
+   "texto": "E se fez isso também para dar a conhecer a riqueza da sua glória em vasos de misericórdia, que de antemão preparou para a glória?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 24,
+   "texto": "Esses vasos somos nós, a quem ele chamou, vindos não só do meio dos judeus, mas também do meio dos gentios.",
+   "notas": [
+    "Em grego, os versículos 22 a 24 formam uma só frase, que não se completa."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 25,
+   "texto": "É o que ele diz também em Oseias: “Chamarei ‘meu povo’ ao que não era meu povo e ‘amada’ à que não era amada”;",
+   "notas": [],
+   "referencias": [
+    "Oseias 2:23"
+   ]
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 26,
+   "texto": "“e, onde lhes foi dito: ‘Vocês não são meu povo’, ali serão chamados ‘filhos do Deus vivo’”.",
+   "notas": [],
+   "referencias": [
+    "Oseias 1:10"
+   ]
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 27,
+   "texto": "E Isaías clama a respeito de Israel: “Ainda que os filhos de Israel sejam tantos como a areia do mar, é o remanescente que será salvo;",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 28,
+   "texto": "pois o Senhor cumprirá a sua palavra na terra, por completo e sem demora”.",
+   "notas": [],
+   "referencias": [
+    "Isaías 10:22-23"
+   ]
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 29,
+   "texto": "É como Isaías já tinha dito: “Se o Senhor dos Exércitos não nos tivesse deixado uma descendência, teríamos acabado como Sodoma, seríamos iguais a Gomorra”.",
+   "notas": [],
+   "referencias": [
+    "Isaías 1:9"
+   ]
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 30,
+   "texto": "O que diremos, então? Que gentios, que não corriam atrás da justiça, alcançaram a justiça, a justiça que vem da fé;",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 31,
+   "texto": "mas Israel, que corria atrás de uma lei de justiça, não chegou a essa lei.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 32,
+   "texto": "E por quê? Porque não correu pela fé, e sim como se fosse pelas obras. Tropeçaram na “pedra de tropeço”,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 33,
+   "texto": "como está escrito: “Vejam: ponho em Sião uma pedra de tropeço, uma rocha que faz cair; e quem nele crê não ficará envergonhado”.",
+   "notas": [
+    "Ou: nela"
+   ],
+   "referencias": [
+    "Isaías 8:14; 28:16"
+   ]
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 1,
+   "texto": "Irmãos, o que o meu coração deseja e o que peço a Deus por eles é que sejam salvos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 2,
+   "texto": "Pois dou testemunho de que eles têm zelo por Deus, mas é um zelo sem conhecimento.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 3,
+   "texto": "É que, sem conhecer a justiça de Deus e empenhados em firmar a deles, não se sujeitaram à justiça de Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 4,
+   "texto": "Porque a meta da lei é Cristo, para que haja justiça para todo aquele que crê.",
+   "notas": [
+    "Ou: o fim. A palavra grega pode indicar término, alvo ou ambos."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 5,
+   "texto": "Moisés, de fato, escreve sobre a justiça que vem da lei: “Quem a praticar viverá por ela”.",
+   "notas": [],
+   "referencias": [
+    "Levítico 18:5"
+   ]
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 6,
+   "texto": "Mas a justiça que vem da fé fala assim: “Não diga em seu coração: ‘Quem vai subir ao céu?’” (isto é, para trazer Cristo de lá),",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 7,
+   "texto": "ou ainda: “Quem vai descer ao abismo?” (isto é, para trazer Cristo de entre os mortos).",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 8,
+   "texto": "Mas o que diz ela? “Perto de você está a palavra, na sua boca e no seu coração”. É a palavra da fé, a que proclamamos.",
+   "notas": [],
+   "referencias": [
+    "Deuteronômio 9:4; 30:12-14"
+   ]
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 9,
+   "texto": "Porque, se você confessar com a boca que Jesus é Senhor e crer no coração que Deus o ressuscitou dos mortos, será salvo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 10,
+   "texto": "Pois é com o coração que se crê, para alcançar a justiça, e é com a boca que se confessa, para alcançar a salvação.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 11,
+   "texto": "É o que diz a Escritura: “Todo aquele que nele crê não ficará envergonhado”.",
+   "notas": [],
+   "referencias": [
+    "Isaías 28:16"
+   ]
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 12,
+   "texto": "De fato, não há diferença entre judeu e grego: o mesmo Senhor é Senhor de todos e é generoso com todos os que o invocam.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 13,
+   "texto": "Porque “todo aquele que invocar o nome do Senhor será salvo”.",
+   "notas": [],
+   "referencias": [
+    "Joel 2:32"
+   ]
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 14,
+   "texto": "Mas como vão invocar alguém em quem não creram? E como vão crer em alguém de quem não ouviram falar? E como vão ouvir, se ninguém proclamar?",
+   "notas": [
+    "Ou: em alguém a quem não ouviram?"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 15,
+   "texto": "E como haverá quem proclame, se ninguém for enviado? Como está escrito: “Que belos são os pés dos que trazem boas notícias!”",
+   "notas": [],
+   "referencias": [
+    "Isaías 52:7"
+   ]
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 16,
+   "texto": "Mas nem todos obedeceram ao evangelho. Pois Isaías diz: “Senhor, quem creu no que ouviu de nós?”",
+   "notas": [],
+   "referencias": [
+    "Isaías 53:1"
+   ]
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 17,
+   "texto": "Logo, a fé nasce do que se ouve, e o que se ouve vem pela palavra de Cristo.",
+   "notas": [
+    "Muitos manuscritos: palavra de Deus"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 18,
+   "texto": "Pergunto então: será que não ouviram? Ouviram, sim! “Por toda a terra se espalhou a voz deles, e até os confins do mundo, as palavras deles”.",
+   "notas": [],
+   "referencias": [
+    "Salmos 19:4"
+   ]
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 19,
+   "texto": "Pergunto ainda: será que Israel não entendeu? Moisés é o primeiro a dizer: “Farei que vocês sintam ciúme de quem não é nação; com uma nação sem entendimento provocarei a ira de vocês”.",
+   "notas": [],
+   "referencias": [
+    "Deuteronômio 32:21"
+   ]
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 20,
+   "texto": "E Isaías se atreve a dizer: “Fui encontrado pelos que não me procuravam, apareci aos que não perguntavam por mim”.",
+   "notas": [],
+   "referencias": [
+    "Isaías 65:1"
+   ]
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 21,
+   "texto": "Já de Israel ele diz: “O dia inteiro estendi as minhas mãos para um povo que desobedece e discute”.",
+   "notas": [],
+   "referencias": [
+    "Isaías 65:2"
+   ]
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 1,
+   "texto": "Pergunto, então: será que Deus rejeitou o seu povo? Longe disso! Eu mesmo sou israelita, da descendência de Abraão, da tribo de Benjamim.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 2,
+   "texto": "Deus não rejeitou o seu povo, aquele que conheceu de antemão. Ou vocês não sabem o que diz a Escritura na passagem de Elias, quando ele se volta a Deus contra Israel?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 3,
+   "texto": "“Senhor, mataram os teus profetas e demoliram os teus altares; só eu restei, e querem tirar a minha vida”.",
+   "notas": [],
+   "referencias": [
+    "1 Reis 19:10,14"
+   ]
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 4,
+   "texto": "E o que lhe responde a voz de Deus? “Guardei para mim sete mil homens que não dobraram o joelho diante de Baal”.",
+   "notas": [],
+   "referencias": [
+    "1 Reis 19:18"
+   ]
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 5,
+   "texto": "Do mesmo modo, também no tempo presente há um remanescente, escolhido pela graça.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 6,
+   "texto": "E, se é pela graça, já não é por obras; do contrário, a graça deixaria de ser graça.",
+   "notas": [
+    "Muitos manuscritos posteriores acrescentam: Mas, se é por obras, já não é graça; do contrário, a obra já não é obra"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 7,
+   "texto": "E então? Israel não conseguiu aquilo que procura; os escolhidos conseguiram. Os outros foram endurecidos,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 8,
+   "texto": "como está escrito: “Deu-lhes Deus um espírito de torpor, olhos que não veem e ouvidos que não ouvem, até o dia de hoje”.",
+   "notas": [],
+   "referencias": [
+    "Deuteronômio 29:4; Isaías 29:10"
+   ]
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 9,
+   "texto": "E Davi diz: “Que a mesa deles vire laço e rede, armadilha e castigo para eles.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 10,
+   "texto": "Que os seus olhos escureçam, para que não vejam, e que as suas costas se curvem para sempre”.",
+   "notas": [],
+   "referencias": [
+    "Salmos 69:22-23"
+   ]
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 11,
+   "texto": "Pergunto, então: será que tropeçaram para cair de vez? Longe disso! Mas, pela ofensa deles, a salvação chegou aos gentios, para despertar o ciúme de Israel.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 12,
+   "texto": "E, se a ofensa deles é riqueza para o mundo, e a derrota deles é riqueza para os gentios, quanto mais não será a plenitude deles!",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 13,
+   "texto": "É a vocês, gentios, que estou falando. Por ser apóstolo dos gentios, honro o meu serviço,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 14,
+   "texto": "para ver se desperto o ciúme dos que são do meu sangue e salvo alguns deles.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 15,
+   "texto": "Pois, se a rejeição deles é reconciliação para o mundo, o que será o seu acolhimento, senão vida dentre os mortos?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 16,
+   "texto": "Se é santa a primeira porção, também é santa a massa inteira; se é santa a raiz, também são santos os ramos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 17,
+   "texto": "Se alguns ramos foram quebrados, e você, que é oliveira brava, foi enxertado entre os outros e passou a participar da raiz que dá seiva à oliveira,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 18,
+   "texto": "não se glorie à custa dos ramos. Se quiser se gloriar, lembre-se: não é você que sustenta a raiz, é a raiz que sustenta você.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 19,
+   "texto": "Você dirá, então: “Houve ramos quebrados para que eu fosse enxertado”.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 20,
+   "texto": "Está certo. Eles foram quebrados por falta de fé, e é pela fé que você está de pé. Não se encha de orgulho; tenha temor.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 21,
+   "texto": "Pois, se aos ramos naturais Deus não poupou, a você também não poupará.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 22,
+   "texto": "Olhe, então, a bondade e a severidade de Deus: severidade com os que caíram, mas bondade de Deus com você, se nessa bondade permanecer. Se não, também você será cortado.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 23,
+   "texto": "Quanto a eles, se não continuarem na falta de fé, serão enxertados, porque Deus tem poder para enxertá-los outra vez.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 24,
+   "texto": "Se você foi cortado da oliveira que por natureza é brava e, contra a natureza, foi enxertado em uma oliveira boa, com muito mais razão os ramos naturais serão enxertados na sua própria oliveira.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 25,
+   "texto": "Pois não quero, irmãos, que vocês ignorem este mistério, para que não se achem sábios: um endurecimento atingiu parte de Israel, até que a plenitude dos gentios tenha entrado.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 26,
+   "texto": "E assim todo o Israel será salvo, como está escrito: “De Sião virá aquele que resgata; ele afastará de Jacó as impiedades.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 27,
+   "texto": "E é esta, para eles, a aliança que vem de mim, quando eu tirar os pecados deles”.",
+   "notas": [],
+   "referencias": [
+    "Isaías 27:9; 59:20-21; Jeremias 31:33-34"
+   ]
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 28,
+   "texto": "Olhando para o evangelho, eles são inimigos, por causa de vocês; olhando para a escolha, são amados, por causa dos patriarcas.",
+   "notas": [
+    "Isto é, para proveito de vocês."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 29,
+   "texto": "Pois Deus não volta atrás em seus dons nem em seu chamado.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 30,
+   "texto": "Assim como vocês, no passado, desobedeceram a Deus, mas agora receberam misericórdia por causa da desobediência deles,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 31,
+   "texto": "assim também eles agora desobedeceram, por causa da misericórdia dada a vocês, para que também eles agora recebam misericórdia.",
+   "notas": [
+    "Ou: desobedeceram, para que, pela misericórdia dada a vocês, também eles agora recebam misericórdia",
+    "Muitos manuscritos não trazem este segundo “agora”."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 32,
+   "texto": "Porque Deus trancou todos na desobediência, para ter misericórdia de todos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 33,
+   "texto": "Que profundidade há na riqueza, na sabedoria e no conhecimento de Deus! Ninguém consegue sondar as suas decisões nem seguir o rastro dos seus caminhos!",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 34,
+   "texto": "“Quem conheceu a mente do Senhor? Quem foi seu conselheiro?”",
+   "notas": [],
+   "referencias": [
+    "Isaías 40:13"
+   ]
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 35,
+   "texto": "“Quem primeiro lhe deu alguma coisa, para receber dele o pagamento?”",
+   "notas": [],
+   "referencias": [
+    "Jó 41:11"
+   ]
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 36,
+   "texto": "Pois dele, por ele e para ele são todas as coisas. Glória a ele eternamente! Amém.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 1,
+   "texto": "Portanto, irmãos, peço a vocês, pelas misericórdias de Deus: apresentem o seu corpo como sacrifício vivo, santo e do agrado de Deus. É esse o culto que a razão pede de vocês.",
+   "notas": [
+    "Ou: o culto espiritual de vocês"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 2,
+   "texto": "E não se ajustem à forma deste tempo, mas deixem-se transformar pela renovação da mente. Assim poderão discernir a vontade de Deus: o que é bom, agradável e perfeito.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 3,
+   "texto": "Pois, pela graça que me foi dada, digo a cada um de vocês: não pense de si mais do que convém pensar, mas pense com sensatez, segundo a medida da fé que Deus repartiu a cada um.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 4,
+   "texto": "Pois, como em um só corpo temos muitos membros, e nem todos os membros fazem a mesma coisa,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 5,
+   "texto": "assim também nós, que somos muitos, formamos um só corpo em Cristo, e cada um é membro dos outros.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 6,
+   "texto": "Temos dons diferentes, segundo a graça que nos foi dada. Quem tem o dom da profecia, profetize na proporção da fé;",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 7,
+   "texto": "quem tem o do serviço, dedique-se ao serviço; quem ensina, ao ensino;",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 8,
+   "texto": "quem encoraja, ao encorajamento. Quem reparte, reparta sem segundas intenções; quem lidera, lidere com empenho; quem usa de misericórdia, faça-o com alegria.",
+   "notas": [
+    "Ou: com generosidade"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 9,
+   "texto": "O amor seja sem fingimento. Tenham horror ao mal, agarrem-se ao bem.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 10,
+   "texto": "Sejam afetuosos uns com os outros, como irmãos que se amam. Adiantem-se em honrar uns aos outros.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 11,
+   "texto": "Não tenham preguiça no empenho, tenham fervor no espírito, prestem serviço ao Senhor.",
+   "notas": [
+    "Ou: no Espírito"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 12,
+   "texto": "Na esperança, alegrem-se; na aflição, resistam; na oração, persistam.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 13,
+   "texto": "Socorram os santos em suas necessidades. Não percam ocasião de oferecer hospedagem.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 14,
+   "texto": "Abençoem os perseguidores; abençoem, não amaldiçoem.",
+   "notas": [
+    "Muitos manuscritos: os que perseguem vocês. Em grego, “não perder ocasião de” (versículo 13) e “perseguir” são o mesmo verbo."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 15,
+   "texto": "Alegrem-se com quem está alegre, chorem com quem está chorando.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 16,
+   "texto": "Tenham uns para com os outros o mesmo modo de pensar. Não pensem em grandezas, mas andem com os humildes. Não pensem que são sábios.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 17,
+   "texto": "A ninguém paguem mal com mal. Procurem fazer o que todos reconhecem como bom.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 18,
+   "texto": "Se for possível, no que está nas mãos de vocês, vivam em paz com todos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 19,
+   "texto": "Amados, não façam vingança por conta própria; deem lugar à ira de Deus, pois está escrito: “Vingar cabe a mim; eu retribuirei”, diz o Senhor.",
+   "notas": [
+    "Gr.: à ira"
+   ],
+   "referencias": [
+    "Deuteronômio 32:35"
+   ]
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 20,
+   "texto": "Ao contrário: “Se o seu inimigo está com fome, alimente-o; se está com sede, mate a sede dele. Agindo assim, você juntará brasas acesas em cima da cabeça dele”.",
+   "notas": [],
+   "referencias": [
+    "Provérbios 25:21-22"
+   ]
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 21,
+   "texto": "Não seja vencido pelo mal; vença, com o bem, o mal.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 1,
+   "texto": "Toda pessoa deve se sujeitar às autoridades que estão no governo, pois nenhuma autoridade existe a não ser por Deus, e as que existem foram ordenadas por ele.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 2,
+   "texto": "Assim, quem se rebela contra a autoridade resiste à ordem de Deus, e os que resistem atrairão condenação sobre si.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 3,
+   "texto": "Pois os que governam não são motivo de medo para a boa ação, e sim para a má. Você quer não ter medo da autoridade? Faça o bem, e dela receberá elogio,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 4,
+   "texto": "pois ela serve a Deus para o seu bem. Se, porém, você faz o mal, tenha medo, porque não é à toa que ela traz a espada: ela serve a Deus como vingadora, para aplicar a ira a quem pratica o mal.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 5,
+   "texto": "Por isso é necessário sujeitar-se, não só por causa da ira, mas também por causa da consciência.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 6,
+   "texto": "É também por isso que vocês pagam tributos: as autoridades são ministros de Deus, dedicados justamente a essa tarefa.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 7,
+   "texto": "Deem a cada um o que lhe devem: tributo a quem cobra tributo, imposto a quem cobra imposto, temor a quem se deve temor, honra a quem se deve honra.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 8,
+   "texto": "Não devam nada a ninguém, a não ser isto: amar uns aos outros. Pois quem ama o outro já cumpriu a lei.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 9,
+   "texto": "Porque “Não cometa adultério”, “Não mate”, “Não roube”, “Não cobice” e qualquer outro mandamento se resumem nesta palavra: “Ame o seu próximo como a si mesmo”.",
+   "notas": [],
+   "referencias": [
+    "Êxodo 20:13-17; Deuteronômio 5:17-21",
+    "Levítico 19:18"
+   ]
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 10,
+   "texto": "O amor não faz mal ao próximo. O amor é, portanto, o pleno cumprimento da lei.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 11,
+   "texto": "Façam isso sabendo em que tempo vivemos: já é hora de vocês acordarem, pois agora a nossa salvação está mais perto do que no dia em que cremos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 12,
+   "texto": "A noite vai adiantada, o dia vem chegando. Joguemos fora, então, as obras da escuridão e vistamos as armas da luz.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 13,
+   "texto": "Vivamos com decência, como quem anda à luz do dia: nada de farras e bebedeiras, nada de imoralidade sexual e devassidão, nada de brigas e ciúmes.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 14,
+   "texto": "Vistam-se, isto sim, do Senhor Jesus Cristo e não fiquem planejando como satisfazer os desejos da carne.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 14,
+   "versiculo": 1,
+   "texto": "Acolham quem é fraco na fé, sem discutir opiniões.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 14,
+   "versiculo": 2,
+   "texto": "Há quem creia que pode comer de tudo; já o fraco come só verduras.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 14,
+   "versiculo": 3,
+   "texto": "Quem come não deve desprezar quem não come, e quem não come não deve julgar quem come, pois foi Deus quem o acolheu.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 14,
+   "versiculo": 4,
+   "texto": "Quem é você para julgar o criado de outra pessoa? É diante do próprio senhor que o criado fica de pé ou cai. E de pé ficará, porque o Senhor tem poder para sustentá-lo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 14,
+   "versiculo": 5,
+   "texto": "Um dá mais valor a certos dias; outro dá a todos o mesmo valor. Que cada um esteja plenamente convencido em sua própria mente.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 14,
+   "versiculo": 6,
+   "texto": "Quem guarda o dia guarda-o para o Senhor. Quem come, come para o Senhor, pois dá graças a Deus; e quem não come deixa de comer para o Senhor, e também dá graças a Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 14,
+   "versiculo": 7,
+   "texto": "Pois nenhum de nós vive para si mesmo, e ninguém morre para si mesmo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 14,
+   "versiculo": 8,
+   "texto": "Se vivemos, o nosso viver é para o Senhor; se morremos, o nosso morrer é para o Senhor. Assim, vivos ou mortos, somos do Senhor.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 14,
+   "versiculo": 9,
+   "texto": "Foi para isto que Cristo morreu e voltou a viver: para ser Senhor tanto de mortos como de vivos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 14,
+   "versiculo": 10,
+   "texto": "Então por que você julga o seu irmão? E você, por que trata o seu irmão com desprezo? Pois todos nós vamos comparecer diante do tribunal de Deus.",
+   "notas": [
+    "Muitos manuscritos: de Cristo"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 14,
+   "versiculo": 11,
+   "texto": "Pois está escrito: “Por minha vida, diz o Senhor, diante de mim todo joelho se dobrará, e toda língua dará louvor a Deus”.",
+   "notas": [
+    "Ou: confessará a Deus"
+   ],
+   "referencias": [
+    "Isaías 45:23; 49:18"
+   ]
+  },
+  {
+   "capitulo": 14,
+   "versiculo": 12,
+   "texto": "Cada um de nós, portanto, vai dar conta de si mesmo.",
+   "notas": [
+    "Muitos manuscritos acrescentam: a Deus"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 14,
+   "versiculo": 13,
+   "texto": "Então, não julguemos mais uns aos outros. Se querem julgar algo, julguem que o certo é não pôr tropeço nem armadilha no caminho do irmão.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 14,
+   "versiculo": 14,
+   "texto": "Sei, e disso estou convencido no Senhor Jesus, que nada é impuro por si mesmo. Mas, se alguém considera uma coisa impura, para ele ela é impura.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 14,
+   "versiculo": 15,
+   "texto": "Pois, se por causa de comida o seu irmão fica triste, você já não anda segundo o amor. Não destrua com a sua comida aquele por quem Cristo morreu.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 14,
+   "versiculo": 16,
+   "texto": "Então, que o bem que vocês têm não vire motivo de difamação.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 14,
+   "versiculo": 17,
+   "texto": "Porque o Reino de Deus não é questão de comida e bebida; é justiça, paz e alegria no Espírito Santo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 14,
+   "versiculo": 18,
+   "texto": "Pois quem serve a Cristo desse modo agrada a Deus e tem a aprovação das pessoas.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 14,
+   "versiculo": 19,
+   "texto": "Corramos, então, atrás do que traz paz e do que serve para edificarmos uns aos outros.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 14,
+   "versiculo": 20,
+   "texto": "Não derrube a obra de Deus por causa de comida. Tudo é puro, mas age mal quem come e faz outros tropeçar.",
+   "notas": [
+    "Ou: mas é mau para quem come com a consciência pesada"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 14,
+   "versiculo": 21,
+   "texto": "É bom não comer carne, nem beber vinho, nem fazer nada que leve o seu irmão a tropeçar, a cair na armadilha ou a enfraquecer.",
+   "notas": [
+    "Alguns manuscritos não trazem: a cair na armadilha ou a enfraquecer"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 14,
+   "versiculo": 22,
+   "texto": "A fé que você tem, guarde-a para si, diante de Deus. Feliz quem não se condena naquilo que aprova.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 14,
+   "versiculo": 23,
+   "texto": "Mas quem tem dúvida e mesmo assim come está condenado, porque o que faz não vem da fé; e tudo o que não vem da fé é pecado.",
+   "notas": [
+    "Muitos manuscritos trazem aqui o texto de 16:25-27."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 15,
+   "versiculo": 1,
+   "texto": "Nós, os fortes, devemos carregar as fraquezas dos que não têm força, e não agradar a nós mesmos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 15,
+   "versiculo": 2,
+   "texto": "Que cada um de nós agrade ao seu próximo, visando ao bem, para edificação.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 15,
+   "versiculo": 3,
+   "texto": "Pois nem Cristo buscou agradar a si mesmo; foi como está escrito: “Caíram sobre mim os insultos dos que te insultam”.",
+   "notas": [],
+   "referencias": [
+    "Salmos 69:9"
+   ]
+  },
+  {
+   "capitulo": 15,
+   "versiculo": 4,
+   "texto": "De fato, tudo o que se escreveu no passado foi escrito para o nosso ensino, para que tenhamos esperança, pela perseverança e pelo encorajamento das Escrituras.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 15,
+   "versiculo": 5,
+   "texto": "Que o Deus da perseverança e do encorajamento conceda a vocês terem uns para com os outros o mesmo modo de pensar, segundo Cristo Jesus,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 15,
+   "versiculo": 6,
+   "texto": "para que todos juntos, com uma só boca, deem glória ao Deus e Pai de nosso Senhor Jesus Cristo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 15,
+   "versiculo": 7,
+   "texto": "Por isso, acolham-se uns aos outros, do modo como Cristo também acolheu vocês, para a glória de Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 15,
+   "versiculo": 8,
+   "texto": "Pois digo que Cristo se pôs a serviço dos circuncidados em favor da fidelidade de Deus, para confirmar as promessas feitas aos patriarcas,",
+   "notas": [
+    "Gr.: em favor da verdade de Deus"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 15,
+   "versiculo": 9,
+   "texto": "e para que os gentios dessem glória a Deus pela misericórdia dele, como está escrito: “Por isso eu te louvarei entre as nações e cantarei ao teu nome”.",
+   "notas": [],
+   "referencias": [
+    "2 Samuel 22:50; Salmos 18:49"
+   ]
+  },
+  {
+   "capitulo": 15,
+   "versiculo": 10,
+   "texto": "E diz ainda: “Alegrem-se, nações, junto com o povo dele”.",
+   "notas": [],
+   "referencias": [
+    "Deuteronômio 32:43"
+   ]
+  },
+  {
+   "capitulo": 15,
+   "versiculo": 11,
+   "texto": "E mais: “Louvem o Senhor, nações todas; que todos os povos o celebrem”.",
+   "notas": [],
+   "referencias": [
+    "Salmos 117:1"
+   ]
+  },
+  {
+   "capitulo": 15,
+   "versiculo": 12,
+   "texto": "E Isaías também diz: “Haverá a raiz de Jessé, aquele que se ergue para governar nações; é nele que as nações terão esperança”.",
+   "notas": [],
+   "referencias": [
+    "Isaías 11:10"
+   ]
+  },
+  {
+   "capitulo": 15,
+   "versiculo": 13,
+   "texto": "Que o Deus da esperança, pela fé que vocês têm, os encha de completa alegria e paz, para que a esperança transborde em vocês pelo poder do Espírito Santo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 15,
+   "versiculo": 14,
+   "texto": "Quanto a mim, meus irmãos, tenho certeza a respeito de vocês: estão cheios de bondade, repletos de todo o conhecimento, e podem também aconselhar uns aos outros.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 15,
+   "versiculo": 15,
+   "texto": "Ainda assim, em alguns pontos escrevi com bastante ousadia, para refrescar a memória de vocês. Fiz isso por causa da graça que Deus me deu,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 15,
+   "versiculo": 16,
+   "texto": "a de ser ministro de Cristo Jesus junto aos gentios. Sirvo ao evangelho de Deus como um sacerdote, para que os gentios sejam uma oferta bem recebida, santificada pelo Espírito Santo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 15,
+   "versiculo": 17,
+   "texto": "Tenho, então, motivo para me gloriar em Cristo Jesus, no que diz respeito a Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 15,
+   "versiculo": 18,
+   "texto": "Pois não me atreverei a falar senão do que Cristo realizou por meio de mim para levar os gentios à obediência, com palavras e obras,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 15,
+   "versiculo": 19,
+   "texto": "com o poder de sinais e prodígios, com o poder do Espírito. Assim, de Jerusalém e arredores até a Ilíria, completei o anúncio do evangelho de Cristo.",
+   "notas": [
+    "Muitos manuscritos: Espírito de Deus; outros: Espírito Santo",
+    "Região a leste do mar Adriático, ao norte da Grécia."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 15,
+   "versiculo": 20,
+   "texto": "E fiz questão de anunciá-lo deste modo: não onde o nome de Cristo já era conhecido, para não construir sobre alicerce alheio.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 15,
+   "versiculo": 21,
+   "texto": "Ao contrário, como está escrito: “Aqueles a quem ele não foi anunciado verão, e os que não ouviram entenderão”.",
+   "notas": [],
+   "referencias": [
+    "Isaías 52:15"
+   ]
+  },
+  {
+   "capitulo": 15,
+   "versiculo": 22,
+   "texto": "Foi por isso que tantas vezes fiquei impedido de ir até vocês.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 15,
+   "versiculo": 23,
+   "texto": "Mas agora já não me resta campo de trabalho nestas regiões e, como há bastantes anos desejo muito ir até vocês,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 15,
+   "versiculo": 24,
+   "texto": "espero vê-los de passagem, a caminho da Espanha. Conto com a ajuda de vocês para seguir viagem, depois de aproveitar um pouco a sua companhia.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 15,
+   "versiculo": 25,
+   "texto": "Por ora, vou a Jerusalém para servir aos santos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 15,
+   "versiculo": 26,
+   "texto": "Pois a Macedônia e a Acaia decidiram, de bom grado, repartir algo com os pobres que há entre os santos de Jerusalém.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 15,
+   "versiculo": 27,
+   "texto": "Decidiram de bom grado, e de fato têm essa dívida com eles. Se os gentios tiveram parte nos bens espirituais dos judeus, devem também servi-los com os bens materiais.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 15,
+   "versiculo": 28,
+   "texto": "Quando eu terminar essa tarefa e lhes entregar em segurança esse fruto, partirei para a Espanha, passando por aí.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 15,
+   "versiculo": 29,
+   "texto": "E sei que, ao visitar vocês, irei com a plenitude da bênção de Cristo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 15,
+   "versiculo": 30,
+   "texto": "Eu lhes peço, irmãos, por nosso Senhor Jesus Cristo e pelo amor do Espírito: lutem ao meu lado, orando a Deus por mim.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 15,
+   "versiculo": 31,
+   "texto": "Peçam que eu escape dos que, na Judeia, recusam a fé, e que os santos recebam bem o serviço que presto a Jerusalém.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 15,
+   "versiculo": 32,
+   "texto": "Assim, se Deus quiser, chegarei com alegria e descansarei na companhia de vocês.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 15,
+   "versiculo": 33,
+   "texto": "Que o Deus da paz esteja com todos vocês. Amém.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 16,
+   "versiculo": 1,
+   "texto": "Quero recomendar a vocês Febe, nossa irmã, que é também servidora da igreja em Cencreia.",
+   "notas": [
+    "Ou: diácona. É a mesma palavra traduzida em outros textos por “diácono”."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 16,
+   "versiculo": 2,
+   "texto": "Recebam-na no Senhor, como convém aos santos, e deem a ela todo o apoio de que precisar, pois ela tem sido protetora de muita gente, inclusive de mim.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 16,
+   "versiculo": 3,
+   "texto": "Mandem lembranças a Prisca e Áquila, meus companheiros de trabalho em Cristo Jesus,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 16,
+   "versiculo": 4,
+   "texto": "que arriscaram o pescoço para salvar a minha vida. Não só eu lhes sou grato, mas também todas as igrejas dos gentios.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 16,
+   "versiculo": 5,
+   "texto": "Lembranças também à igreja que se reúne na casa deles. Lembranças ao meu querido Epêneto, o primeiro fruto da Ásia para Cristo.",
+   "notas": [
+    "Província romana no oeste da atual Turquia. “Primeiro fruto”: o primeiro a crer."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 16,
+   "versiculo": 6,
+   "texto": "Lembranças a Maria, que trabalhou muito por vocês.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 16,
+   "versiculo": 7,
+   "texto": "Lembranças a Andrônico e Júnia, meus compatriotas e companheiros de prisão, que se destacam entre os apóstolos e já estavam em Cristo antes de mim.",
+   "notas": [
+    "Nome de mulher. Alguns o entendem como nome de homem, Júnias.",
+    "Ou: que são bem conhecidos dos apóstolos"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 16,
+   "versiculo": 8,
+   "texto": "Lembranças a Ampliato, meu querido no Senhor.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 16,
+   "versiculo": 9,
+   "texto": "Lembranças a Urbano, nosso companheiro de trabalho em Cristo, e ao meu querido Estáquis.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 16,
+   "versiculo": 10,
+   "texto": "Lembranças a Apeles, homem provado em Cristo. Lembranças aos da casa de Aristóbulo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 16,
+   "versiculo": 11,
+   "texto": "Lembranças a Herodião, meu compatriota. Lembranças aos da casa de Narciso que estão no Senhor.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 16,
+   "versiculo": 12,
+   "texto": "Lembranças a Trifena e Trifosa, que trabalham no Senhor. Lembranças à querida Pérside, que muito trabalhou no Senhor.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 16,
+   "versiculo": 13,
+   "texto": "Lembranças a Rufo, escolhido no Senhor, e à mãe dele, que é também minha mãe.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 16,
+   "versiculo": 14,
+   "texto": "Lembranças a Asíncrito, Flegonte, Hermes, Pátrobas, Hermas e aos irmãos que estão com eles.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 16,
+   "versiculo": 15,
+   "texto": "Lembranças a Filólogo e Júlia, a Nereu e sua irmã, a Olimpas e a todos os santos que estão com eles.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 16,
+   "versiculo": 16,
+   "texto": "Cumprimentem-se com um beijo santo. Todas as igrejas de Cristo mandam lembranças a vocês.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 16,
+   "versiculo": 17,
+   "texto": "Eu lhes peço, irmãos: tenham cuidado com os que causam divisões e armam ciladas, indo contra o ensino que vocês aprenderam. Afastem-se deles.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 16,
+   "versiculo": 18,
+   "texto": "Pois essas pessoas não são escravas de Cristo, nosso Senhor, mas do próprio ventre e, com fala macia e elogios, enganam o coração dos ingênuos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 16,
+   "versiculo": 19,
+   "texto": "A obediência de vocês chegou ao conhecimento de todos, e por isso me alegro com vocês. Mas quero que sejam sábios para o bem e sem mistura com o mal.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 16,
+   "versiculo": 20,
+   "texto": "O Deus da paz esmagará Satanás debaixo dos pés de vocês, e não vai demorar. A graça de nosso Senhor Jesus Cristo esteja com vocês.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 16,
+   "versiculo": 21,
+   "texto": "Timóteo, meu companheiro de trabalho, manda lembranças a vocês, assim como Lúcio, Jasão e Sosípatro, meus compatriotas.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 16,
+   "versiculo": 22,
+   "texto": "Eu, Tércio, que escrevi esta carta, mando lembranças a vocês no Senhor.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 16,
+   "versiculo": 23,
+   "texto": "Gaio, que hospeda a mim e a toda a igreja, manda lembranças. Erasto, tesoureiro da cidade, manda lembranças, e também o irmão Quarto.",
+   "notas": [
+    "Muitos manuscritos acrescentam o versículo 24: A graça de nosso Senhor Jesus Cristo esteja com todos vocês. Amém."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 16,
+   "versiculo": 25,
+   "texto": "Glória àquele que tem poder para firmar vocês, segundo o meu evangelho e a proclamação de Jesus Cristo, segundo a revelação do mistério guardado em silêncio desde tempos eternos,",
+   "notas": [
+    "Os versículos 25 a 27 aparecem em lugares diferentes nos manuscritos, e alguns não os trazem."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 16,
+   "versiculo": 26,
+   "texto": "mas agora manifestado e, por meio dos escritos dos profetas e por ordem do Deus eterno, dado a conhecer a todas as nações, para levá-las à obediência da fé.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 16,
+   "versiculo": 27,
+   "texto": "Ao Deus único e sábio, por meio de Jesus Cristo, seja a glória eternamente! Amém.",
+   "notas": [],
+   "referencias": []
+  }
+ ]
+}
