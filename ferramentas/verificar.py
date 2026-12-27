@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Verifica a tradução de Romanos contra o texto grego e as regras do projeto.
+"""Verifica a tradução de um livro contra o texto grego e as regras do projeto.
 
-Uso: python3 ferramentas/verificar.py              verificações obrigatórias
+Uso: python3 ferramentas/verificar.py              verificações obrigatórias (Romanos)
+     python3 ferramentas/verificar.py 1corintios   outro livro
      python3 ferramentas/verificar.py --relatorio  também lista versículos a conferir
      python3 ferramentas/verificar.py --relatorio --raras  inclui as palavras gregas raras
 
@@ -13,13 +14,13 @@ import statistics
 import sys
 from collections import Counter
 
-from usfm import LIVROS, RAIZ, ler, versiculos
+from usfm import LIVROS, RAIZ, ler, ler_grego, livro_pedido, versiculos
 
-# Exceções ao SBLGNT, justificadas em docs/romanos/decisoes-textuais.md
-OMITIDOS = {(16, 24)}
-ACRESCENTADOS = {(16, 25), (16, 26), (16, 27)}
+# Exceções ao SBLGNT, justificadas em docs/<livro>/decisoes-textuais.md
+OMITIDOS = {"romanos": {(16, 24)}}
+ACRESCENTADOS = {"romanos": {(16, 25), (16, 26), (16, 27)}}
 # Radical grego (sem acentos) -> português esperado no mesmo versículo
-TERMOS = {
+TERMOS_COMUNS = {
     r"\bδικαιοσυν": r"justi[çf]", r"\bπιστ(ις|ιν|ει|εως)\b": r"\bfé\b|fidelidade",
     r"\bχαρι(ς|ν|τι|τος)\b": r"graça|favor", r"\bαμαρτι": r"peca",
     r"\bνομ(ος|ου|ω|ον)\b": r"\blei\b|incircuncis", r"\bελπι(ς|δος|δι|δα)\b": r"esperança",
@@ -28,6 +29,13 @@ TERMOS = {
     r"\bγενοιτο\b": r"Longe disso!", r"\bαγαπη(?!τ)": r"\bamor|\bAme|amad|amou",
     r"\bσαρ(ξ|κ)": r"carn|human|natura|ninguém|povo|materia|segundo ela|físic",
 }
+
+TERMOS = {"romanos": TERMOS_COMUNS, "1corintios": {
+    **TERMOS_COMUNS,
+    r"\bσοφ": r"sabedoria|sábi", r"\bσωμα": r"corp", r"\bγλωσσ": r"língua", r"\bοικοδομ": r"edific|constru",
+    r"\bεκκλησι": r"igreja", r"\bσυνειδησ": r"consciência", r"\bμυστηρι": r"mistério",
+    r"\bγνωσ(ις|ιν|ει|εως)\b": r"conhecimento", r"\bπερι δε\b": r"^Quanto (a|ao|aos|à|às)\b",
+}}
 
 # Conectivo grego -> marcas possíveis em português. A ausência pode ser legítima
 # (dois-pontos, "é que", pergunta); o relatório só pede que se olhe.
@@ -52,7 +60,7 @@ def frases(texto):
     return [f for f in re.split(r"(?<=[.!?…])[”’)]*\s+", texto) if f]
 
 
-def auditar_portugues(traducao, grego):
+def auditar_portugues(traducao, grego, livro):
     """Alertas de leitura e de fidelidade. Nenhum é erro: cada um pede que se olhe."""
     todas = [(ref, f) for ref, v in sorted(traducao.items()) for f in frases(v["texto"])]
     pois = [bool(re.match(r"[“‘(]*Pois\b", f)) for _, f in todas]
@@ -93,11 +101,11 @@ def auditar_portugues(traducao, grego):
     if dados.exists():
         with dados.open(encoding="utf-8") as arquivo:
             linhas = [l for l in csv.DictReader(arquivo, delimiter="\t", quoting=csv.QUOTE_NONE)
-                      if l["ref"].startswith("ROM ")]
+                      if l["ref"].startswith(livro["macula"] + " ")]
         total = Counter(l["lemma"] for l in linhas)
         unicas = [f"{l['ref'][4:].split('!')[0]} {l['lemma']}" for l in linhas
                   if total[l["lemma"]] == 1 and l["class"] != "" and not l["lemma"][0].isupper()]
-        print(f"Palavras que ocorrem uma só vez em Romanos: {len(unicas)} (lista com --raras)")
+        print(f"Palavras que ocorrem uma só vez no livro: {len(unicas)} (lista com --raras)")
         if "--raras" in sys.argv:
             print("  " + "; ".join(unicas))
 
@@ -117,16 +125,14 @@ def limpo(texto):
 
 
 def main():
-    erros, caminho = [], LIVROS["romanos"]
+    nome, erros = livro_pedido(), []
+    livro = LIVROS[nome]
+    caminho = livro["usfm"]
     bruto = caminho.read_text("utf-8")
     traducao = {(v["capitulo"], v["versiculo"]): v for v in versiculos(ler(caminho))}
-    grego = {}
-    for linha in (RAIZ / "fontes/sblgnt/Rom.txt").read_text("utf-8").splitlines():
-        if linha.startswith("Rom "):
-            ref, texto = linha[4:].split("\t", 1)
-            grego[tuple(map(int, ref.split(":")))] = texto
+    grego = {tuple(map(int, ref.split(":"))): texto for ref, texto in ler_grego(nome).items()}
 
-    esperados = (set(grego) - OMITIDOS) | ACRESCENTADOS
+    esperados = (set(grego) - OMITIDOS.get(nome, set())) | ACRESCENTADOS.get(nome, set())
     if faltam := sorted(esperados - set(traducao)):
         erros.append(f"versículos ausentes: {faltam}")
     if sobram := sorted(set(traducao) - esperados):
@@ -174,7 +180,7 @@ def main():
         for ref, g in grego.items():
             if ref not in traducao:
                 continue
-            for radical, esperado in TERMOS.items():
+            for radical, esperado in TERMOS[nome].items():
                 if re.search(radical, limpo(g)):
                     total[radical] += 1
                     if not re.search(esperado, traducao[ref]["texto"], re.I):
@@ -192,7 +198,7 @@ def main():
                 and not re.search(r"\bδι(α|ʼ|’) (τον|την|το|τους|τας|τα)\b", limpo(g))
                 and "por causa d" in traducao[c, v]["texto"].lower()]
         print(f"\n\"Por causa de\" onde o grego tem διά + genitivo: {', '.join(meio) or 'nenhum'}")
-        auditar_portugues(traducao, grego)
+        auditar_portugues(traducao, grego, livro)
 
     print(f"{len(traducao)} versículos em {len({r[0] for r in traducao})} capítulos")
     if erros:

@@ -7,6 +7,8 @@ Licenças e créditos: ver ATRIBUICOES.md.
 from pathlib import Path
 from urllib.request import urlopen
 
+from usfm import LIVROS
+
 RAIZ = Path(__file__).resolve().parent.parent
 CACHE = RAIZ / ".cache"
 GITHUB = "https://raw.githubusercontent.com"
@@ -16,8 +18,10 @@ UBS = "ubsicap/ubs-open-license/cead258c2b143966d9890bbe8e38d375b5fff6a7"
 
 FONTES = {
     # O texto grego e o aparato são versionados no repositório, sem alterações.
-    RAIZ / "fontes/sblgnt/Rom.txt": f"{SBLGNT}/data/sblgnt/text/Rom.txt",
-    RAIZ / "fontes/sblgnt/Rom-aparato.txt": f"{SBLGNT}/data/sblgntapp/text/Rom.txt",
+    **{RAIZ / f"fontes/sblgnt/{l['sblgnt']}.txt": f"{SBLGNT}/data/sblgnt/text/{l['sblgnt']}.txt"
+       for l in LIVROS.values()},
+    **{RAIZ / f"fontes/sblgnt/{l['sblgnt']}-aparato.txt": f"{SBLGNT}/data/sblgntapp/text/{l['sblgnt']}.txt"
+       for l in LIVROS.values()},
     # Apenas para consulta.
     CACHE / "macula.tsv": f"{MACULA}/SBLGNT/tsv/macula-greek-SBLGNT.tsv",
     CACHE / "ubs.json": f"{UBS}/dictionaries/greek/JSON/UBSGreekNTDic-v1.1-en.JSON",

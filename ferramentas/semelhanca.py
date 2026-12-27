@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Mede a semelhança de Romanos com outras traduções em português.
+"""Mede a semelhança de um livro com outras traduções em português.
 
-Uso: python3 ferramentas/semelhanca.py
+Uso: python3 ferramentas/semelhanca.py             Romanos
+     python3 ferramentas/semelhanca.py 1corintios  outro livro
 
 Baixa as outras traduções para a memória e imprime SÓ referências e números.
 Nenhum texto alheio é mostrado nem gravado, e nenhum deve ser copiado para cá.
@@ -20,23 +21,23 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from difflib import SequenceMatcher
 
-from usfm import LIVROS, ler, versiculos
+from usfm import LIVROS, ler, livro_pedido, versiculos
 
 URL = "https://github.com/damarals/biblias/releases/latest/download/{}.json"
 LIVRES = ["TB", "ALM1911", "BLIVRE"]  # domínio público ou licença livre, segundo a coletânea
 OUTRAS = ["NAA", "AS21", "NVI", "JFAA", "ARA", "ARC", "ACF", "KJA", "NVT", "NTLH", "NBV", "VFL", "OL"]
-ROMANOS, MINIMO, FOLGA = 44, 9, 2
+MINIMO, FOLGA = 9, 2
 
 
 def palavras(texto):
     return re.findall(r"\w+", re.sub(r"<[^>]+>", "", texto).lower())
 
 
-def baixar(sigla):
-    """Retorna os versículos de Romanos ou, em caso de falha, o nome do erro."""
+def baixar(sigla, posicao):
+    """Retorna os versículos do livro ou, em caso de falha, o nome do erro."""
     try:
         with urllib.request.urlopen(URL.format(sigla), timeout=45) as resposta:
-            capitulos = json.loads(resposta.read().decode("utf-8-sig"))[ROMANOS]["chapters"]
+            capitulos = json.loads(resposta.read().decode("utf-8-sig"))[posicao]["chapters"]
     except (OSError, ValueError, KeyError, IndexError) as erro:
         return type(erro).__name__
     return {(c, v): palavras(t) for c, cap in enumerate(capitulos, 1) for v, t in enumerate(cap, 1)}
@@ -51,12 +52,13 @@ def maior_trecho(a, b):
 
 
 def main():
+    livro = LIVROS[livro_pedido()]
     nossa = {(v["capitulo"], v["versiculo"]): palavras(v["texto"])
-             for v in versiculos(ler(LIVROS["romanos"]))}
+             for v in versiculos(ler(livro["usfm"]))}
     total = sum(len(sequencias(p)) for p in nossa.values())
     livres, siglas = {}, LIVRES + OUTRAS
     with ThreadPoolExecutor(6) as grupo:
-        versoes = list(grupo.map(baixar, siglas))
+        versoes = list(grupo.map(lambda s: baixar(s, livro["numero"] - 1), siglas))
     for sigla, outra in zip(siglas, versoes):
         if isinstance(outra, str):
             print(f"{sigla}: não medida ({outra})")

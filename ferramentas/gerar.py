@@ -66,12 +66,12 @@ def markdown(livro, i):
 
 
 def arquivos():
-    for nome, caminho in LIVROS.items():
-        livro = ler(caminho)
-        livro["curto"] = nome.capitalize()
+    for nome, dados_do_livro in LIVROS.items():
+        livro = ler(dados_do_livro["usfm"])
+        livro["curto"] = dados_do_livro["nome"]
         for i, capitulo in enumerate(livro["capitulos"]):
             yield RAIZ / f"texto/{nome}/{capitulo['numero']:02}.md", markdown(livro, i)
-        dados = {"traducao": "Tradução Livre", "versao": "0.4-rascunho", "licenca": "CC0 1.0",
+        dados = {"traducao": "Tradução Livre", "versao": dados_do_livro["versao"], "licenca": "CC0 1.0",
                  "idioma": "pt-BR", "livro": livro["curto"], "titulo": livro["titulo"],
                  "versiculos": versiculos(livro)}
         yield RAIZ / f"json/{nome}.json", json.dumps(dados, ensure_ascii=False, indent=1) + "\n"

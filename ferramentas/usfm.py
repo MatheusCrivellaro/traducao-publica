@@ -1,12 +1,40 @@
 """Leitor mínimo do subconjunto de USFM usado neste projeto."""
 import re
+import sys
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
-LIVROS = {"romanos": RAIZ / "usfm/46-ROM.usfm"}
+# Por livro: arquivo da tradução, nome, versão e como cada fonte identifica o livro.
+#   sblgnt: nome do arquivo e prefixo no texto; aparato: prefixo no aparato;
+#   macula: código no MACULA; numero: Mateus 40 ... Apocalipse 66 (dicionário da UBS).
+LIVROS = {
+    "romanos": {"usfm": RAIZ / "usfm/46-ROM.usfm", "nome": "Romanos", "versao": "0.4-rascunho",
+                "sblgnt": "Rom", "aparato": "Romans", "macula": "ROM", "numero": 45},
+    "1corintios": {"usfm": RAIZ / "usfm/47-1CO.usfm", "nome": "1 Coríntios", "versao": "0.1-rascunho",
+                   "sblgnt": "1Cor", "aparato": "1 Corinthians", "macula": "1CO", "numero": 46},
+}
 BLOCOS = {"p", "m", "q1", "q2"}
 CABECALHO = {"id", "usfm", "ide", "h", "toc1", "toc2", "toc3", "mt1", "mt2"}
 NOTA = re.compile(r"\\(f|x) [+-] (.*?)\\\1\*")
+
+
+def livro_pedido():
+    """Tira o nome do livro dos argumentos; sem nome, Romanos."""
+    for argumento in sys.argv[1:]:
+        if argumento in LIVROS:
+            sys.argv.remove(argumento)
+            return argumento
+    return "romanos"
+
+
+def ler_grego(nome):
+    """{'cap:vers': texto grego} do SBLGNT."""
+    sigla, versos = LIVROS[nome]["sblgnt"], {}
+    for linha in (RAIZ / f"fontes/sblgnt/{sigla}.txt").read_text("utf-8").splitlines():
+        if linha.startswith(sigla + " "):
+            ref, texto = linha.split("\t", 1)
+            versos[ref.split()[-1]] = texto.strip()
+    return versos
 
 
 def texto_da_nota(conteudo):
