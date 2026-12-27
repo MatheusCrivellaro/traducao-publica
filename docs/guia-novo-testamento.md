@@ -17,7 +17,7 @@ Este guia leva para os outros 26 livros o que aprendemos em Romanos. Quem o segu
 7. [Ficha de cada livro](#7-ficha-de-cada-livro)
 8. [Ordem sugerida](#8-ordem-sugerida)
 9. [Passo a passo de um livro](#9-passo-a-passo-de-um-livro)
-10. [Ferramentas: o que adaptar antes](#10-ferramentas-o-que-adaptar-antes)
+10. [10. Ferramentas: como acrescentar um livro](#10-ferramentas-como-acrescentar-um-livro)
 11. [Modelos prontos](#11-modelos-prontos)
 12. [Quando um livro está pronto](#12-quando-um-livro-está-pronto)
 
@@ -445,7 +445,7 @@ Se a prioridade for ter logo algo para leitores novos, Marcos pode vir depois do
 
 | Fase | O que se faz | O que se entrega | Só avança se… |
 |---|---|---|---|
-| **1. Preparar** | Baixar grego e aparato; adaptar ferramentas (seção 10) | Livro reconhecido por `analisar.py` | o grego do livro aparece completo |
+| **1. Preparar** | Baixar grego e aparato; acrescentar o livro às ferramentas (seção 10) | Livro reconhecido por `analisar.py` | o grego do livro aparece completo |
 | **2. Perfil** | Ver como o autor escreve; medir o grego; escolher as técnicas da seção 3; listar repetições, disputas e variantes | `docs/<livro>/perfil.md` | **a pessoa responsável aprovou** |
 | **3. Glossário** | Reunir termos novos; conferir com o que já existe | Glossário atualizado | nenhum termo comum mudou sem registro |
 | **4. Piloto** | Traduzir um trecho típico, de 20 a 30 versículos | Trecho para leitura | passou pela checagem do método |
@@ -461,24 +461,25 @@ Se a prioridade for ter logo algo para leitores novos, Marcos pode vir depois do
 
 ---
 
-## 10. Ferramentas: o que adaptar antes
+## 10. Ferramentas: como acrescentar um livro
 
-Hoje os programas **só funcionam com Romanos**. Isto precisa ser feito uma vez, na etapa de ensaio:
+Os programas já aceitam mais de um livro. Para acrescentar outro:
 
-| Arquivo | O que está preso a Romanos | O que fazer |
-|---|---|---|
-| `obter_fontes.py` | Baixa só `Rom.txt` e seu aparato | Receber o livro. MACULA e dicionário já cobrem o NT inteiro |
-| `usfm.py` | `LIVROS` tem uma entrada; blocos aceitos: `p`, `m`, `q1`, `q2` | Acrescentar o livro e, se preciso, `b` (espaço entre estrofes) e `d` ou `r` |
-| `gerar.py` | O nome vem da chave, com inicial maiúscula | Usar `\h`: "1coríntios" não pode virar título |
-| `analisar.py` | Lê `Rom.txt`, filtra `ROM` e o código `045` | Receber o livro. No dicionário, Mateus é 040 e Apocalipse, 066 |
-| `verificar.py` | Exceções textuais, termos e conectivos de Romanos | Separar por livro: `OMITIDOS`, `ACRESCENTADOS` e `TERMOS`. Conferir também as palavras repetidas de cada livro, por exemplo quantos "permanecer" há em João |
-| `semelhanca.py` | Posição 44, fixa | Mateus é 39 e Apocalipse, 65 |
+1. **`usfm.py`:** nova entrada em `LIVROS`, com arquivo USFM, nome, versão, códigos do SBLGNT e do MACULA e número do livro (Mateus 40, Apocalipse 66).
+2. **`obter_fontes.py`:** rodar; baixa o grego e o aparato do livro novo.
+3. **`verificar.py`:** preencher `OMITIDOS`, `ACRESCENTADOS` e `TERMOS` do livro.
+4. Rodar tudo nos livros prontos: o resultado tem de ser o mesmo de antes.
 
-Também ajudaria um programa que compare passagens paralelas e mostre **grego igual com português diferente**.
+| Para | Comando |
+|---|---|
+| Estudar o grego | `analisar.py 1corintios 13:3` |
+| Conferir | `verificar.py 1corintios --relatorio` |
+| Medir semelhança | `semelhanca.py 1corintios` |
+| Gerar os arquivos de leitura | `gerar.py` |
+
+Blocos aceitos no USFM: `p`, `m`, `q1`, `q2`. Outros, como `b` (espaço entre estrofes), só quando um livro precisar.
 
 **Nomes de arquivo:** `usfm/NN-XXX.usfm`, com a numeração USFM: Mateus 41-MAT, Marcos 42-MRK, Lucas 43-LUK, João 44-JHN, Atos 45-ACT, Romanos 46-ROM, 1 Coríntios 47-1CO, e assim por diante até Apocalipse 67-REV.
-
-Depois de adaptar, rodar tudo em Romanos: o resultado tem de ser o mesmo de antes.
 
 ---
 
@@ -547,4 +548,4 @@ Escolher sete por livro: o ponto central, o mais difícil, um diálogo ou mudan�
 - [ ] Decisões, glossário e créditos atualizados
 - [ ] Aviso de rascunho mantido enquanto não houver revisão humana
 
-**O que este guia não resolve.** Ele foi escrito por IA, a partir de um livro só. Fora de Romanos, as fichas e as propostas de vocabulário ainda não foram testadas em tradução. A cada livro terminado, volte aqui: corrija o que não funcionou e acrescente à seção 2 o que se aprendeu.
+**O que este guia não resolve.** Ele foi escrito por IA. Fora de Romanos e [1 Coríntios](1corintios/avaliacao-do-metodo.md), as fichas e as propostas de vocabulário ainda não foram testadas em tradução. A cada livro terminado, volte aqui: corrija o que não funcionou e acrescente à seção 2 o que se aprendeu.

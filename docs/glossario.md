@@ -73,6 +73,25 @@ Definido antes da tradução, a partir do grego e dos domínios de Louw-Nida (L&
 | καταργέω | 76.26; 13.162; 37.136 | anular | perder a força (6:6), desligar (7:2, 6) | Sentidos diferentes conforme o objeto |
 | διώκω | 68.66; 39.45 | correr atrás | não perder ocasião de (12:13), perseguir (12:14) | Nota em 12:14 sobre a repetição |
 
+## Termos de 1 Coríntios
+
+| Grego | Tradução | Também | Motivo |
+|---|---|---|---|
+| μωρία, μωρός | tolice, tolo | | Oposto de "sabedoria, sábio" em 1–4 |
+| ἀνακρίνω | avaliar | perguntar (10:25, 27) | Liga 2:14-15 a 4:3-4 |
+| φυσιόω | inchar de orgulho | incha (8:1) | Imagem repetida em todo o livro |
+| ψυχικός | natural | | Oposto de "espiritual". Nota em 2:14 |
+| κήρυγμα, κηρύσσω | proclamação, proclamar | | |
+| συνείδησις | consciência | | |
+| ναός | templo | | |
+| ἐξουσία | direito (8–9) | poder (7:4), autoridade (11:10) | |
+| κενός | vazio | | "Inútil" fica para μάταιος (15:17) |
+| φθαρτός, ἄφθαρτος e família | perecível, imperecível | | Liga 9:25 a 15:42-54 |
+| ἅρπαξ | assaltante | | "Ladrão" fica para κλέπτης |
+| ἰδιώτης | não iniciado | | Nota em 14:16 |
+
+Diferenças em relação a Romanos: ver [decisões de tradução](1corintios/decisoes-de-traducao.md).
+
 ## Expressões
 
 | Grego | Tradução | Motivo |
@@ -82,4 +101,5 @@ Definido antes da tradução, a partir do grego e dos domínios de Louw-Nida (L&
 | ἢ ἀγνοεῖτε; | Ou vocês não sabem…? | |
 | καθὼς γέγραπται | como está escrito | |
 | ἀδελφοί | irmãos | |
+| περὶ δέ | Quanto a… | Abre cada assunto de 1 Coríntios |
 | κατὰ ἄνθρωπον λέγω | falo em termos humanos | |

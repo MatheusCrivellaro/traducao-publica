@@ -8,7 +8,7 @@
 
 **SBL Greek New Testament** (`fontes/sblgnt/`, sem alterações). Copyright 2010 Society of Biblical Literature e Logos Bible Software. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). <https://github.com/LogosBible/SBLGNT>
 
-Esta tradução foi feita a partir do SBLGNT, com as exceções descritas em `docs/romanos/decisoes-textuais.md`. As instituições citadas não endossam este trabalho.
+Esta tradução foi feita a partir do SBLGNT, com as exceções descritas em `docs/<livro>/decisoes-textuais.md`. As instituições citadas não endossam este trabalho.
 
 ## Obras consultadas, não incluídas
 
@@ -24,4 +24,4 @@ Esta tradução foi feita a partir do SBLGNT, com as exceções descritas em `do
 
 Citar não é obrigatório, mas ajuda o leitor a saber que texto está lendo:
 
-> Tradução Livre da Bíblia, Romanos, rascunho 0.4. CC0 1.0. https://github.com/MatheusCrivellaro/traducao-livre
+> Tradução Livre da Bíblia, Romanos (rascunho 0.4) e 1 Coríntios (rascunho 0.1). CC0 1.0. https://github.com/MatheusCrivellaro/traducao-livre

@@ -6,7 +6,7 @@ Resumo do que sabemos e do que não sabemos. **Não é parecer jurídico.** Foi 
 
 | Questão | Situação | Risco que vemos |
 |---|---|---|
-| Traduzir Romanos | A carta está em domínio público. Qualquer pessoa pode traduzi-la | Baixo |
+| Traduzir Romanos e 1 Coríntios | As cartas estão em domínio público. Qualquer pessoa pode traduzi-la | Baixo |
 | Usar o texto grego do SBLGNT | Licença CC BY 4.0, com crédito | Baixo, se o crédito for mantido |
 | Parecer com outra tradução | Medido e reduzido; ver abaixo | Baixo a médio; falta parecer |
 | Ter direito autoral sobre este texto | Duvidoso, por ter sido feito por IA | Não impede o uso; por isso a CC0 |
@@ -24,29 +24,30 @@ As permissões das editoras não ajudam aqui. A da NVI e a impressa em uma ediç
 
 `ferramentas/semelhanca.py` compara cada versículo com 16 versões e mostra só referências e números. O índice é a parte das nossas sequências de cinco palavras que a outra versão também tem no mesmo versículo.
 
-| Versão | Sequências em comum |
-|---|---|
-| Nova Almeida Atualizada | 10,9% |
-| Almeida Século 21 | 9,8% |
-| Bíblia Livre (livre) | 9,3% |
-| Almeida Atualizada (JFAA) | 8,4% |
-| NVI (edição da coletânea) | 8,2% |
-| Tradução Brasileira (livre) | 8,1% |
-| Almeida Revista e Atualizada | 7,3% |
-| Almeida Revista e Corrigida | 6,7% |
-| Almeida Corrigida Fiel | 6,5% |
-| King James Atualizada | 6,0% |
-| Nova Versão Transformadora | 3,2% |
-| Nova Bíblia Viva | 3,1% |
-| Almeida 1911 (livre) | 3,0% |
-| Versão Fácil de Ler | 2,8% |
-| NTLH | 2,6% |
-| O Livro | 1,7% |
+| Versão | Romanos | 1 Coríntios |
+|---|---|---|
+| Nova Almeida Atualizada | 10,9% | 15,6% |
+| Almeida Século 21 | 9,8% | 12,6% |
+| Bíblia Livre (livre) | 9,3% | 9,2% |
+| Almeida Atualizada (JFAA) | 8,4% | 11,4% |
+| NVI (edição da coletânea) | 8,2% | 14,5% |
+| Tradução Brasileira (livre) | 8,1% | 10,6% |
+| Almeida Revista e Atualizada | 7,3% | 9,7% |
+| Almeida Revista e Corrigida | 6,7% | 9,2% |
+| Almeida Corrigida Fiel | 6,5% | 9,5% |
+| King James Atualizada | 6,0% | 8,4% |
+| Nova Versão Transformadora | 3,2% | 5,8% |
+| Nova Bíblia Viva | 3,1% | 4,2% |
+| Almeida 1911 (livre) | 3,0% | 4,9% |
+| Versão Fácil de Ler | 2,8% | 6,8% |
+| NTLH | 2,6% | 6,2% |
+| O Livro | 1,7% | 1,4% |
 
 O que os números significam:
 
-- **O grego comum explica uma parte.** Duas traduções do mesmo texto coincidem em alguma medida. As versões livres ou em domínio público, cujo reuso é permitido, chegam a 9,3%.
-- **Alguns versículos curtos são idênticos** aos de outras versões: 1:22, 3:10, 3:14, 10:13. São frases quase literais, várias delas citações do Antigo Testamento.
+- **O grego comum explica uma parte.** Duas traduções do mesmo texto coincidem em alguma medida. As versões livres ou em domínio público, cujo reuso é permitido, chegam a 9,3% em Romanos e 10,6% em 1 Coríntios.
+- **1 Coríntios coincide mais que Romanos,** sobretudo com a NAA e a NVI. Vinte versículos com trecho longo em comum foram refeitos a partir do grego. O que sobrou é, na maior parte, grego literal ou texto conhecido, como 11:25 e 15:3. É o ponto que mais pede conferência humana antes de uma edição final.
+- **Alguns versículos curtos são idênticos** aos de outras versões: Romanos 1:22, 3:10, 3:14, 10:13; 1 Coríntios 1:1, 1:15, 3:23, 7:20, 8:3, 12:19, 15:5, 15:33, 16:23. São frases quase literais, várias delas citações do Antigo Testamento.
 - **O índice é um alarme, não uma prova.** Ele não garante que um juiz ou perito chegaria à mesma conclusão, e não mede ritmo, estrutura ou escolhas raras em comum.
 
 ### O que o índice não resolve
