@@ -22,7 +22,7 @@ Licença [CC0 1.0](LICENSE): uso livre, sem condições. O texto grego em `fonte
 - [Texto grego](docs/texto-grego.md): por que o SBLGNT
 - [Estudo dos métodos de tradução](docs/estudo-dos-metodos.md)
 - [Nosso método](docs/metodo.md): *tão próximo da forma quanto o português permitir, tão livre quanto o sentido exigir*
-- [Guia para traduzir o Novo Testamento](docs/guia-novo-testamento.md): como levar o método aos outros livros, com uma técnica própria para cada um
+- [Guia para traduzir o Novo Testamento](docs/guia-novo-testamento.md): como levar o método aos outros livros
 - [Refino do português](docs/refino-do-portugues.md): nossa técnica para a leitura fluir sem mudar o sentido
 - [Teste com leitores](docs/teste-com-leitores.md): pronto para aplicar, ainda não feito
 - [Glossário](docs/glossario.md)

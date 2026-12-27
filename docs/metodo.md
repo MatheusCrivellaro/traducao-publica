@@ -4,7 +4,7 @@
 
 O método busca o equilíbrio entre equivalência formal e dinâmica. Ele parte do [estudo das abordagens](estudo-dos-metodos.md), mas as regras abaixo são nossas. Damos a ele o nome de **equivalência por necessidade**: manter a forma é o normal; mudar precisa de um motivo desta lista.
 
-Estas regras valem para todos os livros. O [guia do Novo Testamento](guia-novo-testamento.md) mostra como aplicá-las a cada um, com uma técnica própria ligada ao autor e ao contexto.
+Estas regras valem para todos os livros. O [guia do Novo Testamento](guia-novo-testamento.md) mostra como aplicá-las a cada um.
 
 ## Para quem e para quê
 

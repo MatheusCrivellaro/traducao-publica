@@ -1,7 +1,5 @@
 # Guia para traduzir o Novo Testamento
 
-> **O método é o mesmo; a voz é a de cada livro.**
-
 Este guia leva para os outros 26 livros o que aprendemos em Romanos. Quem o seguir, pessoa ou IA, deve conseguir começar um livro novo sem conhecer a história do projeto.
 
 **Para começar um livro**, basta pedir:
@@ -12,7 +10,7 @@ Este guia leva para os outros 26 livros o que aprendemos em Romanos. Quem o segu
 
 1. [O que vale para todos os livros](#1-o-que-vale-para-todos-os-livros)
 2. [O que Romanos ensinou](#2-o-que-romanos-ensinou)
-3. [A voz do livro: uma técnica própria para cada um](#3-a-voz-do-livro-uma-técnica-própria-para-cada-um)
+3. [Como cada autor escreve e o que isso exige](#3-como-cada-autor-escreve-e-o-que-isso-exige)
 4. [Regras por gênero](#4-regras-por-gênero)
 5. [Decisões que valem para o NT inteiro](#5-decisões-que-valem-para-o-nt-inteiro)
 6. [Texto grego: passagens que exigem decisão](#6-texto-grego-passagens-que-exigem-decisão)
@@ -70,49 +68,33 @@ Cada linha é um problema que apareceu e a regra que ficou.
 
 ---
 
-## 3. A voz do livro: uma técnica própria para cada um
+## 3. Como cada autor escreve e o que isso exige
 
-Marcos corre, João repete, Hebreus discursa. Um só estilo para todos apagaria essas diferenças. Por isso cada livro recebe **uma técnica própria**, ligada ao autor, ao contexto e ao modo como o texto foi escrito.
+**A tradução é uma só.** O português segue o mesmo método em todos os livros. O autor não muda o nosso estilo; muda as dificuldades que o tradutor encontra. Para cada dificuldade, usa-se a técnica que a resolve.
 
-### Como se cria
+| No grego | Onde aparece mais | Técnica |
+|---|---|---|
+| Presente usado para contar o passado | Marcos, João, Mateus | Traduzir no passado |
+| "E" (καί) no começo de quase toda frase | Marcos, Apocalipse | Traduzir conforme a função; não repetir todos |
+| Οὖν que só dá sequência à narrativa | João | Não traduzir sempre por "portanto": pode ser "então" ou nada |
+| Poucas palavras, muito repetidas | João, 1 João | Mesma palavra em português quando o sentido for o mesmo |
+| Frases muito longas | Efésios, Colossenses, 2 Pedro | Dividir, repetindo o sujeito e mantendo a ligação |
+| Muitos particípios | Judas, 1 e 2 Pedro, Atos | Definir a relação de cada um: tempo, causa, modo, condição ou ordem |
+| Argumento encadeado | Romanos, Gálatas, Hebreus | Conferir cada conectivo |
+| Expressões semíticas | Evangelhos, Apocalipse | Traduzir o sentido, não a forma: "respondendo, disse" vira "respondeu" |
+| Palavras raras | Atos, Lucas, Hebreus | Consultar dicionário e contexto; nota se houver dúvida |
+| Gramática fora do comum | Apocalipse | Português correto; nota só se afetar o sentido |
 
-Cinco perguntas, respondidas antes de traduzir:
+A técnica se decide **no versículo**, pelo que está no grego. A tabela só avisa o que esperar.
 
-1. **Quem fala, e com que voz?** Pastor aflito, narrador apressado, pregador, vidente.
-2. **Para quem, e em que situação?** Perseguição, conflito na igreja, pedido pessoal.
-3. **O que este livro faz em grego que os outros não fazem?** Aqui se mede: conectivos, tamanho das frases, palavras repetidas, vocabulário raro.
-4. **O que o ouvinte perderia se isso sumisse?**
-5. **Que recurso do português produz efeito parecido?**
+**Autoria.** Hebreus é anônimo, e a autoria de outras cartas é discutida **[G]**. A tradução não depende de resolver isso: trabalha-se com o grego que está no texto.
 
-Da resposta sai uma técnica com quatro partes: **nome**, **sinal no grego**, **o que fazemos**, **como conferir**.
+**Livros do mesmo autor ou com ligação entre si** usam o mesmo vocabulário:
 
-### O que ela pode e não pode mudar
-
-| Pode ajustar | Não pode mudar |
-|---|---|
-| Tamanho e ritmo das frases | O sentido |
-| Quanto se repete ou se varia uma palavra | O glossário dos termos comuns, sem registro |
-| Como se marcam os conectivos | A tradução tradicional de gênero |
-| Grau de solenidade ou de conversa | O tom sóbrio: sem gíria e sem arcaísmo |
-| Quais efeitos sonoros merecem compensação | O que é ambíguo no grego |
-| Que passadas do refino pesam mais | As três travas |
-
-A técnica própria trabalha **dentro dos níveis 1 e 2** e fica **abaixo** do desempate: se ela brigar com o sentido ou com o argumento, perde.
-
-### Três cuidados
-
-- **Evidência no texto, não na biografia.** "Lucas era médico" não autoriza vocabulário médico. A técnica precisa de um sinal que se possa apontar no grego.
-- **Autoria discutida.** Hebreus é anônimo, e discute-se quem escreveu Efésios, Colossenses, 2 Tessalonicenses, as Pastorais e 2 Pedro, entre outros **[G]**. A técnica descreve a voz **do texto** e não depende de resolver a questão. O debate não entra na tradução.
-- **Sem caricatura.** O efeito em português não deve ser mais forte que o do grego. Marcos é ágil, não ofegante.
-
-### Autores com mais de um livro
-
-A voz se define por livro, mas as obras irmãs dividem o glossário:
-
-- **Lucas e Atos:** mesmo narrador; decidir juntos os termos de narrativa.
-- **João e 1–3 João:** "permanecer", "verdade", "mundo", "testemunho" iguais nos quatro.
+- **Lucas e Atos:** termos de narrativa.
+- **João e 1–3 João:** "permanecer", "verdade", "mundo", "testemunho".
 - **Cartas de Paulo:** o glossário de Romanos é o ponto de partida.
-- **Mateus, Marcos e Lucas:** passagens iguais em grego ficam iguais em português; as diferentes ficam diferentes. Veja a seção 5.
+- **Mateus, Marcos e Lucas:** passagens iguais em grego ficam iguais em português; as diferentes ficam diferentes (seção 5).
 
 ---
 
@@ -120,8 +102,8 @@ A voz se define por livro, mas as obras irmãs dividem o glossário:
 
 ### Narrativa (Evangelhos e Atos)
 
-- **Καί no começo da frase** é o normal da narrativa grega. Vira "e", outro conectivo leve ou nada. Não se traduz cada um, nem se apagam todos: a técnica do livro diz quanto fica.
-- **Presente histórico** ("e diz a ele") vai em geral para o passado. O efeito de cena viva pode ser compensado com frase curta e verbo forte.
+- **Καί no começo da frase** é o normal da narrativa grega. Vira "e", outro conectivo leve ou nada. Decide-se pela função em cada frase.
+- **Presente histórico** ("e diz a ele") vai em geral para o passado.
 - **Imperfeito e aoristo:** aproveitar "fazia" e "fez". O português marca bem a diferença.
 - **"Respondendo, disse"** vira "respondeu". É hábito semítico, sem peso próprio.
 - **Ἰδού** tem função: chama a atenção. "Veja", "vejam", "de repente", "eis" só se nada mais couber. Decidir caso a caso, sem apagar por sistema.
@@ -130,9 +112,9 @@ A voz se define por livro, mas as obras irmãs dividem o glossário:
 
 ### Parábolas e ditos
 
-- Manter o final seco. Não explicar a moral.
+- Não explicar a moral nem acrescentar conclusão.
 - Paradoxo e exagero ficam: "camelo", "trave no olho", "odiar pai e mãe".
-- Paralelismo e ritmo contam: os ditos foram feitos para a memória.
+- Manter o paralelismo quando o português permitir.
 
 ### Cartas
 
@@ -143,7 +125,7 @@ A voz se define por livro, mas as obras irmãs dividem o glossário:
 
 ### Hinos, orações e poesia
 
-- Diagramar como poesia só quando a estrutura for clara. Hinos sugeridos por estudiosos (Fp 2:6-11; Cl 1:15-20) ficam em prosa ritmada ou recebem nota.
+- Diagramar como poesia só quando a estrutura for clara. Hinos sugeridos por estudiosos (Fp 2:6-11; Cl 1:15-20) ficam em prosa, com nota se for útil.
 - Oração a Deus usa "tu".
 
 ### Apocalipse e trechos apocalípticos
@@ -295,184 +277,150 @@ Em Mc 1:41, Jo 1:34 e Hb 2:9 o SBLGNT segue leituras com pouco apoio de outras e
 | Judas | 25 | 459 | 29 | 63% | 16 |
 | Apocalipse | 405 | 9.833 | 30 | 60% | 90 |
 
-As técnicas abaixo são o **ponto de partida**. O perfil de cada livro confirma, ajusta ou troca.
+As técnicas são as da seção 3. O perfil de cada livro confirma e completa a ficha.
 
 ### Evangelhos e Atos
 
-**Mateus: *o mestre que organiza***
-- *Contexto [G]:* leitores que conhecem as Escrituras; Jesus ensina em grandes blocos.
-- *Sinal no grego [D]:* "então" (τότε) 90 vezes; "Reino" 55; "céu" 82.
-- *O que fazemos:* deixar visíveis as **fórmulas**: "para que se cumprisse", "vocês ouviram… eu, porém, digo", "ai de vocês". Repetição solene e paralelos exatos.
-- *Conferir:* listar cada fórmula e verificar se saiu igual em todas as vezes.
-- *Atenção:* 1:1 ("livro da origem"); 5:3-12 (ritmo das bem-aventuranças); 5:22 (*raca*, geena); 16:18 (Pedro e pedra); 23 (dureza sem suavizar).
+**Mateus**
+- *Como o autor escreve:* Repete fórmulas: "para que se cumprisse", "vocês ouviram… eu, porém, digo". "Então" (τότε) aparece 90 vezes e "céu", 82.
+- *Técnica de tradução:* Traduzir igual cada fórmula repetida. Presente histórico no passado. Conferir os paralelos com Marcos e Lucas.
+- *Passagens difíceis:* 1:1 ("livro da origem"); 5:3; 5:22 (*raca*, geena); 6:13; 16:18 (Pedro e pedra); 27:16.
 
-**Marcos: *a câmera na mão***
-- *Contexto [G]:* narrativa rápida, com cenas curtas e reações fortes.
-- *Sinal [D]:* "logo" (εὐθύς) 42 vezes; καί quase 97 por mil palavras; muitos verbos de fala no presente.
-- *O que fazemos:* frases curtas, verbos de ação, pouca subordinação. Parte dos "e" e dos "logo" fica, para manter a corrida. Repetições e arestas não são alisadas.
-- *Conferir:* ler um capítulo em voz alta; a cena não pode parar para explicar.
-- *Atenção:* 1:1 e 1:41 (seção 6); 5:41 (aramaico); 8:22-26; 16:8 (final abrupto).
+**Marcos**
+- *Como o autor escreve:* Liga quase tudo com "e" (97 vezes por mil palavras), usa muito o presente histórico e "logo" (εὐθύς, 42 vezes).
+- *Técnica de tradução:* Presente histórico no passado. "E" e "logo" conforme a função em cada frase. Aramaico mantido, com a tradução que o autor dá.
+- *Passagens difíceis:* 1:1 e 1:41 (seção 6); 5:41; 16:8 e 16:9-20.
 
-**Lucas: *o narrador de muitas vozes***
-- *Contexto [G]:* prefácio de historiador; interesse por pobres, mulheres e estrangeiros.
-- *Sinal [D]:* 1:1-4 é um período culto e único. Em 1:5 o estilo muda e soa como a Bíblia grega. Tem 289 palavras únicas.
-- *O que fazemos:* **mudar de registro onde o grego muda**: prefácio elaborado, infância com sabor de Antigo Testamento, parábolas em conversa viva. Vocabulário mais variado que o de Marcos.
-- *Conferir:* comparar 1:1-4 com 1:5-25; a mudança precisa ser ouvida.
-- *Atenção:* cânticos de 1–2 em poesia; 2:14; 16:1-9; 22:43-44; 23:34.
+**Lucas**
+- *Como o autor escreve:* Vocabulário amplo, com 289 palavras que só ele usa. 1:1-4 é um período longo; a partir de 1:5 há muitas expressões semíticas.
+- *Técnica de tradução:* Dividir períodos longos. Expressões semíticas pelo sentido. Palavras raras no dicionário. Cânticos dos capítulos 1 e 2 como poesia.
+- *Passagens difíceis:* 2:14; 16:1-9; 22:19-20; 22:43-44; 23:34.
 
-**João: *poucas palavras, muito fundo***
-- *Contexto [G]:* escrito para que se creia (20:31); diálogos com duplo sentido.
-- *Sinal [D]:* só 965 palavras de conteúdo diferentes em 15.625, menos que Marcos, que é bem menor. "Crer" 98 vezes, "Pai" 136, "mundo" 78; οὖν 198 vezes.
-- *O que fazemos:* **não variar por elegância**. Palavra repetida fica repetida, frase simples fica simples. O duplo sentido se conserva ou vai para nota.
-- *Conferir:* lista das palavras-guia por capítulo, com a tradução de cada ocorrência.
-- *Atenção:* οὖν costuma só dar sequência, e não concluir; 1:14; 1:18; 3:3 (ἄνωθεν, "de novo" e "do alto"); 2:4 ("mulher" não era grosseria); 21:15-17 (dois verbos para amar; nota).
+**João**
+- *Como o autor escreve:* Vocabulário pequeno e repetido: "crer" 98 vezes, "Pai" 136, "mundo" 78. Οὖν aparece 198 vezes, em geral só como sequência.
+- *Técnica de tradução:* Mesma palavra para o mesmo sentido. Οὖν conforme a função. Presente histórico no passado. Duplo sentido em nota.
+- *Passagens difíceis:* 1:14; 1:18; 1:34; 2:4; 3:3 (ἄνωθεν, "de novo" e "do alto"); 7:53–8:11; 21:15-17 (dois verbos para amar).
 
-**Atos: *o cronista e seus oradores***
-- *Contexto [G]:* continuação de Lucas; viagens, tribunais e discursos.
-- *Sinal [D]:* 421 palavras únicas, a maior parte de todo o NT; frase média de 25 palavras; τέ 150 vezes; vocabulário de navegação e administração.
-- *O que fazemos:* narração fluente e **uma voz para cada discurso**: Pedro em Jerusalém, Estêvão acusando, Paulo em Atenas. Termos militares e náuticos exatos.
-- *Conferir:* ler só os discursos, em sequência; não podem soar todos iguais.
-- *Atenção:* o "nós" que começa em 16:10 fica sem explicação; três relatos da conversão de Paulo (9, 22, 26) com as diferenças preservadas; 13:48; 19:32; 20:28; versículos ausentes.
+**Atos**
+- *Como o autor escreve:* Frase média de 25 palavras, muitos particípios e 421 palavras que só aparecem ali, várias de navegação e administração.
+- *Técnica de tradução:* Dividir frases. Definir a relação de cada particípio. Termos técnicos no dicionário.
+- *Passagens difíceis:* 9, 22 e 26 (três relatos da conversão de Paulo, com as diferenças mantidas); 13:48; 16:10 (começo do "nós"); 19:32; 20:28; versículos ausentes (seção 6).
 
 ### Cartas de Paulo
 
-**Romanos: *a corrente do argumento*** (já traduzido; serve de modelo)
-- *Sinal [D]:* γάρ 143 vezes, a maior frequência entre todos os livros; "lei" 74.
-- *O que fizemos:* cada elo do raciocínio perceptível, com conectivos variados e termos-chave repetidos.
+**Romanos**
+- *Como o autor escreve:* Argumento encadeado: γάρ aparece 143 vezes. Termos repetidos, como "lei", 74 vezes.
+- *Técnica de tradução:* Conferir cada conectivo. Mesma palavra para os termos-chave.
+- *Passagens difíceis:* Já traduzido. Ver [decisões de tradução](romanos/decisoes-de-traducao.md).
 
-**1 Coríntios: *a carta que responde***
-- *Contexto [G]:* Paulo responde a notícias e a perguntas da igreja.
-- *Sinal [D]:* "corpo" 46 vezes, "língua" 21, "ou… ou" (εἴτε) 27; perguntas em série; "quanto ao que vocês escreveram" (7:1).
-- *O que fazemos:* **deixar ouvir os dois lados**. Mudança de assunto clara, perguntas afiadas, ironia sem aviso. "Corpo" sempre "corpo", porque liga os capítulos 6, 10, 11, 12 e 15.
-- *Conferir:* em cada bloco, o ouvinte sabe a que pergunta Paulo responde?
-- *Atenção:* 6:12 e 7:1 (aspas); 11:3-10 (κεφαλή, "cabeça"; 11:10, "autoridade sobre a cabeça"); 13 (ritmo, sem enfeite); 14:34-35 (nota); 13:3.
+**1 Coríntios**
+- *Como o autor escreve:* Responde a perguntas da igreja (7:1) e muda de assunto várias vezes. Pode citar frases dos leitores. "Corpo" aparece 46 vezes.
+- *Técnica de tradução:* Marcar a mudança de assunto. Aspas só onde a citação for quase consenso, com nota. "Corpo" sempre "corpo", se o sentido permitir.
+- *Passagens difíceis:* 6:12; 7:1; 11:3-10 (κεφαλή, "cabeça"); 13:3; 14:34-35.
 
-**2 Coríntios: *o coração exposto***
-- *Contexto [G]:* defesa do ministério, com mágoa, alívio e ironia.
-- *Sinal [D]:* "gloriar-se" 20 vezes; "consolo" e "consolar" 29; frases quebradas; "eu" e "vocês" em toda parte.
-- *O que fazemos:* **seguir a emoção**: frases que se interrompem continuam interrompidas; mudanças bruscas de tom (cap. 10–13) sem amortecer. Decidir onde "nós" é só Paulo e registrar.
-- *Conferir:* a ironia de 11:1–12:13 é percebida por quem ouve?
-- *Atenção:* 3:17-18; 5:3; 5:21; cap. 8–9: χάρις aparece como graça, privilégio, oferta e gratidão. Tentar manter um fio e anotar.
+**2 Coríntios**
+- *Como o autor escreve:* Frases interrompidas e muito "nós", nem sempre com o mesmo alcance. "Gloriar-se" aparece 20 vezes; "consolo" e "consolar", 29.
+- *Técnica de tradução:* Completar só o que a gramática portuguesa exige. Traduzir "nós" como "nós", com nota se houver dúvida. Mesma palavra para os termos repetidos.
+- *Passagens difíceis:* 3:17-18; 5:3; 5:21; 8–9 (χάρις com vários sentidos); 11:1–12:13 (ironia, sem explicar no texto).
 
-**Gálatas: *a urgência***
-- *Contexto [G]:* Paulo teme perder a igreja; não há ação de graças na abertura.
-- *Sinal [D]:* "lei" 32 vezes, "fé" 22, "carne" 18, em só 149 versículos.
-- *O que fazemos:* **tom direto, sem polir a irritação**. Frases curtas nas acusações. Mesmos termos de Romanos.
-- *Conferir:* comparar cada termo comum com Romanos; ouvir 1:6-10 e 3:1-5.
-- *Atenção:* 2:16 e 3:22 (fé em Cristo ou fidelidade de Cristo, com nota igual à de Rm 3:22); 3:16 ("descendência" no singular; o argumento depende disso); 3:24 (παιδαγωγός); 4:3 (στοιχεῖα); 5:12 (não suavizar).
+**Gálatas**
+- *Como o autor escreve:* Argumento próximo do de Romanos: "lei" 32 vezes, "fé" 22, "carne" 18.
+- *Técnica de tradução:* Mesmos termos de Romanos. Conferir cada conectivo. Não suavizar o que é duro no grego.
+- *Passagens difíceis:* 2:16 e 3:22 (fé em Cristo ou fidelidade de Cristo, com nota como em Rm 3:22); 3:16 ("descendência" no singular); 3:24 (παιδαγωγός); 4:3 (στοιχεῖα); 5:12.
 
-**Efésios: *a onda longa***
-- *Contexto [G]:* carta de louvor e ensino, talvez circular; 1:1 pode não ter trazido "em Éfeso".
-- *Sinal [D]:* a maior frase média do NT, 44 palavras; 1:3-14 é um só período; ἐν 121 vezes.
-- *O que fazemos:* dividir, mas **manter a subida**: retomar uma palavra da frase anterior ("nele…", "em quem…") para o louvor não virar lista.
-- *Conferir:* ler 1:3-14 de uma vez; cada frase deve empurrar a seguinte.
-- *Atenção:* 5:21-22: no SBLGNT o v. 22 não tem verbo e depende do 21; não separar com título. Coerência com Colossenses.
+**Efésios**
+- *Como o autor escreve:* As frases mais longas do NT, com média de 44 palavras; 1:3-14 é uma só.
+- *Técnica de tradução:* Dividir, repetindo o sujeito e mantendo a ligação. Mesmos termos de Colossenses.
+- *Passagens difíceis:* 1:1 ("em Éfeso"); 1:10; 5:21-22 (o v. 22 não tem verbo e depende do 21).
 
-**Filipenses: *a alegria na prisão***
-- *Contexto [G]:* carta de amizade, escrita da cadeia.
-- *Sinal [D]:* "pensar, ter a mente em" (φρονέω) 10 vezes em 104 versículos; "alegrar-se" e "alegria" 14.
-- *O que fazemos:* tom caloroso e **os dois fios à vista**: alegria e modo de pensar, com as mesmas palavras.
-- *Conferir:* marcar as 24 ocorrências no texto final.
-- *Atenção:* 2:6 (ἁρπαγμός, com nota); 2:7 ("esvaziou-se"); 3:2 (dureza); 3:9 (fé de Cristo).
+**Filipenses**
+- *Como o autor escreve:* Repete "pensar" (φρονέω), 10 vezes, e "alegrar-se" e "alegria", 14.
+- *Técnica de tradução:* Mesma palavra para os termos repetidos, quando o sentido for o mesmo. Dividir frases longas.
+- *Passagens difíceis:* 2:6 (ἁρπαγμός); 2:7 ("esvaziou-se"); 3:2; 3:9 (fé de Cristo).
 
-**Colossenses: *tudo em Cristo***
-- *Contexto [G]:* resposta a um ensino que somava regras e poderes a Cristo.
-- *Sinal [D]:* "todo, tudo" 39 vezes em 95 versículos; frase média de 40 palavras.
-- *O que fazemos:* **não perder nenhum "todo"**, e dividir as frases mantendo o sujeito.
-- *Conferir:* contar πᾶς em grego e "todo/tudo" em português.
-- *Atenção:* 1:15 ("primogênito", com nota); 1:24; 2:8, 20 (στοιχεῖα, como em Gálatas); 2:18, 23 (obscuros: não fingir clareza).
+**Colossenses**
+- *Como o autor escreve:* Frase média de 40 palavras. "Todo" (πᾶς) aparece 39 vezes em 95 versículos.
+- *Técnica de tradução:* Dividir, mantendo o sujeito. Conferir se nenhum "todo" se perdeu.
+- *Passagens difíceis:* 1:7; 1:15 ("primogênito"); 1:24; 2:8 e 2:20 (στοιχεῖα, como em Gálatas); 2:18 e 2:23 (obscuros).
 
-**1 Tessalonicenses: *o pai longe de casa***
-- *Contexto [G]:* igreja jovem, separada de Paulo cedo demais.
-- *Sinal [D]:* "irmãos" 19 vezes em 89 versículos; "vocês" 84; "vocês sabem" repetido.
-- *O que fazemos:* **proximidade**: manter todos os "irmãos" e os "como vocês sabem"; tom de carta de família.
-- *Atenção:* 2:7 (seção 6); 4:4 (σκεῦος, corpo ou esposa, com nota); 4:13-18 (consolo, não cronograma).
+**1 Tessalonicenses**
+- *Como o autor escreve:* "Irmãos" aparece 19 vezes em 89 versículos. Repete "vocês sabem".
+- *Técnica de tradução:* Manter vocativos e repetições. Dividir frases longas.
+- *Passagens difíceis:* 2:7 (seção 6); 4:4 (σκεῦος: corpo ou esposa); 4:13-18.
 
-**2 Tessalonicenses: *a firmeza que acalma***
-- *Sinal [D]:* "Senhor" 22 vezes em 47 versículos; frase média de 33 palavras; "ordenar" 4.
-- *O que fazemos:* tom mais formal que o da primeira, **sem preencher as lacunas** do cap. 2.
-- *Atenção:* 2:6-7: "aquilo que detém" e "aquele que detém" ficam sem identificação, um neutro e um masculino.
+**2 Tessalonicenses**
+- *Como o autor escreve:* Frase média de 33 palavras. O capítulo 2 deixa informações sem explicar.
+- *Técnica de tradução:* Dividir frases. Não completar no texto o que o grego deixa em aberto.
+- *Passagens difíceis:* 2:6-7 ("o que detém" e "aquele que detém", sem identificar); 2:13.
 
-**1 Timóteo: *a casa em ordem***
-- *Contexto [G]:* instruções a um colaborador sobre a vida da igreja.
-- *Sinal [D]:* "bom, belo" (καλός) 16 vezes; "piedade" 8; "ensino" 8; "viúva" 8.
-- *O que fazemos:* **instrução prática e enxuta**: listas em paralelo, verbos claros. "Esta palavra é digna de confiança" igual em 1 e 2 Timóteo e Tito.
-- *Atenção:* 2:12 (αὐθεντεῖν, sentido discutido); 2:15; 3:2; 3:11 (mulheres ou esposas). Notas curtas, sem tomar partido; 3:16 em poesia.
+**1 Timóteo**
+- *Como o autor escreve:* Muitas instruções e listas. 67 palavras que só aparecem ali. Repete "ensino" e "piedade", 8 vezes cada.
+- *Técnica de tradução:* Palavras raras no dicionário. Mesma tradução para as fórmulas comuns a 2 Timóteo e Tito, como "esta palavra é digna de confiança".
+- *Passagens difíceis:* 2:12 (αὐθεντεῖν); 2:15; 3:2; 3:11 (mulheres ou esposas); 3:16.
 
-**2 Timóteo: *a última carta***
-- *Contexto [G]:* tom de despedida.
-- *Sinal [D]:* 27 imperativos por mil palavras; "envergonhar-se" 3 vezes no cap. 1; muitos nomes no fim.
-- *O que fazemos:* **sobriedade íntima**: ordens breves de quem se despede; detalhes pessoais (4:9-21) sem solenidade.
-- *Atenção:* 1:12 ("o que me foi confiado" ou "o que confiei"); 2:11-13 em poesia; 3:16.
+**2 Timóteo**
+- *Como o autor escreve:* Muitos imperativos e nomes de pessoas. 60 palavras que só aparecem ali.
+- *Técnica de tradução:* Palavras raras no dicionário. Mesmas fórmulas de 1 Timóteo e Tito.
+- *Passagens difíceis:* 1:12 ("o que me foi confiado" ou "o que confiei"); 2:11-13; 3:16.
 
-**Tito: *a graça que educa***
-- *Sinal [D]:* "Salvador" 6 vezes em 46 versículos, ora de Deus, ora de Cristo; "obra" 8.
-- *O que fazemos:* **ligar conduta e motivo**: o "porque" de 2:11 e 3:3-7 bem audível depois das instruções.
-- *Atenção:* 1:5-7 (presbítero e supervisor para as mesmas pessoas); 1:12 (citação dura); 2:13 (um ou dois referentes, com nota).
+**Tito**
+- *Como o autor escreve:* Listas de qualidades. "Salvador" aparece 6 vezes, ora para Deus, ora para Cristo.
+- *Técnica de tradução:* Mesma palavra para os termos repetidos. Conferir os conectivos entre instrução e motivo (2:11; 3:3).
+- *Passagens difíceis:* 1:5-7 (presbítero e supervisor); 1:12; 2:13 (uma ou duas pessoas).
 
-**Filemom: *o pedido delicado***
-- *Contexto [G]:* Paulo pede por um escravo, Onésimo, ao dono dele.
-- *Sinal [D]:* "entranhas, coração" (σπλάγχνον) 3 vezes em 25 versículos; jogo de *inútil* e *útil* no v. 11, ligado ao nome Onésimo.
-- *O que fazemos:* **cortesia que pressiona**: guardar a ordem em que Paulo prepara o pedido e só diz o nome no v. 10. Os "eu" e "você" ficam nítidos.
-- *Atenção:* v. 6 (obscuro); v. 16 ("escravo", com nota, e sem dizer que Paulo pede a alforria).
+**Filemom**
+- *Como o autor escreve:* Frases longas. Há um jogo entre *inútil* e *útil* no v. 11, ligado ao nome Onésimo.
+- *Técnica de tradução:* Dividir frases, mantendo a ordem do pedido. Nota para o jogo de palavras.
+- *Passagens difíceis:* v. 6 (obscuro); v. 10-11; v. 16 ("escravo").
 
 ### Hebreus e cartas gerais
 
-**Hebreus: *o sermão que sobe***
-- *Contexto [G]:* autor anônimo; "palavra de exortação" (13:22) a leitores cansados.
-- *Sinal [D]:* "melhor, superior" (κρείττων) 13 vezes; "uma vez por todas" (ἅπαξ) 8; "oferecer" 20; "aliança" 17. Abre com cinco palavras em *p-* (1:1).
-- *O que fazemos:* **oratória clara**: "superior" sempre visível, comparações completas, exortação depois de cada prova. Compensar parte do som de 1:1-4 com ritmo.
-- *Conferir:* a cada "portanto", o ouvinte sabe o que foi provado?
-- *Atenção:* 2:9 e 11:11 (seção 6); 6:4-6 (dureza sem atenuar); 9:16-17 (aliança e testamento); citações atribuídas a Deus, a Cristo ou ao Espírito, com quem fala bem marcado.
+**Hebreus**
+- *Como o autor escreve:* Argumento longo, com muitas comparações e citações. 133 palavras que só aparecem ali. "Superior" (κρείττων) aparece 13 vezes e "aliança", 17.
+- *Técnica de tradução:* Conferir cada conectivo. Dividir frases. Mesma palavra para os termos repetidos. Deixar claro quem fala em cada citação.
+- *Passagens difíceis:* 1:1-4; 2:9 e 11:11 (seção 6); 6:4-6; 9:16-17 (aliança e testamento).
 
-**Tiago: *o provérbio que cutuca***
-- *Contexto [G]:* sabedoria prática, próxima dos ditos de Jesus.
-- *Sinal [D]:* 35 imperativos por mil palavras, a maior taxa do NT; "irmãos" 19 vezes; uma frase passa a palavra à outra (1:1-2, 1:4-5).
-- *O que fazemos:* **frase curta e memorável**, e os elos de palavra mantidos ou compensados.
-- *Conferir:* cada parágrafo rende uma frase que se guarda de cor?
-- *Atenção:* 2:14-26: "fé", "obras" e "justificar" com as mesmas palavras de Romanos. A tensão com Paulo fica à vista e não se resolve na tradução.
+**Tiago**
+- *Como o autor escreve:* A maior taxa de imperativos do NT: 35 por mil palavras. Liga frases repetindo uma palavra (1:2-5).
+- *Técnica de tradução:* Manter a palavra que liga as frases, quando couber. "Fé", "obras" e "justificar" como em Romanos.
+- *Passagens difíceis:* 2:14-26 (não resolver na tradução a tensão com Paulo); 4:5.
 
-**1 Pedro: *estrangeiros com esperança***
-- *Contexto [G]:* cristãos dispersos e hostilizados.
-- *Sinal [D]:* "sofrer" 12 vezes; "como" (ὡς) 27; particípios que funcionam como instrução.
-- *O que fazemos:* **imagens de identidade em destaque** (estrangeiros, pedras vivas, povo), cada "como" preservado, consolo firme.
-- *Atenção:* 2:9 (títulos do Antigo Testamento); 3:1-7; 3:19 (espíritos em prisão, sem explicar); 3:21.
+**1 Pedro**
+- *Como o autor escreve:* Muitos particípios, alguns com valor de ordem. "Sofrer" aparece 12 vezes e "como" (ὡς), 27.
+- *Técnica de tradução:* Definir a relação de cada particípio. Manter as comparações.
+- *Passagens difíceis:* 2:9; 3:1-7; 3:18; 3:19 (espíritos em prisão); 3:21.
 
-**2 Pedro: *o aviso em tom alto***
-- *Sinal [D]:* 52 palavras únicas em 61 versículos; frase média de 39 palavras; o grego mais carregado de particípios depois de Judas.
-- *O que fazemos:* um degrau mais **solene** que 1 Pedro, sem arcaísmo; dividir frases, manter o peso das imagens.
-- *Atenção:* 1:1 (um ou dois referentes, como Tt 2:13); 1:5-7 (corrente de virtudes); 1:20; cap. 2 ao lado de Judas; 3:10.
+**2 Pedro**
+- *Como o autor escreve:* Frase média de 39 palavras, muitos particípios e 52 palavras que só aparecem ali.
+- *Técnica de tradução:* Dividir frases. Palavras raras no dicionário. Comparar o capítulo 2 com Judas.
+- *Passagens difíceis:* 1:1 (uma ou duas pessoas, como Tt 2:13); 1:20; 3:10.
 
-**1 João: *a espiral***
-- *Contexto [G]:* comunidade ferida por uma divisão.
-- *Sinal [D]:* 193 palavras de conteúdo diferentes em 2.137, e 87% delas já conhecidas; "amar" e "amor" 46 vezes, "permanecer" 24, "conhecer" 25.
-- *O que fazemos:* **repetir sem medo**: as mesmas palavras voltam, com pequena mudança. Frases simples. Nada de sinônimo para aliviar.
-- *Conferir:* contar as palavras-guia em grego e em português.
-- *Atenção:* 2:2 e 4:10 (ἱλασμός, coerente com Rm 3:25); 3:6, 9 em tensão com 1:8 (sem suavizar para "vive pecando" sem nota); 5:7-8.
+**1 João**
+- *Como o autor escreve:* Só 193 palavras de conteúdo diferentes. "Amar" e "amor" somam 46 usos, "conhecer" 25, "permanecer" 24.
+- *Técnica de tradução:* Mesma palavra para o mesmo sentido, sem trocar por sinônimo. Mesmos termos do Evangelho de João.
+- *Passagens difíceis:* 2:2 e 4:10 (ἱλασμός, a comparar com Rm 3:25); 3:6 e 3:9 (tensão com 1:8); 5:7-8; 5:18.
 
-**2 João: *a porta e a verdade***
-- *Sinal [D]:* "verdade" 5 vezes e "mandamento" 4, em 13 versículos.
-- *O que fazemos:* bilhete breve, com o par **verdade e amor** sempre com as mesmas palavras de 1 João.
-- *Atenção:* v. 1: "senhora eleita" pode ser pessoa ou igreja. Nota.
+**2 João**
+- *Como o autor escreve:* Vocabulário de 1 João: "verdade" 5 vezes, "mandamento" 4.
+- *Técnica de tradução:* Mesmos termos de 1 João.
+- *Passagens difíceis:* v. 1 ("senhora eleita": pessoa ou igreja).
 
-**3 João: *o bilhete pessoal***
-- *Sinal [D]:* "amado" 4 vezes e "verdade" 6, em 15 versículos.
-- *O que fazemos:* **tom de carta particular**; três pessoas bem distintas para quem ouve: Gaio, Diótrefes, Demétrio.
-- *Atenção:* v. 2 é voto de saúde comum em cartas antigas, não promessa.
+**3 João**
+- *Como o autor escreve:* Carta pessoal curta, com três nomes: Gaio, Diótrefes e Demétrio.
+- *Técnica de tradução:* Mesmos termos de 1 João. Deixar claro de quem se fala.
+- *Passagens difíceis:* v. 2 (fórmula comum de saudação em cartas).
 
-**Judas: *o alarme em três tempos***
-- *Sinal [D]:* séries de três; "estes" (οὗτος) 9 vezes, apontando os acusados; a maior proporção de particípios do NT.
-- *O que fazemos:* **manter os trios e o dedo que aponta**: "esses são…". Imagens rápidas e fortes (v. 12-13).
-- *Atenção:* v. 5 ("Jesus" ou "o Senhor"); v. 9 e 14 (tradições fora da Bíblia hebraica, com nota); v. 22-23; doxologia final.
+**Judas**
+- *Como o autor escreve:* A maior proporção de particípios do NT. Muitos exemplos em série. "Estes" aparece 9 vezes.
+- *Técnica de tradução:* Definir a relação de cada particípio. Traduzir "estes" igual ao longo da carta. Comparar com 2 Pedro 2.
+- *Passagens difíceis:* v. 5; v. 9 e 14 (tradições fora da Bíblia hebraica); v. 22-23.
 
 ### Apocalipse
 
-**Apocalipse: *vi, ouvi, e então***
-- *Contexto [G]:* visões enviadas a sete igrejas sob pressão, para leitura em voz alta (1:3).
-- *Sinal [D]:* καί 114 por mil palavras e δέ quase ausente; "sete" 55 vezes, "trono" 47, "besta" 39, "Cordeiro" 29; gramática que foge à regra de propósito ou por influência semítica (1:4).
-- *O que fazemos:* **a cadência do "e"**: aqui, ao contrário dos outros livros, boa parte dos "e" fica, porque empilha as visões. Cenas curtas, cânticos em poesia, números e fórmulas iguais.
-- *Conferir:* as listas de sete têm a mesma estrutura em português? O cântico se distingue da narração?
-- *Atenção:* 1:4 (estranheza com nota, sem erro de português); 1:10; 5:10; 13:18; 15:3; 20:4-6 (sem escolher uma escola de interpretação).
+**Apocalipse**
+- *Como o autor escreve:* "E" abre quase toda frase (114 vezes por mil palavras). Muitas expressões semíticas e gramática fora do comum (1:4). Fórmulas e números repetidos: "sete", 55 vezes.
+- *Técnica de tradução:* "E" conforme a função; não repetir todos. Português correto, com nota só se a gramática afetar o sentido. Fórmulas repetidas iguais. Cânticos como poesia.
+- *Passagens difíceis:* 1:4; 1:10; 5:10; 13:18; 15:3; 20:4-6.
 
 ---
 
@@ -498,20 +446,18 @@ Se a prioridade for ter logo algo para leitores novos, Marcos pode vir depois do
 | Fase | O que se faz | O que se entrega | Só avança se… |
 |---|---|---|---|
 | **1. Preparar** | Baixar grego e aparato; adaptar ferramentas (seção 10) | Livro reconhecido por `analisar.py` | o grego do livro aparece completo |
-| **2. Perfil** | Responder às cinco perguntas da voz; medir o grego; listar repetições, disputas e variantes | `docs/<livro>/perfil.md` | **a pessoa responsável aprovou** |
+| **2. Perfil** | Ver como o autor escreve; medir o grego; escolher as técnicas da seção 3; listar repetições, disputas e variantes | `docs/<livro>/perfil.md` | **a pessoa responsável aprovou** |
 | **3. Glossário** | Reunir termos novos; conferir com o que já existe | Glossário atualizado | nenhum termo comum mudou sem registro |
-| **4. Piloto** | Traduzir um trecho típico, de 20 a 30 versículos, com a técnica própria | Trecho para leitura | a voz se ouve e as travas passam |
+| **4. Piloto** | Traduzir um trecho típico, de 20 a 30 versículos | Trecho para leitura | passou pela checagem do método |
 | **5. Tradução** | Bloco por bloco: análise, esboço literal, redação | USFM completo | cada bloco passou pela checagem do método |
 | **6. Auditoria** | `verificar.py --relatorio`; notas da SIL e da unfoldingWord como lista de dúvidas | Alertas decididos | nenhum erro; cada alerta foi olhado |
 | **7. Revisões** | Grego contra português; leitura cega; retrotradução | Apontamentos com decisão | nada aceito sem conferir o grego |
-| **8. Refino** | Cinco passadas, com o peso que a técnica própria pedir; volta ao grego | Texto refinado | todo versículo mudado foi reconferido |
+| **8. Refino** | Cinco passadas, iguais em todos os livros; volta ao grego | Texto refinado | todo versículo mudado foi reconferido |
 | **9. Independência** | `semelhanca.py` | Números no documento jurídico | trechos longos em comum explicados ou refeitos do grego |
 | **10. Leitura final** | Livro inteiro, de uma vez, ao lado dos livros irmãos | Decisões registradas, versão nova | seção 12 cumprida |
 | **11. Pessoas** | Especialista em grego; [teste com leitores](teste-com-leitores.md) com trechos do livro | Fichas | — |
 
 **Tamanho do trabalho.** Livros longos vão por blocos de sentido, de até uns 40 versículos, com um commit por bloco pronto. O perfil e a lista de repetições são relidos no começo de cada bloco: é onde a coerência se perde.
-
-**Onde a técnica própria entra:** na redação (fase 5), no peso das passadas (fase 8) e numa pergunta a mais para cada revisor: *"a voz descrita no perfil está no texto, sem exagero?"*
 
 ---
 
@@ -525,7 +471,7 @@ Hoje os programas **só funcionam com Romanos**. Isto precisa ser feito uma vez,
 | `usfm.py` | `LIVROS` tem uma entrada; blocos aceitos: `p`, `m`, `q1`, `q2` | Acrescentar o livro e, se preciso, `b` (espaço entre estrofes) e `d` ou `r` |
 | `gerar.py` | O nome vem da chave, com inicial maiúscula | Usar `\h`: "1coríntios" não pode virar título |
 | `analisar.py` | Lê `Rom.txt`, filtra `ROM` e o código `045` | Receber o livro. No dicionário, Mateus é 040 e Apocalipse, 066 |
-| `verificar.py` | Exceções textuais, termos e conectivos de Romanos | Separar por livro: `OMITIDOS`, `ACRESCENTADOS` e `TERMOS`. Medir também a técnica própria, por exemplo quantos "permanecer" há em João |
+| `verificar.py` | Exceções textuais, termos e conectivos de Romanos | Separar por livro: `OMITIDOS`, `ACRESCENTADOS` e `TERMOS`. Conferir também as palavras repetidas de cada livro, por exemplo quantos "permanecer" há em João |
 | `semelhanca.py` | Posição 44, fixa | Mateus é 39 e Apocalipse, 65 |
 
 Também ajudaria um programa que compare passagens paralelas e mostre **grego igual com português diferente**.
@@ -546,15 +492,11 @@ Depois de adaptar, rodar tudo em Romanos: o resultado tem de ser o mesmo de ante
 ## Em poucas linhas
 Quem fala, para quem, em que situação. O que é certo e o que se discute.
 
-## O que o grego mostra
+## Como o autor escreve
 Medidas: tamanho das frases, conectivos, palavras repetidas, vocabulário raro.
 
-## Técnica própria: *<nome>*
-- Sinal no grego:
-- O que fazemos:
-- O que não fazemos:
-- Como conferir:
-- Passadas do refino que pesam mais:
+## Dificuldades do grego e técnicas
+| No grego | Exemplos | Técnica (seção 3 do guia) |
 
 ## Repetições que conduzem o texto
 | Grego | Onde | Tradução única |
@@ -579,7 +521,7 @@ Medidas: tamanho das frases, conectivos, palavras repetidas, vocabulário raro.
 
 Cada revisor trabalha separado, sem ver as conclusões dos outros, e **não edita** o texto.
 
-> **Grego contra português.** Leia cada versículo com o grego. Verifique: (1) o sentido é o mesmo, sem ideia a mais ou a menos; (2) conectivos e repetições continuam; (3) o que é duro ou ambíguo continua assim ou está em nota; (4) preposições, vozes, vocativos e negações; (5) a voz do perfil está presente, sem exagero. Liste só problemas: referência, motivo com a palavra grega, sugestão. Separe erro de opinião.
+> **Grego contra português.** Leia cada versículo com o grego. Verifique: (1) o sentido é o mesmo, sem ideia a mais ou a menos; (2) conectivos e repetições continuam; (3) o que é duro ou ambíguo continua assim ou está em nota; (4) preposições, vozes, vocativos e negações. Liste só problemas: referência, motivo com a palavra grega, sugestão. Separe erro de opinião.
 
 > **Leitura cega.** Você só tem o português. Leia como quem ouve uma vez. Marque pausa errada, sujeito distante, pronome ambíguo, combinação artificial, eco, conectivo repetido, quebra de tom. Imagens duras e repetições fortes são intencionais. Não sugira frases de Bíblias publicadas.
 
@@ -587,7 +529,7 @@ Cada revisor trabalha separado, sem ver as conclusões dos outros, e **não edit
 
 ### Trechos para o teste com leitores
 
-Escolher sete por livro: o ponto central, o mais difícil, um diálogo ou mudança de voz, um trecho longo, um com a técnica própria bem visível, um que divide leitores e o final.
+Escolher sete por livro: o ponto central, o mais difícil, um diálogo ou mudança de assunto, um trecho longo, um com palavras repetidas, um que divide leitores e o final.
 
 ---
 
@@ -595,7 +537,7 @@ Escolher sete por livro: o ponto central, o mais difícil, um diálogo ou mudan�
 
 - [ ] Todos os versículos do texto-base estão lá, e as ausências têm nota
 - [ ] `verificar.py` sem erros; cada alerta foi decidido no grego
-- [ ] A técnica própria foi conferida pelo critério do perfil
+- [ ] As dificuldades listadas no perfil foram resolvidas com a técnica indicada
 - [ ] Termos comuns iguais aos dos livros anteriores, ou diferença registrada
 - [ ] Passagens paralelas e citações repetidas comparadas
 - [ ] Dúvidas reais em nota; nenhuma explicação dentro do texto
@@ -605,4 +547,4 @@ Escolher sete por livro: o ponto central, o mais difícil, um diálogo ou mudan�
 - [ ] Decisões, glossário e créditos atualizados
 - [ ] Aviso de rascunho mantido enquanto não houver revisão humana
 
-**O que este guia não resolve.** Ele foi escrito por IA, a partir de um livro só. As técnicas próprias são hipóteses apoiadas em contagens, ainda não testadas. A cada livro terminado, volte aqui: corrija o que não funcionou e acrescente à seção 2 o que se aprendeu.
+**O que este guia não resolve.** Ele foi escrito por IA, a partir de um livro só. Fora de Romanos, as fichas e as propostas de vocabulário ainda não foram testadas em tradução. A cada livro terminado, volte aqui: corrija o que não funcionou e acrescente à seção 2 o que se aprendeu.
