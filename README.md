@@ -31,9 +31,9 @@ A Bíblia inteira, pronta para usar. Escolha o formato e clique:
 
 | Baixar | Para quê |
 |---|---|
-| **[JSON](https://github.com/MatheusCrivellaro/traducao-publica/raw/main/baixar/traducao-publica-json.zip)** | fazer site, aplicativo ou robô |
-| **[Markdown](https://github.com/MatheusCrivellaro/traducao-publica/raw/main/baixar/traducao-publica-markdown.zip)** | ler, copiar e editar como texto comum |
-| **[USFM](https://github.com/MatheusCrivellaro/traducao-publica/raw/main/baixar/traducao-publica-usfm.zip)** | abrir no Paratext e em outros programas de tradução |
+| **[JSON](https://raw.githubusercontent.com/MatheusCrivellaro/traducao-publica/main/baixar/traducao-publica-json.zip)** | fazer site, aplicativo ou robô |
+| **[Markdown](https://raw.githubusercontent.com/MatheusCrivellaro/traducao-publica/main/baixar/traducao-publica-markdown.zip)** | ler, copiar e editar como texto comum |
+| **[USFM](https://raw.githubusercontent.com/MatheusCrivellaro/traducao-publica/main/baixar/traducao-publica-usfm.zip)** | abrir no Paratext e em outros programas de tradução |
 
 ## Como é o texto
 
