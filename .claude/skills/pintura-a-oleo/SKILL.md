@@ -42,6 +42,17 @@ Um terceiro número muda o tamanho: `capa.py dia teste.png .6` serve de estudo r
 - **Tinta grossa na luz, fina na sombra.** Relevo igual em tudo parece plástico.
 - **Longe é mais claro e mais azul.** Contraste forte, só perto ou no ponto de interesse.
 
+## O que faz a cena ter sentido
+
+- **Tudo tem começo e fim.** O rio nasce longe e corre pelo vale; o caminho vem de quem olha, cruza a ponte e chega à porta da cidade.
+- **Uma luz só.** Toda sombra foge do sol, é macia e nasce no pé da coisa. O lado claro fica sempre virado para ele.
+- **Cada coisa no seu lugar.** Oliveira no terraço, junco na margem, pedra na beira. Nada cresce em cima do caminho.
+- **A mão segue a forma.** Muro e relva acompanham a curva do morro; no caminho, a pincelada vai no rumo de quem anda; na água, é deitada.
+- **A água devolve o céu:** clara debaixo do sol, azul longe dele, escura junto da margem. Ao longe, quase da cor do monte.
+- **Vida pequena.** Um pastor, umas ovelhas, pássaros. Poucos e na escala certa.
+
+**Referências:** oliveiras de Van Gogh ([Edimburgo](https://www.nationalgalleries.org/art-and-artists/4971/olive-trees-1889), [MoMA](https://www.moma.org/collection/works/80013)); terraços da Judeia ([Antiquity](https://antiquity.ac.uk/projgall/gadot346)); reflexos na água ([Creative Bloq](https://creativebloq.com/features/10-tips-for-painting-vibrant-water)).
+
 ## Defeitos comuns
 
 | Defeito | Correção |
@@ -50,6 +61,9 @@ Um terceiro número muda o tamanho: `capa.py dia teste.png .6` serve de estudo r
 | Parece costura ou pontilhado | Trocar pontos iguais por traços longos com falhas |
 | Copa de algodão | Menos folhas claras; massa escura por baixo |
 | Forma dura, de computador | `torto`, cores vizinhas soltas e `molha` por volta de .3 |
+| Rio distante vira mancha escura | A cor da margem cobriu tudo; ao longe, só a cor clara |
+| Relva parece trançada | Um só vento: direção do terreno, com pouca variação |
+| Folhas parecem neve ou cacos | Folha estreita e redonda na ponta; creme só na borda do sol |
 | Pontinhos brancos numa curva | Pincel largo demais para a curva |
 
 ## Identidade da Tradução Pública
