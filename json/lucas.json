@@ -1,6 +1,6 @@
 {
  "traducao": "Tradução Pública",
- "versao": "0.1",
+ "versao": "0.2",
  "licenca": "CC0 1.0",
  "idioma": "pt-BR",
  "livro": "Lucas",
@@ -37,7 +37,7 @@
   {
    "capitulo": 1,
    "versiculo": 5,
-   "texto": "No tempo de Herodes, rei da Judeia, havia um sacerdote chamado Zacarias, da divisão de Abias. A sua mulher, chamada Isabel, era descendente de Arão.",
+   "texto": "No tempo de Herodes, rei da Judeia, havia um sacerdote chamado Zacarias, da divisão de Abias. A mulher dele, Isabel, era descendente de Arão.",
    "notas": [
     "Herodes, o Grande.",
     "Os sacerdotes se dividiam em 24 grupos, que se revezavam no templo. Ver 1 Crônicas 24:7-18."
@@ -61,14 +61,14 @@
   {
    "capitulo": 1,
    "versiculo": 8,
-   "texto": "Certa vez, era o turno da divisão de Zacarias, e ele servia como sacerdote diante de Deus.",
+   "texto": "Certa vez, quando servia como sacerdote diante de Deus, no turno da sua divisão,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 9,
-   "texto": "Conforme o costume dos sacerdotes, ele foi escolhido por sorteio para entrar no santuário do Senhor e queimar o incenso.",
+   "texto": "Zacarias foi escolhido por sorteio, conforme o costume dos sacerdotes, para entrar no santuário do Senhor e queimar o incenso.",
    "notas": [],
    "referencias": []
   },
@@ -96,7 +96,7 @@
   {
    "capitulo": 1,
    "versiculo": 13,
-   "texto": "Mas o anjo lhe disse: “Não tenha medo, Zacarias, porque a sua oração foi ouvida. A sua mulher, Isabel, lhe dará um filho, e você lhe dará o nome de João.",
+   "texto": "Mas o anjo lhe disse: “Não tenha medo, Zacarias, porque a sua oração foi ouvida. Isabel, sua mulher, vai lhe dar um filho, e você lhe dará o nome de João.",
    "notas": [],
    "referencias": []
   },
@@ -139,14 +139,14 @@
   {
    "capitulo": 1,
    "versiculo": 18,
-   "texto": "Zacarias perguntou ao anjo: “Como vou saber isso? Pois eu sou velho, e a minha mulher já é de idade avançada”.",
+   "texto": "“Como vou ter certeza disso?”, perguntou Zacarias ao anjo. “Pois eu sou velho, e a minha mulher já é de idade avançada”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 19,
-   "texto": "O anjo lhe respondeu: “Eu sou Gabriel, que estou sempre diante de Deus. Fui enviado para falar com você e lhe trazer esta boa notícia.",
+   "texto": "O anjo lhe respondeu: “Eu sou Gabriel e estou sempre diante de Deus. Fui enviado para falar com você e lhe trazer esta boa notícia.",
    "notas": [],
    "referencias": []
   },
@@ -167,28 +167,28 @@
   {
    "capitulo": 1,
    "versiculo": 22,
-   "texto": "Quando ele saiu, não conseguia falar com eles, e então perceberam que ele tinha tido uma visão no santuário. Ele lhes fazia sinais e continuava mudo.",
+   "texto": "Quando saiu, ele não conseguia falar com as pessoas, e elas perceberam que tinha tido uma visão no santuário. Fazia-lhes sinais e continuava mudo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 23,
-   "texto": "Quando terminaram os dias do seu serviço, ele foi para casa.",
+   "texto": "Terminados os dias do seu serviço, foi para casa.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 24,
-   "texto": "Depois desses dias, Isabel, a sua mulher, ficou grávida e durante cinco meses não se deixou ver. Ela dizia:",
+   "texto": "Depois desses dias, Isabel, sua mulher, ficou grávida e, durante cinco meses, não se deixou ver. Ela dizia:",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 25,
-   "texto": "“Foi isto que o Senhor fez por mim, quando olhou para mim para tirar a minha vergonha diante das pessoas”.",
+   "texto": "“Foi assim que o Senhor me tratou quando olhou para mim, para tirar a minha vergonha diante das pessoas”.",
    "notas": [
     "Não ter filhos era visto como uma vergonha. Ver Gênesis 30:23."
    ],
@@ -262,7 +262,7 @@
   {
    "capitulo": 1,
    "versiculo": 34,
-   "texto": "Maria perguntou ao anjo: “Como será isso, se eu não tenho relações com homem algum?”.",
+   "texto": "Maria perguntou ao anjo: “Como será isso, se eu não tenho relações com homem algum?”",
    "notas": [
     "Gr.: se não conheço homem"
    ],
@@ -280,7 +280,7 @@
   {
    "capitulo": 1,
    "versiculo": 36,
-   "texto": "E Isabel, a sua parenta, também concebeu um filho, na sua velhice. Ela, que chamavam de estéril, já está no sexto mês,",
+   "texto": "E Isabel, sua parenta, também concebeu um filho, já na velhice. Ela, que chamavam de estéril, está no sexto mês,",
    "notas": [],
    "referencias": []
   },
@@ -319,35 +319,35 @@
   {
    "capitulo": 1,
    "versiculo": 41,
-   "texto": "Quando Isabel ouviu a saudação de Maria, o bebê saltou no seu ventre, e Isabel ficou cheia do Espírito Santo.",
+   "texto": "Quando Isabel ouviu a saudação de Maria, o bebê saltou no seu ventre, e ela ficou cheia do Espírito Santo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 42,
-   "texto": "Ela exclamou com um grande grito: “Bendita é você entre as mulheres, e bendito é o fruto do seu ventre!",
+   "texto": "Então exclamou bem alto: “Bendita é você entre as mulheres, e bendito é o fruto do seu ventre!",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 43,
-   "texto": "Como me acontece isto, que a mãe do meu Senhor venha até mim?",
+   "texto": "Como pode me acontecer isto, a mãe do meu Senhor vir até mim?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 44,
-   "texto": "Pois, assim que a voz da sua saudação chegou aos meus ouvidos, o bebê saltou de alegria no meu ventre.",
+   "texto": "Pois, assim que ouvi a sua voz me saudando, o bebê saltou de alegria no meu ventre.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 45,
-   "texto": "Feliz a que creu, porque se cumprirá o que lhe foi dito da parte do Senhor!”.",
+   "texto": "Feliz a que creu, porque se cumprirá o que lhe foi dito da parte do Senhor!”",
    "notas": [
     "Ou: Feliz a que creu que se cumpriria"
    ],
@@ -372,7 +372,7 @@
   {
    "capitulo": 1,
    "versiculo": 48,
-   "texto": "porque ele olhou para a condição humilde da sua escrava. Pois, de agora em diante, todas as gerações me chamarão feliz,",
+   "texto": "porque olhou para a condição humilde da sua escrava. Pois, de agora em diante, todas as gerações me chamarão feliz,",
    "notas": [
     "Ou: bem-aventurada"
    ],
@@ -383,7 +383,7 @@
   {
    "capitulo": 1,
    "versiculo": 49,
-   "texto": "porque o Poderoso fez grandes coisas por mim. Santo é o nome dele,",
+   "texto": "porque o Poderoso fez grandes coisas por mim. Santo é o seu nome,",
    "notas": [],
    "referencias": [
     "Salmo 111:9"
@@ -401,7 +401,7 @@
   {
    "capitulo": 1,
    "versiculo": 51,
-   "texto": "Ele agiu com força, com o seu braço; dispersou os que eram orgulhosos no pensamento do coração.",
+   "texto": "Agiu com a força do seu braço, dispersou os que são orgulhosos no pensamento do coração.",
    "notas": [],
    "referencias": []
   },
@@ -415,7 +415,7 @@
   {
    "capitulo": 1,
    "versiculo": 53,
-   "texto": "Encheu de coisas boas os famintos e mandou embora os ricos de mãos vazias.",
+   "texto": "Encheu de coisas boas os famintos e mandou embora de mãos vazias os ricos.",
    "notas": [],
    "referencias": [
     "Salmo 107:9"
@@ -457,7 +457,7 @@
   {
    "capitulo": 1,
    "versiculo": 58,
-   "texto": "Os vizinhos e os parentes ouviram que o Senhor lhe tinha mostrado grande misericórdia e se alegravam com ela.",
+   "texto": "Os vizinhos e os parentes ouviram falar da grande misericórdia que o Senhor lhe tinha mostrado e se alegravam com ela.",
    "notas": [],
    "referencias": []
   },
@@ -473,14 +473,14 @@
   {
    "capitulo": 1,
    "versiculo": 60,
-   "texto": "Mas a mãe dele disse: “Não! Pelo contrário, ele vai se chamar João”.",
+   "texto": "Mas a mãe disse: “Não! Ele vai se chamar João”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 61,
-   "texto": "Eles lhe disseram: “Não há ninguém entre os seus parentes com esse nome!”.",
+   "texto": "“Não há ninguém com esse nome entre os seus parentes!”, disseram eles.",
    "notas": [],
    "referencias": []
   },
@@ -501,21 +501,21 @@
   {
    "capitulo": 1,
    "versiculo": 64,
-   "texto": "No mesmo instante a sua boca se abriu, a sua língua se soltou, e ele começou a falar, louvando a Deus.",
+   "texto": "No mesmo instante, a boca de Zacarias se abriu, a sua língua se soltou, e ele começou a falar, louvando a Deus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 65,
-   "texto": "Todos os vizinhos ficaram com temor, e por toda a região montanhosa da Judeia se falava de todas essas coisas.",
+   "texto": "O temor tomou conta de todos os vizinhos, e por toda a região montanhosa da Judeia se falava de todas essas coisas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 66,
-   "texto": "Todos os que ouviam isso o guardavam no coração e perguntavam: “O que será, então, desse menino?”. Pois a mão do Senhor estava com ele.",
+   "texto": "Todos os que ouviam aquilo o guardavam no coração e perguntavam: “O que, então, virá a ser esse menino?” Pois a mão do Senhor estava com ele.",
    "notas": [],
    "referencias": []
   },
@@ -549,14 +549,14 @@
   {
    "capitulo": 1,
    "versiculo": 70,
-   "texto": "como falou desde os tempos antigos pela boca dos seus santos profetas:",
+   "texto": "como falou desde os tempos antigos pela boca dos seus santos profetas,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 71,
-   "texto": "salvação dos nossos inimigos e da mão de todos os que nos odeiam,",
+   "texto": "que nos salvaria dos nossos inimigos e da mão de todos os que nos odeiam,",
    "notas": [],
    "referencias": [
     "Salmo 106:10"
@@ -574,7 +574,7 @@
   {
    "capitulo": 1,
    "versiculo": 73,
-   "texto": "do juramento que fez a Abraão, nosso pai: que nos concederia,",
+   "texto": "do juramento que fez a Abraão, nosso pai, de nos conceder que,",
    "notas": [],
    "referencias": [
     "Gênesis 22:16-18"
@@ -583,7 +583,7 @@
   {
    "capitulo": 1,
    "versiculo": 74,
-   "texto": "libertados da mão dos inimigos, prestar-lhe culto sem medo,",
+   "texto": "libertados da mão dos inimigos, lhe prestássemos culto sem medo,",
    "notas": [],
    "referencias": []
   },
@@ -597,7 +597,7 @@
   {
    "capitulo": 1,
    "versiculo": 76,
-   "texto": "E você, menino, será chamado profeta do Altíssimo, pois irá adiante do Senhor para preparar os caminhos dele,",
+   "texto": "E você, menino, será chamado profeta do Altíssimo, pois irá adiante do Senhor para lhe preparar os caminhos,",
    "notas": [],
    "referencias": [
     "Isaías 40:3; Malaquias 3:1"
@@ -631,7 +631,7 @@
   {
    "capitulo": 1,
    "versiculo": 80,
-   "texto": "O menino crescia e se fortalecia em espírito. E viveu em lugares desertos até o dia em que se apresentou publicamente a Israel.",
+   "texto": "O menino crescia e se fortalecia em espírito. Viveu em lugares desertos até o dia em que se apresentou publicamente a Israel.",
    "notas": [],
    "referencias": []
   },
@@ -663,14 +663,14 @@
   {
    "capitulo": 2,
    "versiculo": 4,
-   "texto": "José também subiu da cidade de Nazaré, na Galileia, para a Judeia, para a cidade de Davi, chamada Belém, porque era da casa e da família de Davi.",
+   "texto": "José também subiu de Nazaré, cidade da Galileia, para a Judeia, até a cidade de Davi, chamada Belém, porque era da casa e da família de Davi.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 5,
-   "texto": "Foi registrar-se com Maria, que lhe estava prometida em casamento e estava grávida.",
+   "texto": "Foi registrar-se com Maria, prometida a ele em casamento, que estava grávida.",
    "notas": [],
    "referencias": []
   },
@@ -701,21 +701,21 @@
   {
    "capitulo": 2,
    "versiculo": 9,
-   "texto": "Um anjo do Senhor lhes apareceu, e a glória do Senhor brilhou em volta deles, e eles ficaram com muito medo.",
+   "texto": "Um anjo do Senhor lhes apareceu, a glória do Senhor brilhou em volta deles, e eles ficaram com muito medo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 10,
-   "texto": "Mas o anjo lhes disse: “Não tenham medo! Pois eu lhes trago a boa notícia de uma grande alegria, que será para todo o povo:",
+   "texto": "Mas o anjo lhes disse: “Não tenham medo, pois eu lhes trago a boa notícia de uma grande alegria, que será para todo o povo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 11,
-   "texto": "hoje, na cidade de Davi, nasceu para vocês um Salvador, que é o Cristo, o Senhor.",
+   "texto": "Hoje, na cidade de Davi, nasceu para vocês um Salvador, que é o Cristo, o Senhor.",
    "notas": [
     "Cristo quer dizer “ungido”, em hebraico Messias: o rei prometido por Deus."
    ],
@@ -738,7 +738,7 @@
   {
    "capitulo": 2,
    "versiculo": 14,
-   "texto": "“Glória a Deus nas alturas, e paz na terra entre as pessoas de quem ele se agrada!”.",
+   "texto": "“Glória a Deus nas alturas, e paz na terra entre as pessoas de quem ele se agrada!”",
    "notas": [
     "Muitos manuscritos: e na terra paz, boa vontade para com as pessoas"
    ],
@@ -775,7 +775,7 @@
   {
    "capitulo": 2,
    "versiculo": 19,
-   "texto": "Maria, porém, guardava todas essas coisas e pensava nelas no seu coração.",
+   "texto": "Maria, porém, guardava todas essas coisas e pensava nelas em seu coração.",
    "notas": [],
    "referencias": []
   },
@@ -789,7 +789,7 @@
   {
    "capitulo": 2,
    "versiculo": 21,
-   "texto": "Quando se completaram os oito dias para circuncidá-lo, ele recebeu o nome de Jesus, o mesmo que lhe foi dado pelo anjo antes de ele ser concebido no ventre.",
+   "texto": "Quando se completaram os oito dias para circuncidá-lo, ele recebeu o nome de Jesus, que o anjo lhe tinha dado antes de ele ser concebido no ventre.",
    "notas": [],
    "referencias": []
   },
@@ -827,14 +827,14 @@
   {
    "capitulo": 2,
    "versiculo": 25,
-   "texto": "Havia em Jerusalém um homem chamado Simeão. Esse homem era justo e piedoso e esperava a consolação de Israel, e o Espírito Santo estava sobre ele.",
+   "texto": "Havia em Jerusalém um homem chamado Simeão, justo e piedoso, que esperava a consolação de Israel, e o Espírito Santo estava sobre ele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 26,
-   "texto": "Tinha sido revelado a ele pelo Espírito Santo que ele não veria a morte antes de ver o Cristo do Senhor.",
+   "texto": "O Espírito Santo lhe tinha revelado que ele não veria a morte antes de ver o Cristo do Senhor.",
    "notas": [],
    "referencias": []
   },
@@ -871,7 +871,7 @@
   {
    "capitulo": 2,
    "versiculo": 31,
-   "texto": "que preparaste diante de todos os povos:",
+   "texto": "que preparaste diante de todos os povos,",
    "notas": [],
    "referencias": []
   },
@@ -894,7 +894,7 @@
   {
    "capitulo": 2,
    "versiculo": 34,
-   "texto": "Simeão os abençoou e disse a Maria, a mãe: “Este menino está posto para a queda e o levantamento de muitos em Israel e para ser um sinal que será contestado",
+   "texto": "Simeão os abençoou e disse a Maria, a mãe: “Este menino está destinado a ser a queda e o levantamento de muitos em Israel e um sinal que será contestado",
    "notas": [],
    "referencias": []
   },
@@ -908,7 +908,7 @@
   {
    "capitulo": 2,
    "versiculo": 36,
-   "texto": "Estava ali também a profetisa Ana, filha de Fanuel, da tribo de Aser. Ela era de idade muito avançada. Tinha vivido sete anos com o marido, desde que se casou,",
+   "texto": "Estava ali também a profetisa Ana, filha de Fanuel, da tribo de Aser, que era de idade muito avançada. Tinha vivido sete anos com o marido, desde que se casou,",
    "notas": [],
    "referencias": []
   },
@@ -924,7 +924,7 @@
   {
    "capitulo": 2,
    "versiculo": 38,
-   "texto": "Ela chegou naquele mesmo momento, deu graças a Deus e falava do menino a todos os que esperavam a libertação de Jerusalém.",
+   "texto": "Chegando naquele mesmo momento, ela dava graças a Deus e falava do menino a todos os que esperavam a libertação de Jerusalém.",
    "notas": [],
    "referencias": []
   },
@@ -1001,7 +1001,7 @@
   {
    "capitulo": 2,
    "versiculo": 49,
-   "texto": "Ele lhes disse: “Por que vocês me procuravam? Não sabiam que eu devia estar na casa do meu Pai?”.",
+   "texto": "Ele lhes disse: “Por que vocês me procuravam? Não sabiam que eu devia estar na casa do meu Pai?”",
    "notas": [
     "Ou: cuidando das coisas do meu Pai"
    ],
@@ -1010,14 +1010,14 @@
   {
    "capitulo": 2,
    "versiculo": 50,
-   "texto": "Mas eles não entenderam a palavra que ele lhes disse.",
+   "texto": "Mas eles não entenderam o que ele lhes disse.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 51,
-   "texto": "Então ele desceu com eles, foi para Nazaré e lhes era obediente. A mãe dele guardava todas essas coisas no coração.",
+   "texto": "Então Jesus desceu com eles para Nazaré e lhes era obediente. A mãe dele guardava todas essas coisas no coração.",
    "notas": [],
    "referencias": []
   },
@@ -1033,7 +1033,7 @@
   {
    "capitulo": 3,
    "versiculo": 1,
-   "texto": "No décimo quinto ano do governo de Tibério César, Pôncio Pilatos era governador da Judeia, e Herodes era tetrarca da Galileia. O seu irmão Filipe era tetrarca da Itureia e da região de Traconites, e Lisânias era tetrarca de Abilene.",
+   "texto": "No décimo quinto ano do governo de Tibério César, quando Pôncio Pilatos era governador da Judeia, Herodes era tetrarca da Galileia, o seu irmão Filipe, da Itureia e da região de Traconites, e Lisânias, de Abilene,",
    "notas": [
     "Herodes Antipas, filho de Herodes, o Grande.",
     "Governante de uma parte de um reino."
@@ -1043,7 +1043,7 @@
   {
    "capitulo": 3,
    "versiculo": 2,
-   "texto": "Anás e Caifás eram os sumos sacerdotes. Foi então que a palavra de Deus veio a João, filho de Zacarias, no deserto.",
+   "texto": "e Anás e Caifás eram os sumos sacerdotes, a palavra de Deus veio a João, filho de Zacarias, no deserto.",
    "notas": [],
    "referencias": []
   },
@@ -1082,14 +1082,14 @@
   {
    "capitulo": 3,
    "versiculo": 7,
-   "texto": "João, então, dizia às multidões que vinham para ser batizadas por ele: “Raça de víboras! Quem ensinou vocês a fugir da ira que está para vir?",
+   "texto": "João, então, dizia às multidões que vinham ser batizadas por ele: “Raça de víboras! Quem ensinou vocês a fugir da ira que está para vir?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 8,
-   "texto": "Então deem frutos dignos do arrependimento. E não comecem a dizer a si mesmos: ‘Temos Abraão como pai’. Pois eu lhes digo que Deus pode fazer surgir destas pedras filhos para Abraão.",
+   "texto": "Então deem frutos dignos do arrependimento. E não comecem a dizer a si mesmos: ‘Temos Abraão como pai’, pois eu lhes digo que destas pedras Deus pode fazer surgir filhos para Abraão.",
    "notas": [],
    "referencias": []
   },
@@ -1103,7 +1103,7 @@
   {
    "capitulo": 3,
    "versiculo": 10,
-   "texto": "As multidões lhe perguntavam: “Então, o que devemos fazer?”.",
+   "texto": "“Então, o que devemos fazer?”, perguntavam-lhe as multidões.",
    "notas": [],
    "referencias": []
   },
@@ -1117,7 +1117,7 @@
   {
    "capitulo": 3,
    "versiculo": 12,
-   "texto": "Vieram também cobradores de impostos para ser batizados e lhe disseram: “Mestre, o que devemos fazer?”.",
+   "texto": "Vieram também cobradores de impostos para ser batizados e lhe disseram: “Mestre, o que devemos fazer?”",
    "notas": [
     "Judeus que cobravam impostos para o governo. Tinham fama de desonestos e de traidores."
    ],
@@ -1126,14 +1126,14 @@
   {
    "capitulo": 3,
    "versiculo": 13,
-   "texto": "Ele lhes disse: “Não cobrem mais do que lhes foi ordenado”.",
+   "texto": "“Não cobrem mais do que lhes foi ordenado”, respondeu ele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 14,
-   "texto": "Alguns soldados também lhe perguntavam: “E nós, o que devemos fazer?”. Ele lhes disse: “Não tirem dinheiro de ninguém à força nem com acusações falsas, e contentem-se com o seu salário”.",
+   "texto": "Alguns soldados também lhe perguntavam: “E nós, o que devemos fazer?” Ele lhes disse: “Não tirem dinheiro de ninguém à força nem com acusações falsas, e contentem-se com o seu salário”.",
    "notas": [],
    "referencias": []
   },
@@ -1147,14 +1147,14 @@
   {
    "capitulo": 3,
    "versiculo": 16,
-   "texto": "João respondeu a todos: “Eu batizo vocês com água. Mas vem aquele que é mais forte do que eu, e eu não sou digno de desamarrar a correia das sandálias dele. Ele os batizará com o Espírito Santo e com fogo.",
+   "texto": "João respondeu a todos: “Eu batizo vocês com água. Mas vem aquele que é mais forte do que eu, e não sou digno de desamarrar a correia das suas sandálias. Ele os batizará com o Espírito Santo e com fogo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 17,
-   "texto": "Na mão ele tem a pá, para limpar bem a sua eira e recolher o trigo no seu celeiro. Mas queimará a palha num fogo que não se apaga”.",
+   "texto": "Ele tem na mão a pá, para limpar bem a sua eira e recolher o trigo no seu celeiro, mas queimará a palha num fogo que não se apaga”.",
    "notas": [
     "Lugar onde se separava o trigo da palha, jogando-os para o alto com a pá."
    ],
@@ -1170,14 +1170,14 @@
   {
    "capitulo": 3,
    "versiculo": 19,
-   "texto": "Mas Herodes, o tetrarca, repreendido por João por causa de Herodias, mulher do seu irmão, e por causa de todas as coisas más que tinha feito,",
+   "texto": "Mas Herodes, o tetrarca, repreendido por João por causa de Herodias, mulher do seu irmão, e de todas as coisas más que tinha feito,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 20,
-   "texto": "acrescentou a todas elas mais esta: trancou João na prisão.",
+   "texto": "acrescentou a todas elas mais esta, a de trancar João na prisão.",
    "notas": [],
    "referencias": []
   },
@@ -1318,14 +1318,14 @@
   {
    "capitulo": 4,
    "versiculo": 1,
-   "texto": "Jesus, cheio do Espírito Santo, voltou do Jordão. Pelo Espírito ele foi conduzido no deserto",
+   "texto": "Jesus, cheio do Espírito Santo, voltou do Jordão e foi conduzido pelo Espírito no deserto",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 2,
-   "texto": "durante quarenta dias, sendo tentado pelo Diabo. Naqueles dias ele não comeu nada e, quando terminaram, teve fome.",
+   "texto": "durante quarenta dias, sendo tentado pelo Diabo. Não comeu nada naqueles dias e, quando terminaram, teve fome.",
    "notas": [],
    "referencias": []
   },
@@ -1355,7 +1355,7 @@
   {
    "capitulo": 4,
    "versiculo": 6,
-   "texto": "E lhe disse: “Eu lhe darei toda esta autoridade e a glória desses reinos, porque ela me foi entregue, e eu a dou a quem eu quiser.",
+   "texto": "E lhe disse: “Eu lhe darei toda esta autoridade e a glória desses reinos, porque ela me foi entregue, e eu a dou a quem quiser.",
    "notas": [],
    "referencias": []
   },
@@ -1410,7 +1410,7 @@
   {
    "capitulo": 4,
    "versiculo": 13,
-   "texto": "Depois de terminar todo tipo de tentação, o Diabo se afastou dele até um momento oportuno.",
+   "texto": "Depois de tentar Jesus de todas as formas, o Diabo se afastou dele até um momento oportuno.",
    "notas": [
     "Ou: por algum tempo"
    ],
@@ -1426,7 +1426,7 @@
   {
    "capitulo": 4,
    "versiculo": 15,
-   "texto": "Ele ensinava nas sinagogas deles, e era glorificado por todos.",
+   "texto": "Ensinava nas sinagogas deles e era glorificado por todos.",
    "notas": [],
    "referencias": []
   },
@@ -1440,7 +1440,7 @@
   {
    "capitulo": 4,
    "versiculo": 17,
-   "texto": "Deram-lhe o livro do profeta Isaías. Ele desenrolou o livro e achou o lugar onde estava escrito:",
+   "texto": "Deram-lhe o livro do profeta Isaías. Ele o desenrolou e achou o lugar onde estava escrito:",
    "notas": [],
    "referencias": []
   },
@@ -1479,7 +1479,7 @@
   {
    "capitulo": 4,
    "versiculo": 22,
-   "texto": "Todos falavam bem dele, admirados com as palavras cheias de graça que saíam da sua boca, e perguntavam: “Este não é o filho de José?”.",
+   "texto": "Todos falavam bem dele, admirados com as palavras cheias de graça que saíam da sua boca, e perguntavam: “Este não é o filho de José?”",
    "notas": [],
    "referencias": []
   },
@@ -1493,7 +1493,7 @@
   {
    "capitulo": 4,
    "versiculo": 24,
-   "texto": "E continuou: “Em verdade eu lhes digo: nenhum profeta é bem recebido em sua própria terra.",
+   "texto": "E continuou: “Em verdade eu lhes digo que nenhum profeta é bem recebido na sua terra.",
    "notas": [],
    "referencias": []
   },
@@ -1507,7 +1507,7 @@
   {
    "capitulo": 4,
    "versiculo": 26,
-   "texto": "E a nenhuma delas Elias foi enviado, mas sim a uma viúva em Sarepta, na região de Sidom.",
+   "texto": "E Elias não foi enviado a nenhuma delas, mas sim a uma viúva em Sarepta, na região de Sidom.",
    "notas": [],
    "referencias": [
     "1 Reis 17:8-16"
@@ -1562,28 +1562,28 @@
   {
    "capitulo": 4,
    "versiculo": 33,
-   "texto": "Na sinagoga estava um homem que tinha o espírito de um demônio impuro. Ele gritou bem alto:",
+   "texto": "Estava na sinagoga um homem com o espírito de um demônio impuro, que gritou bem alto:",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 34,
-   "texto": "“Ah! O que temos nós a ver com você, Jesus de Nazaré? Você veio para nos destruir? Eu sei quem você é: o Santo de Deus!”.",
+   "texto": "“Ah! O que temos nós a ver com você, Jesus de Nazaré? Você veio para nos destruir? Eu sei quem você é: o Santo de Deus!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 35,
-   "texto": "Jesus o repreendeu: “Cale-se e saia dele!”. O demônio jogou o homem no chão, no meio de todos, e saiu dele sem lhe fazer nenhum mal.",
+   "texto": "Jesus o repreendeu: “Cale-se e saia dele!” O demônio jogou o homem no chão, no meio de todos, e saiu dele sem lhe fazer nenhum mal.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 36,
-   "texto": "Todos ficaram espantados e diziam uns aos outros: “Que palavra é esta? Pois com autoridade e poder ele dá ordens aos espíritos impuros, e eles saem!”.",
+   "texto": "Todos ficaram espantados e diziam uns aos outros: “Que palavra é esta? Pois com autoridade e poder ele dá ordens aos espíritos impuros, e eles saem!”",
    "notas": [],
    "referencias": []
   },
@@ -1597,14 +1597,14 @@
   {
    "capitulo": 4,
    "versiculo": 38,
-   "texto": "Jesus saiu da sinagoga e entrou na casa de Simão. A sogra de Simão sofria com uma febre alta, e pediram a Jesus por ela.",
+   "texto": "Jesus saiu da sinagoga e entrou na casa de Simão, cuja sogra sofria com uma febre alta. E pediram a Jesus por ela.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 39,
-   "texto": "Ele se inclinou sobre ela e repreendeu a febre, e a febre a deixou. No mesmo instante ela se levantou e passou a servi-los.",
+   "texto": "Ele se inclinou sobre ela e repreendeu a febre, que a deixou. No mesmo instante ela se levantou e passou a servi-los.",
    "notas": [],
    "referencias": []
   },
@@ -1618,7 +1618,7 @@
   {
    "capitulo": 4,
    "versiculo": 41,
-   "texto": "De muitos também saíam demônios, que gritavam: “Você é o Filho de Deus!”. Mas ele os repreendia e não os deixava falar, porque sabiam que ele era o Cristo.",
+   "texto": "De muitos também saíam demônios, que gritavam: “Você é o Filho de Deus!” Mas ele os repreendia e não os deixava falar, porque sabiam que ele era o Cristo.",
    "notas": [],
    "referencias": []
   },
@@ -1632,14 +1632,14 @@
   {
    "capitulo": 4,
    "versiculo": 43,
-   "texto": "Mas ele lhes disse: “É preciso que eu anuncie o evangelho do Reino de Deus também às outras cidades, porque foi para isso que eu fui enviado”.",
+   "texto": "Mas ele lhes disse: “É preciso que eu anuncie o evangelho do Reino de Deus também às outras cidades, porque foi para isso que fui enviado”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 44,
-   "texto": "E ele ia proclamando nas sinagogas da Judeia.",
+   "texto": "E ia proclamando nas sinagogas da Judeia.",
    "notas": [
     "Muitos manuscritos: da Galileia. Lucas às vezes chama de Judeia toda a terra dos judeus."
    ],
@@ -1664,7 +1664,7 @@
   {
    "capitulo": 5,
    "versiculo": 3,
-   "texto": "Entrou num dos barcos, o de Simão, e lhe pediu que o afastasse um pouco da terra. Sentou-se e, do barco, ensinava as multidões.",
+   "texto": "Entrou num deles, o de Simão, e lhe pediu que o afastasse um pouco da terra. Então se sentou e, do barco, ensinava as multidões.",
    "notas": [],
    "referencias": []
   },
@@ -1701,7 +1701,7 @@
   {
    "capitulo": 5,
    "versiculo": 8,
-   "texto": "Ao ver isso, Simão Pedro caiu aos joelhos de Jesus e disse: “Afaste-se de mim, Senhor, porque eu sou um homem pecador!”.",
+   "texto": "Ao ver isso, Simão Pedro caiu aos joelhos de Jesus e disse: “Afaste-se de mim, Senhor, porque eu sou um homem pecador!”",
    "notas": [],
    "referencias": []
   },
@@ -1731,21 +1731,21 @@
   {
    "capitulo": 5,
    "versiculo": 12,
-   "texto": "Jesus estava numa das cidades quando apareceu um homem coberto de lepra. Ao ver Jesus, ele se prostrou com o rosto em terra e lhe suplicou: “Senhor, se quiser, pode me purificar”.",
+   "texto": "Jesus estava numa das cidades quando apareceu um homem coberto de lepra, que, ao vê-lo, se prostrou com o rosto em terra e lhe suplicou: “Senhor, se quiser, pode me purificar”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 13,
-   "texto": "Jesus estendeu a mão, tocou nele e disse: “Eu quero. Seja purificado!”. E logo a lepra o deixou.",
+   "texto": "Jesus estendeu a mão, tocou nele e disse: “Eu quero. Seja purificado!” E logo a lepra o deixou.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 14,
-   "texto": "Jesus lhe ordenou que não contasse a ninguém e disse: “Mas vá, mostre-se ao sacerdote e ofereça pela sua purificação o que Moisés ordenou, como testemunho para eles”.",
+   "texto": "Jesus lhe ordenou que não contasse isso a ninguém. “Mas vá”, disse ele, “mostre-se ao sacerdote e ofereça pela sua purificação o que Moisés ordenou, como testemunho para eles”.",
    "notas": [],
    "referencias": [
     "Levítico 14:1-32"
@@ -1754,7 +1754,7 @@
   {
    "capitulo": 5,
    "versiculo": 15,
-   "texto": "Mas a notícia sobre ele se espalhava cada vez mais, e grandes multidões se reuniam para ouvi-lo e para serem curadas das suas doenças.",
+   "texto": "Mas a notícia sobre ele se espalhava cada vez mais, e grandes multidões se reuniam para ouvi-lo e ser curadas das suas doenças.",
    "notas": [],
    "referencias": []
   },
@@ -1768,21 +1768,21 @@
   {
    "capitulo": 5,
    "versiculo": 17,
-   "texto": "Um dia, Jesus estava ensinando. Estavam sentados ali fariseus e mestres da lei que tinham vindo de todos os povoados da Galileia, da Judeia e de Jerusalém. E o poder do Senhor estava com Jesus para que ele curasse.",
+   "texto": "Certo dia, Jesus estava ensinando. De todos os povoados da Galileia, da Judeia e de Jerusalém tinham vindo fariseus e mestres da lei, que estavam ali sentados. E o poder do Senhor estava com ele para curar.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 18,
-   "texto": "Vieram uns homens trazendo um paralítico numa cama. Tentavam levá-lo para dentro e colocá-lo diante de Jesus.",
+   "texto": "Uns homens chegaram trazendo um paralítico numa cama e tentavam levá-lo para dentro e colocá-lo diante de Jesus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 19,
-   "texto": "Como não achavam por onde levá-lo por causa da multidão, subiram ao terraço e, por entre as telhas, desceram o homem com a cama no meio de todos, diante de Jesus.",
+   "texto": "Como não achavam por onde entrar com ele por causa da multidão, subiram ao terraço e, por entre as telhas, o desceram com a cama no meio de todos, diante de Jesus.",
    "notas": [
     "O telhado das casas era plano e se podia andar sobre ele."
    ],
@@ -1798,7 +1798,7 @@
   {
    "capitulo": 5,
    "versiculo": 21,
-   "texto": "Os escribas e os fariseus começaram a pensar: “Quem é esse que fala blasfêmias? Quem pode perdoar pecados, a não ser somente Deus?”.",
+   "texto": "Os escribas e os fariseus começaram a pensar: “Quem é esse que fala blasfêmias? Quem pode perdoar pecados, a não ser somente Deus?”",
    "notas": [
     "Especialistas na lei de Moisés."
    ],
@@ -1814,7 +1814,7 @@
   {
    "capitulo": 5,
    "versiculo": 23,
-   "texto": "O que é mais fácil: dizer: ‘Os seus pecados estão perdoados’, ou dizer: ‘Levante-se e ande’?",
+   "texto": "O que é mais fácil, dizer ‘Os seus pecados estão perdoados’ ou dizer ‘Levante-se e ande’?",
    "notas": [],
    "referencias": []
   },
@@ -1837,7 +1837,7 @@
   {
    "capitulo": 5,
    "versiculo": 26,
-   "texto": "Todos ficaram admirados e davam glória a Deus. Cheios de temor, diziam: “Hoje vimos coisas incríveis!”.",
+   "texto": "Todos ficaram admirados e davam glória a Deus. Cheios de temor, diziam: “Hoje vimos coisas incríveis!”",
    "notas": [],
    "referencias": []
   },
@@ -1858,14 +1858,14 @@
   {
    "capitulo": 5,
    "versiculo": 29,
-   "texto": "Levi deu para Jesus um grande banquete em sua casa. Uma grande multidão de cobradores de impostos e de outras pessoas estava à mesa com eles.",
+   "texto": "Levi ofereceu a Jesus um grande banquete em sua casa, e uma grande multidão de cobradores de impostos e de outras pessoas estava à mesa com eles.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 30,
-   "texto": "Os fariseus e os escribas do grupo deles se queixavam aos discípulos de Jesus: “Por que vocês comem e bebem com os cobradores de impostos e os pecadores?”.",
+   "texto": "Os fariseus e os escribas do grupo deles se queixavam aos discípulos de Jesus: “Por que vocês comem e bebem com os cobradores de impostos e os pecadores?”",
    "notas": [],
    "referencias": []
   },
@@ -1893,7 +1893,7 @@
   {
    "capitulo": 5,
    "versiculo": 34,
-   "texto": "Jesus lhes disse: “Por acaso vocês podem fazer os convidados do casamento jejuarem enquanto o noivo está com eles?",
+   "texto": "Jesus lhes disse: “Por acaso vocês podem fazer jejuar os convidados do casamento enquanto o noivo está com eles?",
    "notas": [
     "Gr.: os filhos da sala do casamento"
    ],
@@ -1909,14 +1909,14 @@
   {
    "capitulo": 5,
    "versiculo": 36,
-   "texto": "Jesus também lhes contou uma parábola: “Ninguém corta um remendo de uma roupa nova para costurá-lo numa roupa velha. Se fizer isso, rasgará a roupa nova, e o remendo da nova não combinará com a velha.",
+   "texto": "Jesus também lhes contou uma parábola: “Ninguém corta um remendo de uma roupa nova para costurá-lo numa velha. Se fizer isso, rasgará a nova, e o remendo dela não combinará com a velha.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 37,
-   "texto": "E ninguém põe vinho novo em odres velhos. Se fizer isso, o vinho novo romperá os odres, o vinho se derramará, e os odres se perderão.",
+   "texto": "E ninguém põe vinho novo em odres velhos. Se fizer isso, o vinho novo romperá os odres e se derramará, e os odres se perderão.",
    "notas": [
     "Bolsas de couro para guardar líquidos."
    ],
@@ -1932,7 +1932,7 @@
   {
    "capitulo": 5,
    "versiculo": 39,
-   "texto": "E ninguém que bebeu o vinho velho quer o novo, pois diz: ‘O velho é bom’”.",
+   "texto": "E quem bebeu o vinho velho não quer o novo, pois diz: ‘O velho é bom’”.",
    "notas": [
     "Muitos manuscritos: O velho é melhor"
    ],
@@ -1950,7 +1950,7 @@
   {
    "capitulo": 6,
    "versiculo": 2,
-   "texto": "Alguns fariseus disseram: “Por que vocês fazem o que não é permitido no sábado?”.",
+   "texto": "Alguns fariseus disseram: “Por que vocês fazem o que não é permitido no sábado?”",
    "notas": [],
    "referencias": []
   },
@@ -1964,7 +1964,7 @@
   {
    "capitulo": 6,
    "versiculo": 4,
-   "texto": "Ele entrou na casa de Deus, pegou e comeu os pães da presença, que ninguém pode comer a não ser os sacerdotes, e os deu aos seus companheiros”.",
+   "texto": "Ele entrou na casa de Deus, pegou os pães da presença, que só aos sacerdotes é permitido comer, comeu-os e os deu aos seus companheiros”.",
    "notas": [],
    "referencias": [
     "1 Samuel 21:1-6; Levítico 24:5-9"
@@ -1980,35 +1980,35 @@
   {
    "capitulo": 6,
    "versiculo": 6,
-   "texto": "Em outro sábado, Jesus entrou na sinagoga e ensinava. Estava ali um homem que tinha a mão direita atrofiada.",
+   "texto": "Em outro sábado, Jesus entrou na sinagoga e ensinava. Estava ali um homem com a mão direita atrofiada.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 7,
-   "texto": "Os escribas e os fariseus observavam Jesus para ver se ele curaria no sábado, a fim de encontrarem um motivo para acusá-lo.",
+   "texto": "Os escribas e os fariseus observavam Jesus para ver se ele curaria no sábado, a fim de encontrar um motivo para acusá-lo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 8,
-   "texto": "Mas ele conhecia os pensamentos deles e disse ao homem que tinha a mão atrofiada: “Levante-se e fique aqui no meio”. Ele se levantou e ficou de pé.",
+   "texto": "Mas ele conhecia os pensamentos deles e disse ao homem da mão atrofiada: “Levante-se e fique aqui no meio”. Ele se levantou e ficou de pé.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 9,
-   "texto": "Jesus disse a eles: “Eu lhes pergunto: no sábado é permitido fazer o bem ou fazer o mal, salvar uma vida ou destruí-la?”.",
+   "texto": "Jesus disse a eles: “Eu lhes pergunto: no sábado é permitido fazer o bem ou fazer o mal, salvar uma vida ou destruí-la?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 10,
-   "texto": "Jesus olhou para todos eles em volta e disse ao homem: “Estenda a mão”. Ele fez isso, e a sua mão ficou restaurada.",
+   "texto": "Então olhou para todos eles em volta e disse ao homem: “Estenda a mão”. Ele fez isso, e a mão ficou restaurada.",
    "notas": [],
    "referencias": []
   },
@@ -2057,14 +2057,14 @@
   {
    "capitulo": 6,
    "versiculo": 17,
-   "texto": "Jesus desceu com eles e parou num lugar plano. Estavam ali uma grande multidão dos seus discípulos e uma grande quantidade de gente de toda a Judeia, de Jerusalém e do litoral de Tiro e de Sidom,",
+   "texto": "Jesus desceu com eles e parou num lugar plano. Estavam ali uma grande multidão dos seus discípulos e muita gente de toda a Judeia, de Jerusalém e do litoral de Tiro e de Sidom,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 18,
-   "texto": "que tinham vindo para ouvi-lo e para serem curados das suas doenças. Os que eram atormentados por espíritos impuros também eram curados.",
+   "texto": "que tinha vindo para ouvi-lo e ser curada das suas doenças. Os que eram atormentados por espíritos impuros também eram curados.",
    "notas": [],
    "referencias": []
   },
@@ -2094,14 +2094,14 @@
   {
    "capitulo": 6,
    "versiculo": 22,
-   "texto": "Felizes são vocês quando as pessoas os odiarem, quando os excluírem, os insultarem e rejeitarem o nome de vocês como mau, por causa do Filho do Homem.",
+   "texto": "Felizes são vocês quando as pessoas os odiarem, os excluírem, os insultarem e rejeitarem o nome de vocês como mau, por causa do Filho do Homem.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 23,
-   "texto": "Alegrem-se nesse dia e saltem de alegria, porque a recompensa de vocês no céu é grande. Pois era assim que os antepassados deles tratavam os profetas.",
+   "texto": "Alegrem-se nesse dia e pulem de contentamento, porque é grande a recompensa de vocês no céu. Pois era assim que os antepassados deles tratavam os profetas.",
    "notas": [],
    "referencias": []
   },
@@ -2129,42 +2129,42 @@
   {
    "capitulo": 6,
    "versiculo": 27,
-   "texto": "Mas eu digo a vocês que me ouvem: amem os seus inimigos, façam o bem aos que os odeiam,",
+   "texto": "Mas eu digo a vocês que me ouvem: amem os seus inimigos, façam o bem a quem os odeia,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 28,
-   "texto": "abençoem os que os amaldiçoam, orem pelos que os maltratam.",
+   "texto": "abençoem quem os amaldiçoa, orem por quem os maltrata.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 29,
-   "texto": "Se alguém lhe bater numa face, ofereça também a outra; e, se alguém tirar a sua capa, deixe que leve também a túnica.",
+   "texto": "Se alguém lhe bater numa face, ofereça também a outra. E, se alguém tirar a sua capa, deixe que leve também a túnica.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 30,
-   "texto": "Dê a todo aquele que lhe pedir; e, se alguém tirar o que é seu, não exija de volta.",
+   "texto": "Dê a todo aquele que lhe pedir e, se alguém tirar o que é seu, não exija de volta.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 31,
-   "texto": "Como vocês querem que os outros lhes façam, façam também a eles.",
+   "texto": "Façam aos outros como vocês querem que eles lhes façam.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 32,
-   "texto": "Se vocês amam os que os amam, que mérito vocês têm? Pois até os pecadores amam os que os amam.",
+   "texto": "Se vocês amam quem os ama, que mérito vocês têm? Pois até os pecadores amam quem os ama.",
    "notas": [
     "Gr.: graça. Também nos versículos 33 e 34."
    ],
@@ -2173,7 +2173,7 @@
   {
    "capitulo": 6,
    "versiculo": 33,
-   "texto": "E, se fazem o bem aos que lhes fazem o bem, que mérito vocês têm? Até os pecadores fazem a mesma coisa.",
+   "texto": "E, se fazem o bem a quem lhes faz o bem, que mérito vocês têm? Até os pecadores fazem a mesma coisa.",
    "notas": [],
    "referencias": []
   },
@@ -2208,7 +2208,7 @@
   {
    "capitulo": 6,
    "versiculo": 38,
-   "texto": "Deem, e lhes será dado: uma boa medida, socada, sacudida e transbordante será posta no colo de vocês. Pois a medida que vocês usam será usada para vocês”.",
+   "texto": "Deem, e lhes será dado. Uma boa medida, socada, sacudida e transbordante, será posta no colo de vocês. Pois a medida que usarem será usada para vocês”.",
    "notas": [
     "Isto é, na dobra da roupa, que servia para carregar o grão."
    ],
@@ -2238,35 +2238,35 @@
   {
    "capitulo": 6,
    "versiculo": 42,
-   "texto": "Como você pode dizer ao seu irmão: ‘Irmão, deixe-me tirar o cisco do seu olho’, se você mesmo não vê a trave no seu? Hipócrita! Tire primeiro a trave do seu olho, e então você verá bem para tirar o cisco do olho do seu irmão.",
+   "texto": "Como pode dizer ao seu irmão: ‘Irmão, deixe-me tirar o cisco do seu olho’, se você mesmo não vê a trave no seu? Hipócrita! Tire primeiro a trave do seu olho, e então verá bem para tirar o cisco do olho do seu irmão.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 43,
-   "texto": "Pois não há árvore boa que dê mau fruto, nem árvore ruim que dê bom fruto.",
+   "texto": "Pois não há árvore boa que dê mau fruto, nem árvore ruim que dê bom fruto,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 44,
-   "texto": "É que cada árvore se conhece pelo seu próprio fruto: não se colhem figos de espinheiros, nem se apanham uvas de um arbusto espinhoso.",
+   "texto": "porque cada árvore se conhece pelo seu próprio fruto. Não se colhem figos de espinheiros, nem se apanham uvas de um arbusto espinhoso.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 45,
-   "texto": "A pessoa boa tira o bem do bom tesouro do seu coração, e a pessoa má tira o mal do seu mau tesouro. Pois a sua boca fala do que o coração está cheio.",
+   "texto": "A pessoa boa tira do bom tesouro do coração o bem, e a pessoa má tira do seu mau tesouro o mal. Pois a sua boca fala do que o coração está cheio.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 46,
-   "texto": "Por que vocês me chamam: ‘Senhor, Senhor’, e não fazem o que eu digo?",
+   "texto": "Por que vocês me chamam de ‘Senhor, Senhor’ e não fazem o que eu digo?",
    "notas": [],
    "referencias": []
   },
@@ -2280,14 +2280,14 @@
   {
    "capitulo": 6,
    "versiculo": 48,
-   "texto": "Ele é semelhante a um homem que construiu uma casa: cavou bem fundo e pôs o alicerce sobre a rocha. Quando veio a enchente, o rio bateu contra aquela casa, mas não conseguiu abalá-la, porque estava bem construída.",
+   "texto": "É semelhante a um homem que, ao construir uma casa, cavou bem fundo e pôs o alicerce sobre a rocha. Quando veio a enchente, o rio bateu contra aquela casa, mas não conseguiu abalá-la, porque estava bem construída.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 49,
-   "texto": "Mas quem ouve e não pratica é semelhante a um homem que construiu uma casa sobre a terra, sem alicerce. O rio bateu contra ela, e logo ela caiu, e foi grande a ruína daquela casa”.",
+   "texto": "Mas quem ouve e não pratica é semelhante a um homem que construiu uma casa sobre a terra, sem alicerce. O rio bateu contra ela, e logo ela caiu. E foi grande a ruína daquela casa”.",
    "notas": [],
    "referencias": []
   },
@@ -2310,7 +2310,7 @@
   {
    "capitulo": 7,
    "versiculo": 3,
-   "texto": "O centurião ouviu falar de Jesus e lhe enviou alguns presbíteros dos judeus, pedindo que ele viesse salvar o seu escravo.",
+   "texto": "O centurião ouviu falar de Jesus e lhe enviou alguns presbíteros dos judeus, pedindo que viesse salvar o seu escravo.",
    "notas": [],
    "referencias": []
   },
@@ -2331,14 +2331,14 @@
   {
    "capitulo": 7,
    "versiculo": 6,
-   "texto": "Jesus foi com eles. Já não estava longe da casa quando o centurião enviou amigos para lhe dizerem: “Senhor, não se incomode, pois eu não sou digno de que o senhor entre debaixo do meu teto.",
+   "texto": "Jesus foi com eles. Já não estava longe da casa quando o centurião enviou amigos para lhe dizerem: “Senhor, não se incomode, pois eu não sou digno de que entre debaixo do meu teto.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 7,
-   "texto": "Por isso, nem me achei digno de ir até o senhor. Mas diga uma palavra, e que o meu servo seja curado.",
+   "texto": "Por isso nem me achei digno de ir até o senhor. Mas diga uma palavra, e que o meu servo seja curado.",
    "notas": [],
    "referencias": []
   },
@@ -2352,7 +2352,7 @@
   {
    "capitulo": 7,
    "versiculo": 9,
-   "texto": "Ao ouvir isso, Jesus se admirou dele. Virou-se para a multidão que o seguia e disse: “Eu lhes digo: nem em Israel encontrei tanta fé”.",
+   "texto": "Ao ouvir isso, Jesus se admirou dele. Virou-se para a multidão que o seguia e disse: “Eu lhes digo que nem em Israel encontrei tanta fé”.",
    "notas": [],
    "referencias": []
   },
@@ -2387,7 +2387,7 @@
   {
    "capitulo": 7,
    "versiculo": 14,
-   "texto": "Aproximou-se e tocou no caixão, e os que o carregavam pararam. Jesus disse: “Jovem, eu lhe digo: levante-se!”.",
+   "texto": "Aproximou-se e tocou no caixão, e os que o carregavam pararam. Jesus disse: “Jovem, eu lhe digo: levante-se!”",
    "notas": [
     "Era uma espécie de maca, aberta."
    ],
@@ -2405,7 +2405,7 @@
   {
    "capitulo": 7,
    "versiculo": 16,
-   "texto": "Todos ficaram com temor e davam glória a Deus, dizendo: “Um grande profeta surgiu entre nós!”, e: “Deus visitou o seu povo!”.",
+   "texto": "Todos ficaram com temor e davam glória a Deus, dizendo: “Um grande profeta surgiu entre nós!” e “Deus visitou o seu povo!”",
    "notas": [],
    "referencias": []
   },
@@ -2426,14 +2426,14 @@
   {
    "capitulo": 7,
    "versiculo": 19,
-   "texto": "e os enviou ao Senhor para perguntar: “O senhor é aquele que viria, ou devemos esperar outro?”.",
+   "texto": "e os enviou ao Senhor para perguntar: “O senhor é aquele que havia de vir, ou devemos esperar outro?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 20,
-   "texto": "Os homens chegaram a Jesus e disseram: “João Batista nos enviou para perguntar: ‘O senhor é aquele que viria, ou devemos esperar outro?’”.",
+   "texto": "Os homens chegaram a Jesus e disseram: “João Batista nos enviou para perguntar: ‘O senhor é aquele que havia de vir, ou devemos esperar outro?’”",
    "notas": [],
    "referencias": []
   },
@@ -2470,14 +2470,14 @@
   {
    "capitulo": 7,
    "versiculo": 25,
-   "texto": "Mas o que vocês foram ver? Um homem vestido com roupas finas? Os que têm roupas luxuosas e vivem no luxo estão nos palácios.",
+   "texto": "Então, o que vocês foram ver? Um homem vestido com roupas finas? Quem tem roupas esplêndidas e vive no luxo está nos palácios.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 26,
-   "texto": "Mas o que vocês foram ver? Um profeta? Sim, eu lhes digo, e muito mais do que um profeta.",
+   "texto": "Então, o que vocês foram ver? Um profeta? Sim, eu lhes digo, e muito mais do que um profeta.",
    "notas": [],
    "referencias": []
   },
@@ -2493,7 +2493,7 @@
   {
    "capitulo": 7,
    "versiculo": 28,
-   "texto": "Eu lhes digo: entre os nascidos de mulher, ninguém é maior do que João. Mas o menor no Reino de Deus é maior do que ele”.",
+   "texto": "Eu lhes digo que, entre os nascidos de mulher, ninguém é maior do que João. Mas o menor no Reino de Deus é maior do que ele”.",
    "notas": [],
    "referencias": []
   },
@@ -2516,7 +2516,7 @@
   {
    "capitulo": 7,
    "versiculo": 31,
-   "texto": "“A que, então, vou comparar as pessoas desta geração? A que elas são semelhantes?",
+   "texto": "“A que, então, vou comparar as pessoas desta geração? Com que elas se parecem?",
    "notas": [],
    "referencias": []
   },
@@ -2544,14 +2544,14 @@
   {
    "capitulo": 7,
    "versiculo": 35,
-   "texto": "Mas a sabedoria é reconhecida como justa por todos os filhos dela”.",
+   "texto": "Mas a sabedoria é reconhecida como justa por todos os seus filhos”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 36,
-   "texto": "Um dos fariseus convidou Jesus para comer com ele. Jesus entrou na casa do fariseu e se pôs à mesa.",
+   "texto": "Um dos fariseus convidou Jesus para comer com ele. Jesus entrou na casa dele e se pôs à mesa.",
    "notas": [
     "Nos banquetes, as pessoas comiam reclinadas, com os pés para trás."
    ],
@@ -2560,28 +2560,28 @@
   {
    "capitulo": 7,
    "versiculo": 37,
-   "texto": "Havia na cidade uma mulher que era pecadora. Quando soube que Jesus estava à mesa na casa do fariseu, ela trouxe um frasco de alabastro com perfume",
+   "texto": "Havia na cidade uma mulher que era pecadora. Ao saber que Jesus estava à mesa na casa do fariseu, ela trouxe um frasco de alabastro com perfume",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 38,
-   "texto": "e ficou atrás dele, junto aos seus pés, chorando. Começou a molhar os pés de Jesus com as lágrimas e os enxugava com os cabelos. E beijava os pés dele e os ungia com o perfume.",
+   "texto": "e ficou atrás dele, junto aos seus pés, chorando. Começou a molhá-los com as lágrimas e os enxugava com os cabelos. Beijava os pés dele e os ungia com o perfume.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 39,
-   "texto": "Ao ver isso, o fariseu que o tinha convidado disse consigo mesmo: “Se esse homem fosse profeta, saberia quem é a mulher que está tocando nele e que tipo de mulher ela é, pois é uma pecadora”.",
+   "texto": "Ao ver isso, o fariseu que o tinha convidado disse consigo mesmo: “Se esse homem fosse profeta, saberia quem está tocando nele e que tipo de mulher ela é, pois é uma pecadora”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 40,
-   "texto": "Jesus lhe respondeu: “Simão, tenho uma coisa a lhe dizer”. Ele disse: “Diga, Mestre”.",
+   "texto": "“Simão, tenho uma coisa a lhe dizer”, respondeu Jesus. “Diga, Mestre”, disse ele.",
    "notas": [],
    "referencias": []
   },
@@ -2597,42 +2597,42 @@
   {
    "capitulo": 7,
    "versiculo": 42,
-   "texto": "Como não tinham com que pagar, ele perdoou a dívida dos dois. Qual deles, então, o amará mais?”.",
+   "texto": "Como não tinham com que pagar, ele perdoou a dívida dos dois. Qual deles, então, o amará mais?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 43,
-   "texto": "Simão respondeu: “Suponho que aquele a quem ele perdoou mais”. Jesus lhe disse: “Você julgou bem”.",
+   "texto": "“Suponho que aquele a quem ele perdoou mais”, respondeu Simão. “Você julgou bem”, disse Jesus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 44,
-   "texto": "Então se virou para a mulher e disse a Simão: “Você está vendo esta mulher? Eu entrei na sua casa, e você não me deu água para os pés; mas ela molhou os meus pés com as lágrimas e os enxugou com os cabelos.",
+   "texto": "Então se virou para a mulher e disse a Simão: “Você está vendo esta mulher? Eu entrei na sua casa, e você não me deu água para os pés, mas ela molhou os meus pés com as lágrimas e os enxugou com os cabelos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 45,
-   "texto": "Você não me deu um beijo; mas ela, desde que entrei, não parou de beijar os meus pés.",
+   "texto": "Você não me deu um beijo, mas ela, desde que entrei, não parou de beijar os meus pés.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 46,
-   "texto": "Você não ungiu a minha cabeça com óleo; mas ela ungiu os meus pés com perfume.",
+   "texto": "Você não ungiu a minha cabeça com óleo, mas ela ungiu os meus pés com perfume.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 47,
-   "texto": "Por isso eu lhe digo: os muitos pecados dela estão perdoados, pois ela amou muito. Mas aquele a quem pouco se perdoa ama pouco”.",
+   "texto": "Por isso eu lhe digo que os muitos pecados dela estão perdoados, pois ela amou muito. Mas aquele a quem pouco se perdoa ama pouco”.",
    "notas": [
     "Isto é, o amor dela mostra que foi perdoada, como na parábola. Também se pode entender que ela foi perdoada porque amou."
    ],
@@ -2648,7 +2648,7 @@
   {
    "capitulo": 7,
    "versiculo": 49,
-   "texto": "Os que estavam à mesa com ele começaram a dizer entre si: “Quem é este, que até perdoa pecados?”.",
+   "texto": "Os que estavam à mesa com ele começaram a dizer entre si: “Quem é este, que até perdoa pecados?”",
    "notas": [],
    "referencias": []
   },
@@ -2683,14 +2683,14 @@
   {
    "capitulo": 8,
    "versiculo": 4,
-   "texto": "Reunia-se uma grande multidão, e vinha a Jesus gente de cada cidade. Então ele contou esta parábola:",
+   "texto": "Quando se reuniu uma grande multidão, com gente que vinha a ele de cada cidade, Jesus contou esta parábola:",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 5,
-   "texto": "“O semeador saiu para semear a sua semente. Enquanto semeava, uma parte caiu à beira do caminho. Foi pisada, e os pássaros do céu a comeram.",
+   "texto": "“O semeador saiu para semear a sua semente. Enquanto semeava, uma parte caiu à beira do caminho, foi pisada, e os pássaros do céu a comeram.",
    "notas": [],
    "referencias": []
   },
@@ -2704,7 +2704,7 @@
   {
    "capitulo": 8,
    "versiculo": 7,
-   "texto": "Outra parte caiu no meio dos espinhos, e os espinhos cresceram com ela e a sufocaram.",
+   "texto": "Outra parte caiu no meio dos espinhos, que cresceram com ela e a sufocaram.",
    "notas": [],
    "referencias": []
   },
@@ -2725,7 +2725,7 @@
   {
    "capitulo": 8,
    "versiculo": 10,
-   "texto": "Ele disse: “A vocês foi dado conhecer os mistérios do Reino de Deus; mas aos outros se fala em parábolas, para que, ‘vendo, não vejam; e, ouvindo, não entendam’.",
+   "texto": "Ele disse: “A vocês foi dado conhecer os mistérios do Reino de Deus, mas aos outros se fala em parábolas, para que, ‘vendo, não vejam e, ouvindo, não entendam’.",
    "notas": [],
    "referencias": [
     "Isaías 6:9"
@@ -2741,14 +2741,14 @@
   {
    "capitulo": 8,
    "versiculo": 12,
-   "texto": "Os que estão à beira do caminho são os que ouvem; depois vem o Diabo e tira a palavra do coração deles, para que não creiam e não sejam salvos.",
+   "texto": "Os que estão à beira do caminho são os que ouvem, mas depois vem o Diabo e tira a palavra do coração deles, para que não creiam nem sejam salvos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 13,
-   "texto": "Os que estão sobre a pedra são os que, quando ouvem a palavra, a recebem com alegria, mas não têm raiz. Creem por algum tempo e, na hora da provação, se afastam.",
+   "texto": "Os que estão sobre a pedra são os que, quando ouvem a palavra, a recebem com alegria, mas não têm raiz. Por algum tempo creem e, na hora da provação, se afastam.",
    "notas": [],
    "referencias": []
   },
@@ -2769,7 +2769,7 @@
   {
    "capitulo": 8,
    "versiculo": 16,
-   "texto": "Ninguém acende uma lâmpada e a cobre com uma vasilha ou a põe debaixo da cama. Pelo contrário, põe no suporte, para que os que entram vejam a luz.",
+   "texto": "Ninguém acende uma lâmpada e a cobre com uma vasilha ou a põe debaixo da cama, mas sim no suporte, para que os que entram vejam a luz.",
    "notas": [],
    "referencias": []
   },
@@ -2783,7 +2783,7 @@
   {
    "capitulo": 8,
    "versiculo": 18,
-   "texto": "Portanto, prestem atenção em como vocês ouvem. Pois a quem tem, será dado; e de quem não tem, até o que pensa ter será tirado”.",
+   "texto": "Portanto, prestem atenção em como ouvem. Pois a quem tem será dado, e de quem não tem será tirado até o que pensa ter”.",
    "notas": [],
    "referencias": []
   },
@@ -2818,21 +2818,21 @@
   {
    "capitulo": 8,
    "versiculo": 23,
-   "texto": "Enquanto navegavam, Jesus adormeceu. Uma ventania desceu sobre o lago, e o barco estava se enchendo de água, e eles corriam perigo.",
+   "texto": "Enquanto navegavam, Jesus adormeceu. Uma ventania desceu sobre o lago, o barco se enchia de água, e eles corriam perigo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 24,
-   "texto": "Eles se aproximaram e o acordaram, dizendo: “Mestre, Mestre, estamos morrendo!”. Ele acordou e repreendeu o vento e as ondas. O vento e as ondas pararam, e veio a calmaria.",
+   "texto": "Eles se aproximaram e o acordaram, dizendo: “Mestre, Mestre, estamos morrendo!” Jesus acordou e repreendeu o vento e as ondas, que pararam, e veio a calmaria.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 25,
-   "texto": "Então lhes perguntou: “Onde está a fé de vocês?”. Com medo e admirados, eles diziam uns aos outros: “Quem é este, então, que dá ordens até aos ventos e à água, e eles lhe obedecem?”.",
+   "texto": "Então lhes perguntou: “Onde está a fé de vocês?” Com medo e admirados, eles diziam uns aos outros: “Quem é este, então, que dá ordens até aos ventos e à água, e eles lhe obedecem?”",
    "notas": [],
    "referencias": []
   },
@@ -2846,28 +2846,28 @@
   {
    "capitulo": 8,
    "versiculo": 27,
-   "texto": "Quando Jesus desceu em terra, veio ao seu encontro um homem da cidade que tinha demônios. Havia muito tempo que ele não vestia roupa nem morava em casa, mas nos túmulos.",
+   "texto": "Quando Jesus desceu em terra, veio ao seu encontro um homem da cidade que tinha demônios. Havia muito tempo que não vestia roupa nem morava em casa, mas nos túmulos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 28,
-   "texto": "Ao ver Jesus, gritou, caiu diante dele e disse bem alto: “O que eu tenho a ver com você, Jesus, Filho do Deus Altíssimo? Eu lhe suplico: não me atormente!”.",
+   "texto": "Ao ver Jesus, gritou, caiu diante dele e disse bem alto: “O que eu tenho a ver com você, Jesus, Filho do Deus Altíssimo? Eu lhe suplico que não me atormente!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 29,
-   "texto": "Pois Jesus estava ordenando ao espírito impuro que saísse do homem. É que muitas vezes o espírito tinha se apoderado dele. Prendiam o homem com correntes e grilhões e o vigiavam, mas ele arrebentava as amarras e era levado pelo demônio para os lugares desertos.",
+   "texto": "Pois Jesus estava ordenando ao espírito impuro que saísse do homem. É que muitas vezes o espírito tinha se apoderado dele. Prendiam o homem com correntes e grilhões e o vigiavam, mas ele arrebentava as amarras e era levado pelo demônio para lugares desertos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 30,
-   "texto": "Jesus lhe perguntou: “Qual é o seu nome?”. Ele disse: “Legião”, porque muitos demônios tinham entrado nele.",
+   "texto": "“Qual é o seu nome?”, perguntou-lhe Jesus. “Legião”, disse ele, porque muitos demônios tinham entrado nele.",
    "notas": [
     "Uma legião romana tinha uns 5 mil soldados."
    ],
@@ -2885,28 +2885,28 @@
   {
    "capitulo": 8,
    "versiculo": 32,
-   "texto": "Havia ali no monte uma manada de muitos porcos pastando. Os demônios suplicaram a Jesus que lhes permitisse entrar neles, e ele permitiu.",
+   "texto": "Havia ali uma grande manada de porcos pastando no monte. Os demônios suplicaram a Jesus que lhes permitisse entrar nos porcos, e ele permitiu.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 33,
-   "texto": "Os demônios saíram do homem e entraram nos porcos, e a manada se lançou despenhadeiro abaixo para dentro do lago e se afogou.",
+   "texto": "Os demônios saíram do homem e entraram neles, e a manada se lançou despenhadeiro abaixo, para dentro do lago, e se afogou.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 34,
-   "texto": "Quando os que cuidavam dos porcos viram o que tinha acontecido, fugiram e contaram isso na cidade e nos campos,",
+   "texto": "Ao verem aquilo, os que cuidavam dos porcos fugiram e contaram isso na cidade e nos campos,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 35,
-   "texto": "e o povo saiu para ver o que tinha acontecido. Chegaram perto de Jesus e encontraram o homem de quem os demônios tinham saído sentado aos pés de Jesus, vestido e em seu perfeito juízo, e ficaram com medo.",
+   "texto": "e o povo saiu para ver o que tinha acontecido. Chegaram perto de Jesus e encontraram, sentado aos pés dele, vestido e em seu perfeito juízo, o homem de quem os demônios tinham saído. E ficaram com medo.",
    "notas": [],
    "referencias": []
   },
@@ -2922,7 +2922,7 @@
   {
    "capitulo": 8,
    "versiculo": 37,
-   "texto": "Então todo o povo da região dos gerasenos pediu a Jesus que fosse embora dali, porque estavam com muito medo. Ele entrou no barco e voltou.",
+   "texto": "Então todo o povo da região dos gerasenos pediu a Jesus que fosse embora dali, porque estavam todos com muito medo. Ele entrou no barco e voltou.",
    "notas": [],
    "referencias": []
   },
@@ -2950,7 +2950,7 @@
   {
    "capitulo": 8,
    "versiculo": 41,
-   "texto": "Chegou então um homem chamado Jairo, que era líder da sinagoga. Caiu aos pés de Jesus e lhe suplicava que fosse à sua casa,",
+   "texto": "Chegou então um homem chamado Jairo, líder da sinagoga, que caiu aos pés de Jesus e lhe suplicava que fosse à sua casa,",
    "notas": [],
    "referencias": []
   },
@@ -2973,28 +2973,28 @@
   {
    "capitulo": 8,
    "versiculo": 44,
-   "texto": "Ela veio por trás e tocou na borda da roupa de Jesus, e no mesmo instante a sua hemorragia parou.",
+   "texto": "Ela veio por trás e tocou na borda da roupa de Jesus, e no mesmo instante a hemorragia parou.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 45,
-   "texto": "Jesus perguntou: “Quem tocou em mim?”. Como todos negavam, Pedro disse: “Mestre, as multidões cercam e apertam o senhor”.",
+   "texto": "“Quem tocou em mim?”, perguntou Jesus. Como todos negavam, Pedro disse: “Mestre, as multidões cercam e apertam o senhor”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 46,
-   "texto": "Mas Jesus disse: “Alguém tocou em mim, pois eu percebi que saiu poder de mim”.",
+   "texto": "Mas Jesus disse: “Alguém tocou em mim, pois percebi que de mim saiu poder”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 47,
-   "texto": "A mulher, ao ver que não tinha passado despercebida, veio tremendo e caiu diante dele. Na presença de todo o povo, contou por que motivo tinha tocado nele e como tinha sido curada no mesmo instante.",
+   "texto": "Ao ver que não tinha passado despercebida, a mulher veio tremendo e caiu diante dele. Na presença de todo o povo, contou por que motivo tinha tocado nele e como tinha sido curada no mesmo instante.",
    "notas": [],
    "referencias": []
   },
@@ -3015,21 +3015,21 @@
   {
    "capitulo": 8,
    "versiculo": 50,
-   "texto": "Mas Jesus ouviu isso e respondeu a Jairo: “Não tenha medo; apenas creia, e ela será salva”.",
+   "texto": "Mas Jesus ouviu isso e respondeu a Jairo: “Não tenha medo, apenas creia, e ela será salva”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 51,
-   "texto": "Quando chegou à casa, não deixou que ninguém entrasse com ele, a não ser Pedro, João e Tiago, e o pai e a mãe da menina.",
+   "texto": "Ao chegar à casa, só deixou entrar com ele Pedro, João e Tiago, além do pai e da mãe da menina.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 52,
-   "texto": "Todos choravam e batiam no peito por ela. Mas ele disse: “Não chorem, pois ela não morreu, mas dorme”.",
+   "texto": "Todos choravam e batiam no peito por ela. Mas ele disse: “Não chorem, pois ela não morreu, está dormindo”.",
    "notas": [],
    "referencias": []
   },
@@ -3043,7 +3043,7 @@
   {
    "capitulo": 8,
    "versiculo": 54,
-   "texto": "Mas ele a tomou pela mão e disse em voz alta: “Menina, levante-se!”.",
+   "texto": "Mas ele a tomou pela mão e disse em voz alta: “Menina, levante-se!”",
    "notas": [],
    "referencias": []
   },
@@ -3078,14 +3078,14 @@
   {
    "capitulo": 9,
    "versiculo": 3,
-   "texto": "Disse-lhes: “Não levem nada para o caminho: nem cajado, nem sacola, nem pão, nem dinheiro; e não tenham duas túnicas cada um.",
+   "texto": "Disse-lhes: “Não levem nada para o caminho, nem cajado, nem sacola, nem pão, nem dinheiro, nem duas túnicas cada um.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 4,
-   "texto": "Em qualquer casa em que entrarem, fiquem nela até irem embora dali.",
+   "texto": "Em qualquer casa em que entrarem, fiquem nela até partirem dali.",
    "notas": [],
    "referencias": []
   },
@@ -3106,21 +3106,21 @@
   {
    "capitulo": 9,
    "versiculo": 7,
-   "texto": "Herodes, o tetrarca, ouviu falar de tudo o que estava acontecendo. Ele não sabia o que pensar, porque alguns diziam que João tinha ressuscitado dos mortos;",
+   "texto": "Herodes, o tetrarca, ouviu falar de tudo o que estava acontecendo e não sabia o que pensar, pois alguns diziam que João tinha ressuscitado dos mortos,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 8,
-   "texto": "outros, que Elias tinha aparecido; e outros, que um dos antigos profetas tinha ressuscitado.",
+   "texto": "outros, que Elias tinha aparecido, e outros, que um dos antigos profetas tinha ressuscitado.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 9,
-   "texto": "Mas Herodes disse: “João, eu mandei decapitar. Quem é, então, esse de quem ouço essas coisas?”. E procurava vê-lo.",
+   "texto": "Mas Herodes disse: “João, eu mandei decapitar. Quem é, então, esse de quem ouço essas coisas?” E procurava vê-lo.",
    "notas": [],
    "referencias": []
   },
@@ -3141,63 +3141,63 @@
   {
    "capitulo": 9,
    "versiculo": 12,
-   "texto": "O dia começava a terminar. Os doze se aproximaram e lhe disseram: “Mande embora a multidão. Assim poderão ir aos povoados e campos ao redor e encontrar hospedagem e comida, porque aqui estamos num lugar deserto”.",
+   "texto": "Quando o dia começava a terminar, os doze se aproximaram e lhe disseram: “Mande a multidão embora, para que vão aos povoados e campos ao redor e encontrem hospedagem e comida, porque aqui estamos num lugar deserto”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 13,
-   "texto": "Mas ele lhes disse: “Deem vocês de comer a eles”. Eles disseram: “Não temos mais do que cinco pães e dois peixes, a não ser que nós mesmos compremos comida para todo este povo”.",
+   "texto": "Mas ele lhes disse: “Deem vocês comida a eles”. Eles responderam: “Não temos mais do que cinco pães e dois peixes, a não ser que nós mesmos vamos comprar comida para todo este povo”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 14,
-   "texto": "Pois eram cerca de cinco mil homens. Então Jesus disse aos seus discípulos: “Façam que eles se sentem em grupos de uns cinquenta”.",
+   "texto": "Pois os homens eram uns cinco mil. Então Jesus disse aos seus discípulos: “Façam todos se sentarem em grupos de cerca de cinquenta”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 15,
-   "texto": "Eles fizeram isso e acomodaram todos.",
+   "texto": "Eles fizeram isso, e todos se sentaram.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 16,
-   "texto": "Jesus pegou os cinco pães e os dois peixes, olhou para o céu e disse a bênção sobre eles. Depois os partiu e os ia dando aos discípulos, para que os servissem à multidão.",
+   "texto": "Jesus pegou os cinco pães e os dois peixes, olhou para o céu e disse a bênção sobre eles. Depois os partiu e os foi dando aos discípulos, para que os servissem à multidão.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 17,
-   "texto": "Todos comeram e ficaram satisfeitos, e se recolheram doze cestos com os pedaços que sobraram.",
+   "texto": "Todos comeram e ficaram satisfeitos, e foram recolhidos doze cestos dos pedaços que sobraram.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 18,
-   "texto": "Certa vez, Jesus estava orando sozinho, e os discípulos estavam com ele. Ele lhes perguntou: “Quem as multidões dizem que eu sou?”.",
+   "texto": "Certa vez, Jesus estava orando sozinho, e os discípulos estavam com ele. Então lhes perguntou: “Quem as multidões dizem que eu sou?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 19,
-   "texto": "Eles responderam: “João Batista; outros dizem Elias; e outros, que um dos antigos profetas ressuscitou”.",
+   "texto": "Eles responderam: “João Batista. Outros dizem Elias, e outros, que um dos antigos profetas ressuscitou”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 20,
-   "texto": "Ele lhes perguntou: “E vocês, quem dizem que eu sou?”. Pedro respondeu: “O Cristo de Deus”.",
+   "texto": "“E vocês?”, perguntou ele. “Quem vocês dizem que eu sou?” Pedro respondeu: “O Cristo de Deus”.",
    "notas": [],
    "referencias": []
   },
@@ -3225,7 +3225,7 @@
   {
    "capitulo": 9,
    "versiculo": 24,
-   "texto": "Pois quem quiser salvar a sua vida a perderá; mas quem perder a sua vida por causa de mim a salvará.",
+   "texto": "Pois quem quiser salvar a sua vida vai perdê-la, mas quem perder a vida por minha causa vai salvá-la.",
    "notas": [
     "A palavra grega também quer dizer alma."
    ],
@@ -3248,7 +3248,7 @@
   {
    "capitulo": 9,
    "versiculo": 27,
-   "texto": "Eu lhes digo de verdade: alguns dos que estão aqui não provarão a morte até verem o Reino de Deus”.",
+   "texto": "Eu lhes digo de verdade que alguns dos que estão aqui não provarão a morte até verem o Reino de Deus”.",
    "notas": [],
    "referencias": []
   },
@@ -3269,7 +3269,7 @@
   {
    "capitulo": 9,
    "versiculo": 30,
-   "texto": "E dois homens conversavam com ele. Eram Moisés e Elias,",
+   "texto": "E dois homens conversavam com ele, Moisés e Elias,",
    "notas": [],
    "referencias": []
   },
@@ -3292,21 +3292,21 @@
   {
    "capitulo": 9,
    "versiculo": 33,
-   "texto": "Quando esses homens se afastavam de Jesus, Pedro lhe disse: “Mestre, é bom estarmos aqui! Vamos fazer três tendas: uma para o senhor, uma para Moisés e uma para Elias”. Ele não sabia o que estava dizendo.",
+   "texto": "Quando os dois se afastavam de Jesus, Pedro lhe disse: “Mestre, é bom estarmos aqui! Vamos fazer três tendas: uma para o senhor, uma para Moisés e uma para Elias”. Ele não sabia o que estava dizendo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 34,
-   "texto": "Enquanto ele dizia isso, veio uma nuvem, que os cobriu com a sua sombra, e eles ficaram com medo quando entraram na nuvem.",
+   "texto": "Enquanto ele dizia isso, veio uma nuvem, que os cobriu com a sua sombra, e eles ficaram com medo ao entrar nela.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 35,
-   "texto": "E da nuvem veio uma voz, que disse: “Este é o meu Filho, o Escolhido. Ouçam-no!”.",
+   "texto": "E da nuvem veio uma voz, que disse: “Este é o meu Filho, o Escolhido. Ouçam-no!”",
    "notas": [
     "Muitos manuscritos: o meu Filho amado"
    ],
@@ -3338,35 +3338,35 @@
   {
    "capitulo": 9,
    "versiculo": 39,
-   "texto": "Um espírito o pega, e de repente ele grita. O espírito o sacode com violência, e ele espuma pela boca. É com dificuldade que o espírito o deixa, depois de machucá-lo muito.",
+   "texto": "Um espírito o pega, e de repente ele grita. O espírito o sacode com violência, fazendo-o espumar, e só a muito custo o larga, deixando-o todo machucado.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 40,
-   "texto": "Eu supliquei aos seus discípulos que o expulsassem, mas eles não puderam”.",
+   "texto": "Supliquei aos seus discípulos que o expulsassem, mas eles não puderam”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 41,
-   "texto": "Jesus respondeu: “Ó geração sem fé e corrompida! Até quando estarei com vocês e terei de suportá-los? Traga aqui o seu filho”.",
+   "texto": "Jesus respondeu: “Ó geração sem fé e perversa! Até quando estarei com vocês e terei de suportá-los? Traga o seu filho aqui”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 42,
-   "texto": "Quando o menino ainda se aproximava, o demônio o jogou no chão e o sacudiu com violência. Mas Jesus repreendeu o espírito impuro, curou o menino e o devolveu ao pai.",
+   "texto": "O menino ainda se aproximava quando o demônio o jogou no chão e o sacudiu com violência. Mas Jesus repreendeu o espírito impuro, curou o menino e o devolveu ao pai.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 43,
-   "texto": "E todos estavam admirados com a grandeza de Deus. Enquanto todos se admiravam de tudo o que ele fazia, Jesus disse aos seus discípulos:",
+   "texto": "E todos estavam admirados com a grandeza de Deus. Enquanto todos se maravilhavam com tudo o que ele fazia, Jesus disse aos seus discípulos:",
    "notas": [],
    "referencias": []
   },
@@ -3380,21 +3380,21 @@
   {
    "capitulo": 9,
    "versiculo": 45,
-   "texto": "Mas eles não entendiam essa palavra. O sentido lhes estava encoberto, para que não o percebessem, e tinham medo de perguntar a Jesus sobre isso.",
+   "texto": "Mas eles não entendiam essa palavra. O sentido lhes estava encoberto, para que não o percebessem, e tinham medo de lhe perguntar sobre isso.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 46,
-   "texto": "Surgiu entre eles uma discussão sobre qual deles seria o maior.",
+   "texto": "Surgiu entre os discípulos uma discussão sobre qual deles seria o maior.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 47,
-   "texto": "Mas Jesus conhecia a discussão que havia no coração deles. Pegou uma criança, colocou-a junto de si",
+   "texto": "Mas Jesus, conhecendo a discussão que havia no coração deles, pegou uma criança, colocou-a junto de si",
    "notas": [],
    "referencias": []
   },
@@ -3431,7 +3431,7 @@
   {
    "capitulo": 9,
    "versiculo": 52,
-   "texto": "E enviou mensageiros à sua frente. Eles foram e entraram num povoado de samaritanos, para lhe preparar um lugar.",
+   "texto": "E enviou mensageiros à sua frente, que foram e entraram num povoado de samaritanos, para lhe preparar um lugar.",
    "notas": [],
    "referencias": []
   },
@@ -3447,7 +3447,7 @@
   {
    "capitulo": 9,
    "versiculo": 54,
-   "texto": "Ao verem isso, os discípulos Tiago e João disseram: “Senhor, quer que digamos que desça fogo do céu e acabe com eles?”.",
+   "texto": "Ao verem isso, os discípulos Tiago e João disseram: “Senhor, quer que mandemos descer fogo do céu para acabar com eles?”",
    "notas": [],
    "referencias": [
     "2 Reis 1:10-12"
@@ -3479,14 +3479,14 @@
   {
    "capitulo": 9,
    "versiculo": 58,
-   "texto": "Jesus lhe disse: “As raposas têm tocas, e os pássaros do céu, ninhos; mas o Filho do Homem não tem onde deitar a cabeça”.",
+   "texto": "Jesus lhe disse: “As raposas têm tocas, e os pássaros do céu têm ninhos, mas o Filho do Homem não tem onde deitar a cabeça”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 59,
-   "texto": "Jesus disse a outro: “Siga-me”. Mas o homem disse: “Senhor, deixe-me primeiro ir sepultar o meu pai”.",
+   "texto": "Jesus disse a outro: “Siga-me”. Mas ele respondeu: “Senhor, deixe-me primeiro ir sepultar o meu pai”.",
    "notas": [],
    "referencias": []
   },
@@ -3500,14 +3500,14 @@
   {
    "capitulo": 9,
    "versiculo": 61,
-   "texto": "Outro também disse: “Senhor, eu o seguirei, mas deixe-me primeiro me despedir dos da minha casa”.",
+   "texto": "“Senhor, eu o seguirei”, disse ainda outro, “mas deixe-me primeiro me despedir dos da minha casa”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 62,
-   "texto": "Jesus disse: “Ninguém que põe a mão no arado e olha para trás serve para o Reino de Deus”.",
+   "texto": "Jesus respondeu: “Quem põe a mão no arado e olha para trás não serve para o Reino de Deus”.",
    "notas": [],
    "referencias": []
   },
@@ -3523,7 +3523,7 @@
   {
    "capitulo": 10,
    "versiculo": 2,
-   "texto": "E lhes dizia: “A colheita é grande, mas os trabalhadores são poucos. Portanto, peçam ao Senhor da colheita que mande trabalhadores para a sua colheita.",
+   "texto": "E lhes dizia: “A colheita é grande, mas os trabalhadores são poucos. Peçam, então, ao Senhor da colheita que mande trabalhadores para a sua colheita.",
    "notas": [],
    "referencias": []
   },
@@ -3551,7 +3551,7 @@
   {
    "capitulo": 10,
    "versiculo": 6,
-   "texto": "Se ali houver alguém que ame a paz, a paz de vocês repousará sobre ele; se não, ela voltará para vocês.",
+   "texto": "Se ali houver alguém que ame a paz, a paz de vocês repousará sobre ele. Se não, ela voltará para vocês.",
    "notas": [
     "Gr.: um filho da paz"
    ],
@@ -3581,14 +3581,14 @@
   {
    "capitulo": 10,
    "versiculo": 10,
-   "texto": "Mas, em qualquer cidade em que entrarem e não os receberem, saiam pelas ruas dela e digam:",
+   "texto": "Mas, em qualquer cidade em que entrarem e não os receberem, saiam às ruas e digam:",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 11,
-   "texto": "‘Até o pó da sua cidade, que se grudou nos nossos pés, nós limpamos contra vocês. Mas saibam disto: o Reino de Deus está próximo’.",
+   "texto": "‘Até o pó da sua cidade, que grudou nos nossos pés, nós limpamos contra vocês. Mas fiquem sabendo que o Reino de Deus está próximo’.",
    "notas": [],
    "referencias": []
   },
@@ -3604,7 +3604,7 @@
   {
    "capitulo": 10,
    "versiculo": 13,
-   "texto": "Ai de você, Corazim! Ai de você, Betsaida! Porque, se em Tiro e em Sidom tivessem sido feitos os milagres que foram feitos em vocês, há muito tempo teriam se arrependido, sentadas no chão, com roupa de luto e cinzas.",
+   "texto": "Ai de você, Corazim! Ai de você, Betsaida! Porque, se os milagres feitos em vocês tivessem sido feitos em Tiro e em Sidom, há muito tempo elas teriam se arrependido, sentadas no chão, com roupa de luto e cinzas.",
    "notas": [
     "Gr.: pano de saco"
    ],
@@ -3620,7 +3620,7 @@
   {
    "capitulo": 10,
    "versiculo": 15,
-   "texto": "E você, Cafarnaum, será elevada até o céu? Não, você descerá até o mundo dos mortos.",
+   "texto": "E você, Cafarnaum, será elevada até o céu? Não, descerá até o mundo dos mortos.",
    "notas": [
     "Gr.: Hades"
    ],
@@ -3631,14 +3631,14 @@
   {
    "capitulo": 10,
    "versiculo": 16,
-   "texto": "Quem ouve vocês ouve a mim; quem rejeita vocês rejeita a mim; e quem me rejeita rejeita aquele que me enviou”.",
+   "texto": "Quem ouve vocês ouve a mim, quem rejeita vocês rejeita a mim, e quem me rejeita rejeita aquele que me enviou”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 17,
-   "texto": "Os setenta e dois voltaram com alegria, dizendo: “Senhor, até os demônios se submetem a nós, em seu nome!”.",
+   "texto": "Os setenta e dois voltaram com alegria, dizendo: “Senhor, até os demônios se submetem a nós, em seu nome!”",
    "notas": [],
    "referencias": []
   },
@@ -3659,7 +3659,7 @@
   {
    "capitulo": 10,
    "versiculo": 20,
-   "texto": "Mas não se alegrem porque os espíritos se submetem a vocês; alegrem-se porque os nomes de vocês estão escritos nos céus”.",
+   "texto": "Mas não se alegrem porque os espíritos se submetem a vocês, e sim porque os nomes de vocês estão escritos nos céus”.",
    "notas": [],
    "referencias": []
   },
@@ -3673,7 +3673,7 @@
   {
    "capitulo": 10,
    "versiculo": 22,
-   "texto": "Tudo me foi entregue pelo meu Pai. Ninguém sabe quem é o Filho, a não ser o Pai; nem quem é o Pai, a não ser o Filho e aquele a quem o Filho quiser revelá-lo”.",
+   "texto": "Tudo me foi entregue pelo meu Pai. Quem é o Filho, ninguém sabe, a não ser o Pai, e quem é o Pai, ninguém sabe, a não ser o Filho e aquele a quem o Filho quiser revelá-lo”.",
    "notas": [],
    "referencias": []
   },
@@ -3694,21 +3694,21 @@
   {
    "capitulo": 10,
    "versiculo": 25,
-   "texto": "Um especialista na lei se levantou e, para pôr Jesus à prova, disse: “Mestre, o que devo fazer para herdar a vida eterna?”.",
+   "texto": "Um especialista na lei se levantou e, para pôr Jesus à prova, disse: “Mestre, o que devo fazer para herdar a vida eterna?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 26,
-   "texto": "Jesus lhe disse: “O que está escrito na lei? Como você a lê?”.",
+   "texto": "“O que está escrito na lei?”, perguntou Jesus. “Como você a lê?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 27,
-   "texto": "Ele respondeu: “‘Ame o Senhor, seu Deus, de todo o seu coração, com toda a sua alma, com toda a sua força e com todo o seu entendimento’ e ‘ame o seu próximo como a si mesmo’”.",
+   "texto": "Ele respondeu: “‘Ame o Senhor, seu Deus, de todo o seu coração, com toda a sua alma, com toda a sua força e com toda a sua mente’ e ‘Ame o seu próximo como a si mesmo’”.",
    "notas": [],
    "referencias": [
     "Deuteronômio 6:5",
@@ -3718,7 +3718,7 @@
   {
    "capitulo": 10,
    "versiculo": 28,
-   "texto": "Jesus lhe disse: “Você respondeu certo. Faça isso, e viverá”.",
+   "texto": "“Você respondeu certo”, disse Jesus. “Faça isso, e viverá”.",
    "notas": [],
    "referencias": [
     "Levítico 18:5"
@@ -3727,28 +3727,28 @@
   {
    "capitulo": 10,
    "versiculo": 29,
-   "texto": "Mas ele, querendo se justificar, perguntou a Jesus: “E quem é o meu próximo?”.",
+   "texto": "Mas ele, querendo se justificar, perguntou a Jesus: “E quem é o meu próximo?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 30,
-   "texto": "Jesus respondeu: “Um homem descia de Jerusalém para Jericó e caiu nas mãos de assaltantes. Eles lhe tiraram a roupa, bateram nele e foram embora, deixando-o quase morto.",
+   "texto": "Jesus respondeu: “Um homem descia de Jerusalém para Jericó e caiu nas mãos de assaltantes, que lhe tiraram a roupa, o espancaram e foram embora, deixando-o quase morto.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 31,
-   "texto": "Por acaso, descia por aquele caminho um sacerdote. Ele viu o homem e passou pelo outro lado.",
+   "texto": "Por acaso, descia por aquele caminho um sacerdote, que viu o homem e passou pelo outro lado.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 32,
-   "texto": "Do mesmo modo, também um levita chegou ao lugar, viu-o e passou pelo outro lado.",
+   "texto": "Do mesmo modo, um levita chegou ao lugar, viu o homem e passou pelo outro lado.",
    "notas": [
     "Os levitas ajudavam os sacerdotes no serviço do templo."
    ],
@@ -3778,14 +3778,14 @@
   {
    "capitulo": 10,
    "versiculo": 36,
-   "texto": "Qual desses três você acha que foi o próximo do homem que caiu nas mãos dos assaltantes?”.",
+   "texto": "Qual desses três você acha que foi o próximo do homem que caiu nas mãos dos assaltantes?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 37,
-   "texto": "Ele disse: “O que teve misericórdia dele”. Jesus lhe disse: “Vá e faça você também o mesmo”.",
+   "texto": "“O que teve misericórdia dele”, respondeu o homem. Jesus lhe disse: “Vá e faça você também o mesmo”.",
    "notas": [],
    "referencias": []
   },
@@ -3808,7 +3808,7 @@
   {
    "capitulo": 10,
    "versiculo": 40,
-   "texto": "Mas Marta estava atarefada com muito serviço. Ela se aproximou e disse: “Senhor, não se importa que a minha irmã tenha me deixado sozinha com o serviço? Diga a ela, então, que me ajude!”.",
+   "texto": "Mas Marta, atarefada com muito serviço, aproximou-se e disse: “Senhor, não se importa que a minha irmã tenha me deixado sozinha com o serviço? Diga a ela, então, que me ajude!”",
    "notas": [],
    "referencias": []
   },
@@ -3831,7 +3831,7 @@
   {
    "capitulo": 11,
    "versiculo": 1,
-   "texto": "Certa vez, Jesus estava orando num lugar. Quando terminou, um dos seus discípulos lhe disse: “Senhor, ensine-nos a orar, como também João ensinou aos discípulos dele”.",
+   "texto": "Certa vez, Jesus estava orando num lugar. Quando terminou, um dos discípulos lhe disse: “Senhor, ensine-nos a orar, como João também ensinou aos discípulos dele”.",
    "notas": [],
    "referencias": []
   },
@@ -3847,7 +3847,7 @@
    "versiculo": 3,
    "texto": "dá-nos a cada dia o nosso pão, aquele de que precisamos;",
    "notas": [
-    "O sentido exato da palavra grega é incerto. É a mesma de Mateus 6:11."
+    "O sentido exato da palavra grega é incerto. É a mesma de Mateus 6:11, “o pão nosso de cada dia”. Ou: o pão para o dia seguinte"
    ],
    "referencias": []
   },
@@ -3863,7 +3863,7 @@
   {
    "capitulo": 11,
    "versiculo": 5,
-   "texto": "E lhes disse: “Suponham que um de vocês tenha um amigo e vá à casa dele à meia-noite e lhe diga: ‘Amigo, me empreste três pães,",
+   "texto": "E lhes disse: “Suponham que um de vocês tenha um amigo, vá à casa dele à meia-noite e lhe diga: ‘Amigo, me empreste três pães,",
    "notas": [],
    "referencias": []
   },
@@ -3877,14 +3877,14 @@
   {
    "capitulo": 11,
    "versiculo": 7,
-   "texto": "E que o outro responda lá de dentro: ‘Não me incomode! A porta já está trancada, e os meus filhos e eu já estamos deitados. Não posso me levantar para lhe dar nada’.",
+   "texto": "E que o outro responda lá de dentro: ‘Não me incomode! A porta já está trancada, e os meus filhos e eu estamos deitados. Não posso me levantar para lhe dar nada’.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 8,
-   "texto": "Eu lhes digo: mesmo que não se levante para dar os pães por ser amigo dele, ele se levantará por causa da sua insistência e lhe dará tudo o que ele precisar.",
+   "texto": "Eu lhes digo que, mesmo que o outro não se levante para dar os pães por amizade, vai se levantar por causa da insistência dele e lhe dar tudo o que ele precisar.",
    "notas": [
     "Gr.: falta de vergonha, isto é, o atrevimento de pedir àquela hora."
    ],
@@ -3907,7 +3907,7 @@
   {
    "capitulo": 11,
    "versiculo": 11,
-   "texto": "Que pai entre vocês, se o filho lhe pedir um peixe, em lugar do peixe lhe dará uma cobra?",
+   "texto": "Que pai entre vocês, se o filho lhe pedir um peixe, lhe dará uma cobra em vez do peixe?",
    "notas": [
     "Muitos manuscritos: se o filho lhe pedir pão, lhe dará uma pedra? Ou, se pedir um peixe,"
    ],
@@ -3923,14 +3923,14 @@
   {
    "capitulo": 11,
    "versiculo": 13,
-   "texto": "Portanto, se vocês, que são maus, sabem dar bons presentes aos seus filhos, quanto mais o Pai do céu dará o Espírito Santo a quem lhe pedir!”.",
+   "texto": "Portanto, se vocês, que são maus, sabem dar bons presentes aos filhos, quanto mais o Pai do céu dará o Espírito Santo a quem lhe pedir!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 14,
-   "texto": "Jesus estava expulsando um demônio que era mudo. Quando o demônio saiu, o mudo falou, e as multidões se admiraram.",
+   "texto": "Jesus estava expulsando um demônio mudo. Quando o demônio saiu, o mudo falou, e as multidões se admiraram.",
    "notas": [],
    "referencias": []
   },
@@ -3962,14 +3962,14 @@
   {
    "capitulo": 11,
    "versiculo": 18,
-   "texto": "Se também Satanás está dividido contra si mesmo, como o reino dele poderá se manter? Digo isso porque vocês dizem que é por Belzebu que eu expulso os demônios.",
+   "texto": "Se também Satanás está dividido contra si mesmo, como o reino dele poderá se manter? Digo isso porque, segundo vocês, é por Belzebu que eu expulso os demônios.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 19,
-   "texto": "E, se eu expulso os demônios por Belzebu, por quem os seguidores de vocês os expulsam? Por isso eles mesmos serão os juízes de vocês.",
+   "texto": "E, se eu expulso os demônios por Belzebu, por quem os expulsam os seguidores de vocês? Por isso eles mesmos serão os juízes de vocês.",
    "notas": [
     "Gr.: filhos"
    ],
@@ -4015,35 +4015,35 @@
   {
    "capitulo": 11,
    "versiculo": 25,
-   "texto": "Ao chegar, encontra a casa varrida e arrumada.",
+   "texto": "Ao chegar, ele a encontra varrida e arrumada.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 26,
-   "texto": "Então vai e traz outros sete espíritos piores do que ele, e eles entram e ficam morando ali. E o último estado daquela pessoa fica pior do que o primeiro”.",
+   "texto": "Então vai e traz outros sete espíritos piores do que ele, que entram e ficam morando ali. E o último estado daquela pessoa fica pior do que o primeiro”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 27,
-   "texto": "Enquanto Jesus dizia isso, uma mulher no meio da multidão levantou a voz e lhe disse: “Feliz o ventre que carregou o senhor e os seios em que foi amamentado!”.",
+   "texto": "Enquanto Jesus dizia isso, uma mulher no meio da multidão levantou a voz e lhe disse: “Feliz o ventre que carregou o senhor e os seios em que foi amamentado!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 28,
-   "texto": "Mas ele disse: “Antes, felizes os que ouvem a palavra de Deus e a guardam!”.",
+   "texto": "Mas ele disse: “Felizes, antes, são os que ouvem a palavra de Deus e a guardam!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 29,
-   "texto": "Como as multidões aumentavam, Jesus começou a dizer: “Esta geração é uma geração má. Ela pede um sinal, e não lhe será dado sinal, a não ser o de Jonas.",
+   "texto": "Como as multidões aumentavam, Jesus começou a dizer: “Esta geração é uma geração má. Pede um sinal, mas nenhum lhe será dado, a não ser o sinal de Jonas.",
    "notas": [],
    "referencias": []
   },
@@ -4057,7 +4057,7 @@
   {
    "capitulo": 11,
    "versiculo": 31,
-   "texto": "A rainha do Sul se levantará no julgamento com os homens desta geração e os condenará, porque veio dos confins da terra para ouvir a sabedoria de Salomão; e aqui está algo maior do que Salomão.",
+   "texto": "A rainha do Sul se levantará no julgamento com os homens desta geração e os condenará, porque veio dos confins da terra para ouvir a sabedoria de Salomão, e aqui está algo maior do que Salomão.",
    "notas": [],
    "referencias": [
     "1 Reis 10:1-10"
@@ -4066,7 +4066,7 @@
   {
    "capitulo": 11,
    "versiculo": 32,
-   "texto": "Os homens de Nínive se levantarão no julgamento com esta geração e a condenarão, porque se arrependeram com a pregação de Jonas; e aqui está algo maior do que Jonas.",
+   "texto": "Os homens de Nínive se levantarão no julgamento com esta geração e a condenarão, porque se arrependeram com a pregação de Jonas, e aqui está algo maior do que Jonas.",
    "notas": [],
    "referencias": [
     "Jonas 3:5-10"
@@ -4075,7 +4075,7 @@
   {
    "capitulo": 11,
    "versiculo": 33,
-   "texto": "Ninguém acende uma lâmpada e a põe num lugar escondido nem debaixo de uma vasilha, mas no suporte, para que os que entram vejam a claridade.",
+   "texto": "Ninguém acende uma lâmpada e a põe num lugar escondido nem debaixo de uma vasilha, mas sim no suporte, para que os que entram vejam a claridade.",
    "notas": [
     "Gr.: módio, vasilha de medir grãos, de uns 9 litros."
    ],
@@ -4084,7 +4084,7 @@
   {
    "capitulo": 11,
    "versiculo": 34,
-   "texto": "A lâmpada do corpo é o seu olho. Quando o seu olho é bom, todo o seu corpo também tem luz. Mas, quando ele é mau, o seu corpo também está na escuridão.",
+   "texto": "A lâmpada do corpo é o seu olho. Quando ele é bom, todo o seu corpo também tem luz, mas, quando é mau, o seu corpo também fica na escuridão.",
    "notas": [
     "A palavra também pode querer dizer generoso, assim como “olho mau” era expressão para inveja e avareza."
    ],
@@ -4100,21 +4100,21 @@
   {
    "capitulo": 11,
    "versiculo": 36,
-   "texto": "Se, então, todo o seu corpo tem luz, sem nenhuma parte na escuridão, ele ficará todo iluminado, como quando a lâmpada ilumina você com o seu brilho”.",
+   "texto": "Se, então, todo o seu corpo tem luz, sem nenhuma parte na escuridão, ficará todo iluminado, como quando a lâmpada ilumina você com o seu brilho”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 37,
-   "texto": "Quando Jesus acabou de falar, um fariseu o convidou para almoçar com ele. Jesus entrou e se pôs à mesa.",
+   "texto": "Quando Jesus acabou de falar, um fariseu o convidou para almoçar em sua casa. Jesus entrou e se pôs à mesa.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 38,
-   "texto": "O fariseu viu que ele não tinha se lavado antes do almoço e ficou admirado.",
+   "texto": "O fariseu ficou admirado ao ver que ele não tinha se lavado antes do almoço.",
    "notas": [
     "Era um costume religioso, não de higiene. Ver Marcos 7:3-4."
    ],
@@ -4144,21 +4144,21 @@
   {
    "capitulo": 11,
    "versiculo": 42,
-   "texto": "Mas ai de vocês, fariseus! Porque dão o dízimo da hortelã, da arruda e de toda hortaliça, mas deixam de lado a justiça e o amor de Deus. Vocês deviam fazer estas coisas, sem deixar de lado aquelas.",
+   "texto": "Mas ai de vocês, fariseus! Vocês dão o dízimo da hortelã, da arruda e de toda hortaliça, mas deixam de lado a justiça e o amor de Deus. Deviam fazer estas coisas, sem deixar de lado aquelas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 43,
-   "texto": "Ai de vocês, fariseus! Porque amam o primeiro assento nas sinagogas e os cumprimentos nas praças.",
+   "texto": "Ai de vocês, fariseus! Vocês amam o primeiro assento nas sinagogas e os cumprimentos nas praças.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 44,
-   "texto": "Ai de vocês! Porque são como túmulos que não se veem, e as pessoas andam por cima deles sem saber”.",
+   "texto": "Ai de vocês! Vocês são como túmulos que não se veem, e as pessoas andam por cima deles sem saber”.",
    "notas": [
     "Quem tocava num túmulo ficava impuro. Ver Números 19:16."
    ],
@@ -4174,42 +4174,42 @@
   {
    "capitulo": 11,
    "versiculo": 46,
-   "texto": "Jesus disse: “Ai de vocês também, especialistas na lei! Porque carregam as pessoas com cargas difíceis de levar, e vocês mesmos não tocam nessas cargas nem com um dedo.",
+   "texto": "Jesus disse: “Ai de vocês também, especialistas na lei! Vocês carregam as pessoas com cargas difíceis de levar, mas vocês mesmos não tocam nelas nem com um dedo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 47,
-   "texto": "Ai de vocês! Porque constroem os túmulos dos profetas, e foram os antepassados de vocês que os mataram.",
+   "texto": "Ai de vocês! Vocês constroem os túmulos dos profetas, e foram os antepassados de vocês que os mataram.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 48,
-   "texto": "Assim, vocês são testemunhas e aprovam o que os seus antepassados fizeram: eles mataram os profetas, e vocês constroem os túmulos.",
+   "texto": "Assim, vocês são testemunhas e aprovam o que os seus antepassados fizeram, pois eles mataram os profetas, e vocês constroem os túmulos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 49,
-   "texto": "Por isso também a sabedoria de Deus disse: ‘Eu lhes enviarei profetas e apóstolos. Matarão e perseguirão alguns deles’.",
+   "texto": "Por isso também a sabedoria de Deus disse: ‘Enviarei a eles profetas e apóstolos, e a alguns destes matarão e perseguirão’,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 50,
-   "texto": "Isso é para que se peçam contas a esta geração do sangue de todos os profetas, derramado desde a criação do mundo,",
+   "texto": "para que se peçam contas a esta geração do sangue de todos os profetas, derramado desde a criação do mundo,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 51,
-   "texto": "desde o sangue de Abel até o sangue de Zacarias, que foi morto entre o altar e o santuário. Sim, eu lhes digo: contas serão pedidas a esta geração.",
+   "texto": "desde o sangue de Abel até o sangue de Zacarias, que foi morto entre o altar e o santuário. Sim, eu lhes digo que a esta geração serão pedidas contas.",
    "notas": [
     "Gr.: a casa"
    ],
@@ -4220,7 +4220,7 @@
   {
    "capitulo": 11,
    "versiculo": 52,
-   "texto": "Ai de vocês, especialistas na lei! Porque tiraram a chave do conhecimento. Vocês mesmos não entraram e impediram os que estavam entrando”.",
+   "texto": "Ai de vocês, especialistas na lei! Vocês tiraram a chave do conhecimento. Vocês mesmos não entraram e impediram os que estavam entrando”.",
    "notas": [],
    "referencias": []
   },
@@ -4262,14 +4262,14 @@
   {
    "capitulo": 12,
    "versiculo": 4,
-   "texto": "Eu digo a vocês, meus amigos: não tenham medo dos que matam o corpo e depois disso não podem fazer mais nada.",
+   "texto": "Eu digo a vocês, meus amigos, que não tenham medo dos que matam o corpo e depois disso não podem fazer mais nada.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 5,
-   "texto": "Eu lhes mostrarei de quem vocês devem ter medo: tenham medo daquele que, depois de matar, tem autoridade para jogar no inferno. Sim, eu lhes digo: desse tenham medo.",
+   "texto": "Vou lhes mostrar de quem vocês devem ter medo. Tenham medo daquele que, depois de matar, tem autoridade para jogar no inferno. Sim, eu lhes digo, é desse que devem ter medo.",
    "notas": [
     "Gr.: Geena, nome de um vale junto a Jerusalém que virou símbolo do castigo final."
    ],
@@ -4287,14 +4287,14 @@
   {
    "capitulo": 12,
    "versiculo": 7,
-   "texto": "Pelo contrário, até os cabelos da cabeça de vocês estão todos contados. Não tenham medo: vocês valem mais do que muitos pardais.",
+   "texto": "Pelo contrário, até os cabelos da cabeça de vocês estão todos contados. Não tenham medo! Vocês valem mais do que muitos pardais.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 8,
-   "texto": "Eu lhes digo: todo aquele que me confessar diante das pessoas, também o Filho do Homem o confessará diante dos anjos de Deus.",
+   "texto": "Eu lhes digo que todo aquele que me confessar diante das pessoas, também o Filho do Homem o confessará diante dos anjos de Deus.",
    "notas": [],
    "referencias": []
   },
@@ -4315,7 +4315,7 @@
   {
    "capitulo": 12,
    "versiculo": 11,
-   "texto": "Quando levarem vocês às sinagogas, aos governantes e às autoridades, não se preocupem com o modo de se defender, nem com o que dizer em sua defesa, nem com o que vão falar.",
+   "texto": "Quando levarem vocês às sinagogas, aos governantes e às autoridades, não se preocupem com o modo ou as palavras com que vão se defender, nem com o que vão dizer.",
    "notas": [],
    "referencias": []
   },
@@ -4336,35 +4336,35 @@
   {
    "capitulo": 12,
    "versiculo": 14,
-   "texto": "Mas ele lhe disse: “Homem, quem me pôs como juiz ou repartidor entre vocês?”.",
+   "texto": "“Homem, quem me pôs como juiz ou repartidor entre vocês?”, respondeu ele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 15,
-   "texto": "E disse a eles: “Tenham cuidado e se guardem de toda ganância, porque a vida de uma pessoa não depende dos bens que ela tem, mesmo que tenha muitos”.",
+   "texto": "E disse a eles: “Tenham cuidado e se guardem de toda ganância, porque a vida de uma pessoa não depende dos bens que ela tem, por muitos que sejam”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 16,
-   "texto": "E lhes contou uma parábola: “As terras de um homem rico produziram muito.",
+   "texto": "E lhes contou uma parábola: “As terras de um homem rico produziram muito,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 17,
-   "texto": "E ele pensava consigo mesmo: ‘O que vou fazer, já que não tenho onde guardar a minha colheita?’.",
+   "texto": "e ele pensava consigo mesmo: ‘O que vou fazer, já que não tenho onde guardar a minha colheita?’",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 18,
-   "texto": "Então disse: ‘Vou fazer isto: vou derrubar os meus celeiros e construir outros maiores, e ali vou guardar todo o meu trigo e os meus bens.",
+   "texto": "Então disse: ‘Vou fazer isto: derrubar os meus celeiros, construir outros maiores e guardar ali todo o meu trigo e os meus bens.",
    "notas": [],
    "referencias": []
   },
@@ -4380,7 +4380,7 @@
   {
    "capitulo": 12,
    "versiculo": 20,
-   "texto": "Mas Deus lhe disse: ‘Insensato! Nesta noite vão pedir de volta a sua vida. E as coisas que você preparou, de quem serão?’.",
+   "texto": "Mas Deus lhe disse: ‘Insensato! Nesta noite vão pedir de volta a sua vida. E o que você preparou, para quem ficará?’",
    "notas": [
     "A palavra grega é a mesma para alma e vida, aqui e nos versículos 22 e 23."
    ],
@@ -4396,28 +4396,28 @@
   {
    "capitulo": 12,
    "versiculo": 22,
-   "texto": "Jesus disse aos seus discípulos: “Por isso eu lhes digo: não se preocupem com a vida, com o que vão comer, nem com o corpo, com o que vão vestir.",
+   "texto": "Jesus disse aos seus discípulos: “Por isso eu lhes digo que não se preocupem com a vida, com o que vão comer, nem com o corpo, com o que vão vestir.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 23,
-   "texto": "Pois a vida vale mais do que o alimento, e o corpo vale mais do que a roupa.",
+   "texto": "Pois a vida vale mais do que o alimento, e o corpo, mais do que a roupa.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 24,
-   "texto": "Observem os corvos: eles não semeiam nem colhem, não têm depósito nem celeiro, e Deus os alimenta. E vocês valem muito mais do que os pássaros!",
+   "texto": "Observem os corvos, que não semeiam nem colhem, não têm depósito nem celeiro, e Deus os alimenta. E vocês valem muito mais do que os pássaros!",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 25,
-   "texto": "Qual de vocês, com as suas preocupações, pode acrescentar uma hora à duração da sua vida?",
+   "texto": "Qual de vocês, por mais que se preocupe, pode acrescentar uma hora à duração da sua vida?",
    "notas": [
     "Ou: um côvado à sua altura. O côvado tinha uns 45 centímetros."
    ],
@@ -4433,7 +4433,7 @@
   {
    "capitulo": 12,
    "versiculo": 27,
-   "texto": "Observem como crescem os lírios: eles não trabalham nem fiam. Mas eu lhes digo que nem Salomão, em toda a sua glória, se vestiu como um deles.",
+   "texto": "Observem como crescem os lírios, que não trabalham nem fiam. Mas eu lhes digo que nem Salomão, em toda a sua glória, se vestiu como um deles.",
    "notas": [],
    "referencias": []
   },
@@ -4454,14 +4454,14 @@
   {
    "capitulo": 12,
    "versiculo": 30,
-   "texto": "Porque as nações do mundo é que buscam todas essas coisas, e o Pai de vocês sabe que vocês precisam delas.",
+   "texto": "Porque as nações do mundo é que buscam todas essas coisas, e o Pai de vocês sabe que vocês precisam disso.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 31,
-   "texto": "Mas busquem o Reino dele, e essas coisas lhes serão acrescentadas.",
+   "texto": "Mas busquem o Reino dele, e isso lhes será acrescentado.",
    "notas": [],
    "referencias": []
   },
@@ -4475,7 +4475,7 @@
   {
    "capitulo": 12,
    "versiculo": 33,
-   "texto": "Vendam os seus bens e deem aos pobres. Façam para vocês bolsas que não envelhecem, um tesouro nos céus que não se acaba, onde ladrão não chega perto e traça não destrói.",
+   "texto": "Vendam os seus bens e deem aos pobres. Façam para vocês bolsas que não envelhecem, um tesouro nos céus que não se acaba, onde o ladrão não chega perto nem a traça destrói.",
    "notas": [],
    "referencias": []
   },
@@ -4505,7 +4505,7 @@
   {
    "capitulo": 12,
    "versiculo": 37,
-   "texto": "Felizes aqueles escravos que o senhor, quando vier, encontrar vigiando! Em verdade eu lhes digo: ele se vestirá para servir, fará que se sentem à mesa e virá servi-los.",
+   "texto": "Felizes aqueles escravos que o senhor, quando vier, encontrar vigiando! Em verdade eu lhes digo que ele se vestirá para servir, os fará sentar à mesa e virá servi-los.",
    "notas": [],
    "referencias": []
   },
@@ -4528,14 +4528,14 @@
   {
    "capitulo": 12,
    "versiculo": 40,
-   "texto": "Estejam prontos vocês também, porque o Filho do Homem virá na hora em que vocês não esperam”.",
+   "texto": "Estejam prontos vocês também, porque o Filho do Homem virá na hora em que não esperam”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 41,
-   "texto": "Pedro perguntou: “Senhor, está contando essa parábola para nós ou também para todos?”.",
+   "texto": "Pedro perguntou: “Senhor, está contando essa parábola para nós ou também para todos?”",
    "notas": [],
    "referencias": []
   },
@@ -4549,21 +4549,21 @@
   {
    "capitulo": 12,
    "versiculo": 43,
-   "texto": "Feliz é aquele escravo a quem o seu senhor, quando vier, encontrar fazendo assim!",
+   "texto": "Feliz é aquele escravo a quem o senhor, quando vier, encontrar fazendo assim!",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 44,
-   "texto": "Eu lhes digo de verdade: o senhor o encarregará de todos os seus bens.",
+   "texto": "Eu lhes digo de verdade que o senhor o encarregará de todos os seus bens.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 45,
-   "texto": "Mas, se aquele escravo disser no coração: ‘O meu senhor está demorando para vir’, e começar a bater nos servos e nas servas, a comer, a beber e a se embriagar,",
+   "texto": "Mas, se aquele escravo disser no coração: ‘O meu senhor está demorando para vir’, e começar a bater nos servos e nas servas e a comer, beber e se embriagar,",
    "notas": [],
    "referencias": []
   },
@@ -4577,14 +4577,14 @@
   {
    "capitulo": 12,
    "versiculo": 47,
-   "texto": "O escravo que conhece a vontade do seu senhor e não se prepara nem faz o que ele quer receberá muitos açoites.",
+   "texto": "O escravo que conhece a vontade do seu senhor, mas não se prepara nem faz o que ele quer, receberá muitos açoites.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 48,
-   "texto": "Mas quem não a conhece e faz coisas que merecem castigo receberá poucos açoites. A todo aquele a quem muito foi dado, muito será pedido; e a quem muito foi confiado, ainda mais será exigido.",
+   "texto": "Mas quem não a conhece e faz coisas que merecem castigo receberá poucos. A todo aquele a quem muito foi dado, muito será pedido, e a quem muito foi confiado, ainda mais será exigido.",
    "notas": [],
    "referencias": []
   },
@@ -4612,7 +4612,7 @@
   {
    "capitulo": 12,
    "versiculo": 52,
-   "texto": "Pois, de agora em diante, numa casa haverá cinco pessoas divididas: três contra duas e duas contra três.",
+   "texto": "Pois, de agora em diante, numa casa de cinco pessoas haverá divisão, três contra duas e duas contra três.",
    "notas": [],
    "referencias": []
   },
@@ -4642,7 +4642,7 @@
   {
    "capitulo": 12,
    "versiculo": 56,
-   "texto": "Hipócritas! Vocês sabem interpretar a aparência da terra e do céu. Mas como é que não sabem interpretar este tempo?",
+   "texto": "Hipócritas! Vocês sabem interpretar a aparência da terra e do céu, mas como é que não sabem interpretar este tempo?",
    "notas": [],
    "referencias": []
   },
@@ -4656,14 +4656,14 @@
   {
    "capitulo": 12,
    "versiculo": 58,
-   "texto": "Pois, quando você for com o seu adversário à autoridade, esforce-se no caminho para se livrar dele, para que ele não o arraste até o juiz, e o juiz não o entregue ao guarda, e o guarda não o jogue na prisão.",
+   "texto": "Pois, quando você for com o seu adversário à autoridade, esforce-se no caminho para se livrar dele, para que ele não o arraste até o juiz, o juiz não o entregue ao guarda, e o guarda não o jogue na prisão.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 59,
-   "texto": "Eu lhe digo: você não sairá de lá enquanto não pagar o último centavo”.",
+   "texto": "Eu lhe digo que você não sairá de lá enquanto não pagar o último centavo”.",
    "notas": [
     "Gr.: lepto, a menor moeda que havia."
    ],
@@ -4681,7 +4681,7 @@
   {
    "capitulo": 13,
    "versiculo": 2,
-   "texto": "Jesus lhes respondeu: “Vocês pensam que esses galileus eram mais pecadores do que todos os outros galileus, por terem sofrido isso?",
+   "texto": "Jesus lhes respondeu: “Vocês pensam que esses galileus eram mais pecadores do que todos os outros, por terem sofrido isso?",
    "notas": [],
    "referencias": []
   },
@@ -4695,7 +4695,7 @@
   {
    "capitulo": 13,
    "versiculo": 4,
-   "texto": "Ou vocês pensam que aqueles dezoito que a torre de Siloé matou, quando caiu sobre eles, eram mais culpados do que todos os outros moradores de Jerusalém?",
+   "texto": "Ou pensam que aqueles dezoito sobre os quais caiu a torre de Siloé, matando-os, eram mais culpados do que todos os outros moradores de Jerusalém?",
    "notas": [],
    "referencias": []
   },
@@ -4730,7 +4730,7 @@
   {
    "capitulo": 13,
    "versiculo": 9,
-   "texto": "Se ela der fruto no futuro, muito bem; se não, o senhor a cortará’”.",
+   "texto": "Se ela der fruto no futuro, muito bem. Se não, o senhor a cortará’”.",
    "notas": [],
    "referencias": []
   },
@@ -4744,7 +4744,7 @@
   {
    "capitulo": 13,
    "versiculo": 11,
-   "texto": "Estava ali uma mulher que tinha, havia dezoito anos, um espírito que a deixava doente. Ela andava encurvada e não conseguia se endireitar de modo nenhum.",
+   "texto": "Estava ali uma mulher que havia dezoito anos tinha um espírito que a deixava doente. Andava encurvada e não conseguia se endireitar de modo nenhum.",
    "notas": [],
    "referencias": []
   },
@@ -4781,7 +4781,7 @@
   {
    "capitulo": 13,
    "versiculo": 16,
-   "texto": "E esta mulher, que é filha de Abraão e que Satanás amarrou há dezoito anos, não devia ser solta dessa amarra no dia de sábado?”.",
+   "texto": "E esta mulher, que é filha de Abraão e que Satanás amarrou há dezoito anos, não devia ser solta dessa amarra no dia de sábado?”",
    "notas": [],
    "referencias": []
   },
@@ -4795,7 +4795,7 @@
   {
    "capitulo": 13,
    "versiculo": 18,
-   "texto": "Então Jesus dizia: “A que o Reino de Deus é semelhante, e a que vou compará-lo?",
+   "texto": "Então Jesus dizia: “Com que se parece o Reino de Deus? A que vou compará-lo?",
    "notas": [],
    "referencias": []
   },
@@ -4834,7 +4834,7 @@
   {
    "capitulo": 13,
    "versiculo": 23,
-   "texto": "Alguém lhe perguntou: “Senhor, são poucos os que são salvos?”. Ele lhes disse:",
+   "texto": "Alguém lhe perguntou: “Senhor, são poucos os que são salvos?” Ele lhes disse:",
    "notas": [],
    "referencias": []
   },
@@ -4848,7 +4848,7 @@
   {
    "capitulo": 13,
    "versiculo": 25,
-   "texto": "Depois que o dono da casa se levantar e trancar a porta, vocês começarão a ficar do lado de fora, a bater à porta e a dizer: ‘Senhor, abra para nós!’. E ele lhes responderá: ‘Não sei de onde vocês são’.",
+   "texto": "Depois que o dono da casa se levantar e trancar a porta, vocês, do lado de fora, começarão a bater à porta e a dizer: ‘Senhor, abra para nós!’ E ele lhes responderá: ‘Não sei de onde vocês são’.",
    "notas": [],
    "referencias": []
   },
@@ -4887,14 +4887,14 @@
   {
    "capitulo": 13,
    "versiculo": 30,
-   "texto": "E há últimos que serão primeiros, e há primeiros que serão últimos”.",
+   "texto": "E há últimos que serão primeiros, e primeiros que serão últimos”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 31,
-   "texto": "Naquela mesma hora, alguns fariseus se aproximaram e disseram a Jesus: “Saia e vá embora daqui, porque Herodes quer matar o senhor”.",
+   "texto": "Naquela mesma hora, alguns fariseus se aproximaram e disseram a Jesus: “Saia daqui e vá embora, porque Herodes quer matar o senhor”.",
    "notas": [],
    "referencias": []
   },
@@ -4950,7 +4950,7 @@
   {
    "capitulo": 14,
    "versiculo": 3,
-   "texto": "Jesus perguntou aos especialistas na lei e aos fariseus: “É permitido ou não curar no sábado?”.",
+   "texto": "Jesus perguntou aos especialistas na lei e aos fariseus: “É permitido ou não curar no sábado?”",
    "notas": [],
    "referencias": []
   },
@@ -4964,7 +4964,7 @@
   {
    "capitulo": 14,
    "versiculo": 5,
-   "texto": "E lhes disse: “Se o filho ou o boi de um de vocês cair num poço no dia de sábado, quem não vai tirá-lo logo de lá?”.",
+   "texto": "E lhes disse: “Quem de vocês, se o seu filho ou o seu boi cair num poço no dia de sábado, não vai tirá-lo logo de lá?”",
    "notas": [
     "Alguns manuscritos: o jumento"
    ],
@@ -4973,7 +4973,7 @@
   {
    "capitulo": 14,
    "versiculo": 6,
-   "texto": "E eles não conseguiram responder a isso.",
+   "texto": "E a isso eles não conseguiram responder.",
    "notas": [],
    "referencias": []
   },
@@ -4994,14 +4994,14 @@
   {
    "capitulo": 14,
    "versiculo": 9,
-   "texto": "e que venha aquele que convidou os dois e lhe diga: ‘Dê o lugar a este homem’. Então você, envergonhado, irá ocupar o último lugar.",
+   "texto": "e que venha aquele que convidou os dois e lhe diga: ‘Dê o lugar a este homem’. Então, envergonhado, você irá ocupar o último lugar.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 10,
-   "texto": "Mas, quando for convidado, vá se sentar no último lugar, para que, quando vier quem o convidou, ele lhe diga: ‘Amigo, venha mais para cima’. Então você receberá honra diante de todos os que estiverem à mesa.",
+   "texto": "Mas, quando for convidado, vá se sentar no último lugar, para que, ao chegar, quem o convidou lhe diga: ‘Amigo, venha mais para cima’. Então você será honrado diante de todos os que estiverem à mesa.",
    "notas": [],
    "referencias": [
     "Provérbios 25:6-7"
@@ -5017,7 +5017,7 @@
   {
    "capitulo": 14,
    "versiculo": 12,
-   "texto": "Jesus disse também a quem o tinha convidado: “Quando você der um almoço ou um jantar, não chame os seus amigos, nem os seus irmãos, nem os seus parentes, nem vizinhos ricos, para que não aconteça que eles também o convidem, e você seja recompensado.",
+   "texto": "Jesus disse também a quem o tinha convidado: “Quando você der um almoço ou um jantar, não chame os seus amigos, os seus irmãos, os seus parentes nem vizinhos ricos, para não acontecer que eles também convidem você, e essa seja a sua recompensa.",
    "notas": [],
    "referencias": []
   },
@@ -5031,14 +5031,14 @@
   {
    "capitulo": 14,
    "versiculo": 14,
-   "texto": "e você será feliz, porque eles não têm com que recompensá-lo. Pois você será recompensado na ressurreição dos justos”.",
+   "texto": "e você será feliz, porque eles não têm com que recompensá-lo. Pois a sua recompensa virá na ressurreição dos justos”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 15,
-   "texto": "Ao ouvir isso, um dos que estavam à mesa disse a Jesus: “Feliz quem comer no Reino de Deus!”.",
+   "texto": "Ao ouvir isso, um dos que estavam à mesa disse a Jesus: “Feliz quem comer no Reino de Deus!”",
    "notas": [],
    "referencias": []
   },
@@ -5080,21 +5080,21 @@
   {
    "capitulo": 14,
    "versiculo": 21,
-   "texto": "O escravo voltou e contou isso ao seu senhor. Então o dono da casa ficou irado e disse ao seu escravo: ‘Vá depressa às ruas e aos becos da cidade e traga para cá os pobres, os aleijados, os cegos e os mancos’.",
+   "texto": "O escravo voltou e contou isso ao seu senhor. Então o dono da casa, irado, lhe disse: ‘Vá depressa às ruas e aos becos da cidade e traga para cá os pobres, os aleijados, os cegos e os mancos’.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 22,
-   "texto": "Depois o escravo disse: ‘Senhor, foi feito o que o senhor mandou, e ainda há lugar’.",
+   "texto": "‘Senhor’, disse depois o escravo, ‘foi feito o que o senhor mandou, e ainda há lugar’.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 23,
-   "texto": "O senhor disse ao escravo: ‘Vá aos caminhos e às cercas e obrigue as pessoas a entrar, para que a minha casa fique cheia.",
+   "texto": "Então o senhor lhe disse: ‘Vá aos caminhos e às cercas e obrigue as pessoas a entrar, para que a minha casa fique cheia.",
    "notas": [],
    "referencias": []
   },
@@ -5115,7 +5115,7 @@
   {
    "capitulo": 14,
    "versiculo": 26,
-   "texto": "“Se alguém vem a mim e não odeia o seu pai, a sua mãe, a sua mulher, os seus filhos, os seus irmãos, as suas irmãs e até a sua própria vida, não pode ser meu discípulo.",
+   "texto": "“Se alguém vem a mim e não odeia o pai, a mãe, a mulher, os filhos, os irmãos, as irmãs e até a própria vida, não pode ser meu discípulo.",
    "notas": [
     "Era um modo de falar para dizer que se ama menos. Ver Gênesis 29:30-31 e Mateus 10:37."
    ],
@@ -5131,7 +5131,7 @@
   {
    "capitulo": 14,
    "versiculo": 28,
-   "texto": "De fato, quem de vocês, se quiser construir uma torre, não vai primeiro se sentar e calcular o custo, para ver se tem com que terminar?",
+   "texto": "De fato, quem de vocês, querendo construir uma torre, não se senta primeiro para calcular o custo e ver se tem com que terminar?",
    "notas": [],
    "referencias": []
   },
@@ -5152,7 +5152,7 @@
   {
    "capitulo": 14,
    "versiculo": 31,
-   "texto": "Ou que rei, ao sair para guerrear contra outro rei, não se senta primeiro para decidir se com dez mil homens pode enfrentar quem vem contra ele com vinte mil?",
+   "texto": "Ou que rei, ao sair para guerrear contra outro, não se senta primeiro para decidir se com dez mil homens pode enfrentar quem vem contra ele com vinte mil?",
    "notas": [],
    "referencias": []
   },
@@ -5166,21 +5166,21 @@
   {
    "capitulo": 14,
    "versiculo": 33,
-   "texto": "Assim, pois, qualquer um de vocês que não renuncia a tudo o que tem não pode ser meu discípulo.",
+   "texto": "Assim, qualquer um de vocês que não renuncia a tudo o que tem não pode ser meu discípulo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 34,
-   "texto": "O sal, então, é bom; mas, se até o sal perder o sabor, com que será temperado?",
+   "texto": "O sal, então, é bom. Mas, se até ele perder o sabor, com que será temperado?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 35,
-   "texto": "Não serve nem para a terra nem para o monte de esterco; é jogado fora. Quem tem ouvidos para ouvir, ouça”.",
+   "texto": "Não serve nem para a terra nem para o monte de esterco, e é jogado fora. Quem tem ouvidos para ouvir, ouça”.",
    "notas": [],
    "referencias": []
   },
@@ -5208,7 +5208,7 @@
   {
    "capitulo": 15,
    "versiculo": 4,
-   "texto": "“Que homem entre vocês, se tiver cem ovelhas e perder uma delas, não deixa as noventa e nove no deserto e vai atrás da que está perdida, até encontrá-la?",
+   "texto": "“Que homem entre vocês, se tiver cem ovelhas e perder uma, não deixa as noventa e nove no deserto e vai atrás da que está perdida, até encontrá-la?",
    "notas": [],
    "referencias": []
   },
@@ -5287,7 +5287,7 @@
   {
    "capitulo": 15,
    "versiculo": 15,
-   "texto": "Então foi se pôr a serviço de um dos cidadãos daquela terra, que o mandou para os seus campos cuidar de porcos.",
+   "texto": "Então foi se pôr a serviço de um dos cidadãos dali, que o mandou para os seus campos cuidar de porcos.",
    "notas": [],
    "referencias": []
   },
@@ -5311,7 +5311,7 @@
   {
    "capitulo": 15,
    "versiculo": 18,
-   "texto": "Vou me levantar e ir até o meu pai e lhe direi: Pai, pequei contra o céu e diante do senhor.",
+   "texto": "Vou me levantar, ir até o meu pai e dizer a ele: Pai, pequei contra o céu e diante do senhor.",
    "notas": [],
    "referencias": []
   },
@@ -5325,7 +5325,7 @@
   {
    "capitulo": 15,
    "versiculo": 20,
-   "texto": "Ele se levantou e foi até o pai. Quando ainda estava longe, o seu pai o viu e teve compaixão dele. Correu, abraçou-o e o beijou.",
+   "texto": "Ele se levantou e foi até o pai. Quando ainda estava longe, o pai o viu e teve compaixão dele. Correu, abraçou-o e o beijou.",
    "notas": [],
    "referencias": []
   },
@@ -5339,7 +5339,7 @@
   {
    "capitulo": 15,
    "versiculo": 22,
-   "texto": "Mas o pai disse aos seus escravos: ‘Depressa! Tragam a melhor roupa e vistam o meu filho. Ponham um anel no seu dedo e sandálias nos seus pés.",
+   "texto": "Mas o pai disse aos seus escravos: ‘Depressa! Tragam a melhor roupa e vistam o meu filho. Ponham-lhe um anel no dedo e sandálias nos pés.",
    "notas": [],
    "referencias": []
   },
@@ -5360,7 +5360,7 @@
   {
    "capitulo": 15,
    "versiculo": 25,
-   "texto": "O filho mais velho estava no campo. Quando voltava e chegou perto da casa, ouviu música e danças.",
+   "texto": "O filho mais velho estava no campo. Na volta, ao chegar perto da casa, ouviu música e danças.",
    "notas": [],
    "referencias": []
   },
@@ -5374,21 +5374,21 @@
   {
    "capitulo": 15,
    "versiculo": 27,
-   "texto": "Ele lhe disse: ‘O seu irmão chegou, e o seu pai matou o novilho gordo, porque o recebeu de volta com saúde’.",
+   "texto": "‘O seu irmão chegou’, disse ele, ‘e o seu pai matou o novilho gordo, porque o recebeu de volta com saúde’.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 28,
-   "texto": "Mas o filho mais velho ficou irado e não queria entrar. O seu pai saiu e insistia com ele.",
+   "texto": "Mas o filho mais velho ficou irado e não queria entrar. Então o pai saiu e insistia com ele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 29,
-   "texto": "Mas ele respondeu ao pai: ‘Veja, há tantos anos eu sirvo o senhor como um escravo e nunca desobedeci a uma ordem sua, e o senhor nunca me deu nem um cabrito para eu festejar com os meus amigos.",
+   "texto": "Mas ele respondeu ao pai: ‘Veja, há tantos anos eu o sirvo como um escravo, nunca desobedeci a uma ordem sua, e o senhor nunca me deu nem um cabrito para eu festejar com os meus amigos.",
    "notas": [],
    "referencias": []
   },
@@ -5416,21 +5416,21 @@
   {
    "capitulo": 16,
    "versiculo": 1,
-   "texto": "Jesus disse também aos discípulos: “Havia um homem rico que tinha um administrador, e lhe disseram que esse administrador estava desperdiçando os seus bens.",
+   "texto": "Jesus disse também aos discípulos: “Havia um homem rico cujo administrador foi acusado de desperdiçar os bens dele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 2,
-   "texto": "O homem rico o chamou e lhe disse: ‘O que é isto que ouço sobre você? Preste contas da sua administração, pois você já não pode ser administrador’.",
+   "texto": "O homem o chamou e lhe disse: ‘O que é isto que ouço sobre você? Preste contas da sua administração, pois você já não pode ser administrador’.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 3,
-   "texto": "O administrador disse consigo mesmo: ‘O que vou fazer, já que o meu senhor está me tirando a administração? Para cavar, não tenho força; de pedir esmola, tenho vergonha.",
+   "texto": "O administrador disse consigo mesmo: ‘O que vou fazer, já que o meu senhor está me tirando a administração? Para cavar, não tenho força, e de pedir esmola tenho vergonha.",
    "notas": [],
    "referencias": []
   },
@@ -5444,14 +5444,14 @@
   {
    "capitulo": 16,
    "versiculo": 5,
-   "texto": "Ele chamou um por um os que deviam ao seu senhor e disse ao primeiro: ‘Quanto você deve ao meu senhor?’.",
+   "texto": "Então chamou um por um os que deviam ao seu senhor. ‘Quanto você deve ao meu senhor?’, perguntou ao primeiro.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 6,
-   "texto": "Ele disse: ‘Cem barris de azeite’. O administrador lhe disse: ‘Pegue a sua conta, sente-se depressa e escreva cinquenta’.",
+   "texto": "‘Cem barris de azeite’, respondeu ele. O administrador lhe disse: ‘Pegue a sua conta, sente-se depressa e escreva cinquenta’.",
    "notas": [
     "Gr.: cem batos, uns 3.500 litros."
    ],
@@ -5460,7 +5460,7 @@
   {
    "capitulo": 16,
    "versiculo": 7,
-   "texto": "Depois perguntou a outro: ‘E você, quanto deve?’. Ele disse: ‘Cem medidas de trigo’. O administrador lhe disse: ‘Pegue a sua conta e escreva oitenta’.",
+   "texto": "Depois perguntou a outro: ‘E você, quanto deve?’ ‘Cem medidas de trigo’, respondeu o homem. Então lhe disse: ‘Pegue a sua conta e escreva oitenta’.",
    "notas": [
     "Gr.: cem coros, uns 35 mil litros."
    ],
@@ -5469,14 +5469,14 @@
   {
    "capitulo": 16,
    "versiculo": 8,
-   "texto": "E o senhor elogiou o administrador injusto, porque ele tinha agido com esperteza. Pois os filhos deste mundo são mais espertos no trato com a sua própria gente do que os filhos da luz.",
+   "texto": "E o senhor elogiou o administrador injusto, por ele ter agido com esperteza. Pois os filhos deste mundo são mais espertos no trato com a sua própria gente do que os filhos da luz.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 9,
-   "texto": "E eu lhes digo: usem as riquezas injustas para fazer amigos, para que, quando elas se acabarem, eles recebam vocês nas tendas eternas.",
+   "texto": "E eu lhes digo que usem as riquezas injustas para fazer amigos, a fim de que, quando elas se acabarem, eles recebam vocês nas tendas eternas.",
    "notas": [
     "Gr.: Mamom, palavra aramaica para as riquezas. Também nos versículos 11 e 13."
    ],
@@ -5506,7 +5506,7 @@
   {
    "capitulo": 16,
    "versiculo": 13,
-   "texto": "Nenhum servo pode servir a dois senhores. Pois ou odiará um e amará o outro, ou se apegará a um e desprezará o outro. Vocês não podem servir a Deus e ao Dinheiro”.",
+   "texto": "Nenhum servo pode servir a dois senhores, pois ou odiará um e amará o outro, ou se apegará a um e desprezará o outro. Vocês não podem servir a Deus e ao Dinheiro”.",
    "notas": [],
    "referencias": []
   },
@@ -5559,14 +5559,14 @@
   {
    "capitulo": 16,
    "versiculo": 20,
-   "texto": "E havia um pobre chamado Lázaro, que ficava deitado junto ao portão dele, coberto de feridas.",
+   "texto": "Junto ao portão dele ficava deitado um pobre chamado Lázaro, coberto de feridas,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 21,
-   "texto": "Ele tinha vontade de matar a fome com o que caía da mesa do rico, e até os cães vinham lamber as suas feridas.",
+   "texto": "que tinha vontade de matar a fome com o que caía da mesa do rico. E até os cães vinham lamber as suas feridas.",
    "notas": [],
    "referencias": []
   },
@@ -5598,7 +5598,7 @@
   {
    "capitulo": 16,
    "versiculo": 25,
-   "texto": "Mas Abraão disse: ‘Filho, lembre-se de que você recebeu os seus bens durante a vida, e Lázaro, do mesmo modo, recebeu os males. Agora ele é consolado aqui, e você está sofrendo.",
+   "texto": "Mas Abraão disse: ‘Filho, lembre-se de que você recebeu os seus bens durante a vida, e Lázaro, do mesmo modo, os males. Agora ele é consolado aqui, e você está sofrendo.",
    "notas": [],
    "referencias": []
   },
@@ -5612,7 +5612,7 @@
   {
    "capitulo": 16,
    "versiculo": 27,
-   "texto": "Ele disse: ‘Então eu lhe peço, pai, que mande Lázaro à casa do meu pai,",
+   "texto": "‘Então eu lhe peço, pai’, disse ele, ‘que mande Lázaro à casa do meu pai,",
    "notas": [],
    "referencias": []
   },
@@ -5626,14 +5626,14 @@
   {
    "capitulo": 16,
    "versiculo": 29,
-   "texto": "Abraão disse: ‘Eles têm Moisés e os Profetas. Que os ouçam’.",
+   "texto": "Abraão respondeu: ‘Eles têm Moisés e os Profetas. Que os ouçam’.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 30,
-   "texto": "Ele disse: ‘Não, pai Abraão! Mas, se alguém dentre os mortos for até eles, vão se arrepender’.",
+   "texto": "‘Não, pai Abraão!’, disse ele. ‘Mas, se alguém dentre os mortos for até eles, vão se arrepender’.",
    "notas": [],
    "referencias": []
   },
@@ -5661,21 +5661,21 @@
   {
    "capitulo": 17,
    "versiculo": 3,
-   "texto": "Tenham cuidado! Se o seu irmão pecar, repreenda-o; e, se ele se arrepender, perdoe-lhe.",
+   "texto": "Tenham cuidado! Se o seu irmão pecar, repreenda-o e, se ele se arrepender, perdoe-lhe.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 4,
-   "texto": "Se ele pecar contra você sete vezes no dia, e sete vezes voltar a você e disser: ‘Eu me arrependo’, perdoe-lhe”.",
+   "texto": "Se ele pecar contra você sete vezes no dia e sete vezes voltar a você, dizendo: ‘Eu me arrependo’, perdoe-lhe”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 5,
-   "texto": "Os apóstolos disseram ao Senhor: “Aumente a nossa fé!”.",
+   "texto": "Os apóstolos disseram ao Senhor: “Aumente a nossa fé!”",
    "notas": [],
    "referencias": []
   },
@@ -5696,7 +5696,7 @@
   {
    "capitulo": 17,
    "versiculo": 8,
-   "texto": "Não lhe dirá, pelo contrário: ‘Prepare o meu jantar, vista-se para servir e me sirva enquanto eu como e bebo; depois disso, você comerá e beberá’?",
+   "texto": "Não lhe dirá, pelo contrário: ‘Prepare o meu jantar, vista-se para servir e me sirva enquanto eu como e bebo. Depois disso, você comerá e beberá’?",
    "notas": [],
    "referencias": []
   },
@@ -5710,7 +5710,7 @@
   {
    "capitulo": 17,
    "versiculo": 10,
-   "texto": "Assim também vocês, quando fizerem tudo o que lhes foi mandado, digam: ‘Somos escravos inúteis; fizemos o que devíamos fazer’”.",
+   "texto": "Assim também vocês, quando fizerem tudo o que lhes foi mandado, digam: ‘Somos escravos inúteis. Fizemos o que devíamos fazer’”.",
    "notas": [
     "Isto é, sem direito a reclamar mérito."
    ],
@@ -5728,14 +5728,14 @@
   {
    "capitulo": 17,
    "versiculo": 12,
-   "texto": "Quando ele ia entrando num povoado, vieram ao seu encontro dez leprosos. Eles pararam ao longe",
+   "texto": "Quando ele ia entrando num povoado, vieram ao seu encontro dez leprosos, que pararam ao longe",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 13,
-   "texto": "e gritaram: “Jesus, Mestre, tenha misericórdia de nós!”.",
+   "texto": "e gritaram: “Jesus, Mestre, tenha misericórdia de nós!”",
    "notas": [],
    "referencias": []
   },
@@ -5772,7 +5772,7 @@
   {
    "capitulo": 17,
    "versiculo": 18,
-   "texto": "Não houve quem voltasse para dar glória a Deus, a não ser este estrangeiro?”.",
+   "texto": "Não houve quem voltasse para dar glória a Deus, a não ser este estrangeiro?”",
    "notas": [],
    "referencias": []
   },
@@ -5832,14 +5832,14 @@
   {
    "capitulo": 17,
    "versiculo": 26,
-   "texto": "Assim como aconteceu nos dias de Noé, assim será também nos dias do Filho do Homem:",
+   "texto": "Assim como aconteceu nos dias de Noé, assim será também nos dias do Filho do Homem.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 27,
-   "texto": "as pessoas comiam, bebiam, casavam-se e eram dadas em casamento, até o dia em que Noé entrou na arca. Então veio o dilúvio e destruiu todos.",
+   "texto": "As pessoas comiam, bebiam, casavam-se e eram dadas em casamento, até o dia em que Noé entrou na arca. Então veio o dilúvio e destruiu todos.",
    "notas": [],
    "referencias": [
     "Gênesis 7:6-23"
@@ -5848,7 +5848,7 @@
   {
    "capitulo": 17,
    "versiculo": 28,
-   "texto": "O mesmo aconteceu nos dias de Ló: as pessoas comiam, bebiam, compravam, vendiam, plantavam e construíam;",
+   "texto": "O mesmo aconteceu nos dias de Ló. As pessoas comiam, bebiam, compravam, vendiam, plantavam e construíam,",
    "notas": [],
    "referencias": []
   },
@@ -5887,30 +5887,30 @@
   {
    "capitulo": 17,
    "versiculo": 33,
-   "texto": "Quem procurar preservar a sua vida a perderá, e quem a perder a conservará.",
+   "texto": "Quem procurar preservar a sua vida vai perdê-la, e quem a perder vai conservá-la.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 34,
-   "texto": "Eu lhes digo que, naquela noite, duas pessoas estarão numa mesma cama: uma será levada, e a outra, deixada.",
+   "texto": "Eu lhes digo que, naquela noite, duas pessoas estarão numa mesma cama. Uma será levada, e a outra, deixada.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 35,
-   "texto": "Duas mulheres estarão moendo juntas: uma será levada, e a outra, deixada”.",
+   "texto": "Duas mulheres estarão moendo juntas. Uma será levada, e a outra, deixada”.",
    "notas": [
-    "Alguns manuscritos acrescentam o versículo 36: Dois homens estarão no campo: um será levado, e o outro, deixado."
+    "Alguns manuscritos acrescentam o versículo 36: Dois homens estarão no campo. Um será levado, e o outro, deixado."
    ],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 37,
-   "texto": "Eles lhe perguntaram: “Onde, Senhor?”. Ele lhes disse: “Onde estiver o corpo, ali também se juntarão os abutres”.",
+   "texto": "“Onde, Senhor?”, perguntaram eles. Jesus lhes disse: “Onde estiver o corpo, ali também se juntarão os abutres”.",
    "notas": [
     "Gr.: as águias"
    ],
@@ -5972,7 +5972,7 @@
   {
    "capitulo": 18,
    "versiculo": 8,
-   "texto": "Eu lhes digo que ele lhes fará justiça depressa. Mas, quando o Filho do Homem vier, será que encontrará fé na terra?”.",
+   "texto": "Eu lhes digo que ele lhes fará justiça depressa. Mas, quando o Filho do Homem vier, será que encontrará fé na terra?”",
    "notas": [],
    "referencias": []
   },
@@ -5986,14 +5986,14 @@
   {
    "capitulo": 18,
    "versiculo": 10,
-   "texto": "“Dois homens subiram ao templo para orar: um era fariseu, e o outro, cobrador de impostos.",
+   "texto": "“Dois homens subiram ao templo para orar, um fariseu e um cobrador de impostos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 11,
-   "texto": "O fariseu, em pé, orava consigo mesmo assim: ‘Ó Deus, eu te agradeço porque não sou como as outras pessoas: assaltantes, injustos, adúlteros; nem mesmo como este cobrador de impostos.",
+   "texto": "O fariseu, em pé, orava consigo mesmo assim: ‘Ó Deus, eu te agradeço porque não sou como as outras pessoas, assaltantes, injustos, adúlteros, nem mesmo como este cobrador de impostos.",
    "notas": [
     "Ou: em pé, sozinho, orava"
    ],
@@ -6025,28 +6025,28 @@
   {
    "capitulo": 18,
    "versiculo": 15,
-   "texto": "Traziam a Jesus até os bebês, para que ele tocasse neles. Ao verem isso, os discípulos repreendiam quem os trazia.",
+   "texto": "Traziam a Jesus até os bebês, para que ele tocasse neles, mas os discípulos, ao verem isso, repreendiam quem os trazia.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 16,
-   "texto": "Mas Jesus chamou as crianças para perto e disse: “Deixem as crianças virem a mim e não as impeçam, pois o Reino de Deus é dos que são como elas.",
+   "texto": "Jesus, porém, chamou as crianças para perto e disse: “Deixem as crianças virem a mim e não as impeçam, porque o Reino de Deus é dos que são como elas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 17,
-   "texto": "Em verdade eu lhes digo: quem não receber o Reino de Deus como uma criança não entrará nele”.",
+   "texto": "Em verdade eu lhes digo que quem não receber o Reino de Deus como uma criança não entrará nele”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 18,
-   "texto": "Um líder perguntou a Jesus: “Bom Mestre, o que devo fazer para herdar a vida eterna?”.",
+   "texto": "Um líder perguntou a Jesus: “Bom Mestre, o que devo fazer para herdar a vida eterna?”",
    "notas": [],
    "referencias": []
   },
@@ -6060,7 +6060,7 @@
   {
    "capitulo": 18,
    "versiculo": 20,
-   "texto": "Você conhece os mandamentos: ‘Não cometa adultério; não mate; não furte; não dê falso testemunho; honre o seu pai e a sua mãe’”.",
+   "texto": "Você conhece os mandamentos: ‘Não cometa adultério, não mate, não furte, não dê falso testemunho, honre o seu pai e a sua mãe’”.",
    "notas": [],
    "referencias": [
     "Êxodo 20:12-16; Deuteronômio 5:16-20"
@@ -6069,14 +6069,14 @@
   {
    "capitulo": 18,
    "versiculo": 21,
-   "texto": "Ele disse: “Tudo isso eu tenho guardado desde a minha juventude”.",
+   "texto": "“Tudo isso eu tenho guardado desde a minha juventude”, disse ele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 22,
-   "texto": "Ao ouvir isso, Jesus lhe disse: “Ainda lhe falta uma coisa: venda tudo o que tem e reparta com os pobres, e você terá um tesouro nos céus. Depois venha e siga-me”.",
+   "texto": "Ao ouvir isso, Jesus lhe disse: “Ainda lhe falta uma coisa. Venda tudo o que tem e reparta com os pobres, e terá um tesouro nos céus. Depois venha e siga-me”.",
    "notas": [],
    "referencias": []
   },
@@ -6104,7 +6104,7 @@
   {
    "capitulo": 18,
    "versiculo": 26,
-   "texto": "Os que ouviram disseram: “Então quem pode ser salvo?”.",
+   "texto": "Os que ouviram disseram: “Então quem pode ser salvo?”",
    "notas": [],
    "referencias": []
   },
@@ -6125,7 +6125,7 @@
   {
    "capitulo": 18,
    "versiculo": 29,
-   "texto": "Jesus lhes disse: “Em verdade eu lhes digo: não há ninguém que tenha deixado casa, mulher, irmãos, pais ou filhos por causa do Reino de Deus",
+   "texto": "Jesus lhes disse: “Em verdade eu lhes digo que não há ninguém que tenha deixado casa, mulher, irmãos, pais ou filhos por causa do Reino de Deus",
    "notas": [],
    "referencias": []
   },
@@ -6146,21 +6146,21 @@
   {
    "capitulo": 18,
    "versiculo": 32,
-   "texto": "Pois ele será entregue aos gentios. Vão zombar dele, insultá-lo e cuspir nele.",
+   "texto": "Pois ele será entregue aos gentios. Vão zombar dele, insultá-lo, cuspir nele,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 33,
-   "texto": "Vão açoitá-lo e matá-lo, e no terceiro dia ele ressuscitará”.",
+   "texto": "açoitá-lo e matá-lo, e no terceiro dia ele ressuscitará”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 34,
-   "texto": "Eles não entenderam nada disso. Essas palavras estavam escondidas deles, e não compreendiam o que lhes era dito.",
+   "texto": "Eles não entenderam nada disso. Essas palavras lhes estavam escondidas, e eles não compreendiam o que era dito.",
    "notas": [],
    "referencias": []
   },
@@ -6188,14 +6188,14 @@
   {
    "capitulo": 18,
    "versiculo": 38,
-   "texto": "Então ele gritou: “Jesus, Filho de Davi, tenha misericórdia de mim!”.",
+   "texto": "Então ele gritou: “Jesus, Filho de Davi, tenha misericórdia de mim!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 39,
-   "texto": "Os que iam à frente o repreendiam para que se calasse, mas ele gritava muito mais: “Filho de Davi, tenha misericórdia de mim!”.",
+   "texto": "Os que iam à frente o repreendiam para que se calasse, mas ele gritava muito mais: “Filho de Davi, tenha misericórdia de mim!”",
    "notas": [],
    "referencias": []
   },
@@ -6209,7 +6209,7 @@
   {
    "capitulo": 18,
    "versiculo": 41,
-   "texto": "“O que você quer que eu lhe faça?”. Ele disse: “Senhor, que eu volte a ver”.",
+   "texto": "“O que você quer que eu lhe faça?” “Senhor, que eu volte a ver”, respondeu ele.",
    "notas": [],
    "referencias": []
   },
@@ -6274,14 +6274,14 @@
   {
    "capitulo": 19,
    "versiculo": 7,
-   "texto": "Ao verem isso, todos se queixavam: “Ele foi se hospedar na casa de um homem pecador!”.",
+   "texto": "Ao verem isso, todos se queixavam: “Ele foi se hospedar na casa de um homem pecador!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 8,
-   "texto": "Mas Zaqueu se levantou e disse ao Senhor: “Veja, Senhor, eu dou a metade dos meus bens aos pobres; e, se tirei alguma coisa de alguém com acusações falsas, devolvo quatro vezes mais”.",
+   "texto": "Mas Zaqueu se levantou e disse ao Senhor: “Veja, Senhor, eu dou a metade dos meus bens aos pobres e, se tirei alguma coisa de alguém com acusações falsas, devolvo quatro vezes mais”.",
    "notas": [],
    "referencias": []
   },
@@ -6374,7 +6374,7 @@
   {
    "capitulo": 19,
    "versiculo": 21,
-   "texto": "Pois tive medo do senhor, porque é um homem severo: tira o que não pôs e colhe o que não semeou’.",
+   "texto": "Pois tive medo do senhor, porque é um homem severo, que tira o que não pôs e colhe o que não semeou’.",
    "notas": [],
    "referencias": []
   },
@@ -6388,7 +6388,7 @@
   {
    "capitulo": 19,
    "versiculo": 23,
-   "texto": "Então por que não pôs o meu dinheiro no banco? Quando eu voltasse, eu o receberia com juros’.",
+   "texto": "Então por que não pôs o meu dinheiro no banco? Quando eu voltasse, o receberia com juros’.",
    "notas": [],
    "referencias": []
   },
@@ -6409,7 +6409,7 @@
   {
    "capitulo": 19,
    "versiculo": 26,
-   "texto": "Ele respondeu: ‘Eu lhes digo que a todo aquele que tem será dado, mas de quem não tem, até o que tem será tirado.",
+   "texto": "Ele respondeu: ‘Eu lhes digo que a todo aquele que tem será dado, mas de quem não tem será tirado até o que tem.",
    "notas": [],
    "referencias": []
   },
@@ -6458,21 +6458,21 @@
   {
    "capitulo": 19,
    "versiculo": 33,
-   "texto": "Enquanto desamarravam o jumentinho, os donos dele lhes disseram: “Por que vocês estão desamarrando o jumentinho?”.",
+   "texto": "Enquanto desamarravam o jumentinho, os donos lhes disseram: “Por que vocês o estão desamarrando?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 34,
-   "texto": "Eles disseram: “O Senhor precisa dele”.",
+   "texto": "“O Senhor precisa dele”, responderam eles.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 35,
-   "texto": "Então o levaram a Jesus, jogaram as suas capas sobre o jumentinho e fizeram Jesus montar.",
+   "texto": "Então levaram o jumentinho a Jesus, jogaram as suas capas sobre o animal e fizeram Jesus montar.",
    "notas": [],
    "referencias": []
   },
@@ -6493,7 +6493,7 @@
   {
    "capitulo": 19,
    "versiculo": 38,
-   "texto": "Eles diziam: “Bendito o Rei que vem em nome do Senhor! Paz no céu e glória nas alturas!”.",
+   "texto": "Eles diziam: “Bendito o Rei que vem em nome do Senhor! Paz no céu e glória nas alturas!”",
    "notas": [],
    "referencias": [
     "Salmo 118:26"
@@ -6509,7 +6509,7 @@
   {
    "capitulo": 19,
    "versiculo": 40,
-   "texto": "Ele respondeu: “Eu lhes digo: se eles se calarem, as pedras vão gritar”.",
+   "texto": "Ele respondeu: “Eu lhes digo que, se eles se calarem, as pedras vão gritar”.",
    "notas": [],
    "referencias": []
   },
@@ -6537,21 +6537,21 @@
   {
    "capitulo": 19,
    "versiculo": 44,
-   "texto": "Eles a arrasarão, com os filhos que estiverem dentro de você, e não deixarão em você pedra sobre pedra, porque você não reconheceu o tempo em que Deus a visitou”.",
+   "texto": "Eles a arrasarão, com os filhos que estiverem dentro de você, e não deixarão pedra sobre pedra, porque você não reconheceu o tempo em que Deus a visitou”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 45,
-   "texto": "Jesus entrou no templo e começou a expulsar os que vendiam ali.",
+   "texto": "Jesus entrou no templo e começou a expulsar os que vendiam ali,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 46,
-   "texto": "Ele lhes disse: “Está escrito: ‘A minha casa será casa de oração’. Mas vocês fizeram dela um covil de assaltantes”.",
+   "texto": "dizendo-lhes: “Está escrito: ‘A minha casa será casa de oração’. Mas vocês fizeram dela um covil de assaltantes”.",
    "notas": [],
    "referencias": [
     "Isaías 56:7",
@@ -6584,7 +6584,7 @@
   {
    "capitulo": 20,
    "versiculo": 2,
-   "texto": "e lhe disseram: “Diga-nos com que autoridade você faz essas coisas. Ou quem lhe deu essa autoridade?”.",
+   "texto": "e lhe disseram: “Diga-nos com que autoridade você faz essas coisas. Ou quem lhe deu essa autoridade?”",
    "notas": [],
    "referencias": []
   },
@@ -6598,21 +6598,21 @@
   {
    "capitulo": 20,
    "versiculo": 4,
-   "texto": "o batismo de João era do céu ou dos homens?”.",
+   "texto": "o batismo de João era do céu ou dos homens?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 5,
-   "texto": "Eles discutiam entre si: “Se dissermos: ‘Do céu’, ele dirá: ‘Por que vocês não creram nele?’.",
+   "texto": "Eles discutiam entre si: “Se dissermos ‘do céu’, ele dirá: ‘Por que vocês não creram nele?’",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 6,
-   "texto": "Mas, se dissermos: ‘Dos homens’, todo o povo vai nos apedrejar, pois está convencido de que João era profeta”.",
+   "texto": "Mas, se dissermos ‘dos homens’, todo o povo vai nos apedrejar, pois está convencido de que João era profeta”.",
    "notas": [],
    "referencias": []
   },
@@ -6640,14 +6640,14 @@
   {
    "capitulo": 20,
    "versiculo": 10,
-   "texto": "No tempo da colheita, enviou um escravo aos lavradores, para que lhe dessem uma parte do fruto da vinha. Mas os lavradores o espancaram e o mandaram de volta de mãos vazias.",
+   "texto": "No tempo da colheita, enviou um escravo aos lavradores, para que lhe dessem uma parte do fruto da vinha. Mas eles o espancaram e o mandaram de volta de mãos vazias.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 11,
-   "texto": "Ele enviou ainda outro escravo, mas também a esse espancaram, humilharam e mandaram de volta de mãos vazias.",
+   "texto": "Enviou ainda outro escravo, e também a esse espancaram, humilharam e mandaram de volta de mãos vazias.",
    "notas": [],
    "referencias": []
   },
@@ -6682,7 +6682,7 @@
   {
    "capitulo": 20,
    "versiculo": 16,
-   "texto": "Ele virá, acabará com esses lavradores e dará a vinha a outros”. Ao ouvirem isso, eles disseram: “Longe disso!”.",
+   "texto": "Ele virá, acabará com esses lavradores e dará a vinha a outros”. Ao ouvirem isso, eles disseram: “Longe disso!”",
    "notas": [],
    "referencias": []
   },
@@ -6728,7 +6728,7 @@
   {
    "capitulo": 20,
    "versiculo": 22,
-   "texto": "É permitido que paguemos tributo a César ou não?”.",
+   "texto": "É permitido que paguemos tributo a César ou não?”",
    "notas": [
     "O imperador romano."
    ],
@@ -6744,14 +6744,14 @@
   {
    "capitulo": 20,
    "versiculo": 24,
-   "texto": "“Mostrem-me um denário. De quem é a imagem e a inscrição que ele tem?”. Eles disseram: “De César”.",
+   "texto": "“Mostrem-me um denário. De quem são a imagem e a inscrição que ele tem?” “De César”, responderam eles.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 25,
-   "texto": "Ele lhes disse: “Então deem a César o que é de César e a Deus o que é de Deus”.",
+   "texto": "Então ele lhes disse: “Pois deem a César o que é de César e a Deus o que é de Deus”.",
    "notas": [],
    "referencias": []
   },
@@ -6809,7 +6809,7 @@
   {
    "capitulo": 20,
    "versiculo": 33,
-   "texto": "Na ressurreição, então, de qual deles ela será mulher? Pois os sete foram casados com ela”.",
+   "texto": "Na ressurreição, então, de qual deles ela será mulher, já que os sete foram casados com ela?”",
    "notas": [],
    "referencias": []
   },
@@ -6890,7 +6890,7 @@
   {
    "capitulo": 20,
    "versiculo": 44,
-   "texto": "Portanto, Davi o chama de Senhor. Como, então, pode ser filho dele?”.",
+   "texto": "Portanto, Davi o chama de Senhor. Como, então, pode ser filho dele?”",
    "notas": [],
    "referencias": []
   },
@@ -6934,14 +6934,14 @@
   {
    "capitulo": 21,
    "versiculo": 3,
-   "texto": "E disse: “Eu lhes digo de verdade: esta viúva pobre pôs mais do que todos.",
+   "texto": "E disse: “Eu lhes digo de verdade que esta viúva pobre pôs mais do que todos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 4,
-   "texto": "Pois todos esses puseram, nas ofertas, do que lhes sobrava; ela, porém, da sua pobreza, pôs todo o sustento que tinha”.",
+   "texto": "Pois todos esses puseram nas ofertas do que lhes sobrava, mas ela, da sua pobreza, pôs todo o sustento que tinha”.",
    "notas": [],
    "referencias": []
   },
@@ -6955,14 +6955,14 @@
   {
    "capitulo": 21,
    "versiculo": 6,
-   "texto": "“Quanto a isso que vocês estão vendo, virão dias em que não ficará pedra sobre pedra que não seja derrubada”.",
+   "texto": "“Quanto a isso que vocês estão vendo, virão dias em que não ficará pedra sobre pedra. Tudo será derrubado”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 7,
-   "texto": "Eles lhe perguntaram: “Mestre, quando, então, vai ser isso? E qual será o sinal de que isso está para acontecer?”.",
+   "texto": "Eles lhe perguntaram: “Mestre, quando, então, vai ser isso? E qual será o sinal de que isso está para acontecer?”",
    "notas": [],
    "referencias": []
   },
@@ -6976,21 +6976,21 @@
   {
    "capitulo": 21,
    "versiculo": 9,
-   "texto": "Quando vocês ouvirem falar de guerras e revoltas, não se assustem. Pois é preciso que essas coisas aconteçam primeiro, mas o fim não virá logo”.",
+   "texto": "Quando ouvirem falar de guerras e revoltas, não se assustem. É preciso que isso aconteça primeiro, mas o fim não virá logo”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 10,
-   "texto": "Então lhes dizia: “Nação se levantará contra nação, e reino contra reino.",
+   "texto": "Então lhes dizia: “Nação se levantará contra nação, e reino, contra reino.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 11,
-   "texto": "Haverá grandes terremotos e, em vários lugares, fomes e pestes; haverá coisas terríveis e grandes sinais do céu.",
+   "texto": "Haverá grandes terremotos e, em vários lugares, fomes e pestes, além de coisas terríveis e grandes sinais do céu.",
    "notas": [],
    "referencias": []
   },
@@ -7027,14 +7027,14 @@
   {
    "capitulo": 21,
    "versiculo": 16,
-   "texto": "Vocês serão entregues até por pais, irmãos, parentes e amigos, e eles matarão alguns de vocês.",
+   "texto": "Vocês serão entregues até por pais, irmãos, parentes e amigos, e matarão alguns de vocês.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 17,
-   "texto": "E vocês serão odiados por todos por causa do meu nome.",
+   "texto": "Todos odiarão vocês por causa do meu nome.",
    "notas": [],
    "referencias": []
   },
@@ -7057,14 +7057,14 @@
   {
    "capitulo": 21,
    "versiculo": 20,
-   "texto": "Quando vocês virem Jerusalém cercada por exércitos, saibam que está próxima a sua devastação.",
+   "texto": "Quando vocês virem Jerusalém cercada por exércitos, saibam que a devastação dela está próxima.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 21,
-   "texto": "Então os que estiverem na Judeia fujam para os montes, os que estiverem dentro da cidade saiam, e os que estiverem nos campos não entrem nela.",
+   "texto": "Então os que estiverem na Judeia fujam para os montes, os de dentro da cidade saiam, e os dos campos não entrem nela.",
    "notas": [],
    "referencias": []
   },
@@ -7129,21 +7129,21 @@
   {
    "capitulo": 21,
    "versiculo": 30,
-   "texto": "Quando elas já começam a brotar, vocês veem isso e sabem por si mesmos que o verão já está perto.",
+   "texto": "Quando elas começam a brotar, vocês olham e sabem por si mesmos que o verão já está perto.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 31,
-   "texto": "Assim também vocês, quando virem essas coisas acontecendo, saibam que o Reino de Deus está perto.",
+   "texto": "Do mesmo modo, quando virem essas coisas acontecendo, saibam que o Reino de Deus está perto.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 32,
-   "texto": "Em verdade eu lhes digo: esta geração não passará até que tudo aconteça.",
+   "texto": "Em verdade eu lhes digo que esta geração não passará até que tudo aconteça.",
    "notas": [],
    "referencias": []
   },
@@ -7241,21 +7241,21 @@
   {
    "capitulo": 22,
    "versiculo": 8,
-   "texto": "Jesus enviou Pedro e João, dizendo: “Vão preparar a Páscoa para nós, para que a comamos”.",
+   "texto": "Jesus enviou Pedro e João, dizendo: “Vão nos preparar a Páscoa, para que a comamos”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 9,
-   "texto": "Eles lhe perguntaram: “Onde o senhor quer que a preparemos?”.",
+   "texto": "“Onde o senhor quer que a preparemos?”, perguntaram eles.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 10,
-   "texto": "Ele lhes disse: “Vejam, quando entrarem na cidade, um homem carregando um jarro de água vai se encontrar com vocês. Sigam esse homem até a casa em que ele entrar",
+   "texto": "Ele lhes disse: “Quando entrarem na cidade, um homem carregando um jarro de água vai se encontrar com vocês. Sigam-no até a casa em que ele entrar",
    "notas": [],
    "referencias": []
   },
@@ -7336,21 +7336,21 @@
   {
    "capitulo": 22,
    "versiculo": 21,
-   "texto": "Mas vejam: a mão de quem me trai está comigo à mesa.",
+   "texto": "Mas vejam, a mão de quem me trai está comigo à mesa.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 22,
-   "texto": "Pois o Filho do Homem vai, conforme o que foi determinado, mas ai daquele homem por quem ele é traído!”.",
+   "texto": "Pois o Filho do Homem vai, conforme o que foi determinado, mas ai daquele homem por quem ele é traído!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 23,
-   "texto": "Então eles começaram a perguntar entre si qual deles faria isso.",
+   "texto": "Então eles começaram a perguntar entre si quem dentre eles faria isso.",
    "notas": [],
    "referencias": []
   },
@@ -7403,7 +7403,7 @@
   {
    "capitulo": 22,
    "versiculo": 30,
-   "texto": "para que vocês comam e bebam à minha mesa, no meu Reino. E vocês se sentarão em tronos para julgar as doze tribos de Israel.",
+   "texto": "para que comam e bebam à minha mesa, no meu Reino. E vocês se sentarão em tronos, para julgar as doze tribos de Israel.",
    "notas": [],
    "referencias": []
   },
@@ -7433,28 +7433,28 @@
   {
    "capitulo": 22,
    "versiculo": 34,
-   "texto": "Jesus disse: “Eu lhe digo, Pedro: hoje o galo não cantará antes que você negue três vezes que me conhece”.",
+   "texto": "Jesus disse: “Eu lhe digo, Pedro, que hoje o galo não cantará antes que você negue três vezes que me conhece”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 35,
-   "texto": "E perguntou a eles: “Quando eu os enviei sem bolsa de dinheiro, sem sacola e sem sandálias, faltou alguma coisa a vocês?”. Eles disseram: “Nada”.",
+   "texto": "E perguntou a eles: “Quando eu os enviei sem bolsa de dinheiro, sem sacola e sem sandálias, faltou alguma coisa a vocês?” “Nada”, responderam.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 36,
-   "texto": "Ele lhes disse: “Mas agora, quem tem bolsa de dinheiro pegue-a, e também a sacola; e quem não tem espada venda a sua capa e compre uma.",
+   "texto": "Ele lhes disse: “Mas agora quem tem bolsa de dinheiro pegue-a, e também a sacola, e quem não tem espada venda a capa e compre uma.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 37,
-   "texto": "Pois eu lhes digo que é preciso que se cumpra em mim isto que está escrito: ‘E foi contado entre os transgressores’. De fato, o que se refere a mim está chegando ao fim”.",
+   "texto": "Pois eu lhes digo que precisa se cumprir em mim isto que está escrito: ‘E foi contado entre os transgressores’. De fato, o que se refere a mim está chegando ao fim”.",
    "notas": [
     "Ou: está se cumprindo"
    ],
@@ -7465,7 +7465,7 @@
   {
    "capitulo": 22,
    "versiculo": 38,
-   "texto": "Eles disseram: “Senhor, aqui estão duas espadas”. Ele lhes disse: “Basta!”.",
+   "texto": "“Senhor, aqui estão duas espadas”, disseram eles. “Basta!”, respondeu Jesus.",
    "notas": [
     "Ou: É o bastante"
    ],
@@ -7532,35 +7532,35 @@
   {
    "capitulo": 22,
    "versiculo": 47,
-   "texto": "Jesus ainda falava, quando chegou uma multidão. À frente dela vinha o homem chamado Judas, um dos doze. Ele se aproximou de Jesus para beijá-lo.",
+   "texto": "Jesus ainda falava quando chegou uma multidão. À frente dela vinha o homem chamado Judas, um dos doze, que se aproximou de Jesus para beijá-lo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 48,
-   "texto": "Mas Jesus lhe disse: “Judas, é com um beijo que você trai o Filho do Homem?”.",
+   "texto": "Mas Jesus lhe disse: “Judas, é com um beijo que você trai o Filho do Homem?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 49,
-   "texto": "Os que estavam com ele viram o que ia acontecer e disseram: “Senhor, vamos ferir com a espada?”.",
+   "texto": "Os que estavam com ele viram o que ia acontecer e disseram: “Senhor, vamos ferir com a espada?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 50,
-   "texto": "E um deles feriu o escravo do sumo sacerdote e lhe cortou a orelha direita.",
+   "texto": "E um deles feriu o escravo do sumo sacerdote, cortando-lhe a orelha direita.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 51,
-   "texto": "Mas Jesus respondeu: “Parem com isso!”. E tocou na orelha do homem e o curou.",
+   "texto": "Mas Jesus respondeu: “Parem com isso!” E, tocando na orelha do homem, o curou.",
    "notas": [
     "Ou: Deixem que cheguem até este ponto"
    ],
@@ -7590,7 +7590,7 @@
   {
    "capitulo": 22,
    "versiculo": 55,
-   "texto": "Acenderam um fogo no meio do pátio e se sentaram juntos, e Pedro se sentou no meio deles.",
+   "texto": "Acenderam um fogo no meio do pátio e se sentaram juntos, e Pedro ficou sentado entre eles.",
    "notas": [],
    "referencias": []
   },
@@ -7625,7 +7625,7 @@
   {
    "capitulo": 22,
    "versiculo": 60,
-   "texto": "Mas Pedro disse: “Homem, não sei do que você está falando”. No mesmo instante, enquanto ele ainda falava, um galo cantou.",
+   "texto": "“Homem, não sei do que você está falando”, disse Pedro. No mesmo instante, enquanto ele ainda falava, um galo cantou.",
    "notas": [],
    "referencias": []
   },
@@ -7639,7 +7639,7 @@
   {
    "capitulo": 22,
    "versiculo": 62,
-   "texto": "Ele saiu dali e chorou amargamente.",
+   "texto": "Saiu dali e chorou amargamente.",
    "notas": [],
    "referencias": []
   },
@@ -7653,14 +7653,14 @@
   {
    "capitulo": 22,
    "versiculo": 64,
-   "texto": "Cobriram-lhe os olhos e perguntavam: “Profetize: quem foi que bateu em você?”.",
+   "texto": "Cobriram-lhe os olhos e perguntavam: “Profetize! Quem foi que bateu em você?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 65,
-   "texto": "E diziam muitos outros insultos contra ele.",
+   "texto": "E lhe diziam muitos outros insultos.",
    "notas": [],
    "referencias": []
   },
@@ -7676,7 +7676,7 @@
   {
    "capitulo": 22,
    "versiculo": 67,
-   "texto": "Eles lhe disseram: “Se você é o Cristo, diga-nos”. Jesus lhes disse: “Se eu lhes disser, vocês não vão acreditar",
+   "texto": "Eles lhe disseram: “Se você é o Cristo, diga-nos”. Jesus respondeu: “Se eu lhes disser, vocês não vão acreditar",
    "notas": [],
    "referencias": []
   },
@@ -7699,14 +7699,14 @@
   {
    "capitulo": 22,
    "versiculo": 70,
-   "texto": "Todos perguntaram: “Então você é o Filho de Deus?”. Ele lhes disse: “Vocês estão dizendo que eu sou”.",
+   "texto": "“Então você é o Filho de Deus?”, perguntaram todos. “Vocês estão dizendo que eu sou”, respondeu ele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 71,
-   "texto": "Eles disseram: “Para que ainda precisamos de testemunho? Pois nós mesmos ouvimos da boca dele!”.",
+   "texto": "Eles disseram: “Para que ainda precisamos de testemunho? Pois nós mesmos ouvimos da boca dele!”",
    "notas": [],
    "referencias": []
   },
@@ -7729,7 +7729,7 @@
   {
    "capitulo": 23,
    "versiculo": 3,
-   "texto": "Pilatos lhe perguntou: “Você é o rei dos judeus?”. Jesus lhe respondeu: “O senhor está dizendo”.",
+   "texto": "Pilatos lhe perguntou: “Você é o rei dos judeus?” “O senhor está dizendo”, respondeu Jesus.",
    "notas": [],
    "referencias": []
   },
@@ -7764,7 +7764,7 @@
   {
    "capitulo": 23,
    "versiculo": 8,
-   "texto": "Herodes ficou muito alegre ao ver Jesus, pois fazia muito tempo que queria vê-lo, por ouvir falar dele, e esperava ver algum sinal feito por ele.",
+   "texto": "Herodes ficou muito alegre ao ver Jesus, pois fazia muito tempo que queria vê-lo, por ouvir falar dele, e esperava vê-lo fazer algum sinal.",
    "notas": [],
    "referencias": []
   },
@@ -7806,7 +7806,7 @@
   {
    "capitulo": 23,
    "versiculo": 14,
-   "texto": "e lhes disse: “Vocês me trouxeram este homem como alguém que desvia o povo. Eu o interroguei diante de vocês e não encontrei nele nenhuma culpa das coisas de que vocês o acusam.",
+   "texto": "e lhes disse: “Vocês me trouxeram este homem como alguém que desvia o povo. Eu o interroguei diante de vocês e não encontrei nele nenhuma das culpas de que o acusam.",
    "notas": [],
    "referencias": []
   },
@@ -7829,7 +7829,7 @@
   {
    "capitulo": 23,
    "versiculo": 18,
-   "texto": "Mas todos juntos gritaram: “Fora com este! Solte para nós Barrabás!”.",
+   "texto": "Mas todos juntos gritaram: “Fora com este! Solte para nós Barrabás!”",
    "notas": [],
    "referencias": []
   },
@@ -7850,7 +7850,7 @@
   {
    "capitulo": 23,
    "versiculo": 21,
-   "texto": "Mas eles gritavam: “Crucifique-o! Crucifique-o!”.",
+   "texto": "Mas eles gritavam: “Crucifique-o! Crucifique-o!”",
    "notas": [],
    "referencias": []
   },
@@ -7871,21 +7871,21 @@
   {
    "capitulo": 23,
    "versiculo": 24,
-   "texto": "Pilatos decidiu fazer o que eles pediam.",
+   "texto": "Pilatos decidiu fazer o que pediam.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 23,
    "versiculo": 25,
-   "texto": "Soltou o homem que eles pediam, o que tinha sido jogado na prisão por revolta e assassinato, e entregou Jesus à vontade deles.",
+   "texto": "Soltou aquele que tinha sido jogado na prisão por revolta e assassinato, o homem que eles pediam, e entregou Jesus à vontade deles.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 23,
    "versiculo": 26,
-   "texto": "Enquanto levavam Jesus, agarraram um homem que vinha do campo, Simão, de Cirene, e puseram a cruz sobre ele, para que a carregasse atrás de Jesus.",
+   "texto": "Enquanto levavam Jesus, agarraram um homem de Cirene, chamado Simão, que vinha do campo, e puseram a cruz sobre ele, para que a carregasse atrás de Jesus.",
    "notas": [],
    "referencias": []
   },
@@ -7922,7 +7922,7 @@
   {
    "capitulo": 23,
    "versiculo": 31,
-   "texto": "Porque, se fazem isso com a árvore verde, o que acontecerá com a seca?”.",
+   "texto": "Porque, se fazem isso com a árvore verde, o que acontecerá com a seca?”",
    "notas": [],
    "referencias": []
   },
@@ -7954,7 +7954,7 @@
   {
    "capitulo": 23,
    "versiculo": 35,
-   "texto": "O povo estava ali, olhando. Os líderes também zombavam: “Salvou outros; que salve a si mesmo, se é o Cristo de Deus, o Escolhido!”.",
+   "texto": "O povo estava ali, olhando. Os líderes também zombavam: “Salvou outros. Que salve a si mesmo, se é o Cristo de Deus, o Escolhido!”",
    "notas": [],
    "referencias": []
   },
@@ -7972,7 +7972,7 @@
   {
    "capitulo": 23,
    "versiculo": 37,
-   "texto": "e diziam: “Se você é o rei dos judeus, salve a si mesmo!”.",
+   "texto": "e diziam: “Se você é o rei dos judeus, salve a si mesmo!”",
    "notas": [],
    "referencias": []
   },
@@ -7986,7 +7986,7 @@
   {
    "capitulo": 23,
    "versiculo": 39,
-   "texto": "Um dos criminosos que estavam pendurados ali insultava Jesus: “Você não é o Cristo? Salve a si mesmo e a nós!”.",
+   "texto": "Um dos criminosos que estavam pendurados ali insultava Jesus: “Você não é o Cristo? Salve a si mesmo e a nós!”",
    "notas": [],
    "referencias": []
   },
@@ -8016,7 +8016,7 @@
   {
    "capitulo": 23,
    "versiculo": 43,
-   "texto": "Jesus lhe disse: “Em verdade eu lhe digo: hoje você estará comigo no paraíso”.",
+   "texto": "Jesus lhe disse: “Em verdade eu lhe digo que hoje você estará comigo no paraíso”.",
    "notas": [],
    "referencias": []
   },
@@ -8060,7 +8060,7 @@
   {
    "capitulo": 23,
    "versiculo": 48,
-   "texto": "Todas as multidões que tinham se reunido para ver aquilo, quando viram o que tinha acontecido, voltavam batendo no peito.",
+   "texto": "Todas as multidões que tinham se reunido para ver aquilo voltavam batendo no peito, depois de verem o que tinha acontecido.",
    "notas": [],
    "referencias": []
   },
@@ -8097,7 +8097,7 @@
   {
    "capitulo": 23,
    "versiculo": 53,
-   "texto": "Tirou-o da cruz, envolveu-o num lençol de linho e o pôs num túmulo cavado na rocha, onde ninguém tinha sido posto ainda.",
+   "texto": "Tirou-o da cruz, envolveu-o num lençol de linho e o pôs num túmulo cavado na rocha, onde ninguém ainda tinha sido posto.",
    "notas": [],
    "referencias": []
   },
@@ -8113,7 +8113,7 @@
   {
    "capitulo": 23,
    "versiculo": 55,
-   "texto": "As mulheres que tinham vindo com Jesus da Galileia seguiram José e viram o túmulo e como o corpo de Jesus foi posto nele.",
+   "texto": "As mulheres que tinham vindo com Jesus da Galileia seguiram José e viram o túmulo e como o corpo foi posto nele.",
    "notas": [],
    "referencias": []
   },
@@ -8159,14 +8159,14 @@
   {
    "capitulo": 24,
    "versiculo": 5,
-   "texto": "Elas ficaram com muito medo e baixaram o rosto para o chão. Mas eles lhes disseram: “Por que vocês procuram entre os mortos aquele que vive?",
+   "texto": "Com muito medo, elas baixaram o rosto para o chão. Eles lhes disseram: “Por que vocês procuram entre os mortos aquele que vive?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 24,
    "versiculo": 6,
-   "texto": "Ele não está aqui, mas ressuscitou. Lembrem-se do que ele lhes disse quando ainda estava na Galileia:",
+   "texto": "Ele não está aqui, mas ressuscitou. Lembrem-se do que ele lhes disse quando ainda estava na Galileia,",
    "notas": [],
    "referencias": []
   },
@@ -8245,21 +8245,21 @@
   {
    "capitulo": 24,
    "versiculo": 17,
-   "texto": "Ele lhes perguntou: “Que palavras são essas que vocês trocam enquanto andam?”. Eles pararam, com o rosto triste.",
+   "texto": "Ele lhes perguntou: “Que palavras são essas que vocês trocam enquanto andam?” Eles pararam, com o rosto triste.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 24,
    "versiculo": 18,
-   "texto": "Um deles, chamado Cleopas, lhe respondeu: “O senhor é o único visitante em Jerusalém que não sabe o que aconteceu ali nestes dias?”.",
+   "texto": "Um deles, chamado Cleopas, lhe respondeu: “O senhor é o único visitante em Jerusalém que não sabe o que aconteceu ali nestes dias?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 24,
    "versiculo": 19,
-   "texto": "Ele lhes perguntou: “O quê?”. Eles lhe disseram: “O que aconteceu com Jesus, o Nazareno. Ele foi um profeta poderoso em atos e em palavras diante de Deus e de todo o povo.",
+   "texto": "“O quê?”, perguntou ele. Eles responderam: “O que aconteceu com Jesus, o Nazareno, que foi um profeta poderoso em atos e em palavras diante de Deus e de todo o povo.",
    "notas": [],
    "referencias": []
   },
@@ -8280,14 +8280,14 @@
   {
    "capitulo": 24,
    "versiculo": 22,
-   "texto": "Além disso, algumas mulheres do nosso grupo nos deixaram espantados. Elas foram ao túmulo de madrugada",
+   "texto": "Além disso, algumas mulheres do nosso grupo nos deixaram espantados. Foram ao túmulo de madrugada",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 24,
    "versiculo": 23,
-   "texto": "e não encontraram o corpo dele. Voltaram dizendo que tinham visto anjos, numa visão, e que eles diziam que ele está vivo.",
+   "texto": "e não encontraram o corpo dele. Voltaram dizendo que tinham tido uma visão de anjos, que afirmam que ele está vivo.",
    "notas": [],
    "referencias": []
   },
@@ -8308,7 +8308,7 @@
   {
    "capitulo": 24,
    "versiculo": 26,
-   "texto": "Não era preciso que o Cristo sofresse essas coisas e entrasse na sua glória?”.",
+   "texto": "Não era preciso que o Cristo sofresse essas coisas e entrasse na sua glória?”",
    "notas": [],
    "referencias": []
   },
@@ -8329,7 +8329,7 @@
   {
    "capitulo": 24,
    "versiculo": 29,
-   "texto": "Mas eles insistiram: “Fique conosco, porque já é quase noite, e o dia já está no fim”. E ele entrou para ficar com eles.",
+   "texto": "Mas eles insistiram: “Fique conosco, porque já está anoitecendo, e o dia está no fim”. E ele entrou para ficar com eles.",
    "notas": [],
    "referencias": []
   },
@@ -8350,28 +8350,28 @@
   {
    "capitulo": 24,
    "versiculo": 32,
-   "texto": "E disseram um ao outro: “O nosso coração não estava ardendo dentro de nós quando ele nos falava no caminho e nos abria as Escrituras?”.",
+   "texto": "E disseram um ao outro: “O nosso coração não estava ardendo dentro de nós quando ele nos falava no caminho e nos abria as Escrituras?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 24,
    "versiculo": 33,
-   "texto": "Naquela mesma hora, eles se levantaram e voltaram a Jerusalém. Encontraram reunidos os onze e os que estavam com eles,",
+   "texto": "Naquela mesma hora, levantaram-se e voltaram a Jerusalém. Encontraram reunidos os onze e os que estavam com eles,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 24,
    "versiculo": 34,
-   "texto": "que diziam: “O Senhor ressuscitou mesmo e apareceu a Simão!”.",
+   "texto": "que diziam: “O Senhor ressuscitou mesmo e apareceu a Simão!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 24,
    "versiculo": 35,
-   "texto": "Então os dois contaram o que tinha acontecido no caminho e como ele foi reconhecido por eles no partir do pão.",
+   "texto": "Então os dois contaram o que tinha acontecido no caminho e como o reconheceram no partir do pão.",
    "notas": [],
    "referencias": []
   },
@@ -8394,14 +8394,14 @@
   {
    "capitulo": 24,
    "versiculo": 38,
-   "texto": "Ele lhes disse: “Por que vocês estão perturbados, e por que surgem dúvidas no coração de vocês?",
+   "texto": "Ele lhes disse: “Por que vocês estão perturbados, e por que surgem dúvidas no seu coração?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 24,
    "versiculo": 39,
-   "texto": "Vejam as minhas mãos e os meus pés: sou eu mesmo! Toquem em mim e vejam, porque um espírito não tem carne nem ossos, como vocês veem que eu tenho”.",
+   "texto": "Vejam as minhas mãos e os meus pés. Sou eu mesmo! Toquem em mim e vejam, porque um espírito não tem carne nem ossos, como vocês veem que eu tenho”.",
    "notas": [],
    "referencias": []
   },
@@ -8417,28 +8417,28 @@
   {
    "capitulo": 24,
    "versiculo": 41,
-   "texto": "Como eles, de tanta alegria, ainda não acreditavam e estavam admirados, ele lhes perguntou: “Vocês têm aqui alguma coisa para comer?”.",
+   "texto": "Como eles, de tanta alegria, ainda não acreditavam e estavam admirados, ele lhes perguntou: “Vocês têm aqui alguma coisa para comer?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 24,
    "versiculo": 42,
-   "texto": "Eles lhe deram um pedaço de peixe assado.",
+   "texto": "Eles lhe deram um pedaço de peixe assado,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 24,
    "versiculo": 43,
-   "texto": "Ele o pegou e comeu diante deles.",
+   "texto": "que ele pegou e comeu diante deles.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 24,
    "versiculo": 44,
-   "texto": "Depois lhes disse: “Estas são as palavras que eu lhes falei quando ainda estava com vocês: era preciso que se cumprisse tudo o que está escrito sobre mim na Lei de Moisés, nos Profetas e nos Salmos”.",
+   "texto": "Depois lhes disse: “Estas são as palavras que eu lhes falei quando ainda estava com vocês, que era preciso se cumprir tudo o que está escrito sobre mim na Lei de Moisés, nos Profetas e nos Salmos”.",
    "notas": [],
    "referencias": []
   },
@@ -8452,7 +8452,7 @@
   {
    "capitulo": 24,
    "versiculo": 46,
-   "texto": "E lhes disse: “Assim está escrito: que o Cristo sofreria e ressuscitaria dos mortos no terceiro dia,",
+   "texto": "E lhes disse: “Assim está escrito, que o Cristo sofreria e ressuscitaria dos mortos no terceiro dia,",
    "notas": [],
    "referencias": []
   },
