@@ -88,7 +88,7 @@ salmos 19-PSA Salmos Ps -
 proverbios 20-PRO Provérbios Prov -
 eclesiastes 21-ECC Eclesiastes Eccl 0.3
 cantico 22-SNG Cântico_dos_Cânticos Song -
-isaias 23-ISA Isaías Isa -
+isaias 23-ISA Isaías Isa 0.3
 jeremias 24-JER Jeremias Jer -
 lamentacoes 25-LAM Lamentações Lam 0.1
 ezequiel 26-EZK Ezequiel Ezek -
