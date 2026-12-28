@@ -25,6 +25,16 @@ O texto busca duas coisas ao mesmo tempo: dizer o que o original diz e soar como
 |:---:|:---:|:---:|:---:|:---:|
 | completa | Antigo e Novo Testamento | numeração das Bíblias em português | outras leituras e contexto | entre passagens ligadas |
 
+## Baixe
+
+A Bíblia inteira, pronta para usar. Escolha o formato e clique:
+
+| Baixar | Para quê |
+|---|---|
+| **[JSON](https://github.com/MatheusCrivellaro/traducao-publica/raw/main/baixar/traducao-publica-json.zip)** | fazer site, aplicativo ou robô |
+| **[Markdown](https://github.com/MatheusCrivellaro/traducao-publica/raw/main/baixar/traducao-publica-markdown.zip)** | ler, copiar e editar como texto comum |
+| **[USFM](https://github.com/MatheusCrivellaro/traducao-publica/raw/main/baixar/traducao-publica-usfm.zip)** | abrir no Paratext e em outros programas de tradução |
+
 ## Como é o texto
 
 > **Salmo 23:1-3**<br>
@@ -96,7 +106,7 @@ flowchart LR
 | copiar o texto formatado | [`texto/`](texto/README.md) (Markdown) |
 | importar no Paratext ou similar | [`usfm/`](usfm/) |
 
-Cada livro é um arquivo JSON, com a lista de versículos:
+Quer tudo de uma vez? [Baixe a Bíblia inteira](#baixe). Aqui no repositório, cada livro é um arquivo JSON, com a lista de versículos:
 
 ```python
 import json

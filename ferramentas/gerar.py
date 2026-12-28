@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
-"""Gera texto/<livro>/NN.md e json/<livro>.json a partir do USFM.
+"""Gera texto/<livro>/NN.md, json/<livro>.json e os pacotes de baixar/ a partir do USFM.
 
 Uso: python3 ferramentas/gerar.py            grava os arquivos
      python3 ferramentas/gerar.py --conferir falha se os arquivos estiverem desatualizados
 """
+import io
 import json
+import re
 import sys
+import zipfile
 
 from usfm import LIVROS, RAIZ, ler, versiculos
 
@@ -95,6 +98,65 @@ def arquivos():
         yield RAIZ / f"json/{nome}.json", json.dumps(dados, ensure_ascii=False, indent=1) + "\n"
 
 
+LEIA = """Tradução Pública (TP)
+A Bíblia em português do Brasil, em domínio público (CC0 1.0).
+Use, copie, altere, imprima ou venda. Não precisa pedir licença nem dar crédito.
+
+{conteudo}
+
+Versão mais nova e documentação:
+https://github.com/MatheusCrivellaro/traducao-publica
+"""
+
+
+def pacote(conteudos):
+    """Um .zip sempre igual para o mesmo conteúdo (data fixa, ordem fixa)."""
+    memoria = io.BytesIO()
+    with zipfile.ZipFile(memoria, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
+        for nome, conteudo in conteudos:
+            info = zipfile.ZipInfo(nome, (2026, 1, 1, 0, 0, 0))
+            info.compress_type, info.external_attr = zipfile.ZIP_DEFLATED, 0o644 << 16
+            z.writestr(info, conteudo.encode("utf-8"))
+    return memoria.getvalue()
+
+
+def livro_em_markdown(livro):
+    """Os capítulos num arquivo só; as notas ganham o número do capítulo para não se repetirem."""
+    partes = []
+    for i, capitulo in enumerate(livro["capitulos"]):
+        texto = markdown(livro, i).replace(AVISO + "\n\n", "")
+        texto = re.sub(r"---\n\n[^\n]*\[Início\][^\n]*\n", "", texto)
+        partes.append(re.sub(r"\[\^(\d+)\]", rf"[^{capitulo['numero']}-\1]", texto).strip() + "\n")
+    return "\n".join(partes)
+
+
+def pacotes():
+    """baixar/: a Bíblia inteira, um arquivo por formato."""
+    em_json, em_markdown, em_usfm, biblia = [], [], [], []
+    for ordem, (nome, d) in enumerate(sorted(LIVROS.items(), key=lambda x: x[1]["numero"]), 1):
+        livro = ler(d["usfm"])
+        livro["curto"], hebraico = d["nome"], "wlc" in d
+        livro["rotulo"] = "Referências" if hebraico else "Citações do Antigo Testamento"
+        versos = versiculos(livro)
+        biblia.append({"ordem": ordem, "id": nome, "livro": d["nome"], "testamento": "AT" if hebraico else "NT",
+                       "versao": d["versao"], "versiculos": versos})
+        em_json.append((f"livros/{ordem:02}-{nome}.json", json.dumps(biblia[-1], ensure_ascii=False, indent=1) + "\n"))
+        em_markdown.append((f"{ordem:02} {d['nome']}.md", livro_em_markdown(livro)))
+        em_usfm.append((d["usfm"].name, d["usfm"].read_text("utf-8")))
+    tudo = {"traducao": "Tradução Pública", "sigla": "TP", "licenca": "CC0 1.0", "idioma": "pt-BR", "livros": biblia}
+    for formato, arqs, conteudo in (
+            ("json", [("biblia.json", json.dumps(tudo, ensure_ascii=False, separators=(",", ":")) + "\n"), *em_json],
+             "biblia.json: os 66 livros num arquivo só.\nlivros/: os mesmos dados, um arquivo por livro."),
+            ("markdown", em_markdown, "Um arquivo por livro, com títulos, poesia, notas e referências."),
+            ("usfm", em_usfm, "Um arquivo por livro, no padrão usado por programas de tradução, como o Paratext.")):
+        yield RAIZ / f"baixar/traducao-publica-{formato}.zip", pacote([("LEIA-ME.txt", LEIA.format(conteudo=conteudo)), *arqs])
+
+
+def abre(dados):
+    with zipfile.ZipFile(io.BytesIO(dados)) as z:
+        return {n: z.read(n) for n in z.namelist()}
+
+
 if __name__ == "__main__":
     conferir, diferentes = "--conferir" in sys.argv, []
     for destino, conteudo in arquivos():
@@ -104,6 +166,12 @@ if __name__ == "__main__":
         else:
             destino.parent.mkdir(parents=True, exist_ok=True)
             destino.write_text(conteudo, "utf-8")
+    for destino, dados in pacotes():
+        if not conferir:
+            destino.parent.mkdir(exist_ok=True)
+            destino.write_bytes(dados)
+        elif not destino.exists() or abre(destino.read_bytes()) != abre(dados):
+            diferentes.append(str(destino.relative_to(RAIZ)))
     if diferentes:
         sys.exit("Desatualizados (rode gerar.py): " + ", ".join(diferentes))
     print("Arquivos gerados em dia." if conferir else "Arquivos gerados.")
