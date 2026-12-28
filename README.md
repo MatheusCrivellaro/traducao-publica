@@ -1,8 +1,10 @@
-# Tradução Livre
+# Nova Tradução Comum (NTC)
 
 Uma Bíblia em português do Brasil, traduzida do grego e **de graça para qualquer uso**. Leia, copie, imprima, adapte, ponha no seu aplicativo ou venda. Não precisa pedir licença nem dar crédito.
 
 O texto busca duas coisas ao mesmo tempo: dizer o que o grego diz e soar como português de hoje.
+
+O nome vem daí. O Novo Testamento foi escrito em *koiné*, o grego "comum", que as pessoas falavam no dia a dia.
 
 ## Ler
 

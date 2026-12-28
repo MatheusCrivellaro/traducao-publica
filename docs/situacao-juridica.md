@@ -8,7 +8,7 @@ Resumo do que pesquisamos. Não é parecer jurídico.
 | Usar o texto grego do SBLGNT | Permitido pela licença CC BY 4.0, com crédito |
 | Parecer com outras traduções | Medido; não encontramos problema. Ver abaixo |
 | Usar, adaptar e vender este texto | Livre, pela CC0 |
-| Nome "Tradução Livre" | Não pesquisado no INPI |
+| Nome "Nova Tradução Comum" (NTC) | Não achamos outra Bíblia com esse nome na internet nem no GitHub. Falta buscar no INPI |
 
 ## Outras traduções
 
