@@ -1,0 +1,658 @@
+{
+ "traducao": "Tradução Livre",
+ "versao": "0.1",
+ "licenca": "CC0 1.0",
+ "idioma": "pt-BR",
+ "livro": "1 Tessalonicenses",
+ "titulo": "Primeira Carta aos Tessalonicenses",
+ "versiculos": [
+  {
+   "capitulo": 1,
+   "versiculo": 1,
+   "texto": "Paulo, Silvano e Timóteo, à igreja dos tessalonicenses em Deus Pai e no Senhor Jesus Cristo. Graça e paz a vocês.",
+   "notas": [
+    "Silvano é o Silas do livro de Atos."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 2,
+   "texto": "Damos sempre graças a Deus por todos vocês e os mencionamos em nossas orações. Sem cessar,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 3,
+   "texto": "lembramos diante do nosso Deus e Pai a obra da fé, o trabalho duro do amor e a perseverança da esperança que vocês têm no nosso Senhor Jesus Cristo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 4,
+   "texto": "Sabemos, irmãos amados por Deus, que ele escolheu vocês,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 5,
+   "texto": "porque o nosso evangelho não chegou a vocês somente em palavra, mas também em poder, no Espírito Santo e com plena convicção, assim como vocês sabem de que modo nos comportamos entre vocês, por causa de vocês.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 6,
+   "texto": "E vocês se tornaram imitadores nossos e do Senhor, recebendo a palavra em meio a muita aflição, com a alegria que vem do Espírito Santo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 7,
+   "texto": "Assim, tornaram-se exemplo para todos os que creem na Macedônia e na Acaia.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 8,
+   "texto": "Porque a partir de vocês a palavra do Senhor ressoou não só na Macedônia e na Acaia, mas em todo lugar: a fé que vocês têm em Deus se espalhou, a ponto de não precisarmos dizer nada.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 9,
+   "texto": "Pois as próprias pessoas contam a nosso respeito como foi a nossa chegada entre vocês e como vocês se voltaram dos ídolos para Deus, para servir como escravos ao Deus vivo e verdadeiro",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 10,
+   "texto": "e para esperar dos céus o seu Filho, que ele ressuscitou dos mortos: Jesus, que nos livra da ira que vem.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 1,
+   "texto": "Pois vocês mesmos sabem, irmãos, que a nossa chegada entre vocês não foi em vão.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 2,
+   "texto": "Pelo contrário, como sabem, já tínhamos sofrido e sido insultados em Filipos, mas, no nosso Deus, tivemos coragem para lhes falar o evangelho de Deus, no meio de muita luta.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 3,
+   "texto": "Porque o nosso apelo não vem de engano nem de impureza, nem é feito com astúcia.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 4,
+   "texto": "Ao contrário, falamos como quem foi aprovado por Deus para que o evangelho nos fosse confiado: não como quem agrada a homens, mas a Deus, que põe à prova o nosso coração.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 5,
+   "texto": "Pois, como sabem, nunca viemos com palavras de bajulação nem usamos pretextos por ganância. Deus é testemunha.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 6,
+   "texto": "Também não procuramos a glória que vem dos homens, nem de vocês nem de outros,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 7,
+   "texto": "embora, como apóstolos de Cristo, pudéssemos ter sido um peso para vocês. Pelo contrário, fomos gentis no meio de vocês, como uma mãe que amamenta e cuida com carinho dos próprios filhos.",
+   "notas": [
+    "Ou: ter feito valer a nossa importância",
+    "Muitos manuscritos: fomos criancinhas"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 8,
+   "texto": "Tínhamos tanto afeto por vocês que nos dava prazer repartir com vocês não só o evangelho de Deus, mas também a nossa própria vida, porque vocês se tornaram muito amados para nós.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 9,
+   "texto": "Pois vocês se lembram, irmãos, do nosso trabalho duro e cansaço: trabalhando noite e dia, para não sermos um peso para nenhum de vocês, proclamamos a vocês o evangelho de Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 10,
+   "texto": "Vocês são testemunhas, e Deus também, de como nos comportamos de modo santo, justo e irrepreensível com vocês, os que creem.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 11,
+   "texto": "Como sabem, tratamos cada um de vocês como um pai trata os seus filhos:",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 12,
+   "texto": "encorajando, animando e insistindo com vocês para que andem de modo digno de Deus, que os chama para o seu Reino e a sua glória.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 13,
+   "texto": "E por isso também nós damos graças a Deus sem cessar, porque, ao receberem a palavra de Deus que ouviram de nós, vocês a aceitaram não como palavra de homens, mas como aquilo que ela é de verdade: palavra de Deus, que também age em vocês, os que creem.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 14,
+   "texto": "Porque vocês, irmãos, se tornaram imitadores das igrejas de Deus que estão na Judeia, em Cristo Jesus. Pois também vocês sofreram do seu próprio povo as mesmas coisas que elas sofreram dos judeus,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 15,
+   "texto": "que mataram o Senhor Jesus e os profetas e nos perseguiram. Eles não agradam a Deus e são contra todos os homens,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 16,
+   "texto": "impedindo-nos de falar aos gentios para que sejam salvos. Assim vão sempre enchendo a medida dos seus pecados. Mas a ira chegou sobre eles por completo.",
+   "notas": [
+    "Ou: até o fim ou por fim"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 17,
+   "texto": "Nós, porém, irmãos, ficamos como órfãos, separados de vocês por pouco tempo, de rosto, não de coração, e nos esforçamos ainda mais, com grande desejo, para ver o rosto de vocês.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 18,
+   "texto": "Porque quisemos ir até vocês, eu mesmo, Paulo, mais de uma vez, mas Satanás nos impediu.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 19,
+   "texto": "Pois qual é a nossa esperança, a nossa alegria ou a coroa de que nos orgulhamos diante do nosso Senhor Jesus, na sua vinda? Não são vocês também?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 20,
+   "texto": "Porque vocês é que são a nossa glória e a nossa alegria.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 1,
+   "texto": "Por isso, não aguentando mais, achamos melhor ser deixados sozinhos em Atenas",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 2,
+   "texto": "e enviamos Timóteo, nosso irmão e companheiro de trabalho de Deus no evangelho de Cristo. Ele foi para fortalecer e encorajar vocês em favor da sua fé,",
+   "notas": [
+    "Alguns manuscritos: servidor de Deus"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 3,
+   "texto": "para que ninguém se abale com essas aflições. Porque vocês mesmos sabem que é para isso que estamos destinados.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 4,
+   "texto": "De fato, quando estávamos com vocês, já lhes dizíamos que íamos passar por aflição, e foi o que aconteceu, como sabem.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 5,
+   "texto": "Por isso também eu, não aguentando mais, mandei saber da fé de vocês, com medo de que o tentador os tivesse tentado e o nosso trabalho duro tivesse sido em vão.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 6,
+   "texto": "Mas agora Timóteo acaba de chegar de vocês e nos trouxe a boa notícia da fé e do amor que vocês têm. Ele disse que vocês sempre se lembram bem de nós e que têm saudade de nos ver, assim como nós também temos de vocês.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 7,
+   "texto": "Por isso, irmãos, em toda a nossa angústia e aflição, fomos encorajados a respeito de vocês, por meio da fé que vocês têm.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 8,
+   "texto": "Porque agora vivemos, se vocês estão firmes no Senhor.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 9,
+   "texto": "Pois que ação de graças podemos dar a Deus em troca, por vocês e por toda a alegria que sentimos por causa de vocês diante do nosso Deus,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 10,
+   "texto": "enquanto, noite e dia, suplicamos com toda a intensidade para ver o rosto de vocês e completar o que falta à sua fé?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 11,
+   "texto": "Que o nosso Deus e Pai, ele mesmo, e o nosso Senhor Jesus dirijam o nosso caminho até vocês.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 12,
+   "texto": "E que o Senhor faça aumentar e transbordar o amor de vocês uns pelos outros e por todos, assim como transborda também o nosso por vocês,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 13,
+   "texto": "para que ele fortaleça o coração de vocês, para serem irrepreensíveis em santidade diante do nosso Deus e Pai, na vinda do nosso Senhor Jesus com todos os seus santos.",
+   "notas": [
+    "Alguns manuscritos acrescentam: Amém"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 1,
+   "texto": "Quanto ao mais, então, irmãos, nós lhes pedimos e os encorajamos no Senhor Jesus: assim como receberam de nós o modo como devem andar e agradar a Deus, e é assim que já andam, transbordem nisso ainda mais.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 2,
+   "texto": "Pois vocês sabem quais ordens lhes demos por meio do Senhor Jesus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 3,
+   "texto": "Porque esta é a vontade de Deus, a santificação de vocês: que vocês fiquem longe da imoralidade sexual;",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 4,
+   "texto": "que cada um de vocês saiba dominar o próprio corpo em santidade e honra,",
+   "notas": [
+    "Gr.: adquirir (ou controlar) o seu vaso. Outros entendem: tomar para si uma esposa."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 5,
+   "texto": "não na paixão do desejo, como também os gentios, que não conhecem Deus;",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 6,
+   "texto": "e que, nesse assunto, ninguém passe dos limites nem explore o seu irmão, porque o Senhor pune todas essas coisas, como já lhes dissemos e advertimos seriamente.",
+   "notas": [
+    "Ou: nos negócios"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 7,
+   "texto": "Pois Deus não nos chamou para a impureza, mas para a santificação.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 8,
+   "texto": "Portanto, quem rejeita isso não rejeita um ser humano, mas a Deus, que também lhes dá o seu Espírito Santo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 9,
+   "texto": "Quanto ao amor entre irmãos, vocês não precisam que ninguém lhes escreva, porque vocês mesmos foram ensinados por Deus a amar uns aos outros.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 10,
+   "texto": "E, de fato, é o que fazem com todos os irmãos em toda a Macedônia. Mas nós os encorajamos, irmãos, a transbordar ainda mais,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 11,
+   "texto": "a ter como ambição viver com sossego, a cuidar cada um do que é seu e a trabalhar com as próprias mãos, como lhes ordenamos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 12,
+   "texto": "Assim vocês vão andar de modo decente diante dos de fora e não vão precisar de ninguém.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 13,
+   "texto": "Não queremos, irmãos, que vocês fiquem sem saber sobre os que dormem, para que não se entristeçam como os outros, que não têm esperança.",
+   "notas": [
+    "Isto é, os que morreram. Também nos v. 14 e 15."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 14,
+   "texto": "Porque, se cremos que Jesus morreu e ressuscitou, também Deus, por meio de Jesus, trará com ele os que adormeceram.",
+   "notas": [
+    "Ou: trará com Jesus os que adormeceram nele"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 15,
+   "texto": "Pois isto lhes dizemos pela palavra do Senhor: nós, os que estivermos vivos e ficarmos até a vinda do Senhor, de modo nenhum passaremos à frente dos que adormeceram.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 16,
+   "texto": "Porque o próprio Senhor descerá do céu com um grito de comando, com voz de arcanjo e com a trombeta de Deus, e os mortos em Cristo ressuscitarão primeiro.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 17,
+   "texto": "Depois nós, os que estivermos vivos e ficarmos, seremos arrebatados com eles nas nuvens, para encontrar o Senhor nos ares. E assim estaremos sempre com o Senhor.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 18,
+   "texto": "Então, encorajem uns aos outros com essas palavras.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 1,
+   "texto": "Quanto aos tempos e às épocas, irmãos, vocês não precisam que ninguém lhes escreva,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 2,
+   "texto": "porque vocês mesmos sabem muito bem que o dia do Senhor vem como ladrão à noite.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 3,
+   "texto": "Quando disserem: “Paz e segurança”, então de repente virá sobre eles a destruição, como as dores de parto sobre a mulher grávida, e de modo nenhum escaparão.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 4,
+   "texto": "Mas vocês, irmãos, não estão na escuridão, a ponto de esse dia os surpreender como ladrão.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 5,
+   "texto": "Porque todos vocês são filhos da luz e filhos do dia. Não somos da noite nem da escuridão.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 6,
+   "texto": "Portanto, não durmamos como os outros, mas fiquemos acordados e sóbrios.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 7,
+   "texto": "Porque os que dormem dormem à noite, e os que se embriagam se embriagam à noite.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 8,
+   "texto": "Nós, porém, que somos do dia, sejamos sóbrios, vestidos com a couraça da fé e do amor e com o capacete da esperança da salvação.",
+   "notas": [],
+   "referencias": [
+    "Isaías 59:17"
+   ]
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 9,
+   "texto": "Porque Deus não nos destinou para a ira, mas para obter a salvação por meio do nosso Senhor Jesus Cristo,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 10,
+   "texto": "que morreu por nós para que, acordados ou dormindo, vivamos junto com ele.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 11,
+   "texto": "Por isso encorajem-se e edifiquem uns aos outros, como já estão fazendo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 12,
+   "texto": "Nós lhes pedimos, irmãos, que reconheçam os que trabalham duro entre vocês, que cuidam de vocês no Senhor e os aconselham.",
+   "notas": [
+    "Ou: que os lideram"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 13,
+   "texto": "Tenham por eles a maior consideração, com amor, por causa do trabalho deles. Vivam em paz uns com os outros.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 14,
+   "texto": "E nós os encorajamos, irmãos: aconselhem os que vivem de modo desordenado, animem os desanimados, apoiem os fracos, tenham paciência com todos.",
+   "notas": [
+    "A palavra grega pode indicar também quem não quer trabalhar."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 15,
+   "texto": "Cuidem para que ninguém pague a outro o mal com o mal, mas corram sempre atrás do bem, uns para com os outros e para com todos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 16,
+   "texto": "Alegrem-se sempre.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 17,
+   "texto": "Orem sem cessar.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 18,
+   "texto": "Em tudo deem graças, porque essa é a vontade de Deus em Cristo Jesus para vocês.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 19,
+   "texto": "Não apaguem o Espírito.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 20,
+   "texto": "Não desprezem as profecias,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 21,
+   "texto": "mas ponham tudo à prova. Fiquem com o que é bom.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 22,
+   "texto": "Fiquem longe de toda forma de mal.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 23,
+   "texto": "Que o próprio Deus da paz os santifique por completo. E que o espírito, a alma e o corpo de vocês sejam guardados inteiros e irrepreensíveis na vinda do nosso Senhor Jesus Cristo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 24,
+   "texto": "Aquele que os chama é fiel, e é ele quem fará isso.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 25,
+   "texto": "Irmãos, orem por nós.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 26,
+   "texto": "Cumprimentem todos os irmãos com um beijo santo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 27,
+   "texto": "Eu os faço jurar pelo Senhor que esta carta será lida a todos os irmãos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 28,
+   "texto": "A graça do nosso Senhor Jesus Cristo esteja com vocês.",
+   "notas": [],
+   "referencias": []
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # Glossário do Novo Testamento
 
-Vale para todos os livros. Cada **sentido** do grego tem uma tradução preferida, definida a partir do grego e dos domínios de Louw-Nida (L&N). "Também" mostra onde o contexto pede outra palavra, com o livro: **Rm** (Romanos), **1Co** e **2Co** (Coríntios), **Gl** (Gálatas), **Ef** (Efésios), **Cl** (Colossenses).
+Vale para todos os livros. Cada **sentido** do grego tem uma tradução preferida, definida a partir do grego e dos domínios de Louw-Nida (L&N). "Também" mostra onde o contexto pede outra palavra, com o livro: **Rm** (Romanos), **1Co** e **2Co** (Coríntios), **Gl** (Gálatas), **Ef** (Efésios), **Fp** (Filipenses), **Cl** (Colossenses), **1Ts** e **2Ts** (1 e 2 Tessalonicenses).
 
 Até aqui cobre os termos desses livros. As propostas para os próximos estão no [guia](guia-novo-testamento.md) e passam para cá quando forem usadas. Se um livro novo precisar de outra tradução, ela entra em "Também", com o motivo.
 
@@ -107,6 +107,12 @@ Até aqui cobre os termos desses livros. As propostas para os próximos estão n
 | σφραγίζω | selar | pôr o selo (2Co 1:22) | |
 | παλαιὸς, καινὸς ἄνθρωπος | velho homem, novo homem | | Rm 6:6; Ef 4:22-24; Cl 3:9-10 |
 | ὀφθαλμοδουλία | serviço para ser visto | | Ef 6:6; Cl 3:22 |
+| ἐπίσκοπος | supervisor | | Nota com o termo grego |
+| κόπος, κοπιάω | trabalho duro, trabalhar duro | | Sempre distinto de ἔργον e ἐργάζομαι |
+| ἡσυχία, ἡσυχάζω | sossego | silêncio (1Tm 2:11-12) | "Paz" fica para εἰρήνη |
+| ἀνομία, ἄνομος | maldade, mau | sem lei (1Tm 1:9) | 2Ts 2:3-8 |
+| ἀτάκτως | de modo desordenado | | 1Ts 5:14; 2Ts 3:6-11 |
+| παρουσία | vinda | presença (2Co 10:10; Fp 2:12) | |
 | ἅρπαξ | assaltante | | "Ladrão" fica para κλέπτης |
 | ἰδιώτης | não iniciado | | Nota em 1Co 14:16 |
 

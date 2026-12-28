@@ -20,6 +20,12 @@ LIVROS = {
                 "sblgnt": "Eph", "aparato": "Ephesians", "macula": "EPH", "numero": 49},
     "colossenses": {"usfm": RAIZ / "usfm/52-COL.usfm", "nome": "Colossenses", "versao": "0.1",
                     "sblgnt": "Col", "aparato": "Colossians", "macula": "COL", "numero": 51},
+    "filipenses": {"usfm": RAIZ / "usfm/51-PHP.usfm", "nome": "Filipenses", "versao": "0.1",
+                   "sblgnt": "Phil", "aparato": "Philippians", "macula": "PHP", "numero": 50},
+    "1tessalonicenses": {"usfm": RAIZ / "usfm/53-1TH.usfm", "nome": "1 Tessalonicenses", "versao": "0.1",
+                         "sblgnt": "1Thess", "aparato": "1 Thessalonians", "macula": "1TH", "numero": 52},
+    "2tessalonicenses": {"usfm": RAIZ / "usfm/54-2TH.usfm", "nome": "2 Tessalonicenses", "versao": "0.1",
+                         "sblgnt": "2Thess", "aparato": "2 Thessalonians", "macula": "2TH", "numero": 53},
 }
 BLOCOS = {"p", "m", "q1", "q2"}
 CABECALHO = {"id", "usfm", "ide", "h", "toc1", "toc2", "toc3", "mt1", "mt2"}

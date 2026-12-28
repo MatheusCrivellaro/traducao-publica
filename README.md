@@ -13,7 +13,10 @@ O texto busca duas coisas ao mesmo tempo: dizer o que o grego diz e soar como po
 | **2 Coríntios** | 0.1 | [1](texto/2corintios/01.md) · [2](texto/2corintios/02.md) · [3](texto/2corintios/03.md) · [4](texto/2corintios/04.md) · [5](texto/2corintios/05.md) · [6](texto/2corintios/06.md) · [7](texto/2corintios/07.md) · [8](texto/2corintios/08.md) · [9](texto/2corintios/09.md) · [10](texto/2corintios/10.md) · [11](texto/2corintios/11.md) · [12](texto/2corintios/12.md) · [13](texto/2corintios/13.md) | [decisões](docs/2corintios/decisoes.md) |
 | **Gálatas** | 0.1 | [1](texto/galatas/01.md) · [2](texto/galatas/02.md) · [3](texto/galatas/03.md) · [4](texto/galatas/04.md) · [5](texto/galatas/05.md) · [6](texto/galatas/06.md) | [decisões](docs/galatas/decisoes.md) |
 | **Efésios** | 0.1 | [1](texto/efesios/01.md) · [2](texto/efesios/02.md) · [3](texto/efesios/03.md) · [4](texto/efesios/04.md) · [5](texto/efesios/05.md) · [6](texto/efesios/06.md) | [decisões](docs/efesios/decisoes.md) |
+| **Filipenses** | 0.1 | [1](texto/filipenses/01.md) · [2](texto/filipenses/02.md) · [3](texto/filipenses/03.md) · [4](texto/filipenses/04.md) | [decisões](docs/filipenses/decisoes.md) |
 | **Colossenses** | 0.1 | [1](texto/colossenses/01.md) · [2](texto/colossenses/02.md) · [3](texto/colossenses/03.md) · [4](texto/colossenses/04.md) | [decisões](docs/colossenses/decisoes.md) |
+| **1 Tessalonicenses** | 0.1 | [1](texto/1tessalonicenses/01.md) · [2](texto/1tessalonicenses/02.md) · [3](texto/1tessalonicenses/03.md) · [4](texto/1tessalonicenses/04.md) · [5](texto/1tessalonicenses/05.md) | [decisões](docs/1tessalonicenses/decisoes.md) |
+| **2 Tessalonicenses** | 0.1 | [1](texto/2tessalonicenses/01.md) · [2](texto/2tessalonicenses/02.md) · [3](texto/2tessalonicenses/03.md) | [decisões](docs/2tessalonicenses/decisoes.md) |
 
 Os outros livros do Novo Testamento virão aos poucos.
 
