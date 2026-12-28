@@ -108,3 +108,4 @@ O método foi testado em livros de estilos e épocas diferentes. Jonas, Isaías 
 | **Josué** | "Dar a nuca" é fugir: "voltar as costas diante de". Lista com "isto é" no meio leva ponto e vírgula |
 | **1 Samuel** | "Pois", e não "porque", depois de uma pergunta, para não soar como resposta. O sujeito que muda no meio da frase leva o nome. A fórmula de juramento é uma só no Antigo Testamento: "tão certo como o SENHOR vive" |
 | **Deuteronômio** | "Você" e "vocês" acompanham o hebraico, mas não se misturam na mesma frase. "Jurou a terra a alguém" não é português: "jurou dar". Finalidade negativa ("para que não") vira "Senão" quando a frase em português fica com duas negações |
+| **1 Reis** | Fórmula fixa no hebraico, fórmula fixa em português. Descrição de construção é testada de ouvido: a medida diz do que é, e o objeto desconhecido ganha nota na primeira vez. "Carro de guerra" na primeira menção de cada cena |
