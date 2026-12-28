@@ -187,6 +187,11 @@ Até aqui cobre os termos desses livros. As propostas para os próximos estão n
 | σύνδουλος | companheiro | | Mt 18:28-33; 24:49 |
 | συντέλεια τοῦ αἰῶνος | fim dos tempos | | Mt 13:39; 24:3; 28:20 |
 | ζιζάνια | joio | | Nota em Mt 13:25 |
+| ἐπιστάτα | Mestre | | Só em Lucas. Nota em Lc 5:5 |
+| ἀληθῶς λέγω ὑμῖν | Eu lhes digo de verdade | | A fórmula com ἀμήν é outra |
+| παῖς (ligado a Deus ou a um senhor) | servo | menino | "Escravo" fica para δοῦλος |
+| λύτρωσις, ἀπολύτρωσις | libertação (Lc 1:68; 2:38; 21:28) | resgate, em Paulo | Em Lucas, a libertação do povo |
+| οἰκονόμος | administrador | | Lc 12:42; 16:1-8 |
 
 ## Expressões
 

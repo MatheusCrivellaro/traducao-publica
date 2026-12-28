@@ -304,7 +304,7 @@ As técnicas são as da seção 3. Ao começar um livro, confirme e complete a f
 **Lucas**
 - *Como o autor escreve:* Vocabulário amplo, com 289 palavras que só ele usa. 1:1-4 é um período longo; a partir de 1:5 há muitas expressões semíticas.
 - *Técnica de tradução:* Dividir períodos longos. Expressões semíticas pelo sentido. Palavras raras no dicionário. Cânticos dos capítulos 1 e 2 como poesia.
-- *Passagens difíceis:* 2:14; 16:1-9; 22:19-20; 22:43-44; 23:34.
+- *Passagens difíceis:* Já traduzido. Ver [decisões](lucas/decisoes.md).
 
 **João**
 - *Como o autor escreve:* Vocabulário pequeno e repetido: "crer" 98 vezes, "Pai" 136, "mundo" 78. Οὖν aparece 198 vezes, em geral só como sequência.
@@ -436,11 +436,11 @@ As técnicas são as da seção 3. Ao começar um livro, confirme e complete a f
 
 ## 8. Ordem sugerida
 
-As treze cartas de Paulo, os Evangelhos de Mateus, Marcos e João e as três cartas de João estão traduzidos. O que falta, começando pelo que está mais perto do que já sabemos:
+As treze cartas de Paulo, os quatro Evangelhos e as três cartas de João estão traduzidos. O que falta, começando pelo que está mais perto do que já sabemos:
 
 | Etapa | Livros | Por quê |
 |---|---|---|
-| 1. Narrativa | Lucas, Atos | Comparar Lucas sempre com Marcos e Mateus |
+| 1. Narrativa | Atos | Continua Lucas |
 | 2. Gerais | Tiago, 1 Pedro, Judas, 2 Pedro, Hebreus | Vocabulário mais raro |
 | 3. Final | Apocalipse | Retoma imagens de quase todos os outros |
 
