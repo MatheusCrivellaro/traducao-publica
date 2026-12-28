@@ -26,12 +26,18 @@ O guia de formatos do [eBible.org](https://ebible.org/usfx/Bible-encoding.htm) t
 | `\s1` | título de seção (não faz parte do texto bíblico) |
 | `\p`, `\m` | parágrafo; parágrafo sem recuo |
 | `\q1`, `\q2` | linhas de poesia |
+| `\b` | espaço entre estrofes |
+| `\d` | título de salmo, antes do versículo 1 |
+| `\qa` | letra de poema alfabético |
+| `\qs … \qs*` | *Selá* |
 | `\f … \f*` | nota: `\fr` referência, `\ft` texto, `\fqa` tradução alternativa |
 | `\x … \x*` | referência cruzada: `\xo` origem, `\xt` destino |
 | `\tl … \tl*` | palavra transliterada |
 
-Cada marcador de bloco e cada versículo começa em linha própria. O número no nome do arquivo segue a convenção USFM, em que Mateus é 41 e Romanos, 46.
+Cada marcador de bloco e cada versículo começa em linha própria. O número no nome do arquivo segue a convenção USFM, em que Gênesis é 01, Malaquias 39, Mateus 41 e Romanos 46.
+
+A numeração dos versículos é a das Bíblias em português. A do hebraico está ao lado, em `fontes/wlc/`.
 
 ## JSON
 
-`versiculos` é uma lista de objetos com `capitulo`, `versiculo`, `texto`, `notas` e `referencias`. Títulos, parágrafos e quebras de poesia existem só no USFM e no Markdown.
+`versiculos` é uma lista de objetos com `capitulo`, `versiculo`, `texto`, `notas` e `referencias`. Títulos, parágrafos e quebras de poesia existem só no USFM e no Markdown. O título original de um salmo entra como versículo 0.

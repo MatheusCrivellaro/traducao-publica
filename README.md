@@ -1,12 +1,23 @@
 # Tradução Pública (TP)
 
-Uma Bíblia em português do Brasil, traduzida do grego e **de graça para qualquer uso**. Leia, copie, imprima, adapte, ponha no seu aplicativo ou venda. Não precisa pedir licença nem dar crédito.
+Uma Bíblia em português do Brasil, traduzida do hebraico e do grego e **de graça para qualquer uso**. Leia, copie, imprima, adapte, ponha no seu aplicativo ou venda. Não precisa pedir licença nem dar crédito.
 
-O texto busca duas coisas ao mesmo tempo: dizer o que o grego diz e soar como português de hoje.
+O texto busca duas coisas ao mesmo tempo: dizer o que o original diz e soar como português de hoje.
 
 O nome diz o principal: o texto é público. É de todos e não tem dono.
 
 ## Ler
+
+### Antigo Testamento
+
+Em andamento, livro a livro.
+
+| Livro | Versão | Capítulos | Decisões |
+|---|---|---|---|
+
+### Novo Testamento
+
+Completo: 27 livros.
 
 | Livro | Versão | Capítulos | Decisões |
 |---|---|---|---|
@@ -38,8 +49,6 @@ O nome diz o principal: o texto é público. É de todos e não tem dono.
 | **Judas** | 0.1 | [1](texto/judas/01.md) | [decisões](docs/judas/decisoes.md) |
 | **Apocalipse** | 0.1 | [1](texto/apocalipse/01.md) · [2](texto/apocalipse/02.md) · [3](texto/apocalipse/03.md) · [4](texto/apocalipse/04.md) · [5](texto/apocalipse/05.md) · [6](texto/apocalipse/06.md) · [7](texto/apocalipse/07.md) · [8](texto/apocalipse/08.md) · [9](texto/apocalipse/09.md) · [10](texto/apocalipse/10.md) · [11](texto/apocalipse/11.md) · [12](texto/apocalipse/12.md) · [13](texto/apocalipse/13.md) · [14](texto/apocalipse/14.md) · [15](texto/apocalipse/15.md) · [16](texto/apocalipse/16.md) · [17](texto/apocalipse/17.md) · [18](texto/apocalipse/18.md) · [19](texto/apocalipse/19.md) · [20](texto/apocalipse/20.md) · [21](texto/apocalipse/21.md) · [22](texto/apocalipse/22.md) | [decisões](docs/apocalipse/decisoes.md) |
 
-O Novo Testamento está completo: 27 livros.
-
 ## Usar em ferramentas
 
 | Quero… | Use |
@@ -65,7 +74,7 @@ Cada versículo traz `capitulo`, `versiculo`, `texto`, `notas` e `referencias`. 
 
 ## Licença
 
-[CC0 1.0](LICENSE): uso livre, sem condições. Só o texto grego em `fontes/sblgnt/` é de terceiros e pede crédito (CC BY 4.0). Veja os [créditos](ATRIBUICOES.md) e a [situação jurídica](docs/situacao-juridica.md).
+[CC0 1.0](LICENSE): uso livre, sem condições. Só o texto grego em `fontes/sblgnt/` é de terceiros e pede crédito (CC BY 4.0). O texto hebraico em `fontes/wlc/` é de domínio público. Veja os [créditos](ATRIBUICOES.md) e a [situação jurídica](docs/situacao-juridica.md).
 
 ## Ajudar
 
@@ -78,12 +87,13 @@ python3 ferramentas/verificar.py --relatorio
 python3 ferramentas/gerar.py
 ```
 
-Para estudar o grego:
+Para estudar o grego e o hebraico:
 
 ```sh
-python3 ferramentas/obter_fontes.py               # uma vez; baixa cerca de 37 MB
+python3 ferramentas/obter_fontes.py               # uma vez; baixa cerca de 80 MB
 python3 ferramentas/analisar.py 1corintios 13:3   # um versículo
-python3 ferramentas/repeticoes.py 1corintios      # mesma palavra grega, traduções diferentes
+python3 ferramentas/analisar_hebraico.py jonas 2    # um capítulo do Antigo Testamento
+python3 ferramentas/repeticoes.py 1corintios      # mesma palavra no original, traduções diferentes
 python3 ferramentas/semelhanca.py 1corintios      # semelhança com outras versões
 ```
 
@@ -93,8 +103,10 @@ Sem nome de livro, os programas usam Romanos. Opcionalmente, `pip install usfm-g
 
 - [Nosso método](docs/metodo.md): *tão próximo da forma quanto o português permitir, tão livre quanto o sentido exigir*
 - [Refino do português](docs/refino-do-portugues.md)
-- [Glossário](docs/glossario.md)
-- [Guia para traduzir o Novo Testamento](docs/guia-novo-testamento.md)
-- [Estudo dos métodos de tradução](docs/estudo-dos-metodos.md), [texto grego](docs/texto-grego.md) e [formato dos arquivos](docs/formato.md)
+- [Método para o hebraico](docs/metodo-hebraico.md)
+- Glossários: [Novo Testamento](docs/glossario.md) e [Antigo Testamento](docs/glossario-hebraico.md)
+- Guias: [Novo Testamento](docs/guia-novo-testamento.md) e [Antigo Testamento](docs/guia-antigo-testamento.md)
+- Estudos: [métodos de tradução](docs/estudo-dos-metodos.md) e [hebraico](docs/estudo-do-hebraico.md)
+- [Texto hebraico](docs/texto-hebraico.md), [texto grego](docs/texto-grego.md) e [formato dos arquivos](docs/formato.md)
 - Romanos: [decisões textuais](docs/romanos/decisoes-textuais.md) e [de tradução](docs/romanos/decisoes-de-traducao.md)
 - 1 Coríntios: [perfil](docs/1corintios/perfil.md), [decisões textuais](docs/1corintios/decisoes-textuais.md) e [de tradução](docs/1corintios/decisoes-de-traducao.md), [avaliação do método](docs/1corintios/avaliacao-do-metodo.md)

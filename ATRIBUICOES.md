@@ -8,11 +8,21 @@
 
 **SBL Greek New Testament** (`fontes/sblgnt/`, sem alterações). Copyright 2010 Society of Biblical Literature e Logos Bible Software. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). <https://github.com/LogosBible/SBLGNT>
 
-Esta tradução foi feita a partir do SBLGNT, com as exceções descritas nas decisões de cada livro, em `docs/<livro>/`. As instituições citadas não endossam este trabalho.
+**Westminster Leningrad Codex** (`fontes/wlc/`). Domínio público. Obtido do Open Scriptures Hebrew Bible, <https://github.com/openscriptures/morphhb>. Mudamos só a apresentação: um versículo por linha, com a numeração em português.
+
+O Novo Testamento foi traduzido a partir do SBLGNT, e o Antigo a partir do WLC, com as exceções descritas nas decisões de cada livro, em `docs/<livro>/`. As instituições citadas não endossam este trabalho.
 
 ## Obras consultadas, não incluídas
 
 **UBS Dictionary of the Greek New Testament** © United Bible Societies, 2023. Adaptado de *Semantic Dictionary of Biblical Greek*, © United Bible Societies 2018-2023, por sua vez adaptado de *Greek-English Lexicon of the New Testament: Based on Semantic Domains*, eds. J. P. Louw e Eugene A. Nida, © United Bible Societies 1988, 1989. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). <https://github.com/ubsicap/ubs-open-license>. Citamos apenas números de domínio; as definições não são reproduzidas.
+
+**UBS Dictionary of Biblical Hebrew** © United Bible Societies, 2023. Adaptado de *Semantic Dictionary of Biblical Hebrew*, © United Bible Societies 2000-2023. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Mesmo endereço. Consultado; as definições não são reproduzidas.
+
+**Preliminary and Interim Report on the Hebrew Old Testament Text Project** © United Bible Societies 1973-1980, 2003-2023. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Consultado para achar os lugares de texto discutido.
+
+**Open Scriptures Hebrew Bible**, lemas e morfologia. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). <https://github.com/openscriptures/morphhb>. Usado nas contagens e na conferência.
+
+**MACULA Hebrew Linguistic Datasets** © Biblica, Inc. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). <https://github.com/Clear-Bible/macula-hebrew>
 
 **MACULA Greek Linguistic Datasets** © 2022-2024 Biblica, Inc. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). <https://github.com/Clear-Bible/macula-greek/>
 

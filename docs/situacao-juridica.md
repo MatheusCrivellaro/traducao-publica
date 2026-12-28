@@ -6,6 +6,7 @@ Resumo do que pesquisamos. Não é parecer jurídico.
 |---|---|
 | Traduzir a Bíblia | Livre. O texto bíblico está em domínio público |
 | Usar o texto grego do SBLGNT | Permitido pela licença CC BY 4.0, com crédito |
+| Usar o texto hebraico (WLC) | Livre. Domínio público |
 | Parecer com outras traduções | Medido; não encontramos problema. Ver abaixo |
 | Usar, adaptar e vender este texto | Livre, pela CC0 |
 | Nome "Tradução Pública" (TP) | Não achamos outra Bíblia com esse nome na internet nem no GitHub. Falta buscar no INPI |

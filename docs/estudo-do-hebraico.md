@@ -1,0 +1,96 @@
+# Estudo do hebraico
+
+O que pesquisamos antes de escrever o [método para o hebraico](metodo-hebraico.md), e o que cada parte mudou na tradução. Completa o [estudo dos métodos](estudo-dos-metodos.md), feito para o Novo Testamento.
+
+**Certeza:** **[F]** apoiado em fonte consultada (várias só pelo resumo da busca, não pelo texto inteiro); **[C]** contado por nós no texto hebraico; **[G]** conhecimento geral da área.
+
+## 1. O verbo
+
+O hebraico não marca o tempo como o português. As teorias divergem: aspecto (Cook), tempo relativo e modo (Joosten), papel no discurso (Niccacci). [F] Na prosa, quase todas levam ao mesmo tempo em português. Na poesia e na profecia, não.
+
+| | Gênesis | Salmos | Levítico |
+|---|---|---|---|
+| wayyiqtol (narração) | 2.105 | 333 | 189 |
+| qatal | 940 | 1.405 | 208 |
+| yiqtol | 537 | 1.767 | 878 |
+| weqatal | 164 | 46 | 707 |
+
+[C] **O gênero decide mais que a forma isolada.** Narrativa anda com wayyiqtol; lei e ritual, com yiqtol e weqatal; a poesia mistura.
+
+*O que mudou:* o tempo se escolhe por gênero e contexto; rotina no passado vai para o imperfeito; cada estrofe tem um tempo de base. O "passado profético" é um rótulo contestado [F]: mantemos o passado quando a visão inteira está nele (Is 9:2-6).
+
+## 2. O "e"
+
+Em Gênesis, 84% dos versículos começam com "e"; nos Salmos, 12%; em Provérbios, 4%. [C] O "e" contínuo é traço da **prosa**. Alter defende mantê-lo; outros lembram que ele tem muitas funções e que traduzi-lo sempre igual engana. [F] Em hebraico ele é neutro; em português, "E" depois de ponto chama atenção.
+
+*O que mudou:* o "e" fica dentro da sequência de ações e cai no começo da maioria das frases. Contraste, causa e finalidade não se perdem.
+
+## 3. Repetição
+
+O hebraico liga cenas repetindo **raízes**. Áquila (séc. II) e Buber e Rosenzweig (séc. XX) reproduziram tudo, e o texto ficou difícil. Muitas versões modernas variam por elegância, e o fio some. [F]
+
+*O que mudou:* as palavras-guia são listadas antes de traduzir. Repete-se o que conduz a cena; o acaso segue o português.
+
+## 4. Poesia
+
+O verso hebraico vive do paralelismo: a segunda linha raramente é só eco; ela intensifica, concretiza ou completa (Kugel, Alter). [G]
+
+*O que mudou:* duas linhas continuam duas; linha curta; verbo omitido pode ficar omitido; acróstico só em nota.
+
+## 5. As fases da língua
+
+O hebraico da Bíblia mudou ao longo de séculos: poesia arcaica, clássico, transição e tardio, mais o aramaico. Hurvitz, Joosten e Hornkohl datam textos por essas mudanças; Young, Rezetko e Ehrensvärd respondem que "antigo" e "tardio" também foram estilos que conviveram. [F]
+
+Os extremos são claros. *Malkhut* ("reino") aparece 91 vezes, quase todas em livros tardios; o wayyiqtol cai de 69% das formas de narração em Gênesis para 2% em Eclesiastes. O meio é cinzento. [C]
+
+*O que mudou:* a fase ajuda a achar o sentido. *Amad* é "ficar de pé" em Samuel e pode ser "surgir" em Daniel; *ta'am* é "gosto", e "decreto" em Jonas 3:7; *pardes* é "parque", não "paraíso". O português não fica antigo quando o hebraico é antigo. Detalhes por livro no [guia](guia-antigo-testamento.md).
+
+## 6. Léxicos
+
+O Louw-Nida, que usamos no grego, é organizado por sentidos e só existe para o grego.
+
+| Obra | O que é | Uso |
+|---|---|---|
+| **SDBH/UBS**, Dicionário Semântico do Hebraico Bíblico | O equivalente do Louw-Nida, por sentidos e contextos. Aberto, ainda em andamento | Consulta principal, versículo a versículo |
+| **BDB** (1906) | Completo e aberto. Antigo: etimologias que já não se aceitam | Segunda consulta |
+| **HALOT**; **DCH** | Os grandes léxicos atuais. Pagos | Não usados |
+| **MACULA Hebrew**; **OSHB** | Gramática palavra por palavra. Abertos | Contagens e conferência |
+
+*Cuidados:* a origem da palavra não prova o sentido (Barr) [G]; não somar todos os sentidos num versículo só; palavra que aparece uma vez pode ser incerta, e a nota diz isso.
+
+Medimos a cobertura do dicionário das Sociedades Bíblicas: ele alcança 90% das palavras do texto hebraico e 80% das aramaicas. Faltam partículas muito comuns, como *al*, *el*, *kol* e *ki*; para elas valem o BDB e a gramática. [C]
+
+## 7. O texto
+
+O Códice de Leningrado é o melhor texto completo e livre, não "o original". O comitê textual das Sociedades Bíblicas Unidas (HOTTP) examinou 4.515 lugares difíceis e só em 10% deles deixou o texto massorético. [C] Em Jó e Oseias, livros cheios de palavras obscuras, foram 5% a 6%: ali o problema costuma ser de sentido, não de cópia.
+
+*O que mudou:* ficamos com o massorético, e só saímos dele com testemunha antiga e erro de cópia explicável, sempre com nota ([texto hebraico](texto-hebraico.md)). Exemplos: "filhos de Deus" em Deuteronômio 32:8 e "luz" em Isaías 53:11, os dois com apoio dos manuscritos do mar Morto.
+
+## 8. O que as grandes traduções ensinam
+
+Estudamos os **métodos**, pelos prefácios, artigos e descrições públicas. Nenhuma foi base nem modelo, e nenhuma redação foi copiada.
+
+| Família | Acerto | Risco |
+|---|---|---|
+| **Formais** (KJV, ESV, NASB; Almeida) | Repetição e imagens preservadas | Português que ninguém fala; "e" em toda frase |
+| **Intermediárias** (NVI, CSB, NRSV) | Leitura corrente | Variar a palavra que o autor repetiu |
+| **Dinâmicas** (NTLH, NVT, CEV) | Clareza para quem ouve | Explicar em vez de traduzir; fundir as duas linhas do verso |
+| **Judaicas** (NJPS, Alter, Fox, Buber) | Tradução por função; ritmo; admitir "hebraico incerto" | Em Fox e Buber, estranheza |
+| **Católicas e ecumênicas** (Jerusalém, TEB, CNBB) | Diálogo com as versões antigas | Emendar cedo demais |
+| **Haroldo de Campos** | Som e concisão em português | A beleza ser do tradutor, não do texto |
+| **Antigas** (Septuaginta, Áquila, Símaco, Targuns, Jerônimo) | Mostram como se lia | O Targum suaviza o que se diz de Deus |
+
+[F/G] **O espaço que escolhemos:** repetição e imagem preservadas como nas formais, com frase brasileira natural como nas intermediárias, e notas curtas. É o mesmo equilíbrio do nosso Novo Testamento.
+
+## 9. O nome de Deus
+
+Quase todas as grandes versões em português escrevem SENHOR. Uma versão em inglês que misturou "Yahweh" e "LORD" no mesmo texto voltou atrás na edição seguinte. [F]
+
+*O que mudou:* regra única, sem exceção. *Adonai YHWH* aparece 301 vezes, 217 delas em Ezequiel. [C] "Senhor DEUS" soaria igual a "SENHOR Deus" em voz alta, então ficou "Soberano SENHOR".
+
+## 10. O que os testes ensinaram
+
+O método foi testado em livros de estilos e épocas diferentes. Jonas, Isaías e Eclesiastes foram traduzidos três vezes, sempre do zero. O que cada livro mudou está em `docs/<livro>/decisoes.md` e resumido aqui.
+
+| Livro | O que mudou no método |
+|---|---|
