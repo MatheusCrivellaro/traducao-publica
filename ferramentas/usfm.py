@@ -87,7 +87,7 @@ jo 18-JOB Jó Job -
 salmos 19-PSA Salmos Ps -
 proverbios 20-PRO Provérbios Prov -
 eclesiastes 21-ECC Eclesiastes Eccl 0.3
-cantico 22-SNG Cântico_dos_Cânticos Song -
+cantico 22-SNG Cântico_dos_Cânticos Song 0.1
 isaias 23-ISA Isaías Isa 0.3
 jeremias 24-JER Jeremias Jer -
 lamentacoes 25-LAM Lamentações Lam 0.1
