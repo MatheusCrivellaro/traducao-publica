@@ -1,6 +1,6 @@
 {
  "traducao": "Tradução Pública",
- "versao": "0.2",
+ "versao": "0.3",
  "licenca": "CC0 1.0",
  "idioma": "pt-BR",
  "livro": "João",
@@ -57,7 +57,7 @@
   {
    "capitulo": 1,
    "versiculo": 7,
-   "texto": "Ele veio como testemunha, para dar testemunho da luz, para que todos cressem por meio dele.",
+   "texto": "Ele veio como testemunha, para dar testemunho da luz, a fim de que todos cressem por meio dele.",
    "notas": [],
    "referencias": []
   },
@@ -80,7 +80,7 @@
   {
    "capitulo": 1,
    "versiculo": 10,
-   "texto": "Ele estava no mundo, e o mundo foi feito por meio dele, e o mundo não o conheceu.",
+   "texto": "Ele estava no mundo, e o mundo foi feito por meio dele, mas o mundo não o conheceu.",
    "notas": [
     "A Palavra, que é a luz. Em grego, logos é masculino."
    ],
@@ -96,21 +96,21 @@
   {
    "capitulo": 1,
    "versiculo": 12,
-   "texto": "Mas a todos os que o receberam, aos que creem no seu nome, deu o direito de se tornarem filhos de Deus.",
+   "texto": "Mas a todos os que o receberam, aos que creem no seu nome, deu o direito de se tornarem filhos de Deus,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 13,
-   "texto": "Eles não nasceram do sangue, nem da vontade da carne, nem da vontade de um homem, mas de Deus.",
+   "texto": "que não nasceram do sangue, nem da vontade da carne, nem da vontade de um homem, mas de Deus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 14,
-   "texto": "E a Palavra se fez carne e morou entre nós, e vimos a sua glória, glória como de Filho único vindo do Pai, cheio de graça e de verdade.",
+   "texto": "E a Palavra se fez carne e morou entre nós. Vimos a sua glória, glória como de Filho único vindo do Pai, cheio de graça e de verdade.",
    "notas": [
     "Gr.: armou a sua tenda"
    ],
@@ -119,14 +119,14 @@
   {
    "capitulo": 1,
    "versiculo": 15,
-   "texto": "João dá testemunho dele e exclama: “Era deste que eu disse: ‘Aquele que vem depois de mim passou à minha frente, porque já existia antes de mim’”.",
+   "texto": "João dá testemunho dele e exclama: “Era dele que eu falava quando disse: ‘Aquele que vem depois de mim passou à minha frente, porque já existia antes de mim’”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 16,
-   "texto": "Porque da sua plenitude todos nós recebemos graça e mais graça.",
+   "texto": "Porque da sua plenitude todos nós recebemos graça e mais graça,",
    "notas": [
     "Gr.: graça em lugar de graça"
    ],
@@ -135,7 +135,7 @@
   {
    "capitulo": 1,
    "versiculo": 17,
-   "texto": "Pois a lei foi dada por meio de Moisés; a graça e a verdade vieram por meio de Jesus Cristo.",
+   "texto": "pois a lei foi dada por meio de Moisés, e a graça e a verdade vieram por meio de Jesus Cristo.",
    "notas": [
     "Cristo quer dizer “ungido”, em hebraico Messias: o rei prometido por Deus. Ver 1:41."
    ],
@@ -154,7 +154,7 @@
   {
    "capitulo": 1,
    "versiculo": 19,
-   "texto": "E este é o testemunho que João deu quando os judeus enviaram de Jerusalém sacerdotes e levitas para lhe perguntar: “Quem é você?”.",
+   "texto": "E este é o testemunho que João deu quando os judeus enviaram de Jerusalém sacerdotes e levitas para lhe perguntar: “Quem é você?”",
    "notas": [
     "Neste livro, “os judeus” pode ser o povo em geral ou os habitantes da Judeia, mas muitas vezes são as autoridades de Jerusalém, como aqui. Jesus e os discípulos também eram judeus."
    ],
@@ -170,7 +170,7 @@
   {
    "capitulo": 1,
    "versiculo": 21,
-   "texto": "Então lhe perguntaram: “E então? Você é Elias?”. Ele disse: “Não sou”. “Você é o Profeta?” Ele respondeu: “Não”.",
+   "texto": "“E então?”, perguntaram. “Você é Elias?” “Não sou”, disse ele. “Você é o Profeta?” “Não”, respondeu João.",
    "notas": [],
    "referencias": [
     "Malaquias 4:5",
@@ -180,14 +180,14 @@
   {
    "capitulo": 1,
    "versiculo": 22,
-   "texto": "Disseram-lhe então: “Quem é você? Temos de dar uma resposta aos que nos enviaram. O que você diz de si mesmo?”.",
+   "texto": "“Quem é você, então?”, disseram eles. “Temos de dar uma resposta aos que nos enviaram. O que você diz de si mesmo?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 23,
-   "texto": "Ele disse: “Eu sou a voz de quem grita no deserto: ‘Endireitem o caminho do Senhor’, como disse o profeta Isaías”.",
+   "texto": "João respondeu: “Eu sou a voz de quem grita no deserto: ‘Endireitem o caminho do Senhor’, como disse o profeta Isaías”.",
    "notas": [],
    "referencias": [
     "Isaías 40:3"
@@ -196,7 +196,7 @@
   {
    "capitulo": 1,
    "versiculo": 24,
-   "texto": "Os enviados eram dos fariseus.",
+   "texto": "Os enviados, que eram dos fariseus,",
    "notas": [
     "Ou: Alguns fariseus também tinham sido enviados."
    ],
@@ -205,21 +205,21 @@
   {
    "capitulo": 1,
    "versiculo": 25,
-   "texto": "Eles lhe perguntaram: “Então por que você batiza, se não é o Cristo, nem Elias, nem o Profeta?”.",
+   "texto": "lhe perguntaram: “Então por que você batiza, se não é o Cristo, nem Elias, nem o Profeta?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 26,
-   "texto": "João lhes respondeu: “Eu batizo com água. No meio de vocês está alguém que vocês não conhecem.",
+   "texto": "João respondeu: “Eu batizo com água. No meio de vocês está alguém que vocês não conhecem,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 27,
-   "texto": "Ele vem depois de mim, e eu não sou digno de desamarrar a correia da sandália dele”.",
+   "texto": "aquele que vem depois de mim, e eu não sou digno de desamarrar a correia da sandália dele”.",
    "notas": [],
    "referencias": []
   },
@@ -240,14 +240,14 @@
   {
    "capitulo": 1,
    "versiculo": 30,
-   "texto": "É dele que eu disse: ‘Depois de mim vem um homem que passou à minha frente, porque já existia antes de mim’.",
+   "texto": "É dele que eu falava quando disse: ‘Depois de mim vem um homem que passou à minha frente, porque já existia antes de mim’.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 31,
-   "texto": "Eu mesmo não o conhecia; mas foi para que ele se manifestasse a Israel que eu vim batizar com água”.",
+   "texto": "Eu mesmo não o conhecia, mas vim batizar com água justamente para que ele se manifestasse a Israel”.",
    "notas": [],
    "referencias": []
   },
@@ -261,14 +261,14 @@
   {
    "capitulo": 1,
    "versiculo": 33,
-   "texto": "Eu mesmo não o conhecia; mas aquele que me enviou para batizar com água me disse: ‘Aquele sobre quem você vir o Espírito descer e permanecer, esse é o que batiza com o Espírito Santo’.",
+   "texto": "Eu mesmo não o conhecia, mas aquele que me enviou para batizar com água me disse: ‘Aquele sobre quem você vir o Espírito descer e permanecer é o que batiza com o Espírito Santo’.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 34,
-   "texto": "E eu vi, e tenho dado testemunho de que este é o Escolhido de Deus”.",
+   "texto": "Eu vi isso e tenho dado testemunho de que este é o Escolhido de Deus”.",
    "notas": [
     "Muitos manuscritos: o Filho de Deus"
    ],
@@ -284,28 +284,28 @@
   {
    "capitulo": 1,
    "versiculo": 36,
-   "texto": "Olhando para Jesus, que passava, disse: “Vejam o Cordeiro de Deus!”.",
+   "texto": "Olhando para Jesus, que passava, disse: “Vejam o Cordeiro de Deus!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 37,
-   "texto": "Os dois discípulos ouviram o que ele disse e seguiram Jesus.",
+   "texto": "Os dois discípulos o ouviram dizer isso e seguiram Jesus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 38,
-   "texto": "Jesus se virou, viu que eles o seguiam e lhes disse: “O que vocês procuram?”. Eles lhe disseram: “Rabi (que, traduzido, quer dizer Mestre), onde o senhor está hospedado?”.",
+   "texto": "Jesus se virou, viu que eles o seguiam e perguntou: “O que vocês procuram?” Eles disseram: “Rabi (que, traduzido, quer dizer Mestre), onde o senhor está hospedado?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 39,
-   "texto": "Ele lhes disse: “Venham e verão”. Eles foram, viram onde ele estava hospedado e ficaram com ele aquele dia. Era por volta da décima hora.",
+   "texto": "“Venham e verão”, respondeu ele. Eles foram, viram onde ele estava hospedado e ficaram com ele aquele dia. Era por volta da décima hora.",
    "notas": [
     "Cerca de quatro da tarde. As horas do dia eram contadas a partir do nascer do sol."
    ],
@@ -321,14 +321,14 @@
   {
    "capitulo": 1,
    "versiculo": 41,
-   "texto": "Ele encontrou primeiro o seu próprio irmão, Simão, e lhe disse: “Encontramos o Messias” (que, traduzido, quer dizer Cristo).",
+   "texto": "Ele encontrou primeiro o próprio irmão, Simão, e lhe disse: “Encontramos o Messias” (que, traduzido, quer dizer Cristo).",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 42,
-   "texto": "E o levou a Jesus. Jesus olhou para ele e disse: “Você é Simão, filho de João. Você será chamado Cefas” (que quer dizer Pedro).",
+   "texto": "E o levou a Jesus, que olhou para ele e disse: “Você é Simão, filho de João, e será chamado Cefas” (que quer dizer Pedro).",
    "notas": [
     "Cefas, em aramaico, e Pedro, em grego, querem dizer “pedra”."
    ],
@@ -351,14 +351,14 @@
   {
    "capitulo": 1,
    "versiculo": 45,
-   "texto": "Filipe encontrou Natanael e lhe disse: “Encontramos aquele de quem Moisés escreveu na lei, e também os profetas: Jesus, filho de José, de Nazaré”.",
+   "texto": "Filipe encontrou Natanael e lhe disse: “Encontramos aquele de quem escreveram Moisés, na lei, e os profetas. É Jesus, filho de José, de Nazaré”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 46,
-   "texto": "Natanael lhe disse: “De Nazaré pode sair alguma coisa boa?”. Filipe lhe disse: “Venha ver”.",
+   "texto": "“De Nazaré pode sair alguma coisa boa?”, perguntou Natanael. “Venha ver”, disse Filipe.",
    "notas": [],
    "referencias": []
   },
@@ -372,28 +372,28 @@
   {
    "capitulo": 1,
    "versiculo": 48,
-   "texto": "Natanael lhe disse: “De onde o senhor me conhece?”. Jesus lhe respondeu: “Antes que Filipe o chamasse, quando você estava debaixo da figueira, eu o vi”.",
+   "texto": "“De onde o senhor me conhece?”, perguntou Natanael. Jesus respondeu: “Antes que Filipe o chamasse, quando você estava debaixo da figueira, eu o vi”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 49,
-   "texto": "Natanael lhe respondeu: “Rabi, o senhor é o Filho de Deus, o senhor é o Rei de Israel!”.",
+   "texto": "Natanael disse: “Rabi, o senhor é o Filho de Deus, o senhor é o Rei de Israel!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 50,
-   "texto": "Jesus lhe respondeu: “Você crê porque eu lhe disse que o vi debaixo da figueira? Você verá coisas maiores do que essas”.",
+   "texto": "Jesus respondeu: “Você crê porque eu lhe disse que o vi debaixo da figueira? Verá coisas maiores do que essas”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 51,
-   "texto": "E lhe disse: “Em verdade, em verdade eu lhes digo: vocês verão o céu aberto e os anjos de Deus subindo e descendo sobre o Filho do Homem”.",
+   "texto": "E acrescentou: “Em verdade, em verdade eu lhes digo que vocês verão o céu aberto e os anjos de Deus subindo e descendo sobre o Filho do Homem”.",
    "notas": [
     "É como Jesus chama a si mesmo. A expressão pode querer dizer só “ser humano”, mas também lembra a figura de Daniel 7:13-14."
    ],
@@ -411,7 +411,7 @@
   {
    "capitulo": 2,
    "versiculo": 2,
-   "texto": "Jesus e os seus discípulos também foram convidados para o casamento.",
+   "texto": "Jesus e os seus discípulos também foram convidados.",
    "notas": [],
    "referencias": []
   },
@@ -425,7 +425,7 @@
   {
    "capitulo": 2,
    "versiculo": 4,
-   "texto": "Jesus lhe disse: “Mulher, o que isso tem a ver comigo e com você? A minha hora ainda não chegou”.",
+   "texto": "“Mulher, o que isso tem a ver comigo e com você?”, respondeu Jesus. “A minha hora ainda não chegou”.",
    "notas": [
     "Era um modo respeitoso de falar com uma mulher. Ver 19:26.",
     "Gr.: o que há para mim e para você? Ou: o que você quer de mim?"
@@ -435,7 +435,7 @@
   {
    "capitulo": 2,
    "versiculo": 5,
-   "texto": "A mãe dele disse aos que serviam: “Façam tudo o que ele lhes disser”.",
+   "texto": "A mãe disse aos que serviam: “Façam tudo o que ele lhes disser”.",
    "notas": [],
    "referencias": []
   },
@@ -451,42 +451,42 @@
   {
    "capitulo": 2,
    "versiculo": 7,
-   "texto": "Jesus lhes disse: “Encham as talhas de água”. E eles as encheram até a borda.",
+   "texto": "“Encham as talhas de água”, disse Jesus. E eles as encheram até a borda.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 8,
-   "texto": "Então lhes disse: “Agora tirem e levem ao responsável pela festa”. E eles levaram.",
+   "texto": "Então ele lhes disse: “Agora tirem e levem ao responsável pela festa”. Eles levaram,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 9,
-   "texto": "O responsável pela festa provou a água transformada em vinho. Ele não sabia de onde vinha, mas os que serviam, os que tinham tirado a água, sabiam. Então chamou o noivo",
+   "texto": "e o responsável provou a água transformada em vinho. Ele não sabia de onde vinha, mas os que serviam, que tinham tirado a água, sabiam. Então chamou o noivo",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 10,
-   "texto": "e lhe disse: “Todo mundo serve primeiro o vinho bom e, quando os convidados já estão bêbados, serve o inferior. Você guardou o vinho bom até agora”.",
+   "texto": "e lhe disse: “Todo mundo serve primeiro o vinho bom e, quando os convidados já estão bêbados, o inferior. Você guardou o bom até agora”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 11,
-   "texto": "Foi este, em Caná da Galileia, o primeiro dos sinais que Jesus fez. Ele manifestou a sua glória, e os seus discípulos creram nele.",
+   "texto": "Este foi o primeiro dos sinais que Jesus fez, em Caná da Galileia. Ele manifestou a sua glória, e os seus discípulos creram nele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 12,
-   "texto": "Depois disso, Jesus desceu a Cafarnaum com a sua mãe, os irmãos e os seus discípulos, e não ficaram lá muitos dias.",
+   "texto": "Depois disso, Jesus desceu a Cafarnaum com a mãe, os irmãos e os discípulos, e eles não ficaram lá muitos dias.",
    "notas": [],
    "referencias": []
   },
@@ -500,7 +500,7 @@
   {
    "capitulo": 2,
    "versiculo": 14,
-   "texto": "Encontrou no templo os que vendiam bois, ovelhas e pombas, e os cambistas sentados.",
+   "texto": "No templo, encontrou gente vendendo bois, ovelhas e pombas, e os cambistas sentados.",
    "notas": [],
    "referencias": []
   },
@@ -514,14 +514,14 @@
   {
    "capitulo": 2,
    "versiculo": 16,
-   "texto": "E disse aos que vendiam as pombas: “Tirem isso daqui! Não façam da casa do meu Pai uma casa de comércio!”.",
+   "texto": "Aos que vendiam as pombas ele disse: “Tirem isso daqui! Não façam da casa do meu Pai uma casa de comércio!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 17,
-   "texto": "Os seus discípulos se lembraram de que está escrito: “O zelo pela tua casa vai me consumir”.",
+   "texto": "Os discípulos se lembraram de que está escrito: “O zelo pela tua casa vai me consumir”.",
    "notas": [],
    "referencias": [
     "Salmo 69:9"
@@ -530,14 +530,14 @@
   {
    "capitulo": 2,
    "versiculo": 18,
-   "texto": "Então os judeus lhe disseram: “Que sinal você nos mostra para agir assim?”.",
+   "texto": "“Que sinal você nos mostra para agir assim?”, perguntaram-lhe então os judeus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 19,
-   "texto": "Jesus lhes respondeu: “Destruam este templo, e em três dias eu o levantarei”.",
+   "texto": "Jesus respondeu: “Destruam este templo, e em três dias eu o levantarei”.",
    "notas": [
     "A palavra grega aqui é a do santuário; nos versículos 14 e 15 é a de toda a área do templo.",
     "O mesmo verbo grego quer dizer ressuscitar, no versículo 22."
@@ -547,7 +547,7 @@
   {
    "capitulo": 2,
    "versiculo": 20,
-   "texto": "Os judeus disseram: “Este templo levou quarenta e seis anos para ser construído, e você vai levantá-lo em três dias?”.",
+   "texto": "Eles disseram: “Este templo levou quarenta e seis anos para ser construído, e você vai levantá-lo em três dias?”",
    "notas": [],
    "referencias": []
   },
@@ -561,7 +561,7 @@
   {
    "capitulo": 2,
    "versiculo": 22,
-   "texto": "Quando Jesus foi ressuscitado dos mortos, os seus discípulos se lembraram de que ele dizia isso, e creram na Escritura e na palavra que ele tinha dito.",
+   "texto": "Quando Jesus foi ressuscitado dos mortos, os discípulos se lembraram de que ele dizia isso e creram na Escritura e na palavra que ele tinha dito.",
    "notas": [],
    "referencias": []
   },
@@ -589,21 +589,21 @@
   {
    "capitulo": 3,
    "versiculo": 1,
-   "texto": "Havia um homem dos fariseus chamado Nicodemos, um dos líderes dos judeus.",
+   "texto": "Entre os fariseus havia um homem chamado Nicodemos, um dos líderes dos judeus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 2,
-   "texto": "Ele veio de noite até Jesus e lhe disse: “Rabi, sabemos que o senhor é um mestre vindo de Deus, porque ninguém pode fazer estes sinais que o senhor faz, se Deus não estiver com ele”.",
+   "texto": "Ele foi de noite até Jesus e lhe disse: “Rabi, sabemos que o senhor é um mestre vindo de Deus, porque ninguém pode fazer estes sinais que o senhor faz se Deus não estiver com ele”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 3,
-   "texto": "Jesus lhe respondeu: “Em verdade, em verdade eu lhe digo: se alguém não nascer de novo, não pode ver o Reino de Deus”.",
+   "texto": "Jesus respondeu: “Em verdade, em verdade eu lhe digo que ninguém pode ver o Reino de Deus se não nascer de novo”.",
    "notas": [
     "Ou: do alto. A palavra grega tem os dois sentidos. O mesmo vale para o versículo 7. Em 3:31 a mesma palavra é “do alto”."
    ],
@@ -612,14 +612,14 @@
   {
    "capitulo": 3,
    "versiculo": 4,
-   "texto": "Nicodemos lhe disse: “Como um homem pode nascer, sendo velho? Será que pode entrar pela segunda vez no ventre da sua mãe e nascer?”.",
+   "texto": "“Como pode um homem nascer, se já é velho?”, perguntou Nicodemos. “Será que pode entrar pela segunda vez no ventre da mãe e nascer?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 5,
-   "texto": "Jesus respondeu: “Em verdade, em verdade eu lhe digo: se alguém não nascer da água e do Espírito, não pode entrar no Reino de Deus.",
+   "texto": "Jesus respondeu: “Em verdade, em verdade eu lhe digo que ninguém pode entrar no Reino de Deus se não nascer da água e do Espírito.",
    "notas": [],
    "referencias": []
   },
@@ -633,14 +633,14 @@
   {
    "capitulo": 3,
    "versiculo": 7,
-   "texto": "Não se admire de eu lhe ter dito: ‘Vocês precisam nascer de novo’.",
+   "texto": "Não se admire de eu lhe ter dito que vocês precisam nascer de novo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 8,
-   "texto": "O vento sopra onde quer, e você ouve o som dele, mas não sabe de onde vem nem para onde vai. Assim é todo aquele que nasceu do Espírito”.",
+   "texto": "O vento sopra onde quer, e você ouve o seu som, mas não sabe de onde ele vem nem para onde vai. É assim com todo aquele que nasceu do Espírito”.",
    "notas": [
     "Em grego, vento e Espírito são a mesma palavra."
    ],
@@ -649,35 +649,35 @@
   {
    "capitulo": 3,
    "versiculo": 9,
-   "texto": "Nicodemos lhe respondeu: “Como isso pode acontecer?”.",
+   "texto": "“Como isso pode acontecer?”, perguntou Nicodemos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 10,
-   "texto": "Jesus lhe respondeu: “Você é o mestre de Israel e não entende isso?",
+   "texto": "Jesus respondeu: “Você é o mestre de Israel e não entende essas coisas?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 11,
-   "texto": "Em verdade, em verdade eu lhe digo: nós falamos do que sabemos e damos testemunho do que vimos, e vocês não aceitam o nosso testemunho.",
+   "texto": "Em verdade, em verdade eu lhe digo que falamos do que sabemos e damos testemunho do que vimos, mas vocês não aceitam o nosso testemunho.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 12,
-   "texto": "Se eu lhes falei das coisas da terra e vocês não creem, como vão crer se eu lhes falar das coisas do céu?",
+   "texto": "Se lhes falei das coisas da terra e vocês não creem, como vão crer se eu lhes falar das coisas do céu?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 13,
-   "texto": "E ninguém subiu ao céu, a não ser aquele que desceu do céu, o Filho do Homem.",
+   "texto": "Ninguém subiu ao céu, a não ser aquele que desceu de lá, o Filho do Homem.",
    "notas": [
     "Muitos manuscritos acrescentam: que está no céu"
    ],
@@ -686,7 +686,7 @@
   {
    "capitulo": 3,
    "versiculo": 14,
-   "texto": "E, assim como Moisés levantou a serpente no deserto, assim também é preciso que o Filho do Homem seja levantado,",
+   "texto": "E, como Moisés levantou a serpente no deserto, assim também é preciso que o Filho do Homem seja levantado,",
    "notas": [
     "O verbo grego também quer dizer “exaltar”. O mesmo vale para 8:28 e 12:32-34."
    ],
@@ -704,7 +704,7 @@
   {
    "capitulo": 3,
    "versiculo": 16,
-   "texto": "Porque foi assim que Deus amou o mundo: ele deu o seu Filho único, para que todo aquele que nele crê não se perca, mas tenha a vida eterna.",
+   "texto": "Pois foi assim que Deus amou o mundo. Ele deu o seu Filho único, para que todo aquele que nele crê não se perca, mas tenha a vida eterna.",
    "notas": [
     "Ou: Porque Deus amou tanto o mundo que deu o seu Filho único"
    ],
@@ -713,35 +713,35 @@
   {
    "capitulo": 3,
    "versiculo": 17,
-   "texto": "Pois Deus não enviou o Filho ao mundo para julgar o mundo, mas para que o mundo seja salvo por meio dele.",
+   "texto": "Deus não enviou o Filho ao mundo para julgá-lo, mas para que o mundo seja salvo por meio dele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 18,
-   "texto": "Quem crê nele não é julgado; mas quem não crê já está julgado, porque não creu no nome do Filho único de Deus.",
+   "texto": "Quem crê nele não é julgado, mas quem não crê já está julgado, porque não creu no nome do Filho único de Deus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 19,
-   "texto": "E o julgamento é este: a luz veio ao mundo, e as pessoas amaram a escuridão mais do que a luz, porque as suas obras eram más.",
+   "texto": "E o julgamento é este: a luz veio ao mundo, mas as pessoas amaram a escuridão mais do que a luz, porque as suas obras eram más.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 20,
-   "texto": "Pois todo aquele que faz o que é mau odeia a luz e não vem para a luz, para as suas obras não serem expostas.",
+   "texto": "Quem pratica o mal odeia a luz e não vem para ela, para que as suas obras não sejam expostas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 21,
-   "texto": "Mas quem pratica a verdade vem para a luz, para que se manifeste que as suas obras foram feitas em Deus”.",
+   "texto": "Mas quem pratica a verdade vem para a luz, para que se veja que as suas obras foram feitas em Deus”.",
    "notas": [
     "Também se pode entender que a fala de Jesus termina no versículo 15."
    ],
@@ -750,28 +750,28 @@
   {
    "capitulo": 3,
    "versiculo": 22,
-   "texto": "Depois disso, Jesus foi com os seus discípulos para a região da Judeia. Ali ele passava um tempo com eles e batizava.",
+   "texto": "Depois disso, Jesus foi com os discípulos para a região da Judeia, onde passou algum tempo com eles, batizando.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 23,
-   "texto": "João também estava batizando, em Enom, perto de Salim, porque ali as águas eram muitas. As pessoas iam até lá e eram batizadas.",
+   "texto": "João também batizava, em Enom, perto de Salim, porque ali havia muita água, e as pessoas iam até lá e eram batizadas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 24,
-   "texto": "Pois João ainda não tinha sido lançado na prisão.",
+   "texto": "Isso foi antes de João ser lançado na prisão.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 25,
-   "texto": "Houve então uma discussão entre os discípulos de João e um judeu a respeito da purificação.",
+   "texto": "Surgiu então uma discussão entre os discípulos de João e um judeu a respeito da purificação.",
    "notas": [],
    "referencias": []
   },
@@ -785,21 +785,21 @@
   {
    "capitulo": 3,
    "versiculo": 27,
-   "texto": "João respondeu: “Ninguém pode receber coisa alguma, se não lhe for dada do céu.",
+   "texto": "João respondeu: “Ninguém pode receber coisa alguma que não lhe seja dada do céu.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 28,
-   "texto": "Vocês mesmos me dão testemunho de que eu disse: ‘Eu não sou o Cristo, mas fui enviado à frente dele’.",
+   "texto": "Vocês mesmos são testemunhas de que eu disse que não sou o Cristo, mas fui enviado à frente dele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 29,
-   "texto": "Quem tem a noiva é o noivo. Mas o amigo do noivo, que está ali e o ouve, se enche de alegria com a voz do noivo. Esta minha alegria, portanto, está completa.",
+   "texto": "Quem tem a noiva é o noivo. Mas o amigo do noivo, que está ao seu lado e o escuta, se enche de alegria ao ouvir a voz dele. Essa alegria é a minha, e agora está completa.",
    "notas": [],
    "referencias": []
   },
@@ -813,28 +813,28 @@
   {
    "capitulo": 3,
    "versiculo": 31,
-   "texto": "Aquele que vem do alto está acima de todos. Quem é da terra é da terra e fala como quem é da terra. Aquele que vem do céu está acima de todos.",
+   "texto": "Aquele que vem do alto está acima de todos. Quem é da terra pertence à terra e fala como quem é da terra. Aquele que vem do céu está acima de todos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 32,
-   "texto": "Ele dá testemunho do que viu e ouviu, e ninguém aceita o seu testemunho.",
+   "texto": "Ele dá testemunho do que viu e ouviu, e ninguém aceita esse testemunho.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 33,
-   "texto": "Quem aceitou o testemunho dele pôs nisto o seu selo: Deus é verdadeiro.",
+   "texto": "Quem o aceitou pôs o seu selo, confirmando que Deus é verdadeiro.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 34,
-   "texto": "Pois aquele que Deus enviou fala as palavras de Deus, porque Deus dá o Espírito sem medida.",
+   "texto": "Pois aquele que Deus enviou fala as palavras de Deus, porque ele dá o Espírito sem medida.",
    "notas": [
     "Gr.: porque dá o Espírito sem medida. Quem dá também pode ser o enviado."
    ],
@@ -850,7 +850,7 @@
   {
    "capitulo": 3,
    "versiculo": 36,
-   "texto": "Quem crê no Filho tem a vida eterna; quem desobedece ao Filho não verá a vida, mas a ira de Deus permanece sobre ele.",
+   "texto": "Quem crê no Filho tem a vida eterna. Quem lhe desobedece não verá a vida, mas permanece sob a ira de Deus.",
    "notas": [
     "Também se pode entender que João Batista fala até aqui."
    ],
@@ -859,35 +859,35 @@
   {
    "capitulo": 4,
    "versiculo": 1,
-   "texto": "Jesus soube que os fariseus tinham ouvido dizer que ele fazia mais discípulos e batizava mais gente do que João,",
+   "texto": "Quando Jesus soube que tinha chegado aos fariseus a notícia de que ele fazia e batizava mais discípulos do que João,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 2,
-   "texto": "embora não fosse o próprio Jesus quem batizava, mas os seus discípulos.",
+   "texto": "embora quem batizasse não fosse o próprio Jesus, mas os seus discípulos,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 3,
-   "texto": "Então deixou a Judeia e voltou para a Galileia.",
+   "texto": "deixou a Judeia e voltou para a Galileia.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 4,
-   "texto": "E era preciso passar pela Samaria.",
+   "texto": "Era preciso passar pela Samaria.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 5,
-   "texto": "Chegou, então, a uma cidade da Samaria chamada Sicar, perto do terreno que Jacó tinha dado ao seu filho José.",
+   "texto": "Chegou então a uma cidade samaritana chamada Sicar, perto do terreno que Jacó tinha dado ao seu filho José.",
    "notas": [],
    "referencias": [
     "Gênesis 48:22"
@@ -896,7 +896,7 @@
   {
    "capitulo": 4,
    "versiculo": 6,
-   "texto": "Ali estava o poço de Jacó. Jesus, cansado como estava da viagem, sentou-se junto ao poço. Era por volta da sexta hora.",
+   "texto": "Ali ficava o poço de Jacó. Jesus, cansado como estava da viagem, sentou-se à beira do poço. Era por volta da sexta hora.",
    "notas": [
     "Gr.: a fonte. A mesma palavra está em 4:14.",
     "Cerca de meio-dia."
@@ -906,28 +906,28 @@
   {
    "capitulo": 4,
    "versiculo": 7,
-   "texto": "Uma mulher da Samaria veio tirar água. Jesus lhe disse: “Dê-me de beber”.",
+   "texto": "Uma mulher da Samaria veio tirar água, e Jesus lhe disse: “Dê-me de beber”,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 8,
-   "texto": "Pois os seus discípulos tinham ido à cidade comprar comida.",
+   "texto": "pois os seus discípulos tinham ido à cidade comprar comida.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 9,
-   "texto": "A mulher samaritana lhe disse: “Como o senhor, sendo judeu, pede de beber a mim, uma mulher samaritana?”. (Pois judeus não se dão com samaritanos.)",
+   "texto": "“Como o senhor, sendo judeu, pede de beber a mim, uma mulher samaritana?”, perguntou ela. (É que os judeus não se dão com os samaritanos.)",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 10,
-   "texto": "Jesus lhe respondeu: “Se você conhecesse o dom de Deus e soubesse quem é que lhe diz: ‘Dê-me de beber’, você é que teria pedido a ele, e ele lhe teria dado água viva”.",
+   "texto": "Jesus respondeu: “Se você conhecesse o dom de Deus e soubesse quem é que lhe diz ‘Dê-me de beber’, você é que teria pedido a ele, e ele lhe teria dado água viva”.",
    "notas": [
     "Água viva também era o nome da água corrente, de nascente."
    ],
@@ -936,70 +936,70 @@
   {
    "capitulo": 4,
    "versiculo": 11,
-   "texto": "A mulher lhe disse: “Senhor, o senhor nem tem com que tirar água, e o poço é fundo. De onde, então, tem essa água viva?",
+   "texto": "“Senhor”, disse a mulher, “o senhor nem tem com que tirar água, e o poço é fundo. De onde lhe vem, então, essa água viva?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 12,
-   "texto": "Por acaso o senhor é maior do que o nosso pai Jacó, que nos deu o poço e bebeu dele, assim como os seus filhos e o seu gado?”.",
+   "texto": "Por acaso o senhor é maior do que o nosso pai Jacó, que nos deu o poço e bebeu dele, assim como os seus filhos e o seu gado?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 13,
-   "texto": "Jesus lhe respondeu: “Todo aquele que bebe desta água terá sede de novo.",
+   "texto": "Jesus respondeu: “Todo aquele que bebe desta água terá sede de novo,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 14,
-   "texto": "Mas quem beber da água que eu lhe darei não terá sede nunca mais. Pelo contrário, a água que eu lhe darei se tornará nele uma fonte de água que jorra para a vida eterna”.",
+   "texto": "mas quem beber da água que eu lhe darei não terá sede nunca mais. Pelo contrário, a água que eu lhe darei se tornará nele uma fonte de água que jorra para a vida eterna”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 15,
-   "texto": "A mulher lhe disse: “Senhor, dê-me dessa água, para que eu não tenha sede nem venha mais aqui tirar água”.",
+   "texto": "“Senhor, dê-me dessa água, para que eu não tenha sede nem venha mais aqui tirar água”, disse a mulher.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 16,
-   "texto": "Ele lhe disse: “Vá, chame o seu marido e volte aqui”.",
+   "texto": "“Vá, chame o seu marido e volte aqui”, disse Jesus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 17,
-   "texto": "A mulher lhe respondeu: “Não tenho marido”. Jesus lhe disse: “Você tem razão em dizer: ‘Não tenho marido’.",
+   "texto": "“Não tenho marido”, respondeu ela. Jesus lhe disse: “Você tem razão em dizer ‘Não tenho marido’,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 18,
-   "texto": "Pois você teve cinco maridos, e o que tem agora não é seu marido. O que você disse é verdade”.",
+   "texto": "pois teve cinco, e o que tem agora não é seu marido. O que você disse é verdade”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 19,
-   "texto": "A mulher lhe disse: “Senhor, vejo que o senhor é profeta.",
+   "texto": "A mulher disse: “Senhor, vejo que o senhor é profeta.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 20,
-   "texto": "Os nossos antepassados adoraram neste monte, e vocês dizem que é em Jerusalém o lugar onde se deve adorar”.",
+   "texto": "Os nossos antepassados adoraram neste monte, mas vocês dizem que o lugar onde se deve adorar é Jerusalém”.",
    "notas": [
     "O monte Gerizim, onde os samaritanos tinham o seu lugar de culto."
    ],
@@ -1008,35 +1008,35 @@
   {
    "capitulo": 4,
    "versiculo": 21,
-   "texto": "Jesus lhe disse: “Creia em mim, mulher: vem a hora em que não será neste monte nem em Jerusalém que vocês adorarão o Pai.",
+   "texto": "Jesus respondeu: “Creia em mim, mulher. Vem a hora em que não será neste monte nem em Jerusalém que vocês adorarão o Pai.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 22,
-   "texto": "Vocês adoram o que não conhecem; nós adoramos o que conhecemos, porque a salvação vem dos judeus.",
+   "texto": "Vocês adoram o que não conhecem. Nós adoramos o que conhecemos, porque a salvação vem dos judeus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 23,
-   "texto": "Mas vem a hora, e é agora, em que os verdadeiros adoradores adorarão o Pai em espírito e em verdade. Porque são esses os adoradores que o Pai procura.",
+   "texto": "Mas vem a hora, e é agora, em que os verdadeiros adoradores adorarão o Pai em espírito e em verdade, pois são esses os adoradores que o Pai procura.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 24,
-   "texto": "Deus é espírito, e é preciso que os que o adoram o adorem em espírito e em verdade”.",
+   "texto": "Deus é espírito, e os que o adoram devem adorá-lo em espírito e em verdade”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 25,
-   "texto": "A mulher lhe disse: “Eu sei que o Messias (chamado Cristo) vem. Quando ele vier, vai nos anunciar tudo”.",
+   "texto": "“Eu sei que o Messias (chamado Cristo) vem”, disse a mulher. “Quando ele vier, vai nos anunciar tudo”.",
    "notas": [],
    "referencias": []
   },
@@ -1050,28 +1050,28 @@
   {
    "capitulo": 4,
    "versiculo": 27,
-   "texto": "Nisso chegaram os seus discípulos e ficaram admirados de que ele estivesse falando com uma mulher. Mas ninguém perguntou: “O que o senhor procura?” ou “Por que está falando com ela?”.",
+   "texto": "Nisso chegaram os discípulos e ficaram admirados de que ele estivesse falando com uma mulher. Mas ninguém perguntou: “O que o senhor procura?” ou “Por que está falando com ela?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 28,
-   "texto": "A mulher deixou então a sua talha, foi à cidade e disse às pessoas:",
+   "texto": "A mulher deixou então a talha, foi à cidade e disse às pessoas:",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 29,
-   "texto": "“Venham ver um homem que me disse tudo o que eu fiz. Será que ele é o Cristo?”.",
+   "texto": "“Venham ver um homem que me disse tudo o que eu fiz. Será que ele é o Cristo?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 30,
-   "texto": "As pessoas saíram da cidade e iam até ele.",
+   "texto": "Elas saíram da cidade e iam ao encontro dele.",
    "notas": [],
    "referencias": []
   },
@@ -1085,28 +1085,28 @@
   {
    "capitulo": 4,
    "versiculo": 32,
-   "texto": "Mas ele lhes disse: “Eu tenho para comer uma comida que vocês não conhecem”.",
+   "texto": "Mas ele respondeu: “Eu tenho para comer uma comida que vocês não conhecem”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 33,
-   "texto": "Os discípulos diziam uns aos outros: “Será que alguém lhe trouxe comida?”.",
+   "texto": "Eles perguntavam uns aos outros: “Será que alguém lhe trouxe comida?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 34,
-   "texto": "Jesus lhes disse: “O meu alimento é fazer a vontade daquele que me enviou e completar a obra dele.",
+   "texto": "Jesus lhes disse: “O meu alimento é fazer a vontade daquele que me enviou e completar a sua obra.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 35,
-   "texto": "Vocês não dizem: ‘Mais quatro meses e vem a colheita’? Vejam, eu lhes digo: levantem os olhos e observem os campos, que estão brancos para a colheita.",
+   "texto": "Vocês não dizem: ‘Mais quatro meses e vem a colheita’? Pois eu lhes digo que levantem os olhos e observem os campos, que estão brancos para a colheita.",
    "notas": [],
    "referencias": []
   },
@@ -1122,14 +1122,14 @@
   {
    "capitulo": 4,
    "versiculo": 37,
-   "texto": "Pois nisto é verdadeiro o ditado: ‘Um é o que semeia, e outro é o que colhe’.",
+   "texto": "Pois nisto é verdadeiro o ditado: ‘Um semeia, e outro colhe’.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 38,
-   "texto": "Eu os enviei para colher o que não custou o trabalho duro de vocês. Outros trabalharam duro, e vocês entraram no trabalho deles”.",
+   "texto": "Eu os enviei para colher o que não lhes custou trabalho. Outros trabalharam duro, e vocês entraram no trabalho deles”.",
    "notas": [],
    "referencias": []
   },
@@ -1143,21 +1143,21 @@
   {
    "capitulo": 4,
    "versiculo": 40,
-   "texto": "Quando os samaritanos chegaram até ele, pediam-lhe que ficasse com eles, e ele ficou ali dois dias.",
+   "texto": "Quando chegaram até ele, pediram-lhe que ficasse com eles, e Jesus ficou ali dois dias.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 41,
-   "texto": "E muitos mais creram por causa da palavra dele.",
+   "texto": "Muitos mais creram por causa da palavra dele",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 42,
-   "texto": "E diziam à mulher: “Já não é por causa do que você falou que cremos. Pois nós mesmos ouvimos e sabemos que este é verdadeiramente o Salvador do mundo”.",
+   "texto": "e diziam à mulher: “Já não é por causa do que você falou que cremos, pois nós mesmos ouvimos e sabemos que este é verdadeiramente o Salvador do mundo”.",
    "notas": [],
    "referencias": []
   },
@@ -1178,21 +1178,21 @@
   {
    "capitulo": 4,
    "versiculo": 45,
-   "texto": "Quando chegou à Galileia, os galileus o receberam, porque tinham visto tudo o que ele fez em Jerusalém na festa; pois eles também tinham ido à festa.",
+   "texto": "Quando chegou à Galileia, os galileus o receberam, porque tinham visto tudo o que ele fez em Jerusalém na festa, à qual também tinham ido.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 46,
-   "texto": "Ele foi então de novo a Caná da Galileia, onde tinha feito da água vinho. Havia em Cafarnaum um oficial do rei que tinha um filho doente.",
+   "texto": "Ele foi então de novo a Caná da Galileia, onde tinha transformado água em vinho. Havia em Cafarnaum um oficial do rei que tinha um filho doente.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 47,
-   "texto": "Quando ele ouviu que Jesus tinha vindo da Judeia para a Galileia, foi até ele e lhe pedia que descesse e curasse o seu filho, pois o filho estava para morrer.",
+   "texto": "Quando ouviu que Jesus tinha vindo da Judeia para a Galileia, o oficial foi até ele e lhe pediu que descesse e curasse o seu filho, que estava para morrer.",
    "notas": [],
    "referencias": []
   },
@@ -1206,28 +1206,28 @@
   {
    "capitulo": 4,
    "versiculo": 49,
-   "texto": "O oficial lhe disse: “Senhor, desça antes que o meu menino morra”.",
+   "texto": "“Senhor, desça antes que o meu menino morra”, disse o oficial.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 50,
-   "texto": "Jesus lhe disse: “Vá; o seu filho vive”. O homem creu na palavra que Jesus lhe disse e foi.",
+   "texto": "“Vá, o seu filho vive”, respondeu Jesus. O homem creu na palavra que Jesus lhe disse e foi.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 51,
-   "texto": "Ele já estava descendo quando os seus escravos vieram ao seu encontro, dizendo que o menino vivia.",
+   "texto": "Já estava descendo quando os seus escravos vieram ao seu encontro, dizendo que o menino vivia.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 52,
-   "texto": "Perguntou-lhes então a que hora ele tinha melhorado, e eles lhe disseram: “Ontem, na sétima hora, a febre o deixou”.",
+   "texto": "Ele lhes perguntou a que horas o menino tinha melhorado, e eles responderam: “Ontem, na sétima hora, a febre o deixou”.",
    "notas": [
     "Cerca de uma da tarde."
    ],
@@ -1236,7 +1236,7 @@
   {
    "capitulo": 4,
    "versiculo": 53,
-   "texto": "O pai reconheceu que tinha sido naquela hora em que Jesus lhe disse: “O seu filho vive”. E creu, ele e toda a sua casa.",
+   "texto": "O pai reconheceu que era a mesma hora em que Jesus lhe tinha dito: “O seu filho vive”. E creu, ele e toda a sua casa.",
    "notas": [],
    "referencias": []
   },
@@ -1282,14 +1282,14 @@
   {
    "capitulo": 5,
    "versiculo": 6,
-   "texto": "Jesus o viu deitado, soube que estava assim havia muito tempo e lhe disse: “Você quer ficar são?”.",
+   "texto": "Jesus o viu deitado, soube que estava assim havia muito tempo e lhe perguntou: “Você quer ficar são?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 7,
-   "texto": "O doente lhe respondeu: “Senhor, não tenho ninguém que me ponha no tanque quando a água é agitada. Enquanto eu vou, outro desce antes de mim”.",
+   "texto": "“Senhor, não tenho ninguém que me ponha no tanque quando a água é agitada”, respondeu o doente. “Enquanto eu vou, outro desce antes de mim”.",
    "notas": [],
    "referencias": []
   },
@@ -1303,14 +1303,14 @@
   {
    "capitulo": 5,
    "versiculo": 9,
-   "texto": "Imediatamente o homem ficou são, pegou a sua maca e começou a andar. E aquele dia era sábado.",
+   "texto": "Imediatamente o homem ficou são, pegou a maca e começou a andar. Aquele dia era sábado.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 10,
-   "texto": "Por isso os judeus diziam ao que tinha sido curado: “Hoje é sábado, e não lhe é permitido carregar a maca”.",
+   "texto": "Por isso os judeus diziam ao homem curado: “Hoje é sábado, e não lhe é permitido carregar a maca”.",
    "notas": [
     "As autoridades. Ver a nota em 1:19."
    ],
@@ -1319,21 +1319,21 @@
   {
    "capitulo": 5,
    "versiculo": 11,
-   "texto": "Mas ele lhes respondeu: “Aquele que me deixou são, ele mesmo me disse: ‘Pegue a sua maca e ande’”.",
+   "texto": "Mas ele respondeu: “Aquele que me deixou são foi quem me disse: ‘Pegue a sua maca e ande’”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 12,
-   "texto": "Perguntaram-lhe então: “Quem é o homem que lhe disse: ‘Pegue e ande’?”.",
+   "texto": "Perguntaram-lhe então: “Quem é o homem que lhe disse ‘Pegue e ande’?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 13,
-   "texto": "Mas o que tinha sido curado não sabia quem era, porque Jesus tinha se afastado, por haver uma multidão naquele lugar.",
+   "texto": "Mas ele não sabia quem era, porque havia uma multidão naquele lugar, e Jesus tinha se afastado.",
    "notas": [],
    "referencias": []
   },
@@ -1354,7 +1354,7 @@
   {
    "capitulo": 5,
    "versiculo": 16,
-   "texto": "E era por isto que os judeus perseguiam Jesus: porque ele fazia essas coisas no sábado.",
+   "texto": "E os judeus perseguiam Jesus porque ele fazia essas coisas no sábado.",
    "notas": [],
    "referencias": []
   },
@@ -1368,14 +1368,14 @@
   {
    "capitulo": 5,
    "versiculo": 18,
-   "texto": "Por isso os judeus procuravam ainda mais matá-lo: porque ele não só violava o sábado, mas também dizia que Deus era o seu próprio Pai, fazendo-se igual a Deus.",
+   "texto": "Por isso eles procuravam ainda mais matá-lo, porque Jesus não só violava o sábado, mas também dizia que Deus era o seu próprio Pai, fazendo-se igual a Deus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 19,
-   "texto": "Jesus lhes respondeu: “Em verdade, em verdade eu lhes digo: o Filho não pode fazer nada por si mesmo, mas só o que vê o Pai fazer. Pois o que o Pai faz, o Filho também faz do mesmo modo.",
+   "texto": "Jesus lhes respondeu: “Em verdade, em verdade eu lhes digo que o Filho não pode fazer nada por si mesmo, mas só o que vê o Pai fazer, pois aquilo que o Pai faz o Filho também faz, do mesmo modo.",
    "notas": [],
    "referencias": []
   },
@@ -1389,7 +1389,7 @@
   {
    "capitulo": 5,
    "versiculo": 21,
-   "texto": "Pois, assim como o Pai ressuscita os mortos e lhes dá vida, assim também o Filho dá vida a quem quer.",
+   "texto": "Assim como o Pai ressuscita os mortos e lhes dá vida, também o Filho dá vida a quem quer.",
    "notas": [],
    "referencias": []
   },
@@ -1410,28 +1410,28 @@
   {
    "capitulo": 5,
    "versiculo": 24,
-   "texto": "Em verdade, em verdade eu lhes digo: quem ouve a minha palavra e crê naquele que me enviou tem a vida eterna e não vai a julgamento, mas passou da morte para a vida.",
+   "texto": "Em verdade, em verdade eu lhes digo que quem ouve a minha palavra e crê naquele que me enviou tem a vida eterna e não vai a julgamento, mas passou da morte para a vida.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 25,
-   "texto": "Em verdade, em verdade eu lhes digo: vem a hora, e é agora, em que os mortos ouvirão a voz do Filho de Deus, e os que a ouvirem viverão.",
+   "texto": "Em verdade, em verdade eu lhes digo que vem a hora, e é agora, em que os mortos ouvirão a voz do Filho de Deus, e os que a ouvirem viverão.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 26,
-   "texto": "Pois, assim como o Pai tem vida em si mesmo, também deu ao Filho ter vida em si mesmo.",
+   "texto": "Pois, assim como o Pai tem vida em si mesmo, também deu ao Filho ter vida em si mesmo",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 27,
-   "texto": "E lhe deu autoridade para julgar, porque é Filho do Homem.",
+   "texto": "e lhe deu autoridade para julgar, porque é Filho do Homem.",
    "notas": [
     "Ou: porque é um ser humano. Ver a nota em 1:51."
    ],
@@ -1454,7 +1454,7 @@
   {
    "capitulo": 5,
    "versiculo": 30,
-   "texto": "Eu não posso fazer nada por mim mesmo. Julgo conforme ouço, e o meu julgamento é justo, porque não procuro a minha vontade, mas a vontade daquele que me enviou.",
+   "texto": "Eu não posso fazer nada por mim mesmo. Julgo conforme ouço, e o meu julgamento é justo, porque não procuro a minha vontade, mas a daquele que me enviou.",
    "notas": [],
    "referencias": []
   },
@@ -1468,7 +1468,7 @@
   {
    "capitulo": 5,
    "versiculo": 32,
-   "texto": "Há outro que dá testemunho de mim, e eu sei que é verdadeiro o testemunho que ele dá de mim.",
+   "texto": "Há outro que dá testemunho de mim, e eu sei que o testemunho que ele dá é verdadeiro.",
    "notas": [],
    "referencias": []
   },
@@ -1496,28 +1496,28 @@
   {
    "capitulo": 5,
    "versiculo": 36,
-   "texto": "Mas eu tenho um testemunho maior do que o de João. Pois as obras que o Pai me deu para completar, essas mesmas obras que eu faço, dão testemunho a meu respeito de que o Pai me enviou.",
+   "texto": "Mas eu tenho um testemunho maior do que o de João, pois as obras que o Pai me deu para completar, essas mesmas obras que eu faço, dão testemunho de mim, de que o Pai me enviou.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 37,
-   "texto": "E o Pai que me enviou, ele mesmo deu testemunho de mim. Vocês nunca ouviram a voz dele nem viram a sua forma,",
+   "texto": "E o próprio Pai, que me enviou, deu testemunho de mim. Vocês nunca ouviram a voz dele nem viram a sua forma,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 38,
-   "texto": "e não têm a palavra dele permanecendo em vocês, porque não creem naquele que ele enviou.",
+   "texto": "e a palavra dele não permanece em vocês, porque não creem naquele que ele enviou.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 39,
-   "texto": "Vocês examinam as Escrituras, porque pensam ter nelas a vida eterna. E são elas que dão testemunho de mim!",
+   "texto": "Vocês examinam as Escrituras porque pensam ter nelas a vida eterna, e são elas que dão testemunho de mim,",
    "notas": [
     "Ou: Examinem"
    ],
@@ -1526,21 +1526,21 @@
   {
    "capitulo": 5,
    "versiculo": 40,
-   "texto": "E vocês não querem vir a mim para ter vida.",
+   "texto": "mas vocês não querem vir a mim para ter vida.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 41,
-   "texto": "Eu não recebo glória das pessoas.",
+   "texto": "Eu não recebo glória das pessoas,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 42,
-   "texto": "Mas conheço vocês: não têm em si mesmos o amor de Deus.",
+   "texto": "mas conheço vocês e sei que não têm em si mesmos o amor de Deus.",
    "notas": [],
    "referencias": []
   },
@@ -1575,7 +1575,7 @@
   {
    "capitulo": 5,
    "versiculo": 47,
-   "texto": "Mas, se não creem no que ele escreveu, como vão crer nas minhas palavras?”.",
+   "texto": "Mas, se não creem no que ele escreveu, como vão crer nas minhas palavras?”",
    "notas": [],
    "referencias": []
   },
@@ -1596,7 +1596,7 @@
   {
    "capitulo": 6,
    "versiculo": 3,
-   "texto": "Jesus subiu ao monte e sentou-se ali com os seus discípulos.",
+   "texto": "Jesus subiu ao monte e sentou-se ali com os discípulos.",
    "notas": [],
    "referencias": []
   },
@@ -1610,7 +1610,7 @@
   {
    "capitulo": 6,
    "versiculo": 5,
-   "texto": "Jesus levantou os olhos, viu que uma grande multidão vinha até ele e disse a Filipe: “Onde vamos comprar pão para que eles comam?”.",
+   "texto": "Levantando os olhos, Jesus viu que uma grande multidão vinha até ele e perguntou a Filipe: “Onde vamos comprar pão para que eles comam?”",
    "notas": [],
    "referencias": []
   },
@@ -1624,7 +1624,7 @@
   {
    "capitulo": 6,
    "versiculo": 7,
-   "texto": "Filipe lhe respondeu: “Duzentos denários de pão não bastam para que cada um receba um pedacinho”.",
+   "texto": "“Duzentos denários de pão não bastam para que cada um receba um pedacinho”, respondeu Filipe.",
    "notas": [
     "Um denário era o salário de um dia de trabalho."
    ],
@@ -1640,28 +1640,28 @@
   {
    "capitulo": 6,
    "versiculo": 9,
-   "texto": "“Está aqui um menino com cinco pães de cevada e dois peixinhos. Mas o que é isso para tantos?”.",
+   "texto": "“Está aqui um menino com cinco pães de cevada e dois peixinhos. Mas o que é isso para tantos?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 10,
-   "texto": "Jesus disse: “Façam as pessoas se sentarem”. Havia muita grama naquele lugar. Então os homens se sentaram, uns cinco mil.",
+   "texto": "Jesus disse: “Façam as pessoas se sentarem”. Havia muita grama naquele lugar, e os homens se sentaram, uns cinco mil.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 11,
-   "texto": "Jesus pegou os pães, deu graças e os distribuiu aos que estavam sentados; e fez o mesmo com os peixinhos, tanto quanto eles queriam.",
+   "texto": "Jesus pegou os pães, deu graças e os distribuiu aos que estavam sentados. Fez o mesmo com os peixinhos, dando-lhes quanto queriam.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 12,
-   "texto": "Quando ficaram satisfeitos, ele disse aos seus discípulos: “Recolham os pedaços que sobraram, para que nada se perca”.",
+   "texto": "Quando ficaram satisfeitos, ele disse aos discípulos: “Recolham os pedaços que sobraram, para que nada se perca”.",
    "notas": [],
    "referencias": []
   },
@@ -1675,7 +1675,7 @@
   {
    "capitulo": 6,
    "versiculo": 14,
-   "texto": "Quando as pessoas viram o sinal que ele fez, diziam: “Este é verdadeiramente o Profeta que viria ao mundo”.",
+   "texto": "Vendo o sinal que ele fez, as pessoas diziam: “Este é verdadeiramente o Profeta que viria ao mundo”.",
    "notas": [],
    "referencias": [
     "Deuteronômio 18:15"
@@ -1684,21 +1684,21 @@
   {
    "capitulo": 6,
    "versiculo": 15,
-   "texto": "Jesus percebeu que eles estavam para vir levá-lo à força para o fazer rei e, por isso, se retirou de novo para o monte, ele só.",
+   "texto": "Jesus percebeu que eles estavam a ponto de vir levá-lo à força para o fazer rei, e por isso se retirou de novo, sozinho, para o monte.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 16,
-   "texto": "Quando anoiteceu, os seus discípulos desceram até o mar,",
+   "texto": "Quando anoiteceu, os discípulos desceram até o mar,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 17,
-   "texto": "entraram num barco e iam atravessando o mar para Cafarnaum. Já tinha ficado escuro, e Jesus ainda não tinha vindo até eles.",
+   "texto": "entraram num barco e iam atravessando para Cafarnaum. Já estava escuro, e Jesus ainda não tinha vindo até eles.",
    "notas": [],
    "referencias": []
   },
@@ -1712,7 +1712,7 @@
   {
    "capitulo": 6,
    "versiculo": 19,
-   "texto": "Depois de terem remado uns vinte e cinco ou trinta estádios, viram Jesus andando sobre o mar e chegando perto do barco, e ficaram com medo.",
+   "texto": "Tinham remado uns vinte e cinco ou trinta estádios quando viram Jesus andando sobre o mar e chegando perto do barco, e ficaram com medo.",
    "notas": [
     "Cerca de cinco quilômetros."
    ],
@@ -1728,14 +1728,14 @@
   {
    "capitulo": 6,
    "versiculo": 21,
-   "texto": "Eles então queriam recebê-lo no barco, e logo o barco chegou à terra para onde iam.",
+   "texto": "Eles então queriam recebê-lo no barco, que logo chegou à terra para onde iam.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 22,
-   "texto": "No dia seguinte, a multidão que tinha ficado do outro lado do mar viu que ali só havia um barco e que Jesus não tinha entrado nele com os seus discípulos, mas que os discípulos tinham partido sozinhos.",
+   "texto": "No dia seguinte, a multidão que tinha ficado do outro lado do mar viu que ali só havia um barco e que Jesus não tinha entrado nele com os discípulos, mas que eles tinham partido sozinhos.",
    "notas": [],
    "referencias": []
   },
@@ -1749,49 +1749,49 @@
   {
    "capitulo": 6,
    "versiculo": 24,
-   "texto": "Quando a multidão viu que nem Jesus nem os seus discípulos estavam ali, entrou nos barcos e foi a Cafarnaum à procura de Jesus.",
+   "texto": "Vendo que nem Jesus nem os discípulos estavam ali, a multidão entrou nos barcos e foi a Cafarnaum à procura dele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 25,
-   "texto": "Encontraram-no do outro lado do mar e lhe disseram: “Rabi, quando o senhor chegou aqui?”.",
+   "texto": "Encontraram-no do outro lado do mar e perguntaram: “Rabi, quando o senhor chegou aqui?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 26,
-   "texto": "Jesus lhes respondeu: “Em verdade, em verdade eu lhes digo: vocês me procuram não porque viram sinais, mas porque comeram dos pães e ficaram satisfeitos.",
+   "texto": "Jesus respondeu: “Em verdade, em verdade eu lhes digo que vocês me procuram não porque viram sinais, mas porque comeram dos pães e ficaram satisfeitos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 27,
-   "texto": "Trabalhem não pela comida que se perde, mas pela comida que permanece para a vida eterna, que o Filho do Homem lhes dará. Pois foi nele que Deus, o Pai, pôs o seu selo”.",
+   "texto": "Trabalhem não pela comida que se perde, mas pela que permanece para a vida eterna, que o Filho do Homem lhes dará, pois foi nele que Deus, o Pai, pôs o seu selo”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 28,
-   "texto": "Disseram-lhe então: “O que devemos fazer para realizar as obras de Deus?”.",
+   "texto": "“O que devemos fazer para realizar as obras de Deus?”, perguntaram eles então.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 29,
-   "texto": "Jesus lhes respondeu: “A obra de Deus é esta: que vocês creiam naquele que ele enviou”.",
+   "texto": "Jesus respondeu: “A obra de Deus é que vocês creiam naquele que ele enviou”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 30,
-   "texto": "Disseram-lhe: “Que sinal, então, o senhor faz, para que vejamos e creiamos no senhor? Que obra realiza?",
+   "texto": "Eles disseram: “Que sinal, então, o senhor faz, para que vejamos e creiamos no senhor? Que obra realiza?",
    "notas": [],
    "referencias": []
   },
@@ -1807,7 +1807,7 @@
   {
    "capitulo": 6,
    "versiculo": 32,
-   "texto": "Jesus lhes disse: “Em verdade, em verdade eu lhes digo: não foi Moisés quem lhes deu o pão do céu, mas é o meu Pai quem lhes dá o verdadeiro pão do céu.",
+   "texto": "Jesus lhes disse: “Em verdade, em verdade eu lhes digo que não foi Moisés quem lhes deu o pão do céu, mas é o meu Pai quem lhes dá o verdadeiro pão do céu.",
    "notas": [],
    "referencias": []
   },
@@ -1821,14 +1821,14 @@
   {
    "capitulo": 6,
    "versiculo": 34,
-   "texto": "Disseram-lhe então: “Senhor, dê-nos sempre desse pão”.",
+   "texto": "“Senhor, dê-nos sempre desse pão”, disseram eles então.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 35,
-   "texto": "Jesus lhes disse: “Eu sou o pão da vida. Quem vem a mim nunca terá fome, e quem crê em mim nunca terá sede.",
+   "texto": "Jesus respondeu: “Eu sou o pão da vida. Quem vem a mim nunca terá fome, e quem crê em mim nunca terá sede.",
    "notas": [],
    "referencias": []
   },
@@ -1849,21 +1849,21 @@
   {
    "capitulo": 6,
    "versiculo": 38,
-   "texto": "Porque desci do céu não para fazer a minha vontade, mas a vontade daquele que me enviou.",
+   "texto": "Porque desci do céu não para fazer a minha vontade, mas a daquele que me enviou.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 39,
-   "texto": "E a vontade daquele que me enviou é esta: que eu não perca nada de tudo o que ele me deu, mas o ressuscite no último dia.",
+   "texto": "E a vontade daquele que me enviou é que eu não perca nada de tudo o que ele me deu, mas o ressuscite no último dia.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 40,
-   "texto": "Pois a vontade do meu Pai é esta: que todo aquele que vê o Filho e crê nele tenha a vida eterna. E eu o ressuscitarei no último dia”.",
+   "texto": "Pois a vontade do meu Pai é que todo aquele que vê o Filho e crê nele tenha a vida eterna. E eu o ressuscitarei no último dia”.",
    "notas": [],
    "referencias": []
   },
@@ -1877,7 +1877,7 @@
   {
    "capitulo": 6,
    "versiculo": 42,
-   "texto": "E diziam: “Este não é Jesus, o filho de José? Nós conhecemos o pai e a mãe dele. Como é que agora ele diz: ‘Desci do céu’?”.",
+   "texto": "E diziam: “Este não é Jesus, o filho de José? Nós conhecemos o pai e a mãe dele. Como é que agora ele diz: ‘Desci do céu’?”",
    "notas": [],
    "referencias": []
   },
@@ -1891,7 +1891,7 @@
   {
    "capitulo": 6,
    "versiculo": 44,
-   "texto": "Ninguém pode vir a mim, se o Pai que me enviou não o atrair. E eu o ressuscitarei no último dia.",
+   "texto": "Ninguém pode vir a mim se o Pai que me enviou não o atrair. E eu o ressuscitarei no último dia.",
    "notas": [],
    "referencias": []
   },
@@ -1907,14 +1907,14 @@
   {
    "capitulo": 6,
    "versiculo": 46,
-   "texto": "Não que alguém tenha visto o Pai, a não ser aquele que vem de Deus; esse viu o Pai.",
+   "texto": "Não que alguém tenha visto o Pai, a não ser aquele que vem de Deus. Esse viu o Pai.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 47,
-   "texto": "Em verdade, em verdade eu lhes digo: quem crê tem a vida eterna.",
+   "texto": "Em verdade, em verdade eu lhes digo que quem crê tem a vida eterna.",
    "notas": [],
    "referencias": []
   },
@@ -1949,14 +1949,14 @@
   {
    "capitulo": 6,
    "versiculo": 52,
-   "texto": "Os judeus então brigavam entre si: “Como este homem pode nos dar a sua carne para comer?”.",
+   "texto": "Os judeus então brigavam entre si: “Como este homem pode nos dar a sua carne para comer?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 53,
-   "texto": "Jesus lhes disse: “Em verdade, em verdade eu lhes digo: se vocês não comerem a carne do Filho do Homem e não beberem o seu sangue, não têm vida em si mesmos.",
+   "texto": "Jesus lhes disse: “Em verdade, em verdade eu lhes digo que vocês não têm vida em si mesmos se não comerem a carne do Filho do Homem e não beberem o seu sangue.",
    "notas": [],
    "referencias": []
   },
@@ -2007,14 +2007,14 @@
   {
    "capitulo": 6,
    "versiculo": 60,
-   "texto": "Muitos dos seus discípulos, ao ouvirem, disseram: “Esta palavra é dura. Quem pode ouvi-la?”.",
+   "texto": "Ao ouvirem isso, muitos dos seus discípulos disseram: “Esta palavra é dura. Quem pode ouvi-la?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 61,
-   "texto": "Jesus, sabendo em si mesmo que os seus discípulos murmuravam a respeito disso, lhes disse: “Isso faz vocês tropeçarem?",
+   "texto": "Jesus, sabendo em si mesmo que os discípulos murmuravam a respeito disso, perguntou: “Isso faz vocês tropeçarem?",
    "notas": [],
    "referencias": []
   },
@@ -2028,21 +2028,21 @@
   {
    "capitulo": 6,
    "versiculo": 63,
-   "texto": "O Espírito é quem dá vida; a carne não serve para nada. As palavras que eu lhes falei são espírito e são vida.",
+   "texto": "É o Espírito que dá vida. A carne não serve para nada. As palavras que eu lhes falei são espírito e são vida.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 64,
-   "texto": "Mas há alguns de vocês que não creem”. Pois Jesus sabia desde o princípio quem eram os que não criam e quem era o que o trairia.",
+   "texto": "Mas há alguns de vocês que não creem”. Pois Jesus sabia desde o princípio quem não cria e quem o trairia.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 65,
-   "texto": "E dizia: “É por isso que eu lhes disse que ninguém pode vir a mim, se isso não lhe for dado pelo Pai”.",
+   "texto": "E dizia: “É por isso que eu lhes disse que ninguém pode vir a mim se isso não lhe for dado pelo Pai”.",
    "notas": [],
    "referencias": []
   },
@@ -2056,14 +2056,14 @@
   {
    "capitulo": 6,
    "versiculo": 67,
-   "texto": "Jesus disse então aos Doze: “Será que vocês também querem ir embora?”.",
+   "texto": "“Será que vocês também querem ir embora?”, perguntou Jesus então aos Doze.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 68,
-   "texto": "Simão Pedro lhe respondeu: “Senhor, para quem iremos? O senhor tem palavras de vida eterna,",
+   "texto": "Simão Pedro respondeu: “Senhor, para quem iremos? O senhor tem palavras de vida eterna,",
    "notas": [],
    "referencias": []
   },
@@ -2077,21 +2077,21 @@
   {
    "capitulo": 6,
    "versiculo": 70,
-   "texto": "Jesus lhes respondeu: “Não fui eu que escolhi vocês, os Doze? E um de vocês é um diabo”.",
+   "texto": "Jesus disse: “Não fui eu que escolhi vocês, os Doze? E um de vocês é um diabo”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 71,
-   "texto": "Ele falava de Judas, filho de Simão Iscariotes. Pois era ele, um dos Doze, que iria traí-lo.",
+   "texto": "Ele falava de Judas, filho de Simão Iscariotes, pois era ele, um dos Doze, quem iria traí-lo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 1,
-   "texto": "Depois disso, Jesus andava pela Galileia, pois não queria andar pela Judeia, porque os judeus procuravam matá-lo.",
+   "texto": "Depois disso, Jesus andava pela Galileia. Não queria andar pela Judeia, porque os judeus procuravam matá-lo.",
    "notas": [
     "As autoridades. Ver a nota em 1:19. O mesmo vale para os versículos 11, 13 e 15."
    ],
@@ -2116,28 +2116,28 @@
   {
    "capitulo": 7,
    "versiculo": 4,
-   "texto": "Pois ninguém faz nada em segredo quando procura ser conhecido em público. Se você faz essas coisas, manifeste-se ao mundo”.",
+   "texto": "Ninguém faz nada em segredo quando procura ser conhecido em público. Se você faz essas coisas, manifeste-se ao mundo”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 5,
-   "texto": "Pois nem os seus irmãos criam nele.",
+   "texto": "É que nem os seus irmãos criam nele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 6,
-   "texto": "Jesus lhes disse: “O meu tempo ainda não chegou, mas o tempo de vocês está sempre pronto.",
+   "texto": "Jesus lhes disse: “O meu tempo ainda não chegou, mas o de vocês está sempre pronto.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 7,
-   "texto": "O mundo não pode odiar vocês; mas a mim ele odeia, porque eu dou testemunho de que as obras dele são más.",
+   "texto": "O mundo não pode odiar vocês, mas a mim ele odeia, porque eu dou testemunho de que as obras dele são más.",
    "notas": [],
    "referencias": []
   },
@@ -2160,21 +2160,21 @@
   {
    "capitulo": 7,
    "versiculo": 10,
-   "texto": "Mas, depois que os seus irmãos subiram para a festa, ele também subiu, não publicamente, mas como que em segredo.",
+   "texto": "Mas, depois que os irmãos subiram para a festa, ele também subiu, não publicamente, mas como que em segredo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 11,
-   "texto": "Os judeus o procuravam na festa e diziam: “Onde está ele?”.",
+   "texto": "Na festa, os judeus o procuravam e perguntavam: “Onde está ele?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 12,
-   "texto": "E nas multidões se murmurava muito a respeito dele. Uns diziam: “Ele é bom”. Outros diziam: “Não, ele engana a multidão”.",
+   "texto": "E nas multidões se murmurava muito a respeito dele. “Ele é bom”, diziam uns. “Não, ele engana a multidão”, diziam outros.",
    "notas": [],
    "referencias": []
   },
@@ -2195,14 +2195,14 @@
   {
    "capitulo": 7,
    "versiculo": 15,
-   "texto": "Os judeus se admiravam e diziam: “Como este homem tem instrução, sem ter estudado?”.",
+   "texto": "Os judeus se admiravam e diziam: “Como este homem tem instrução, se não estudou?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 16,
-   "texto": "Jesus lhes respondeu: “O meu ensino não é meu, mas daquele que me enviou.",
+   "texto": "Jesus respondeu: “O meu ensino não é meu, mas daquele que me enviou.",
    "notas": [],
    "referencias": []
   },
@@ -2216,28 +2216,28 @@
   {
    "capitulo": 7,
    "versiculo": 18,
-   "texto": "Quem fala por si mesmo procura a própria glória. Mas quem procura a glória daquele que o enviou, esse é verdadeiro, e nele não há injustiça.",
+   "texto": "Quem fala por si mesmo procura a própria glória. Mas quem procura a glória daquele que o enviou é verdadeiro, e nele não há injustiça.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 19,
-   "texto": "Moisés não lhes deu a lei? E nenhum de vocês cumpre a lei. Por que procuram me matar?”.",
+   "texto": "Moisés não lhes deu a lei? E nenhum de vocês a cumpre. Por que procuram me matar?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 20,
-   "texto": "A multidão respondeu: “Você tem um demônio! Quem procura matá-lo?”.",
+   "texto": "A multidão respondeu: “Você tem um demônio! Quem procura matá-lo?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 21,
-   "texto": "Jesus lhes respondeu: “Fiz uma só obra, e todos vocês se admiram.",
+   "texto": "Jesus disse: “Fiz uma só obra, e todos vocês se admiram.",
    "notas": [],
    "referencias": []
   },
@@ -2260,7 +2260,7 @@
   {
    "capitulo": 7,
    "versiculo": 24,
-   "texto": "Não julguem pela aparência, mas julguem com um julgamento justo”.",
+   "texto": "Não julguem pela aparência, mas julguem com justiça”.",
    "notas": [],
    "referencias": []
   },
@@ -2281,7 +2281,7 @@
   {
    "capitulo": 7,
    "versiculo": 27,
-   "texto": "Mas este nós sabemos de onde é; e, quando o Cristo vier, ninguém saberá de onde ele é”.",
+   "texto": "Mas este nós sabemos de onde é. Quando o Cristo vier, porém, ninguém saberá de onde ele é”.",
    "notas": [],
    "referencias": []
   },
@@ -2309,21 +2309,21 @@
   {
    "capitulo": 7,
    "versiculo": 31,
-   "texto": "Mas muitos da multidão creram nele e diziam: “Quando o Cristo vier, será que vai fazer mais sinais do que este homem fez?”.",
+   "texto": "Mas muitos da multidão creram nele e diziam: “Quando o Cristo vier, será que vai fazer mais sinais do que este homem fez?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 32,
-   "texto": "Os fariseus ouviram a multidão murmurar essas coisas a respeito dele, e os chefes dos sacerdotes e os fariseus enviaram guardas para prendê-lo.",
+   "texto": "Os fariseus ouviram a multidão murmurar essas coisas a respeito dele e, com os chefes dos sacerdotes, enviaram guardas para prendê-lo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 33,
-   "texto": "Jesus disse então: “Ainda por pouco tempo estou com vocês, e depois vou para aquele que me enviou.",
+   "texto": "Jesus disse então: “Ainda estou com vocês por pouco tempo, e depois vou para aquele que me enviou.",
    "notas": [],
    "referencias": []
   },
@@ -2337,21 +2337,21 @@
   {
    "capitulo": 7,
    "versiculo": 35,
-   "texto": "Os judeus disseram entre si: “Para onde este homem vai, para que nós não o encontremos? Será que vai para os judeus espalhados entre os gregos, e ensinar os gregos?",
+   "texto": "Os judeus disseram entre si: “Para onde este homem vai, que nós não o encontraremos? Será que vai para o meio dos judeus espalhados entre os gregos, ensinar os gregos?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 36,
-   "texto": "O que quer dizer esta palavra que ele disse: ‘Vocês vão me procurar e não vão me encontrar’ e ‘Onde eu estou, vocês não podem ir’?”.",
+   "texto": "O que ele quis dizer com estas palavras: ‘Vocês vão me procurar e não vão me encontrar’ e ‘Onde eu estou, vocês não podem ir’?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 37,
-   "texto": "No último dia da festa, o mais importante, Jesus estava de pé e exclamou: “Se alguém tem sede, venha a mim e beba.",
+   "texto": "No último dia da festa, o mais importante, Jesus, de pé, exclamou: “Se alguém tem sede, venha a mim e beba.",
    "notas": [],
    "referencias": []
   },
@@ -2367,7 +2367,7 @@
   {
    "capitulo": 7,
    "versiculo": 39,
-   "texto": "Ele disse isso a respeito do Espírito, que os que creram nele iam receber. Pois o Espírito ainda não tinha sido dado, porque Jesus ainda não tinha sido glorificado.",
+   "texto": "Ele disse isso a respeito do Espírito, que os que creram nele iam receber, pois o Espírito ainda não tinha sido dado, porque Jesus ainda não tinha sido glorificado.",
    "notas": [
     "Gr.: ainda não havia Espírito"
    ],
@@ -2383,14 +2383,14 @@
   {
    "capitulo": 7,
    "versiculo": 41,
-   "texto": "Outros diziam: “Este é o Cristo”. Mas outros diziam: “Será que o Cristo vem da Galileia?",
+   "texto": "“Este é o Cristo”, diziam outros. Mas havia quem dissesse: “Será que o Cristo vem da Galileia?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 42,
-   "texto": "A Escritura não diz que o Cristo vem da descendência de Davi e de Belém, o povoado onde Davi morava?”.",
+   "texto": "A Escritura não diz que o Cristo vem da descendência de Davi e de Belém, o povoado onde Davi morava?”",
    "notas": [],
    "referencias": [
     "2 Samuel 7:12; Miqueias 5:2"
@@ -2413,21 +2413,21 @@
   {
    "capitulo": 7,
    "versiculo": 45,
-   "texto": "Os guardas voltaram aos chefes dos sacerdotes e aos fariseus, que lhes disseram: “Por que vocês não o trouxeram?”.",
+   "texto": "Os guardas voltaram aos chefes dos sacerdotes e aos fariseus, que lhes perguntaram: “Por que vocês não o trouxeram?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 46,
-   "texto": "Os guardas responderam: “Nunca ninguém falou assim”.",
+   "texto": "“Nunca ninguém falou assim”, responderam os guardas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 47,
-   "texto": "Os fariseus lhes responderam: “Será que vocês também foram enganados?",
+   "texto": "Os fariseus disseram: “Será que vocês também foram enganados?",
    "notas": [],
    "referencias": []
   },
@@ -2448,21 +2448,21 @@
   {
    "capitulo": 7,
    "versiculo": 50,
-   "texto": "Nicodemos, aquele que antes tinha ido até Jesus e era um deles, lhes disse:",
+   "texto": "Nicodemos, um deles, aquele que antes tinha ido até Jesus, perguntou:",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 51,
-   "texto": "“Por acaso a nossa lei julga um homem sem primeiro ouvi-lo e saber o que ele faz?”.",
+   "texto": "“Por acaso a nossa lei julga um homem sem primeiro ouvi-lo e saber o que ele faz?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 52,
-   "texto": "Eles lhe responderam: “Será que você também é da Galileia? Examine e verá que da Galileia não se levanta profeta”.",
+   "texto": "Eles responderam: “Será que você também é da Galileia? Examine e verá que da Galileia não se levanta profeta”.",
    "notas": [],
    "referencias": []
   },
@@ -2485,7 +2485,7 @@
   {
    "capitulo": 8,
    "versiculo": 2,
-   "texto": "De madrugada, voltou ao templo, e todo o povo vinha até ele. Ele se sentou e os ensinava.",
+   "texto": "De madrugada, voltou ao templo, e todo o povo vinha até ele, que se sentou e os ensinava.",
    "notas": [],
    "referencias": []
   },
@@ -2499,14 +2499,14 @@
   {
    "capitulo": 8,
    "versiculo": 4,
-   "texto": "e, para pô-lo à prova, lhe disseram: “Mestre, esta mulher foi surpreendida no próprio ato de adultério.",
+   "texto": "e disseram a Jesus, para pô-lo à prova: “Mestre, esta mulher foi surpreendida no próprio ato de adultério.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 5,
-   "texto": "Na lei, Moisés nos mandou apedrejar mulheres assim. E o senhor, então, o que diz?”.",
+   "texto": "Na lei, Moisés nos mandou apedrejar mulheres assim. E o senhor, então, o que diz?”",
    "notas": [],
    "referencias": [
     "Levítico 20:10; Deuteronômio 22:22-24"
@@ -2515,14 +2515,14 @@
   {
    "capitulo": 8,
    "versiculo": 6,
-   "texto": "Eles diziam isso para pô-lo à prova, para terem de que o acusar. Mas Jesus se inclinou e escrevia com o dedo no chão, sem lhes dar atenção.",
+   "texto": "Eles diziam isso para pô-lo à prova e terem de que o acusar. Mas Jesus se inclinou e escrevia com o dedo no chão, sem lhes dar atenção.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 7,
-   "texto": "Como continuavam a perguntar, ele se levantou e lhes disse: “Quem de vocês não tem pecado seja o primeiro a atirar a pedra nela”.",
+   "texto": "Como insistiam na pergunta, ele se levantou e disse: “Quem de vocês não tem pecado seja o primeiro a atirar a pedra nela”.",
    "notas": [],
    "referencias": []
   },
@@ -2536,21 +2536,21 @@
   {
    "capitulo": 8,
    "versiculo": 9,
-   "texto": "Eles, ao ouvirem isso, acusados pela consciência, foram saindo um por um, a começar pelos mais velhos. Jesus ficou só, com a mulher ali no meio.",
+   "texto": "Ao ouvirem isso, acusados pela consciência, eles foram saindo um por um, a começar pelos mais velhos. Jesus ficou só, com a mulher ali no meio.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 10,
-   "texto": "Jesus se levantou, não viu ninguém além da mulher e lhe disse: “Onde estão aqueles que acusavam você? Ninguém a condenou?”.",
+   "texto": "Então se levantou e, não vendo ninguém além dela, perguntou: “Onde estão aqueles que acusavam você? Ninguém a condenou?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 11,
-   "texto": "Ela disse: “Ninguém, senhor”. Jesus disse: “Eu também não a julgo. Vá, e não peque mais”.]",
+   "texto": "“Ninguém, senhor”, disse ela. “Eu também não a julgo”, disse Jesus. “Vá, e não peque mais”.]",
    "notas": [
     "Outros manuscritos: não a condeno"
    ],
@@ -2566,21 +2566,21 @@
   {
    "capitulo": 8,
    "versiculo": 13,
-   "texto": "Os fariseus lhe disseram: “Você dá testemunho de si mesmo; o seu testemunho não é verdadeiro”.",
+   "texto": "“Você dá testemunho de si mesmo. O seu testemunho não é verdadeiro”, disseram os fariseus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 14,
-   "texto": "Jesus lhes respondeu: “Mesmo que eu dê testemunho de mim mesmo, o meu testemunho é verdadeiro, porque sei de onde vim e para onde vou. Mas vocês não sabem de onde venho nem para onde vou.",
+   "texto": "Jesus respondeu: “Mesmo que eu dê testemunho de mim mesmo, o meu testemunho é verdadeiro, porque sei de onde vim e para onde vou. Mas vocês não sabem de onde venho nem para onde vou.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 15,
-   "texto": "Vocês julgam segundo a carne; eu não julgo ninguém.",
+   "texto": "Vocês julgam segundo a carne. Eu não julgo ninguém.",
    "notas": [],
    "referencias": []
   },
@@ -2610,35 +2610,35 @@
   {
    "capitulo": 8,
    "versiculo": 19,
-   "texto": "Diziam-lhe então: “Onde está o seu Pai?”. Jesus respondeu: “Vocês não conhecem nem a mim nem ao meu Pai. Se me conhecessem, conheceriam também o meu Pai”.",
+   "texto": "“Onde está o seu Pai?”, perguntaram eles. Jesus respondeu: “Vocês não conhecem nem a mim nem ao meu Pai. Se me conhecessem, conheceriam também o meu Pai”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 20,
-   "texto": "Ele falou essas palavras junto às caixas de ofertas, quando ensinava no templo. E ninguém o prendeu, porque a sua hora ainda não tinha chegado.",
+   "texto": "Ele disse essas palavras junto às caixas de ofertas, quando ensinava no templo. E ninguém o prendeu, porque a sua hora ainda não tinha chegado.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 21,
-   "texto": "Jesus lhes disse de novo: “Eu vou embora, e vocês vão me procurar, e morrerão no seu pecado. Para onde eu vou, vocês não podem ir”.",
+   "texto": "Jesus lhes disse de novo: “Eu vou embora, e vocês vão me procurar e morrerão no seu pecado. Para onde eu vou, vocês não podem ir”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 22,
-   "texto": "Os judeus então diziam: “Será que ele vai se matar? É por isso que diz: ‘Para onde eu vou, vocês não podem ir’?”.",
+   "texto": "Os judeus então diziam: “Será que ele vai se matar? É por isso que diz: ‘Para onde eu vou, vocês não podem ir’?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 23,
-   "texto": "E ele lhes dizia: “Vocês são daqui de baixo; eu sou lá de cima. Vocês são deste mundo; eu não sou deste mundo.",
+   "texto": "E ele lhes dizia: “Vocês são daqui de baixo, e eu sou lá de cima. Vocês são deste mundo, e eu não sou deste mundo.",
    "notas": [],
    "referencias": []
   },
@@ -2654,7 +2654,7 @@
   {
    "capitulo": 8,
    "versiculo": 25,
-   "texto": "Diziam-lhe então: “Quem é você?”. Jesus lhes disse: “Isso mesmo que lhes digo desde o princípio.",
+   "texto": "“Quem é você?”, perguntaram eles então. Jesus respondeu: “Isso mesmo que lhes digo desde o princípio.",
    "notas": [
     "Ou: Afinal, por que ainda falo com vocês?"
    ],
@@ -2684,7 +2684,7 @@
   {
    "capitulo": 8,
    "versiculo": 29,
-   "texto": "E aquele que me enviou está comigo. Ele não me deixou só, porque eu faço sempre o que lhe agrada”.",
+   "texto": "E aquele que me enviou está comigo e não me deixou só, porque eu faço sempre o que lhe agrada”.",
    "notas": [],
    "referencias": []
   },
@@ -2712,21 +2712,21 @@
   {
    "capitulo": 8,
    "versiculo": 33,
-   "texto": "Eles lhe responderam: “Somos descendentes de Abraão e nunca fomos escravos de ninguém. Como você diz: ‘Vocês se tornarão livres’?”.",
+   "texto": "Eles responderam: “Somos descendentes de Abraão e nunca fomos escravos de ninguém. Como é que você diz: ‘Vocês se tornarão livres’?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 34,
-   "texto": "Jesus lhes respondeu: “Em verdade, em verdade eu lhes digo: todo aquele que pratica o pecado é escravo do pecado.",
+   "texto": "Jesus respondeu: “Em verdade, em verdade eu lhes digo que todo aquele que pratica o pecado é escravo do pecado.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 35,
-   "texto": "O escravo não permanece na casa para sempre; o filho permanece para sempre.",
+   "texto": "O escravo não permanece na casa para sempre. O filho, sim, permanece para sempre.",
    "notas": [],
    "referencias": []
   },
@@ -2740,14 +2740,14 @@
   {
    "capitulo": 8,
    "versiculo": 37,
-   "texto": "Eu sei que vocês são descendentes de Abraão. Mas procuram me matar, porque a minha palavra não encontra lugar em vocês.",
+   "texto": "Eu sei que vocês são descendentes de Abraão, mas procuram me matar, porque a minha palavra não encontra lugar em vocês.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 38,
-   "texto": "Eu falo do que vi junto do Pai; e vocês também, portanto, fazem o que ouviram do pai de vocês”.",
+   "texto": "Eu falo do que vi junto do Pai, e assim também vocês fazem o que ouviram do pai de vocês”.",
    "notas": [
     "Ou: façam, portanto, o que ouviram do Pai"
    ],
@@ -2756,7 +2756,7 @@
   {
    "capitulo": 8,
    "versiculo": 39,
-   "texto": "Eles lhe responderam: “O nosso pai é Abraão”. Jesus lhes disse: “Se vocês são filhos de Abraão, deveriam fazer as obras de Abraão.",
+   "texto": "“O nosso pai é Abraão”, responderam eles. Jesus lhes disse: “Se vocês são filhos de Abraão, deveriam fazer as obras dele.",
    "notas": [],
    "referencias": []
   },
@@ -2770,14 +2770,14 @@
   {
    "capitulo": 8,
    "versiculo": 41,
-   "texto": "Vocês fazem as obras do pai de vocês”. Disseram-lhe: “Nós não nascemos de imoralidade sexual. Temos um só Pai, que é Deus”.",
+   "texto": "Vocês fazem as obras do pai de vocês”. Eles disseram: “Nós não nascemos de imoralidade sexual. Temos um só Pai, que é Deus”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 42,
-   "texto": "Jesus lhes disse: “Se Deus fosse o Pai de vocês, vocês me amariam, porque foi de Deus que eu saí e vim. Pois eu não vim por mim mesmo, mas foi ele quem me enviou.",
+   "texto": "Jesus respondeu: “Se Deus fosse o Pai de vocês, vocês me amariam, porque foi de Deus que eu saí e vim. Não vim por mim mesmo, mas foi ele quem me enviou.",
    "notas": [],
    "referencias": []
   },
@@ -2812,21 +2812,21 @@
   {
    "capitulo": 8,
    "versiculo": 47,
-   "texto": "Quem é de Deus ouve as palavras de Deus. É por isto que vocês não ouvem: porque não são de Deus”.",
+   "texto": "Quem é de Deus ouve as palavras de Deus. É por não serem de Deus que vocês não ouvem”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 48,
-   "texto": "Os judeus lhe responderam: “Não temos razão em dizer que você é samaritano e tem um demônio?”.",
+   "texto": "Os judeus responderam: “Não temos razão em dizer que você é samaritano e tem um demônio?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 49,
-   "texto": "Jesus respondeu: “Eu não tenho demônio. Pelo contrário, honro o meu Pai, e vocês me desonram.",
+   "texto": "Jesus disse: “Eu não tenho demônio. Pelo contrário, honro o meu Pai, e vocês me desonram.",
    "notas": [],
    "referencias": []
   },
@@ -2840,7 +2840,7 @@
   {
    "capitulo": 8,
    "versiculo": 51,
-   "texto": "Em verdade, em verdade eu lhes digo: se alguém guardar a minha palavra, nunca verá a morte”.",
+   "texto": "Em verdade, em verdade eu lhes digo que, se alguém guardar a minha palavra, nunca verá a morte”.",
    "notas": [],
    "referencias": []
   },
@@ -2854,42 +2854,42 @@
   {
    "capitulo": 8,
    "versiculo": 53,
-   "texto": "Por acaso você é maior do que o nosso pai Abraão, que morreu? Os profetas também morreram. Quem você pretende ser?”.",
+   "texto": "Por acaso você é maior do que o nosso pai Abraão, que morreu? Os profetas também morreram. Quem você pretende ser?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 54,
-   "texto": "Jesus respondeu: “Se eu glorifico a mim mesmo, a minha glória não é nada. Quem me glorifica é o meu Pai, aquele que vocês dizem ser o Deus de vocês.",
+   "texto": "Jesus respondeu: “Se eu glorifico a mim mesmo, a minha glória não é nada. Quem me glorifica é o meu Pai, aquele que vocês dizem ser o seu Deus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 55,
-   "texto": "E vocês não o conhecem, mas eu o conheço. Se eu dissesse que não o conheço, seria mentiroso como vocês. Mas eu o conheço e guardo a palavra dele.",
+   "texto": "Vocês não o conhecem, mas eu o conheço. Se eu dissesse que não o conheço, seria mentiroso como vocês. Mas eu o conheço e guardo a palavra dele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 56,
-   "texto": "Abraão, o pai de vocês, exultou por ver o meu dia; e ele o viu e se alegrou”.",
+   "texto": "Abraão, o pai de vocês, exultou por ver o meu dia. Ele o viu e se alegrou”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 57,
-   "texto": "Os judeus lhe disseram: “Você ainda não tem cinquenta anos e viu Abraão?”.",
+   "texto": "“Você ainda não tem cinquenta anos e viu Abraão?”, disseram os judeus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 58,
-   "texto": "Jesus lhes disse: “Em verdade, em verdade eu lhes digo: antes que Abraão existisse, eu sou”.",
+   "texto": "Jesus respondeu: “Em verdade, em verdade eu lhes digo que, antes que Abraão existisse, eu sou”.",
    "notas": [],
    "referencias": []
   },
@@ -2910,14 +2910,14 @@
   {
    "capitulo": 9,
    "versiculo": 2,
-   "texto": "Os seus discípulos lhe perguntaram: “Rabi, quem pecou, este homem ou os pais dele, para que ele nascesse cego?”.",
+   "texto": "Os seus discípulos lhe perguntaram: “Rabi, quem pecou, este homem ou os pais dele, para que ele nascesse cego?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 3,
-   "texto": "Jesus respondeu: “Nem ele pecou, nem os seus pais; mas foi para que nele se manifestassem as obras de Deus.",
+   "texto": "Jesus respondeu: “Nem ele nem os seus pais pecaram, mas foi para que nele se manifestassem as obras de Deus.",
    "notas": [],
    "referencias": []
   },
@@ -2938,7 +2938,7 @@
   {
    "capitulo": 9,
    "versiculo": 6,
-   "texto": "Depois de dizer isso, cuspiu no chão, fez barro com a saliva, passou o barro nos olhos do cego",
+   "texto": "Depois de dizer isso, cuspiu no chão, fez barro com a saliva, passou-o nos olhos do cego",
    "notas": [],
    "referencias": []
   },
@@ -2952,35 +2952,35 @@
   {
    "capitulo": 9,
    "versiculo": 8,
-   "texto": "Os vizinhos e os que antes o viam como mendigo diziam: “Não é este o que ficava sentado, mendigando?”.",
+   "texto": "Os vizinhos e os que antes o viam como mendigo perguntavam: “Não é este o que ficava sentado, mendigando?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 9,
-   "texto": "Uns diziam: “É ele”. Outros diziam: “Não, mas é parecido com ele”. Ele mesmo dizia: “Sou eu”.",
+   "texto": "“É ele”, diziam uns. “Não, mas é parecido com ele”, diziam outros. Ele mesmo dizia: “Sou eu”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 10,
-   "texto": "Diziam-lhe então: “Como foram abertos os seus olhos?”.",
+   "texto": "“Como foram abertos os seus olhos?”, perguntaram-lhe então.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 11,
-   "texto": "Ele respondeu: “O homem chamado Jesus fez barro, passou nos meus olhos e me disse: ‘Vá a Siloé e lave-se’. Então eu fui, me lavei e passei a ver”.",
+   "texto": "Ele respondeu: “O homem chamado Jesus fez barro, passou nos meus olhos e me disse: ‘Vá a Siloé e lave-se’. Eu fui, me lavei e passei a ver”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 12,
-   "texto": "Disseram-lhe: “Onde está ele?”. Ele disse: “Não sei”.",
+   "texto": "“Onde está ele?”, perguntaram. “Não sei”, disse o homem.",
    "notas": [],
    "referencias": []
   },
@@ -3001,21 +3001,21 @@
   {
    "capitulo": 9,
    "versiculo": 15,
-   "texto": "Por isso os fariseus também lhe perguntavam de novo como tinha passado a ver. O homem lhes disse: “Ele pôs barro nos meus olhos, eu me lavei e agora vejo”.",
+   "texto": "Por isso os fariseus também voltaram a perguntar como ele tinha passado a ver. O homem disse: “Ele pôs barro nos meus olhos, eu me lavei e agora vejo”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 16,
-   "texto": "Alguns dos fariseus diziam: “Esse homem não é de Deus, porque não guarda o sábado”. Outros diziam: “Como um homem pecador pode fazer sinais assim?”. E havia divisão entre eles.",
+   "texto": "Alguns deles diziam: “Esse homem não é de Deus, porque não guarda o sábado”. Outros perguntavam: “Como um homem pecador pode fazer sinais assim?” E havia divisão entre eles.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 17,
-   "texto": "Então disseram de novo ao cego: “E você, o que diz dele, já que ele abriu os seus olhos?”. Ele disse: “É um profeta”.",
+   "texto": "Então perguntaram de novo ao cego: “E você, o que diz dele, já que ele abriu os seus olhos?” “É um profeta”, respondeu ele.",
    "notas": [],
    "referencias": []
   },
@@ -3031,7 +3031,7 @@
   {
    "capitulo": 9,
    "versiculo": 19,
-   "texto": "e lhes perguntarem: “Este é o filho de vocês, que vocês dizem ter nascido cego? Então como é que agora ele vê?”.",
+   "texto": "e lhes perguntarem: “Este é o filho de vocês, que vocês dizem ter nascido cego? Então como é que agora ele vê?”",
    "notas": [],
    "referencias": []
   },
@@ -3045,21 +3045,21 @@
   {
    "capitulo": 9,
    "versiculo": 21,
-   "texto": "Mas como agora ele vê, não sabemos; nem sabemos quem abriu os olhos dele. Perguntem a ele. Ele já é adulto e falará por si mesmo”.",
+   "texto": "Mas não sabemos como agora ele vê nem quem abriu os olhos dele. Perguntem a ele, que já é adulto e falará por si mesmo”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 22,
-   "texto": "Os pais dele disseram isso porque tinham medo dos judeus. Pois os judeus já tinham combinado que, se alguém confessasse que Jesus era o Cristo, seria expulso da sinagoga.",
+   "texto": "Os pais disseram isso porque tinham medo dos judeus, que já tinham combinado expulsar da sinagoga quem confessasse que Jesus era o Cristo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 23,
-   "texto": "Foi por isso que os pais dele disseram: “Ele já é adulto; perguntem a ele”.",
+   "texto": "Foi por isso que disseram: “Perguntem a ele, que já é adulto”.",
    "notas": [],
    "referencias": []
   },
@@ -3075,49 +3075,49 @@
   {
    "capitulo": 9,
    "versiculo": 25,
-   "texto": "Ele respondeu: “Se é pecador, não sei. Uma coisa eu sei: eu era cego e agora vejo”.",
+   "texto": "“Se é pecador, não sei”, respondeu ele. “Uma coisa eu sei: eu era cego e agora vejo”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 26,
-   "texto": "Disseram-lhe então: “O que ele fez com você? Como abriu os seus olhos?”.",
+   "texto": "“O que ele fez com você?”, perguntaram então. “Como abriu os seus olhos?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 27,
-   "texto": "Ele lhes respondeu: “Eu já lhes disse, e vocês não ouviram. Por que querem ouvir de novo? Será que vocês também querem se tornar discípulos dele?”.",
+   "texto": "Ele respondeu: “Eu já lhes disse, e vocês não ouviram. Por que querem ouvir de novo? Será que vocês também querem se tornar discípulos dele?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 28,
-   "texto": "Eles o insultaram e disseram: “Você é que é discípulo dele; nós somos discípulos de Moisés.",
+   "texto": "Eles o insultaram e disseram: “Você é que é discípulo dele. Nós somos discípulos de Moisés.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 29,
-   "texto": "Nós sabemos que Deus falou a Moisés, mas esse não sabemos de onde é”.",
+   "texto": "Sabemos que Deus falou a Moisés, mas esse não sabemos de onde é”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 30,
-   "texto": "O homem lhes respondeu: “Pois é isto que é de admirar: vocês não sabem de onde ele é, e ele abriu os meus olhos.",
+   "texto": "O homem respondeu: “Isso é que é de admirar! Vocês não sabem de onde ele é, e ele abriu os meus olhos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 31,
-   "texto": "Sabemos que Deus não ouve pecadores; mas, se alguém teme a Deus e faz a vontade dele, a esse ele ouve.",
+   "texto": "Sabemos que Deus não ouve pecadores, mas ouve quem o teme e faz a sua vontade.",
    "notas": [],
    "referencias": []
   },
@@ -3138,63 +3138,63 @@
   {
    "capitulo": 9,
    "versiculo": 34,
-   "texto": "Eles lhe responderam: “Você nasceu cheio de pecados e é você que nos ensina?”. E o lançaram fora.",
+   "texto": "“Você nasceu cheio de pecados e é você que nos ensina?”, responderam eles. E o lançaram fora.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 35,
-   "texto": "Jesus ouviu que o tinham lançado fora. Encontrou-o e lhe disse: “Você crê no Filho do Homem?”.",
+   "texto": "Jesus ouviu que o tinham lançado fora e, quando o encontrou, perguntou: “Você crê no Filho do Homem?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 36,
-   "texto": "Ele respondeu: “E quem é ele, senhor, para que eu creia nele?”.",
+   "texto": "“E quem é ele, senhor, para que eu creia nele?”, respondeu o homem.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 37,
-   "texto": "Jesus lhe disse: “Você o viu; é ele quem fala com você”.",
+   "texto": "“Você já o viu”, disse Jesus. “É ele quem fala com você”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 38,
-   "texto": "Ele disse: “Creio, Senhor!”. E o adorou.",
+   "texto": "“Creio, Senhor!”, disse ele, e o adorou.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 39,
-   "texto": "Jesus disse: “Foi para julgamento que eu vim a este mundo: para que os que não veem vejam, e os que veem se tornem cegos”.",
+   "texto": "Jesus disse: “Foi para julgamento que eu vim a este mundo, para que os que não veem vejam, e os que veem se tornem cegos”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 40,
-   "texto": "Alguns dos fariseus que estavam com ele ouviram isso e lhe disseram: “Será que nós também somos cegos?”.",
+   "texto": "Alguns fariseus que estavam com ele, ao ouvirem isso, perguntaram: “Será que nós também somos cegos?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 41,
-   "texto": "Jesus lhes disse: “Se vocês fossem cegos, não teriam pecado. Mas agora dizem: ‘Nós vemos’. O pecado de vocês permanece”.",
+   "texto": "Jesus respondeu: “Se vocês fossem cegos, não teriam pecado. Mas agora vocês dizem: ‘Nós vemos’, e o seu pecado permanece”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 1,
-   "texto": "“Em verdade, em verdade eu lhes digo: quem não entra pela porta no curral das ovelhas, mas sobe por outro lado, esse é ladrão e assaltante.",
+   "texto": "“Em verdade, em verdade eu lhes digo que quem não entra pela porta no curral das ovelhas, mas sobe por outro lado, é ladrão e assaltante.",
    "notas": [],
    "referencias": []
   },
@@ -3215,14 +3215,14 @@
   {
    "capitulo": 10,
    "versiculo": 4,
-   "texto": "Depois de fazer sair todas as que são suas, vai à frente delas, e as ovelhas o seguem, porque conhecem a voz dele.",
+   "texto": "Depois de fazer sair todas as que são suas, vai à frente delas, e as ovelhas o seguem, porque conhecem a sua voz.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 5,
-   "texto": "Mas nunca seguirão um estranho. Pelo contrário, fugirão dele, porque não conhecem a voz dos estranhos”.",
+   "texto": "Mas nunca seguirão um estranho. Pelo contrário, fugirão dele, porque não conhecem a voz de estranhos”.",
    "notas": [],
    "referencias": []
   },
@@ -3236,7 +3236,7 @@
   {
    "capitulo": 10,
    "versiculo": 7,
-   "texto": "Jesus então lhes disse de novo: “Em verdade, em verdade eu lhes digo: eu sou a porta das ovelhas.",
+   "texto": "Então Jesus lhes disse de novo: “Em verdade, em verdade eu lhes digo que eu sou a porta das ovelhas.",
    "notas": [],
    "referencias": []
   },
@@ -3250,7 +3250,7 @@
   {
    "capitulo": 10,
    "versiculo": 9,
-   "texto": "Eu sou a porta. Se alguém entrar por mim, será salvo; entrará e sairá e encontrará pasto.",
+   "texto": "Eu sou a porta. Se alguém entrar por mim, será salvo. Entrará, sairá e encontrará pasto.",
    "notas": [],
    "referencias": []
   },
@@ -3264,14 +3264,14 @@
   {
    "capitulo": 10,
    "versiculo": 11,
-   "texto": "Eu sou o bom pastor. O bom pastor dá a sua vida pelas ovelhas.",
+   "texto": "Eu sou o bom pastor. O bom pastor dá a vida pelas ovelhas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 12,
-   "texto": "O empregado, que não é pastor e não é dono das ovelhas, vê o lobo chegar, abandona as ovelhas e foge. E o lobo as agarra e as espalha.",
+   "texto": "O empregado, que não é pastor nem dono das ovelhas, vê o lobo chegar, abandona-as e foge. E o lobo as agarra e espalha.",
    "notas": [],
    "referencias": []
   },
@@ -3299,21 +3299,21 @@
   {
    "capitulo": 10,
    "versiculo": 16,
-   "texto": "Tenho ainda outras ovelhas, que não são deste curral. Preciso trazer também essas, e elas ouvirão a minha voz, e haverá um só rebanho, um só pastor.",
+   "texto": "Tenho ainda outras ovelhas, que não são deste curral. Preciso trazê-las também. Elas ouvirão a minha voz, e haverá um só rebanho, um só pastor.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 17,
-   "texto": "É por isto que o Pai me ama: porque eu dou a minha vida, para tomá-la de volta.",
+   "texto": "O Pai me ama porque eu dou a minha vida, para tomá-la de volta.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 18,
-   "texto": "Ninguém a tira de mim; sou eu que a dou, por mim mesmo. Tenho autoridade para dá-la e tenho autoridade para tomá-la de volta. Este é o mandamento que recebi do meu Pai”.",
+   "texto": "Ninguém a tira de mim, mas sou eu que a dou, por mim mesmo. Tenho autoridade para dá-la e autoridade para tomá-la de volta. Este é o mandamento que recebi do meu Pai”.",
    "notas": [],
    "referencias": []
   },
@@ -3327,14 +3327,14 @@
   {
    "capitulo": 10,
    "versiculo": 20,
-   "texto": "Muitos deles diziam: “Ele tem um demônio e está louco. Por que vocês o ouvem?”.",
+   "texto": "Muitos deles diziam: “Ele tem um demônio e está louco. Por que vocês o ouvem?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 21,
-   "texto": "Outros diziam: “Essas palavras não são de quem tem demônio. Será que um demônio pode abrir os olhos dos cegos?”.",
+   "texto": "Outros diziam: “Essas palavras não são de quem tem demônio. Será que um demônio pode abrir os olhos dos cegos?”",
    "notas": [],
    "referencias": []
   },
@@ -3378,14 +3378,14 @@
   {
    "capitulo": 10,
    "versiculo": 27,
-   "texto": "As minhas ovelhas ouvem a minha voz; eu as conheço, e elas me seguem.",
+   "texto": "As minhas ovelhas ouvem a minha voz. Eu as conheço, e elas me seguem.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 28,
-   "texto": "Eu lhes dou a vida eterna, e elas nunca se perderão, e ninguém as arrancará da minha mão.",
+   "texto": "Eu lhes dou a vida eterna, e elas nunca se perderão. Ninguém as arrancará da minha mão.",
    "notas": [],
    "referencias": []
   },
@@ -3417,14 +3417,14 @@
   {
    "capitulo": 10,
    "versiculo": 32,
-   "texto": "Jesus lhes respondeu: “Eu lhes mostrei muitas obras boas da parte do Pai. Por qual delas vocês me apedrejam?”.",
+   "texto": "Jesus lhes respondeu: “Eu lhes mostrei muitas obras boas da parte do Pai. Por qual delas vocês me apedrejam?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 33,
-   "texto": "Os judeus lhe responderam: “Não é por uma obra boa que o apedrejamos, mas por blasfêmia e porque você, sendo um ser humano, faz de si mesmo Deus”.",
+   "texto": "“Não é por uma obra boa que o apedrejamos”, responderam os judeus, “mas por blasfêmia, e porque você, sendo um ser humano, faz de si mesmo Deus”.",
    "notas": [],
    "referencias": []
   },
@@ -3482,7 +3482,7 @@
   {
    "capitulo": 10,
    "versiculo": 41,
-   "texto": "Muitos foram até ele e diziam: “João não fez nenhum sinal, mas tudo o que João disse a respeito deste homem era verdade”.",
+   "texto": "Muitos foram até ele e diziam: “João não fez nenhum sinal, mas tudo o que disse a respeito deste homem era verdade”.",
    "notas": [],
    "referencias": []
   },
@@ -3503,7 +3503,7 @@
   {
    "capitulo": 11,
    "versiculo": 2,
-   "texto": "Maria, a irmã do doente Lázaro, era aquela que ungiu o Senhor com perfume e com os seus cabelos lhe enxugou os pés.",
+   "texto": "Maria, cujo irmão Lázaro estava doente, era aquela que ungiu o Senhor com perfume e com os cabelos lhe enxugou os pés.",
    "notas": [
     "O autor contará isso em 12:1-8."
    ],
@@ -3533,35 +3533,35 @@
   {
    "capitulo": 11,
    "versiculo": 6,
-   "texto": "Assim, quando ouviu que Lázaro estava doente, ficou mais dois dias no lugar onde estava.",
+   "texto": "Assim, quando ouviu que Lázaro estava doente, ficou onde estava por mais dois dias.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 7,
-   "texto": "Depois disso, disse aos discípulos: “Vamos de novo para a Judeia”.",
+   "texto": "Só depois disse aos discípulos: “Vamos de novo para a Judeia”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 8,
-   "texto": "Os discípulos lhe disseram: “Rabi, há pouco os judeus procuravam apedrejá-lo, e o senhor vai de novo para lá?”.",
+   "texto": "Eles disseram: “Rabi, há pouco os judeus procuravam apedrejá-lo, e o senhor vai de novo para lá?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 9,
-   "texto": "Jesus respondeu: “O dia não tem doze horas? Se alguém anda de dia, não tropeça, porque vê a luz deste mundo.",
+   "texto": "Jesus respondeu: “O dia não tem doze horas? Quem anda de dia não tropeça, porque vê a luz deste mundo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 10,
-   "texto": "Mas, se alguém anda de noite, tropeça, porque a luz não está nele”.",
+   "texto": "Mas quem anda de noite tropeça, porque a luz não está nele”.",
    "notas": [],
    "referencias": []
   },
@@ -3575,7 +3575,7 @@
   {
    "capitulo": 11,
    "versiculo": 12,
-   "texto": "Os discípulos lhe disseram: “Senhor, se adormeceu, vai ficar bom”.",
+   "texto": "“Senhor, se adormeceu, vai ficar bom”, disseram os discípulos.",
    "notas": [
     "Gr.: será salvo"
    ],
@@ -3598,7 +3598,7 @@
   {
    "capitulo": 11,
    "versiculo": 15,
-   "texto": "E, por causa de vocês, eu me alegro por não ter estado lá, para que vocês creiam. Mas vamos até ele”.",
+   "texto": "E, por causa de vocês, para que creiam, eu me alegro por não ter estado lá. Mas vamos até ele”.",
    "notas": [],
    "referencias": []
   },
@@ -3637,7 +3637,7 @@
   {
    "capitulo": 11,
    "versiculo": 20,
-   "texto": "Quando Marta ouviu que Jesus vinha, foi ao encontro dele; mas Maria ficou sentada em casa.",
+   "texto": "Quando Marta ouviu que Jesus vinha, foi ao encontro dele, mas Maria ficou sentada em casa.",
    "notas": [],
    "referencias": []
   },
@@ -3658,77 +3658,77 @@
   {
    "capitulo": 11,
    "versiculo": 23,
-   "texto": "Jesus lhe disse: “O seu irmão ressuscitará”.",
+   "texto": "“O seu irmão ressuscitará”, disse Jesus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 24,
-   "texto": "Marta lhe disse: “Eu sei que ele ressuscitará na ressurreição, no último dia”.",
+   "texto": "Marta respondeu: “Eu sei que ele ressuscitará na ressurreição, no último dia”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 25,
-   "texto": "Jesus lhe disse: “Eu sou a ressurreição e a vida. Quem crê em mim, mesmo que morra, viverá;",
+   "texto": "Jesus lhe disse: “Eu sou a ressurreição e a vida. Quem crê em mim, mesmo que morra, viverá,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 26,
-   "texto": "e todo aquele que vive e crê em mim nunca morrerá. Você crê nisso?”.",
+   "texto": "e todo aquele que vive e crê em mim nunca morrerá. Você crê nisso?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 27,
-   "texto": "Ela lhe disse: “Sim, Senhor. Eu creio que o senhor é o Cristo, o Filho de Deus, aquele que viria ao mundo”.",
+   "texto": "“Sim, Senhor”, respondeu ela. “Eu creio que o senhor é o Cristo, o Filho de Deus, aquele que viria ao mundo”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 28,
-   "texto": "Depois de dizer isso, foi chamar Maria, a sua irmã, e lhe disse em particular: “O Mestre está aqui e chama você”.",
+   "texto": "Depois de dizer isso, foi chamar a irmã, Maria, e lhe disse em particular: “O Mestre está aqui e chama você”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 29,
-   "texto": "Quando ouviu isso, ela se levantou depressa e foi até ele.",
+   "texto": "Quando ouviu isso, Maria se levantou depressa e foi até ele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 30,
-   "texto": "Jesus ainda não tinha entrado no povoado, mas estava no lugar onde Marta o tinha encontrado.",
+   "texto": "Jesus ainda não tinha entrado no povoado, mas continuava no lugar onde Marta o tinha encontrado.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 31,
-   "texto": "Os judeus que estavam com Maria em casa e a consolavam viram que ela se levantou depressa e saiu. Então a seguiram, pensando que ia ao túmulo para chorar ali.",
+   "texto": "Os judeus que estavam em casa com Maria e a consolavam viram que ela se levantou depressa e saiu, e a seguiram, pensando que ia chorar no túmulo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 32,
-   "texto": "Quando Maria chegou aonde Jesus estava e o viu, caiu aos pés dele e lhe disse: “Senhor, se o senhor estivesse aqui, o meu irmão não teria morrido”.",
+   "texto": "Quando Maria chegou aonde Jesus estava e o viu, caiu aos seus pés e disse: “Senhor, se o senhor estivesse aqui, o meu irmão não teria morrido”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 33,
-   "texto": "Quando Jesus a viu chorando, e chorando também os judeus que tinham vindo com ela, indignou-se em seu espírito, ficou agitado",
+   "texto": "Ao vê-la chorando, e chorando também os judeus que tinham vindo com ela, Jesus indignou-se em seu espírito, ficou agitado",
    "notas": [
     "Ou: comoveu-se. O verbo grego em geral indica indignação. O mesmo vale para o versículo 38."
    ],
@@ -3737,7 +3737,7 @@
   {
    "capitulo": 11,
    "versiculo": 34,
-   "texto": "e disse: “Onde vocês o puseram?”. Disseram-lhe: “Senhor, venha ver”.",
+   "texto": "e perguntou: “Onde vocês o puseram?” “Senhor, venha ver”, disseram eles.",
    "notas": [],
    "referencias": []
   },
@@ -3751,14 +3751,14 @@
   {
    "capitulo": 11,
    "versiculo": 36,
-   "texto": "Os judeus então diziam: “Vejam como ele o amava!”.",
+   "texto": "Os judeus então diziam: “Vejam como ele o amava!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 37,
-   "texto": "Mas alguns deles disseram: “Ele, que abriu os olhos do cego, não podia ter feito alguma coisa para que também este homem não morresse?”.",
+   "texto": "Mas alguns deles disseram: “Ele, que abriu os olhos do cego, não podia ter feito alguma coisa para que também este homem não morresse?”",
    "notas": [],
    "referencias": []
   },
@@ -3772,14 +3772,14 @@
   {
    "capitulo": 11,
    "versiculo": 39,
-   "texto": "Jesus disse: “Tirem a pedra”. Marta, a irmã do morto, lhe disse: “Senhor, já cheira mal, porque faz quatro dias”.",
+   "texto": "“Tirem a pedra”, disse Jesus. Marta, a irmã do morto, lhe disse: “Senhor, já cheira mal, porque faz quatro dias”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 40,
-   "texto": "Jesus lhe disse: “Eu não lhe disse que, se você crer, verá a glória de Deus?”.",
+   "texto": "Jesus respondeu: “Eu não lhe disse que, se você crer, verá a glória de Deus?”",
    "notas": [],
    "referencias": []
   },
@@ -3793,14 +3793,14 @@
   {
    "capitulo": 11,
    "versiculo": 42,
-   "texto": "Eu sabia que sempre me ouves. Mas falei por causa da multidão que está à minha volta, para que creiam que tu me enviaste”.",
+   "texto": "Eu sabia que sempre me ouves, mas falei por causa da multidão que está à minha volta, para que creiam que tu me enviaste”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 43,
-   "texto": "Depois de dizer isso, gritou em alta voz: “Lázaro, venha para fora!”.",
+   "texto": "Depois de dizer isso, gritou em alta voz: “Lázaro, venha para fora!”",
    "notas": [],
    "referencias": []
   },
@@ -3814,14 +3814,14 @@
   {
    "capitulo": 11,
    "versiculo": 45,
-   "texto": "Muitos dos judeus tinham vindo até Maria e visto o que ele fez, e creram nele.",
+   "texto": "Muitos judeus, que tinham vindo até Maria e visto o que ele fez, creram nele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 46,
-   "texto": "Mas alguns deles foram até os fariseus e lhes disseram o que Jesus tinha feito.",
+   "texto": "Mas alguns deles foram até os fariseus e lhes contaram o que Jesus tinha feito.",
    "notas": [],
    "referencias": []
   },
@@ -3846,7 +3846,7 @@
   {
    "capitulo": 11,
    "versiculo": 49,
-   "texto": "Mas um deles, Caifás, que era sumo sacerdote naquele ano, lhes disse: “Vocês não sabem nada",
+   "texto": "Mas um deles, Caifás, que era sumo sacerdote naquele ano, disse: “Vocês não sabem nada",
    "notas": [],
    "referencias": []
   },
@@ -3860,7 +3860,7 @@
   {
    "capitulo": 11,
    "versiculo": 51,
-   "texto": "Ele não disse isso por si mesmo. Mas, sendo sumo sacerdote naquele ano, profetizou que Jesus ia morrer pela nação,",
+   "texto": "Ele não disse isso por si mesmo, mas, sendo sumo sacerdote naquele ano, profetizou que Jesus ia morrer pela nação,",
    "notas": [],
    "referencias": []
   },
@@ -3883,35 +3883,35 @@
   {
    "capitulo": 11,
    "versiculo": 54,
-   "texto": "Por isso Jesus já não andava abertamente entre os judeus, mas foi dali para a região perto do deserto, para uma cidade chamada Efraim, e ficou lá com os discípulos.",
+   "texto": "Por isso Jesus já não andava abertamente entre os judeus. Foi dali para a região perto do deserto, para uma cidade chamada Efraim, e ficou lá com os discípulos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 55,
-   "texto": "A Páscoa dos judeus estava próxima, e muitos subiram do interior a Jerusalém antes da Páscoa, para se purificarem.",
+   "texto": "A Páscoa dos judeus estava próxima, e antes dela muitos subiram do interior a Jerusalém, para se purificarem.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 56,
-   "texto": "Essas pessoas procuravam Jesus e, de pé no templo, diziam umas às outras: “O que vocês acham? Será que ele não vem à festa?”.",
+   "texto": "Eles procuravam Jesus e, de pé no templo, diziam uns aos outros: “O que vocês acham? Será que ele não vem à festa?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 57,
-   "texto": "Os chefes dos sacerdotes e os fariseus tinham dado ordens para que, se alguém soubesse onde ele estava, o denunciasse, a fim de o prenderem.",
+   "texto": "Os chefes dos sacerdotes e os fariseus tinham dado ordens para que quem soubesse onde ele estava o denunciasse, a fim de o prenderem.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 1,
-   "texto": "Seis dias antes da Páscoa, Jesus foi a Betânia, onde estava Lázaro, a quem Jesus tinha ressuscitado dos mortos.",
+   "texto": "Seis dias antes da Páscoa, Jesus foi a Betânia, onde estava Lázaro, a quem tinha ressuscitado dos mortos.",
    "notas": [],
    "referencias": []
   },
@@ -3925,7 +3925,7 @@
   {
    "capitulo": 12,
    "versiculo": 3,
-   "texto": "Maria pegou uma libra de perfume de nardo puro, muito caro, ungiu os pés de Jesus e os enxugou com os seus cabelos. E a casa se encheu do cheiro do perfume.",
+   "texto": "Maria pegou uma libra de perfume de nardo puro, muito caro, ungiu os pés de Jesus e os enxugou com os cabelos. E a casa se encheu do cheiro do perfume.",
    "notas": [
     "Pouco mais de 300 gramas."
    ],
@@ -3941,7 +3941,7 @@
   {
    "capitulo": 12,
    "versiculo": 5,
-   "texto": "“Por que este perfume não foi vendido por trezentos denários e dado aos pobres?”.",
+   "texto": "“Por que este perfume não foi vendido por trezentos denários e dado aos pobres?”",
    "notas": [
     "O salário de quase um ano de trabalho. Ver 6:7."
    ],
@@ -3950,14 +3950,14 @@
   {
    "capitulo": 12,
    "versiculo": 6,
-   "texto": "Ele disse isso não porque se importasse com os pobres, mas porque era ladrão. Ele guardava a bolsa do dinheiro e tirava o que punham nela.",
+   "texto": "Ele disse isso não porque se importasse com os pobres, mas porque era ladrão. Guardava a bolsa do dinheiro e tirava o que punham nela.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 7,
-   "texto": "Jesus disse então: “Deixe-a. Foi para o dia do meu sepultamento que ela guardou este perfume.",
+   "texto": "Jesus respondeu: “Deixe-a. Foi para o dia do meu sepultamento que ela guardou este perfume.",
    "notas": [
     "Gr.: para que ela o guarde para o dia do meu sepultamento"
    ],
@@ -3966,7 +3966,7 @@
   {
    "capitulo": 12,
    "versiculo": 8,
-   "texto": "Porque os pobres vocês sempre têm com vocês, mas a mim nem sempre têm”.",
+   "texto": "Os pobres vocês sempre têm com vocês, mas a mim nem sempre têm”.",
    "notas": [],
    "referencias": []
   },
@@ -3987,7 +3987,7 @@
   {
    "capitulo": 12,
    "versiculo": 11,
-   "texto": "porque por causa dele muitos judeus os deixavam e criam em Jesus.",
+   "texto": "porque, por causa dele, muitos judeus os deixavam e criam em Jesus.",
    "notas": [
     "Ou: iam até lá"
    ],
@@ -3996,14 +3996,14 @@
   {
    "capitulo": 12,
    "versiculo": 12,
-   "texto": "No dia seguinte, a grande multidão que tinha vindo para a festa ouviu que Jesus vinha a Jerusalém.",
+   "texto": "No dia seguinte, a grande multidão que tinha vindo para a festa ouviu que Jesus estava chegando a Jerusalém.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 13,
-   "texto": "Pegaram ramos de palmeira, saíram ao encontro dele e gritavam: “Hosana! Bendito o que vem em nome do Senhor, o Rei de Israel!”.",
+   "texto": "Pegaram ramos de palmeira, saíram ao encontro dele e gritavam: “Hosana! Bendito o que vem em nome do Senhor, o Rei de Israel!”",
    "notas": [
     "Em hebraico, Salva-nos! Tinha se tornado também um grito de louvor."
    ],
@@ -4044,14 +4044,14 @@
   {
    "capitulo": 12,
    "versiculo": 18,
-   "texto": "Foi também por isto que a multidão foi ao encontro dele: porque ouviu que ele tinha feito esse sinal.",
+   "texto": "Foi também por isso que a multidão saiu ao encontro dele, porque ouviu que ele tinha feito esse sinal.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 19,
-   "texto": "Os fariseus então disseram uns aos outros: “Vocês veem que não conseguem nada. Vejam, o mundo foi atrás dele!”.",
+   "texto": "Os fariseus então disseram uns aos outros: “Vocês veem que não conseguem nada. O mundo foi atrás dele!”",
    "notas": [],
    "referencias": []
   },
@@ -4065,35 +4065,35 @@
   {
    "capitulo": 12,
    "versiculo": 21,
-   "texto": "Eles foram até Filipe, que era de Betsaida da Galileia, e lhe pediam: “Senhor, queremos ver Jesus”.",
+   "texto": "Eles foram até Filipe, que era de Betsaida da Galileia, e pediram: “Senhor, queremos ver Jesus”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 22,
-   "texto": "Filipe foi dizer a André, e André e Filipe foram dizer a Jesus.",
+   "texto": "Filipe foi dizer isso a André, e os dois foram dizer a Jesus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 23,
-   "texto": "Jesus lhes respondeu: “Chegou a hora de o Filho do Homem ser glorificado.",
+   "texto": "Jesus respondeu: “Chegou a hora de o Filho do Homem ser glorificado.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 24,
-   "texto": "Em verdade, em verdade eu lhes digo: se o grão de trigo não cair na terra e morrer, permanece só; mas, se morrer, dá muito fruto.",
+   "texto": "Em verdade, em verdade eu lhes digo que, se o grão de trigo não cair na terra e morrer, permanece só. Mas, se morrer, dá muito fruto.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 25,
-   "texto": "Quem ama a sua vida a perde, e quem odeia a sua vida neste mundo a guardará para a vida eterna.",
+   "texto": "Quem ama a sua vida a perde, e quem a odeia neste mundo a guardará para a vida eterna.",
    "notas": [
     "Em grego, vida aqui são duas palavras: a primeira pode ser também “alma”."
    ],
@@ -4102,7 +4102,7 @@
   {
    "capitulo": 12,
    "versiculo": 26,
-   "texto": "Se alguém me serve, siga-me; e, onde eu estou, ali estará também aquele que me serve. Se alguém me serve, o Pai o honrará.",
+   "texto": "Se alguém me serve, siga-me. Onde eu estou, ali estará também aquele que me serve. Se alguém me serve, o Pai o honrará.",
    "notas": [],
    "referencias": []
   },
@@ -4118,14 +4118,14 @@
   {
    "capitulo": 12,
    "versiculo": 28,
-   "texto": "Pai, glorifica o teu nome!”. Então veio uma voz do céu: “Eu já o glorifiquei e o glorificarei de novo”.",
+   "texto": "Pai, glorifica o teu nome!” Então veio uma voz do céu: “Eu já o glorifiquei e o glorificarei de novo”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 29,
-   "texto": "A multidão que estava ali ouviu e dizia que tinha sido um trovão. Outros diziam: “Um anjo falou com ele”.",
+   "texto": "A multidão que estava ali e ouviu dizia que tinha sido um trovão. “Um anjo falou com ele”, diziam outros.",
    "notas": [],
    "referencias": []
   },
@@ -4139,7 +4139,7 @@
   {
    "capitulo": 12,
    "versiculo": 31,
-   "texto": "Agora é o julgamento deste mundo; agora o governante deste mundo será lançado fora.",
+   "texto": "Agora é o julgamento deste mundo, agora o governante deste mundo será lançado fora.",
    "notas": [],
    "referencias": []
   },
@@ -4162,21 +4162,21 @@
   {
    "capitulo": 12,
    "versiculo": 34,
-   "texto": "A multidão lhe respondeu: “Nós ouvimos pela lei que o Cristo permanece para sempre. Como, então, o senhor diz que é preciso que o Filho do Homem seja levantado? Quem é esse Filho do Homem?”.",
+   "texto": "A multidão respondeu: “Nós ouvimos pela lei que o Cristo permanece para sempre. Como, então, o senhor diz que é preciso que o Filho do Homem seja levantado? Quem é esse Filho do Homem?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 35,
-   "texto": "Jesus lhes disse: “Ainda por pouco tempo a luz está entre vocês. Andem enquanto têm a luz, para que a escuridão não os alcance. Quem anda na escuridão não sabe para onde vai.",
+   "texto": "Jesus lhes disse: “A luz ainda está entre vocês por pouco tempo. Andem enquanto têm a luz, para que a escuridão não os alcance. Quem anda na escuridão não sabe para onde vai.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 36,
-   "texto": "Enquanto têm a luz, creiam na luz, para que se tornem filhos da luz”. Jesus falou isso, foi embora e se escondeu deles.",
+   "texto": "Enquanto têm a luz, creiam na luz, para que se tornem filhos da luz”. Depois de falar isso, Jesus foi embora e se escondeu deles.",
    "notas": [],
    "referencias": []
   },
@@ -4199,7 +4199,7 @@
   {
    "capitulo": 12,
    "versiculo": 39,
-   "texto": "Foi por isto que não podiam crer: porque Isaías disse também:",
+   "texto": "Por isso não podiam crer, porque Isaías disse também:",
    "notas": [],
    "referencias": []
   },
@@ -4224,14 +4224,14 @@
   {
    "capitulo": 12,
    "versiculo": 42,
-   "texto": "Mesmo assim, até entre os líderes muitos creram nele. Mas, por causa dos fariseus, não o confessavam, para não serem expulsos da sinagoga.",
+   "texto": "Mesmo assim, até entre os líderes muitos creram nele. Mas, por causa dos fariseus, não o confessavam, para não serem expulsos da sinagoga,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 43,
-   "texto": "Pois amaram a glória que vem das pessoas mais do que a glória que vem de Deus.",
+   "texto": "pois amaram a glória que vem das pessoas mais do que a glória que vem de Deus.",
    "notas": [],
    "referencias": []
   },
@@ -4259,14 +4259,14 @@
   {
    "capitulo": 12,
    "versiculo": 47,
-   "texto": "Se alguém ouvir as minhas palavras e não as guardar, não sou eu que o julgo. Pois não vim para julgar o mundo, mas para salvar o mundo.",
+   "texto": "Se alguém ouvir as minhas palavras e não as guardar, não sou eu que o julgo, pois não vim para julgar o mundo, mas para salvá-lo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 48,
-   "texto": "Quem me rejeita e não recebe as minhas palavras tem quem o julgue: a palavra que falei, essa o julgará no último dia.",
+   "texto": "Quem me rejeita e não recebe as minhas palavras tem quem o julgue. A palavra que falei é que o julgará no último dia.",
    "notas": [],
    "referencias": []
   },
@@ -4280,7 +4280,7 @@
   {
    "capitulo": 12,
    "versiculo": 50,
-   "texto": "E eu sei que o mandamento dele é vida eterna. O que eu falo, portanto, falo assim como o Pai me disse”.",
+   "texto": "E eu sei que o mandamento dele é vida eterna. Portanto, o que eu falo, falo assim como o Pai me disse”.",
    "notas": [],
    "referencias": []
   },
@@ -4303,7 +4303,7 @@
   {
    "capitulo": 13,
    "versiculo": 3,
-   "texto": "Jesus sabia que o Pai tinha entregado tudo nas suas mãos, e que tinha saído de Deus e ia para Deus.",
+   "texto": "Jesus sabia que o Pai tinha entregado tudo nas suas mãos, e que ele tinha saído de Deus e ia para Deus.",
    "notas": [],
    "referencias": []
   },
@@ -4324,56 +4324,56 @@
   {
    "capitulo": 13,
    "versiculo": 6,
-   "texto": "Chegou então a Simão Pedro, que lhe disse: “Senhor, o senhor lava os meus pés?”.",
+   "texto": "Chegou então a Simão Pedro, que lhe disse: “Senhor, o senhor lava os meus pés?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 7,
-   "texto": "Jesus lhe respondeu: “O que eu faço você não sabe agora, mas entenderá depois”.",
+   "texto": "“O que eu faço você não sabe agora, mas entenderá depois”, respondeu Jesus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 8,
-   "texto": "Pedro lhe disse: “O senhor nunca vai lavar os meus pés!”. Jesus lhe respondeu: “Se eu não lavar você, você não tem parte comigo”.",
+   "texto": "“O senhor nunca vai lavar os meus pés!”, disse Pedro. Jesus respondeu: “Se eu não lavar você, você não tem parte comigo”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 9,
-   "texto": "Simão Pedro lhe disse: “Senhor, não só os meus pés, mas também as mãos e a cabeça!”.",
+   "texto": "“Senhor”, disse Simão Pedro, “não só os meus pés, mas também as mãos e a cabeça!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 10,
-   "texto": "Jesus lhe disse: “Quem tomou banho só precisa lavar os pés; de resto, está todo limpo. E vocês estão limpos, mas não todos”.",
+   "texto": "Jesus lhe disse: “Quem tomou banho só precisa lavar os pés e, de resto, está todo limpo. E vocês estão limpos, mas não todos”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 11,
-   "texto": "Pois ele sabia quem o trairia. Foi por isso que disse: “Nem todos vocês estão limpos”.",
+   "texto": "Ele sabia quem o trairia, e por isso disse: “Nem todos vocês estão limpos”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 12,
-   "texto": "Depois de lavar os pés deles, vestiu o manto, voltou à mesa e lhes disse: “Vocês entendem o que eu fiz por vocês?",
+   "texto": "Depois de lavar os pés deles, vestiu o manto, voltou à mesa e perguntou: “Vocês entendem o que eu fiz por vocês?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 13,
-   "texto": "Vocês me chamam de Mestre e Senhor e dizem bem, pois eu sou.",
+   "texto": "Vocês me chamam de Mestre e Senhor, e dizem bem, porque eu sou.",
    "notas": [],
    "referencias": []
   },
@@ -4387,14 +4387,14 @@
   {
    "capitulo": 13,
    "versiculo": 15,
-   "texto": "Pois eu lhes dei um exemplo, para que, assim como eu fiz por vocês, vocês também façam.",
+   "texto": "Eu lhes dei um exemplo, para que vocês façam assim como eu fiz por vocês.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 16,
-   "texto": "Em verdade, em verdade eu lhes digo: o escravo não é maior do que o seu senhor, nem o enviado é maior do que aquele que o enviou.",
+   "texto": "Em verdade, em verdade eu lhes digo que o escravo não é maior do que o seu senhor, nem o enviado é maior do que aquele que o enviou.",
    "notas": [
     "Gr.: apostolos, “apóstolo”."
    ],
@@ -4403,14 +4403,14 @@
   {
    "capitulo": 13,
    "versiculo": 17,
-   "texto": "Se vocês sabem isso, felizes são vocês se o praticarem.",
+   "texto": "Se vocês sabem isso, felizes serão se o praticarem.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 18,
-   "texto": "Não falo de todos vocês; eu sei quem escolhi. Mas é para que se cumpra a Escritura: ‘Quem come do meu pão levantou contra mim o calcanhar’.",
+   "texto": "Não falo de todos vocês. Eu sei quem escolhi. Mas é para que se cumpra a Escritura: ‘Quem come do meu pão levantou contra mim o calcanhar’.",
    "notas": [],
    "referencias": [
     "Salmo 41:9"
@@ -4426,14 +4426,14 @@
   {
    "capitulo": 13,
    "versiculo": 20,
-   "texto": "Em verdade, em verdade eu lhes digo: quem recebe aquele que eu enviar, a mim me recebe; e quem me recebe, recebe aquele que me enviou”.",
+   "texto": "Em verdade, em verdade eu lhes digo que quem recebe aquele que eu enviar recebe a mim, e quem recebe a mim recebe aquele que me enviou”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 21,
-   "texto": "Depois de dizer isso, Jesus ficou agitado em seu espírito e deu testemunho: “Em verdade, em verdade eu lhes digo: um de vocês vai me trair”.",
+   "texto": "Depois de dizer isso, Jesus ficou agitado em seu espírito e deu testemunho: “Em verdade, em verdade eu lhes digo que um de vocês vai me trair”.",
    "notas": [],
    "referencias": []
   },
@@ -4447,7 +4447,7 @@
   {
    "capitulo": 13,
    "versiculo": 23,
-   "texto": "Um dos seus discípulos, aquele que Jesus amava, estava à mesa ao lado de Jesus.",
+   "texto": "Um deles, aquele que Jesus amava, estava à mesa ao lado de Jesus.",
    "notas": [
     "Gr.: reclinado no peito de Jesus. Comia-se deitado de lado, apoiado no braço."
    ],
@@ -4456,21 +4456,21 @@
   {
    "capitulo": 13,
    "versiculo": 24,
-   "texto": "Simão Pedro fez um sinal a esse discípulo, para que perguntasse de quem Jesus falava.",
+   "texto": "Simão Pedro lhe fez um sinal, para que perguntasse de quem Jesus falava.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 25,
-   "texto": "Ele então se inclinou sobre o peito de Jesus e lhe disse: “Senhor, quem é?”.",
+   "texto": "O discípulo então se inclinou sobre o peito de Jesus e perguntou: “Senhor, quem é?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 26,
-   "texto": "Jesus respondeu: “É aquele a quem eu der o pedaço de pão que vou molhar”. Então molhou o pedaço de pão e o deu a Judas, filho de Simão Iscariotes.",
+   "texto": "Jesus respondeu: “É aquele a quem eu der o pedaço de pão que vou molhar”. Então molhou o pão e o deu a Judas, filho de Simão Iscariotes.",
    "notas": [],
    "referencias": []
   },
@@ -4484,21 +4484,21 @@
   {
    "capitulo": 13,
    "versiculo": 28,
-   "texto": "Mas ninguém dos que estavam à mesa entendeu por que ele lhe disse isso.",
+   "texto": "Nenhum dos que estavam à mesa entendeu por que ele disse isso.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 29,
-   "texto": "Pois alguns pensavam que, como Judas guardava a bolsa do dinheiro, Jesus lhe dizia para comprar o que precisavam para a festa, ou para dar alguma coisa aos pobres.",
+   "texto": "Como Judas guardava a bolsa do dinheiro, alguns pensavam que Jesus lhe dizia para comprar o que precisavam para a festa ou para dar alguma coisa aos pobres.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 30,
-   "texto": "Depois de receber o pedaço de pão, ele saiu imediatamente. E era noite.",
+   "texto": "Depois de receber o pedaço de pão, Judas saiu imediatamente. E era noite.",
    "notas": [],
    "referencias": []
   },
@@ -4519,42 +4519,42 @@
   {
    "capitulo": 13,
    "versiculo": 33,
-   "texto": "Filhinhos, ainda por pouco tempo estou com vocês. Vocês vão me procurar, e agora digo também a vocês o que disse aos judeus: ‘Para onde eu vou, vocês não podem ir’.",
+   "texto": "Filhinhos, ainda estou com vocês por pouco tempo. Vocês vão me procurar, e agora digo também a vocês o que disse aos judeus: ‘Para onde eu vou, vocês não podem ir’.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 34,
-   "texto": "Dou-lhes um mandamento novo: que vocês amem uns aos outros; assim como eu amei vocês, que vocês também amem uns aos outros.",
+   "texto": "Dou-lhes um mandamento novo: que vocês amem uns aos outros. Assim como eu amei vocês, que vocês também amem uns aos outros.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 35,
-   "texto": "É assim que todos saberão que vocês são meus discípulos: se tiverem amor uns pelos outros”.",
+   "texto": "É assim que todos saberão que vocês são meus discípulos, se tiverem amor uns pelos outros”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 36,
-   "texto": "Simão Pedro lhe disse: “Senhor, para onde o senhor vai?”. Jesus respondeu: “Para onde vou você não pode me seguir agora, mas me seguirá mais tarde”.",
+   "texto": "“Senhor, para onde vai?”, perguntou Simão Pedro. Jesus respondeu: “Para onde vou você não pode me seguir agora, mas me seguirá mais tarde”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 37,
-   "texto": "Pedro lhe disse: “Senhor, por que não posso segui-lo agora? Eu darei a minha vida pelo senhor!”.",
+   "texto": "“Senhor, por que não posso segui-lo agora?”, disse Pedro. “Eu darei a minha vida pelo senhor!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 38,
-   "texto": "Jesus respondeu: “Você dará a sua vida por mim? Em verdade, em verdade eu lhe digo: o galo não cantará antes que você me negue três vezes”.",
+   "texto": "Jesus respondeu: “Você dará a sua vida por mim? Em verdade, em verdade eu lhe digo que o galo não cantará antes que você me negue três vezes”.",
    "notas": [],
    "referencias": []
   },
@@ -4579,7 +4579,7 @@
   {
    "capitulo": 14,
    "versiculo": 3,
-   "texto": "E, se eu for e lhes preparar um lugar, venho de novo e levarei vocês para junto de mim, para que, onde eu estou, vocês também estejam.",
+   "texto": "E, se eu for e lhes preparar um lugar, venho de novo e levarei vocês para junto de mim, para que vocês também estejam onde eu estou.",
    "notas": [],
    "referencias": []
   },
@@ -4593,14 +4593,14 @@
   {
    "capitulo": 14,
    "versiculo": 5,
-   "texto": "Tomé lhe disse: “Senhor, não sabemos para onde o senhor vai. Como podemos conhecer o caminho?”.",
+   "texto": "“Senhor, não sabemos para onde o senhor vai”, disse Tomé. “Como podemos conhecer o caminho?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 6,
-   "texto": "Jesus lhe disse: “Eu sou o caminho, e a verdade, e a vida. Ninguém vem ao Pai a não ser por meio de mim.",
+   "texto": "Jesus respondeu: “Eu sou o caminho, e a verdade, e a vida. Ninguém vem ao Pai a não ser por meio de mim.",
    "notas": [],
    "referencias": []
   },
@@ -4616,21 +4616,21 @@
   {
    "capitulo": 14,
    "versiculo": 8,
-   "texto": "Filipe lhe disse: “Senhor, mostre-nos o Pai, e isso nos basta”.",
+   "texto": "“Senhor, mostre-nos o Pai, e isso nos basta”, disse Filipe.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 9,
-   "texto": "Jesus lhe disse: “Estou há tanto tempo com vocês, e você não me conhece, Filipe? Quem me viu, viu o Pai. Como você diz: ‘Mostre-nos o Pai’?",
+   "texto": "Jesus respondeu: “Estou há tanto tempo com vocês, e você não me conhece, Filipe? Quem me viu, viu o Pai. Como você diz ‘Mostre-nos o Pai’?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 10,
-   "texto": "Você não crê que eu estou no Pai e que o Pai está em mim? As palavras que eu lhes digo, não as falo por mim mesmo. Mas é o Pai, que permanece em mim, quem faz as suas obras.",
+   "texto": "Você não crê que eu estou no Pai e que o Pai está em mim? As palavras que eu lhes digo, não as falo por mim mesmo. O Pai, que permanece em mim, é quem faz as suas obras.",
    "notas": [],
    "referencias": []
   },
@@ -4644,7 +4644,7 @@
   {
    "capitulo": 14,
    "versiculo": 12,
-   "texto": "Em verdade, em verdade eu lhes digo: quem crê em mim também fará as obras que eu faço, e fará maiores do que essas, porque eu vou para o Pai.",
+   "texto": "Em verdade, em verdade eu lhes digo que quem crê em mim também fará as obras que eu faço, e fará maiores do que essas, porque eu vou para o Pai.",
    "notas": [],
    "referencias": []
   },
@@ -4672,7 +4672,7 @@
   {
    "capitulo": 14,
    "versiculo": 16,
-   "texto": "E eu pedirei ao Pai, e ele lhes dará outro Defensor, para que esteja com vocês para sempre:",
+   "texto": "E eu pedirei ao Pai, e ele lhes dará outro Defensor, para que esteja com vocês para sempre,",
    "notas": [
     "Gr.: parakletos, alguém chamado para ajudar e defender. Também “Consolador” ou “Conselheiro”. A mesma palavra está em 14:26, 15:26 e 16:7."
    ],
@@ -4688,14 +4688,14 @@
   {
    "capitulo": 14,
    "versiculo": 18,
-   "texto": "Não vou deixar vocês órfãos; eu venho para vocês.",
+   "texto": "Não vou deixar vocês órfãos. Eu venho para vocês.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 19,
-   "texto": "Mais um pouco, e o mundo já não me vê. Mas vocês me veem; porque eu vivo, vocês também viverão.",
+   "texto": "Mais um pouco, e o mundo já não me vê. Mas vocês me veem. Porque eu vivo, vocês também viverão.",
    "notas": [],
    "referencias": []
   },
@@ -4709,21 +4709,21 @@
   {
    "capitulo": 14,
    "versiculo": 21,
-   "texto": "Quem tem os meus mandamentos e os guarda, esse é quem me ama. E quem me ama será amado pelo meu Pai, e eu o amarei e me mostrarei a ele”.",
+   "texto": "Quem tem os meus mandamentos e os guarda é quem me ama. E quem me ama será amado pelo meu Pai, e eu o amarei e me mostrarei a ele”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 22,
-   "texto": "Judas (não o Iscariotes) lhe disse: “Senhor, por que o senhor vai se mostrar a nós e não ao mundo?”.",
+   "texto": "Judas (não o Iscariotes) perguntou: “Senhor, por que vai se mostrar a nós e não ao mundo?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 23,
-   "texto": "Jesus lhe respondeu: “Se alguém me ama, guardará a minha palavra, e o meu Pai o amará, e nós viremos a ele e faremos a nossa morada com ele.",
+   "texto": "Jesus respondeu: “Se alguém me ama, guardará a minha palavra, e o meu Pai o amará, e nós viremos a ele e faremos a nossa morada com ele.",
    "notas": [],
    "referencias": []
   },
@@ -4744,14 +4744,14 @@
   {
    "capitulo": 14,
    "versiculo": 26,
-   "texto": "Mas o Defensor, o Espírito Santo, que o Pai enviará em meu nome, esse lhes ensinará tudo e fará vocês se lembrarem de tudo o que eu lhes disse.",
+   "texto": "Mas o Defensor, o Espírito Santo, que o Pai enviará em meu nome, lhes ensinará tudo e fará vocês se lembrarem de tudo o que eu lhes disse.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 27,
-   "texto": "Deixo a paz a vocês, a minha paz lhes dou. Não a dou como o mundo a dá. Não fique agitado o coração de vocês, nem tenha medo.",
+   "texto": "Deixo a paz a vocês, a minha paz lhes dou. Não a dou como o mundo dá. Não fique agitado o coração de vocês, nem tenha medo.",
    "notas": [],
    "referencias": []
   },
@@ -4765,7 +4765,7 @@
   {
    "capitulo": 14,
    "versiculo": 29,
-   "texto": "E eu lhes disse isso agora, antes que aconteça, para que, quando acontecer, vocês creiam.",
+   "texto": "Eu lhes disse isso agora, antes que aconteça, para que, quando acontecer, vocês creiam.",
    "notas": [],
    "referencias": []
   },
@@ -4795,7 +4795,7 @@
   {
    "capitulo": 15,
    "versiculo": 2,
-   "texto": "Todo ramo que está em mim e não dá fruto ele tira; e todo ramo que dá fruto ele limpa, para que dê mais fruto.",
+   "texto": "Todo ramo que está em mim e não dá fruto ele tira, e todo ramo que dá fruto ele limpa, para que dê mais fruto.",
    "notas": [
     "Isto é, poda. A palavra é da mesma família de “limpos”, no versículo 3."
    ],
@@ -4811,14 +4811,14 @@
   {
    "capitulo": 15,
    "versiculo": 4,
-   "texto": "Permaneçam em mim, e eu em vocês. Assim como o ramo não pode dar fruto por si mesmo, se não permanecer na videira, vocês também não podem, se não permanecerem em mim.",
+   "texto": "Permaneçam em mim, e eu em vocês. Assim como o ramo não pode dar fruto por si mesmo se não permanecer na videira, vocês também não podem se não permanecerem em mim.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 5,
-   "texto": "Eu sou a videira; vocês, os ramos. Quem permanece em mim, e eu nele, esse dá muito fruto, porque sem mim vocês não podem fazer nada.",
+   "texto": "Eu sou a videira, vocês são os ramos. Quem permanece em mim, e eu nele, dá muito fruto, porque sem mim vocês não podem fazer nada.",
    "notas": [],
    "referencias": []
   },
@@ -4839,7 +4839,7 @@
   {
    "capitulo": 15,
    "versiculo": 8,
-   "texto": "É nisto que o meu Pai é glorificado: em que vocês deem muito fruto e sejam meus discípulos.",
+   "texto": "O que glorifica o meu Pai é que vocês deem muito fruto e sejam meus discípulos.",
    "notas": [],
    "referencias": []
   },
@@ -4867,21 +4867,21 @@
   {
    "capitulo": 15,
    "versiculo": 12,
-   "texto": "O meu mandamento é este: que vocês amem uns aos outros, assim como eu amei vocês.",
+   "texto": "O meu mandamento é que vocês amem uns aos outros, assim como eu amei vocês.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 13,
-   "texto": "Ninguém tem amor maior do que este: dar a sua vida pelos seus amigos.",
+   "texto": "Ninguém tem amor maior do que quem dá a vida pelos seus amigos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 14,
-   "texto": "Vocês são meus amigos, se fazem o que eu lhes mando.",
+   "texto": "Vocês são meus amigos se fazem o que eu lhes mando.",
    "notas": [],
    "referencias": []
   },
@@ -4895,14 +4895,14 @@
   {
    "capitulo": 15,
    "versiculo": 16,
-   "texto": "Não foram vocês que me escolheram, mas fui eu que escolhi vocês e os designei para que vão e deem fruto, e esse fruto permaneça, para que o Pai lhes dê o que pedirem a ele em meu nome.",
+   "texto": "Não foram vocês que me escolheram, mas fui eu que escolhi vocês e os designei para que vão e deem fruto, um fruto que permaneça, e para que o Pai lhes dê o que pedirem a ele em meu nome.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 17,
-   "texto": "É isto que eu lhes mando: que vocês amem uns aos outros.",
+   "texto": "O que eu lhes mando é que vocês amem uns aos outros.",
    "notas": [],
    "referencias": []
   },
@@ -4916,14 +4916,14 @@
   {
    "capitulo": 15,
    "versiculo": 19,
-   "texto": "Se vocês fossem do mundo, o mundo amaria o que é seu. Mas vocês não são do mundo; pelo contrário, eu escolhi vocês do meio do mundo. É por isso que o mundo odeia vocês.",
+   "texto": "Se vocês fossem do mundo, o mundo amaria o que é seu. Mas vocês não são do mundo. Pelo contrário, eu os escolhi do meio do mundo, e por isso o mundo odeia vocês.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 20,
-   "texto": "Lembrem-se da palavra que eu lhes disse: ‘O escravo não é maior do que o seu senhor’. Se perseguiram a mim, também vão perseguir vocês; se guardaram a minha palavra, também vão guardar a de vocês.",
+   "texto": "Lembrem-se da palavra que eu lhes disse: ‘O escravo não é maior do que o seu senhor’. Se perseguiram a mim, também vão perseguir vocês. Se guardaram a minha palavra, também vão guardar a de vocês.",
    "notas": [],
    "referencias": []
   },
@@ -4988,7 +4988,7 @@
   {
    "capitulo": 16,
    "versiculo": 2,
-   "texto": "Expulsarão vocês das sinagogas. Mais ainda: vem a hora em que todo aquele que matar vocês pensará que presta culto a Deus.",
+   "texto": "Expulsarão vocês das sinagogas. Mais ainda, vem a hora em que todo aquele que matar vocês pensará que presta culto a Deus.",
    "notas": [],
    "referencias": []
   },
@@ -5002,7 +5002,7 @@
   {
    "capitulo": 16,
    "versiculo": 4,
-   "texto": "Mas eu lhes falei essas coisas para que, quando chegar a hora, vocês se lembrem de que eu falei delas. Não lhes disse isso desde o princípio, porque eu estava com vocês.",
+   "texto": "Mas eu lhes falei essas coisas para que, quando chegar a hora delas, vocês se lembrem de que eu as disse. Não lhes disse isso desde o princípio, porque eu estava com vocês.",
    "notas": [],
    "referencias": []
   },
@@ -5023,7 +5023,7 @@
   {
    "capitulo": 16,
    "versiculo": 7,
-   "texto": "Eu, porém, lhes digo a verdade: é melhor para vocês que eu vá. Pois, se eu não for, o Defensor não virá a vocês; mas, se eu for, eu o enviarei a vocês.",
+   "texto": "Eu, porém, lhes digo a verdade: é melhor para vocês que eu vá, pois, se eu não for, o Defensor não virá a vocês. Mas, se eu for, eu o enviarei a vocês.",
    "notas": [],
    "referencias": []
   },
@@ -5067,7 +5067,7 @@
   {
    "capitulo": 16,
    "versiculo": 13,
-   "texto": "Mas, quando ele vier, o Espírito da verdade, guiará vocês em toda a verdade. Pois não falará por si mesmo, mas falará o que ouvir e lhes anunciará o que está por vir.",
+   "texto": "Mas, quando ele vier, o Espírito da verdade, guiará vocês em toda a verdade, porque não falará por si mesmo, mas falará o que ouvir e lhes anunciará o que está por vir.",
    "notas": [],
    "referencias": []
   },
@@ -5088,14 +5088,14 @@
   {
    "capitulo": 16,
    "versiculo": 16,
-   "texto": "Mais um pouco, e vocês já não me verão; e depois mais um pouco, e me verão”.",
+   "texto": "Mais um pouco, e vocês já não me verão, e depois mais um pouco, e me verão”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 17,
-   "texto": "Alguns dos seus discípulos disseram então uns aos outros: “O que é isso que ele nos diz: ‘Mais um pouco, e vocês não me verão; e depois mais um pouco, e me verão’ e ‘Porque vou para o Pai’?”.",
+   "texto": "Alguns dos seus discípulos disseram então uns aos outros: “O que é isso que ele nos diz: ‘Mais um pouco, e vocês não me verão, e depois mais um pouco, e me verão’ e ‘Porque vou para o Pai’?”",
    "notas": [],
    "referencias": []
   },
@@ -5109,35 +5109,35 @@
   {
    "capitulo": 16,
    "versiculo": 19,
-   "texto": "Jesus percebeu que queriam lhe perguntar e lhes disse: “Vocês discutem entre si sobre isto que eu disse: ‘Mais um pouco, e vocês não me verão; e depois mais um pouco, e me verão’?",
+   "texto": "Jesus percebeu que queriam lhe perguntar e disse: “Vocês discutem entre si sobre isto que eu disse: ‘Mais um pouco, e vocês não me verão, e depois mais um pouco, e me verão’?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 20,
-   "texto": "Em verdade, em verdade eu lhes digo: vocês vão chorar e lamentar, mas o mundo se alegrará. Vocês ficarão tristes, mas a tristeza de vocês se transformará em alegria.",
+   "texto": "Em verdade, em verdade eu lhes digo que vocês vão chorar e lamentar, mas o mundo se alegrará. Vocês ficarão tristes, mas a sua tristeza se transformará em alegria.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 21,
-   "texto": "A mulher, quando está para dar à luz, tem tristeza, porque chegou a hora dela. Mas, depois que dá à luz a criança, ela já não se lembra da aflição, por causa da alegria de ter vindo ao mundo um ser humano.",
+   "texto": "A mulher, quando está para dar à luz, tem tristeza, porque chegou a sua hora. Mas, depois que a criança nasce, ela já não se lembra da aflição, por causa da alegria de ter vindo ao mundo um ser humano.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 22,
-   "texto": "Assim também vocês têm tristeza agora. Mas eu os verei de novo, e o coração de vocês se alegrará, e ninguém tira de vocês a sua alegria.",
+   "texto": "Assim também vocês têm tristeza agora. Mas eu os verei de novo, e o seu coração se alegrará, e ninguém tira de vocês essa alegria.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 23,
-   "texto": "E naquele dia vocês não me perguntarão nada. Em verdade, em verdade eu lhes digo: o que vocês pedirem ao Pai, ele lhes dará em meu nome.",
+   "texto": "E naquele dia vocês não me perguntarão nada. Em verdade, em verdade eu lhes digo que o que vocês pedirem ao Pai ele lhes dará em meu nome.",
    "notas": [
     "Ou: não me pedirão"
    ],
@@ -5146,7 +5146,7 @@
   {
    "capitulo": 16,
    "versiculo": 24,
-   "texto": "Até agora vocês não pediram nada em meu nome. Peçam e receberão, para que a alegria de vocês seja completa.",
+   "texto": "Até agora vocês não pediram nada em meu nome. Peçam e receberão, para que a sua alegria seja completa.",
    "notas": [],
    "referencias": []
   },
@@ -5174,35 +5174,35 @@
   {
    "capitulo": 16,
    "versiculo": 28,
-   "texto": "Saí do Pai e vim ao mundo; agora deixo o mundo e vou para o Pai”.",
+   "texto": "Saí do Pai e vim ao mundo, e agora deixo o mundo e vou para o Pai”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 29,
-   "texto": "Os seus discípulos disseram: “Veja, agora o senhor fala abertamente e não usa nenhuma comparação.",
+   "texto": "Os discípulos disseram: “Agora, sim, o senhor fala abertamente e não usa nenhuma comparação.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 30,
-   "texto": "Agora sabemos que o senhor sabe tudo e não precisa que ninguém lhe pergunte. É por isso que cremos que o senhor saiu de Deus”.",
+   "texto": "Agora sabemos que o senhor sabe tudo e não precisa que ninguém lhe pergunte. Por isso cremos que o senhor saiu de Deus”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 31,
-   "texto": "Jesus lhes respondeu: “Agora vocês creem?",
+   "texto": "Jesus respondeu: “Agora vocês creem?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 32,
-   "texto": "Vejam, vem a hora, e já chegou, em que vocês serão espalhados, cada um para a sua casa, e me deixarão só. Mas eu não estou só, porque o Pai está comigo.",
+   "texto": "Pois vem a hora, e já chegou, em que vocês serão espalhados, cada um para a sua casa, e me deixarão só. Mas eu não estou só, porque o Pai está comigo.",
    "notas": [],
    "referencias": []
   },
@@ -5216,7 +5216,7 @@
   {
    "capitulo": 17,
    "versiculo": 1,
-   "texto": "Jesus falou essas coisas, levantou os olhos para o céu e disse: “Pai, chegou a hora. Glorifica o teu Filho, para que o Filho te glorifique,",
+   "texto": "Depois de falar essas coisas, Jesus levantou os olhos para o céu e disse: “Pai, chegou a hora. Glorifica o teu Filho, para que o Filho te glorifique,",
    "notas": [],
    "referencias": []
   },
@@ -5232,7 +5232,7 @@
   {
    "capitulo": 17,
    "versiculo": 3,
-   "texto": "E esta é a vida eterna: conhecerem a ti, o único Deus verdadeiro, e a quem enviaste, Jesus Cristo.",
+   "texto": "E esta é a vida eterna: conhecerem a ti, o único Deus verdadeiro, e a Jesus Cristo, a quem enviaste.",
    "notas": [],
    "referencias": []
   },
@@ -5260,14 +5260,14 @@
   {
    "capitulo": 17,
    "versiculo": 7,
-   "texto": "Agora sabem que tudo o que me deste vem de ti.",
+   "texto": "Agora sabem que tudo o que me deste vem de ti,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 8,
-   "texto": "Porque eu lhes dei as palavras que me deste, e eles as receberam, e souberam de verdade que eu saí de ti, e creram que tu me enviaste.",
+   "texto": "porque eu lhes dei as palavras que me deste, e eles as receberam, souberam de verdade que eu saí de ti e creram que tu me enviaste.",
    "notas": [],
    "referencias": []
   },
@@ -5332,7 +5332,7 @@
   {
    "capitulo": 17,
    "versiculo": 17,
-   "texto": "Santifica-os na verdade; a tua palavra é a verdade.",
+   "texto": "Santifica-os na verdade. A tua palavra é a verdade.",
    "notas": [],
    "referencias": []
   },
@@ -5367,7 +5367,7 @@
   {
    "capitulo": 17,
    "versiculo": 22,
-   "texto": "E eu lhes dei a glória que me deste, para que sejam um, assim como nós somos um:",
+   "texto": "Eu lhes dei a glória que me deste, para que sejam um, assim como nós somos um,",
    "notas": [],
    "referencias": []
   },
@@ -5402,14 +5402,14 @@
   {
    "capitulo": 18,
    "versiculo": 1,
-   "texto": "Depois de dizer isso, Jesus saiu com os seus discípulos para o outro lado do ribeiro do Cedrom, onde havia um jardim. Ali entraram ele e os seus discípulos.",
+   "texto": "Depois de dizer isso, Jesus saiu com os seus discípulos para o outro lado do ribeiro do Cedrom, onde havia um jardim, e entrou ali com eles.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 2,
-   "texto": "Judas, o que o traía, também conhecia o lugar, porque muitas vezes Jesus tinha se reunido ali com os seus discípulos.",
+   "texto": "Judas, que o traía, também conhecia o lugar, porque muitas vezes Jesus tinha se reunido ali com os discípulos.",
    "notas": [],
    "referencias": []
   },
@@ -5423,14 +5423,14 @@
   {
    "capitulo": 18,
    "versiculo": 4,
-   "texto": "Jesus, sabendo tudo o que ia lhe acontecer, saiu e lhes disse: “Quem vocês procuram?”.",
+   "texto": "Jesus, sabendo tudo o que ia lhe acontecer, saiu e perguntou: “Quem vocês procuram?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 5,
-   "texto": "Eles lhe responderam: “Jesus, o Nazareno”. Ele lhes disse: “Sou eu”. Judas, o que o traía, também estava com eles.",
+   "texto": "“Jesus, o Nazareno”, responderam eles. “Sou eu”, disse Jesus. Judas, que o traía, também estava com eles.",
    "notas": [
     "Gr.: Eu sou. Ver a nota em 8:24."
    ],
@@ -5439,21 +5439,21 @@
   {
    "capitulo": 18,
    "versiculo": 6,
-   "texto": "Quando Jesus lhes disse: “Sou eu”, eles recuaram e caíram no chão.",
+   "texto": "Quando ele disse “Sou eu”, eles recuaram e caíram no chão.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 7,
-   "texto": "Então lhes perguntou de novo: “Quem vocês procuram?”. Eles disseram: “Jesus, o Nazareno”.",
+   "texto": "Então Jesus perguntou de novo: “Quem vocês procuram?” E eles: “Jesus, o Nazareno”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 8,
-   "texto": "Jesus respondeu: “Eu lhes disse que sou eu. Então, se é a mim que vocês procuram, deixem estes irem embora”.",
+   "texto": "Ele respondeu: “Eu lhes disse que sou eu. Então, se é a mim que vocês procuram, deixem estes irem embora”.",
    "notas": [],
    "referencias": []
   },
@@ -5474,7 +5474,7 @@
   {
    "capitulo": 18,
    "versiculo": 11,
-   "texto": "Jesus disse a Pedro: “Ponha a espada na bainha. Não vou beber o cálice que o Pai me deu?”.",
+   "texto": "Jesus disse a Pedro: “Ponha a espada na bainha. Não vou beber o cálice que o Pai me deu?”",
    "notas": [],
    "referencias": []
   },
@@ -5488,7 +5488,7 @@
   {
    "capitulo": 18,
    "versiculo": 13,
-   "texto": "e o levaram primeiro a Anás, pois ele era sogro de Caifás, que era o sumo sacerdote naquele ano.",
+   "texto": "e o levaram primeiro a Anás, porque era sogro de Caifás, o sumo sacerdote daquele ano.",
    "notas": [],
    "referencias": []
   },
@@ -5502,63 +5502,63 @@
   {
    "capitulo": 18,
    "versiculo": 15,
-   "texto": "Simão Pedro e outro discípulo seguiam Jesus. Esse discípulo era conhecido do sumo sacerdote e entrou com Jesus no pátio do sumo sacerdote.",
+   "texto": "Simão Pedro e outro discípulo seguiam Jesus. Esse discípulo era conhecido do sumo sacerdote e entrou com Jesus no pátio do sumo sacerdote,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 16,
-   "texto": "Mas Pedro ficou do lado de fora, junto à porta. Então o outro discípulo, o conhecido do sumo sacerdote, saiu, falou com a porteira e fez Pedro entrar.",
+   "texto": "mas Pedro ficou do lado de fora, junto à porta. Então o outro discípulo, o conhecido do sumo sacerdote, saiu, falou com a porteira e fez Pedro entrar.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 17,
-   "texto": "A criada que cuidava da porta disse a Pedro: “Será que você também é um dos discípulos desse homem?”. Ele disse: “Não sou”.",
+   "texto": "A criada que cuidava da porta perguntou a Pedro: “Será que você também é um dos discípulos desse homem?” “Não sou”, disse ele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 18,
-   "texto": "Os escravos e os guardas estavam ali e tinham feito uma fogueira de brasas, porque fazia frio, e se aqueciam. Pedro também estava com eles, de pé, aquecendo-se.",
+   "texto": "Como fazia frio, os escravos e os guardas tinham feito uma fogueira de brasas e estavam ali, aquecendo-se. Pedro também estava com eles, de pé, e se aquecia.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 19,
-   "texto": "O sumo sacerdote perguntou a Jesus sobre os seus discípulos e sobre o seu ensino.",
+   "texto": "O sumo sacerdote perguntou a Jesus sobre os seus discípulos e o seu ensino.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 20,
-   "texto": "Jesus lhe respondeu: “Eu falei abertamente ao mundo. Sempre ensinei nas sinagogas e no templo, onde todos os judeus se reúnem, e não falei nada em segredo.",
+   "texto": "Jesus respondeu: “Eu falei abertamente ao mundo. Sempre ensinei nas sinagogas e no templo, onde todos os judeus se reúnem, e não falei nada em segredo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 21,
-   "texto": "Por que o senhor pergunta a mim? Pergunte aos que ouviram o que lhes falei. Veja, eles sabem o que eu disse”.",
+   "texto": "Por que o senhor pergunta a mim? Pergunte aos que ouviram o que lhes falei. Eles sabem o que eu disse”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 22,
-   "texto": "Quando ele disse isso, um dos guardas que estava ali deu uma bofetada em Jesus e disse: “É assim que você responde ao sumo sacerdote?”.",
+   "texto": "Quando ele disse isso, um dos guardas que estava ali lhe deu uma bofetada, dizendo: “É assim que você responde ao sumo sacerdote?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 23,
-   "texto": "Jesus lhe respondeu: “Se falei mal, dê testemunho do que há de mal. Mas, se falei bem, por que você me bate?”.",
+   "texto": "Jesus respondeu: “Se falei mal, dê testemunho do que há de mal. Mas, se falei bem, por que você me bate?”",
    "notas": [],
    "referencias": []
   },
@@ -5572,14 +5572,14 @@
   {
    "capitulo": 18,
    "versiculo": 25,
-   "texto": "Simão Pedro estava de pé, aquecendo-se. Disseram-lhe então: “Será que você também é um dos discípulos dele?”. Ele negou e disse: “Não sou”.",
+   "texto": "Simão Pedro continuava ali de pé, aquecendo-se, quando lhe perguntaram: “Será que você também é um dos discípulos dele?” Ele negou: “Não sou”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 26,
-   "texto": "Um dos escravos do sumo sacerdote, parente daquele a quem Pedro tinha cortado a orelha, disse: “Eu não vi você no jardim com ele?”.",
+   "texto": "Um dos escravos do sumo sacerdote, parente daquele a quem Pedro tinha cortado a orelha, disse: “Eu não vi você no jardim com ele?”",
    "notas": [],
    "referencias": []
   },
@@ -5593,7 +5593,7 @@
   {
    "capitulo": 18,
    "versiculo": 28,
-   "texto": "Levaram Jesus da casa de Caifás para o Pretório. Era de manhã cedo. Eles mesmos não entraram no Pretório, para não se tornarem impuros, mas poderem comer a Páscoa.",
+   "texto": "Levaram Jesus da casa de Caifás para o Pretório. Era de manhã cedo. Eles mesmos não entraram ali, para não se tornarem impuros e poderem comer a Páscoa.",
    "notas": [
     "A residência do governador romano."
    ],
@@ -5602,84 +5602,84 @@
   {
    "capitulo": 18,
    "versiculo": 29,
-   "texto": "Então Pilatos saiu até eles e disse: “Que acusação vocês trazem contra este homem?”.",
+   "texto": "Então Pilatos saiu até eles e perguntou: “Que acusação vocês trazem contra este homem?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 30,
-   "texto": "Eles lhe responderam: “Se ele não fizesse o mal, não o teríamos entregado ao senhor”.",
+   "texto": "Eles responderam: “Se ele não fizesse o mal, não o teríamos entregado ao senhor”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 31,
-   "texto": "Pilatos lhes disse: “Levem-no vocês e julguem-no segundo a lei de vocês”. Os judeus lhe disseram: “Não nos é permitido matar ninguém”.",
+   "texto": "“Levem-no vocês e julguem-no segundo a sua própria lei”, disse Pilatos. Os judeus responderam: “Não nos é permitido matar ninguém”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 32,
-   "texto": "Isso foi para que se cumprisse a palavra que Jesus tinha dito, para indicar com que tipo de morte ia morrer.",
+   "texto": "Isso foi para que se cumprisse a palavra que Jesus tinha dito, indicando com que tipo de morte ia morrer.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 33,
-   "texto": "Pilatos entrou de novo no Pretório, chamou Jesus e lhe disse: “Você é o rei dos judeus?”.",
+   "texto": "Pilatos então voltou a entrar no Pretório, chamou Jesus e perguntou: “Você é o rei dos judeus?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 34,
-   "texto": "Jesus respondeu: “O senhor diz isso por si mesmo ou outros lhe falaram de mim?”.",
+   "texto": "Jesus respondeu: “O senhor diz isso por si mesmo ou outros lhe falaram de mim?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 35,
-   "texto": "Pilatos respondeu: “Por acaso eu sou judeu? A sua própria nação e os chefes dos sacerdotes entregaram você a mim. O que você fez?”.",
+   "texto": "“Por acaso eu sou judeu?”, disse Pilatos. “A sua própria nação e os chefes dos sacerdotes entregaram você a mim. O que você fez?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 36,
-   "texto": "Jesus respondeu: “O meu Reino não é deste mundo. Se o meu Reino fosse deste mundo, os meus guardas lutariam para que eu não fosse entregue aos judeus. Mas agora o meu Reino não é daqui”.",
+   "texto": "Jesus respondeu: “O meu Reino não é deste mundo. Se fosse deste mundo, os meus guardas lutariam para que eu não fosse entregue aos judeus. Mas agora o meu Reino não é daqui”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 37,
-   "texto": "Pilatos lhe disse: “Então você é rei?”. Jesus respondeu: “O senhor diz que eu sou rei. Foi para isto que nasci e foi para isto que vim ao mundo: para dar testemunho da verdade. Todo aquele que é da verdade ouve a minha voz”.",
+   "texto": "“Então você é rei?”, perguntou Pilatos. Jesus respondeu: “O senhor diz que eu sou rei. Foi para isso que nasci e foi para isso que vim ao mundo, para dar testemunho da verdade. Todo aquele que é da verdade ouve a minha voz”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 38,
-   "texto": "Pilatos lhe disse: “O que é a verdade?”. Depois de dizer isso, saiu de novo até os judeus e lhes disse: “Eu não encontro nele crime nenhum.",
+   "texto": "“O que é a verdade?”, disse Pilatos. Depois disso, saiu de novo até os judeus e lhes disse: “Eu não encontro nele crime nenhum.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 39,
-   "texto": "Mas é costume de vocês que eu lhes solte um preso na Páscoa. Então vocês querem que eu lhes solte o rei dos judeus?”.",
+   "texto": "Mas é costume de vocês que eu lhes solte um preso na Páscoa. Então vocês querem que eu lhes solte o rei dos judeus?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 40,
-   "texto": "Eles gritaram de novo: “Este não, mas Barrabás!”. E Barrabás era um assaltante.",
+   "texto": "Eles gritaram de novo: “Este não, mas Barrabás!” E Barrabás era um assaltante.",
    "notas": [],
    "referencias": []
   },
@@ -5693,42 +5693,42 @@
   {
    "capitulo": 19,
    "versiculo": 2,
-   "texto": "Os soldados trançaram uma coroa de espinhos, puseram-na na cabeça dele e o vestiram com um manto roxo.",
+   "texto": "Os soldados trançaram uma coroa de espinhos, puseram-na na cabeça dele, vestiram-no com um manto roxo",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 3,
-   "texto": "Chegavam perto dele, diziam: “Salve, rei dos judeus!”, e lhe davam bofetadas.",
+   "texto": "e chegavam perto dele, dizendo: “Salve, rei dos judeus!” E lhe davam bofetadas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 4,
-   "texto": "Pilatos saiu de novo e lhes disse: “Vejam, eu o trago aqui fora para vocês, para que saibam que não encontro nele crime nenhum”.",
+   "texto": "Pilatos saiu de novo e disse aos judeus: “Vejam, eu o trago aqui fora para que vocês saibam que não encontro nele crime nenhum”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 5,
-   "texto": "Então Jesus saiu, com a coroa de espinhos e o manto roxo. Pilatos lhes disse: “Aqui está o homem!”.",
+   "texto": "Então Jesus saiu, com a coroa de espinhos e o manto roxo. Pilatos lhes disse: “Aqui está o homem!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 6,
-   "texto": "Quando os chefes dos sacerdotes e os guardas o viram, gritaram: “Crucifique-o! Crucifique-o!”. Pilatos lhes disse: “Levem-no vocês e crucifiquem-no, porque eu não encontro crime nele”.",
+   "texto": "Quando o viram, os chefes dos sacerdotes e os guardas gritaram: “Crucifique-o! Crucifique-o!” Pilatos respondeu: “Levem-no vocês e crucifiquem-no, porque eu não encontro crime nele”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 7,
-   "texto": "Os judeus lhe responderam: “Nós temos uma lei, e segundo essa lei ele deve morrer, porque se fez Filho de Deus”.",
+   "texto": "Os judeus disseram: “Nós temos uma lei, e segundo essa lei ele deve morrer, porque se fez Filho de Deus”.",
    "notas": [],
    "referencias": []
   },
@@ -5742,21 +5742,21 @@
   {
    "capitulo": 19,
    "versiculo": 9,
-   "texto": "Entrou de novo no Pretório e disse a Jesus: “De onde você é?”. Mas Jesus não lhe deu resposta.",
+   "texto": "Entrou de novo no Pretório e perguntou a Jesus: “De onde você é?” Mas Jesus não lhe deu resposta.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 10,
-   "texto": "Pilatos lhe disse: “Você não fala comigo? Não sabe que tenho autoridade para soltá-lo e tenho autoridade para crucificá-lo?”.",
+   "texto": "“Você não fala comigo?”, disse Pilatos. “Não sabe que tenho autoridade para soltá-lo e tenho autoridade para crucificá-lo?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 11,
-   "texto": "Jesus lhe respondeu: “O senhor não teria autoridade nenhuma contra mim, se isso não lhe fosse dado do alto. Por isso, quem me entregou ao senhor tem pecado maior”.",
+   "texto": "Jesus respondeu: “O senhor não teria autoridade nenhuma contra mim se isso não lhe fosse dado do alto. Por isso, quem me entregou ao senhor tem pecado maior”.",
    "notas": [],
    "referencias": []
   },
@@ -5777,7 +5777,7 @@
   {
    "capitulo": 19,
    "versiculo": 14,
-   "texto": "Era o dia da Preparação da Páscoa, por volta da sexta hora. E disse aos judeus: “Aqui está o rei de vocês!”.",
+   "texto": "Era o dia da Preparação da Páscoa, por volta da sexta hora. E disse aos judeus: “Aqui está o rei de vocês!”",
    "notas": [
     "O dia em que se preparava tudo para a festa ou para o sábado.",
     "Cerca de meio-dia."
@@ -5787,7 +5787,7 @@
   {
    "capitulo": 19,
    "versiculo": 15,
-   "texto": "Eles gritaram: “Fora! Fora! Crucifique-o!”. Pilatos lhes disse: “Vou crucificar o rei de vocês?”. Os chefes dos sacerdotes responderam: “Não temos rei, a não ser César”.",
+   "texto": "Eles gritaram: “Fora! Fora! Crucifique-o!” Pilatos perguntou: “Vou crucificar o rei de vocês?” Os chefes dos sacerdotes responderam: “Não temos rei, a não ser César”.",
    "notas": [],
    "referencias": []
   },
@@ -5815,21 +5815,21 @@
   {
    "capitulo": 19,
    "versiculo": 19,
-   "texto": "Pilatos escreveu também um letreiro e o pôs na cruz. Estava escrito: “Jesus, o Nazareno, o rei dos judeus”.",
+   "texto": "Pilatos escreveu também um letreiro e o pôs na cruz, com estas palavras: “Jesus, o Nazareno, o rei dos judeus”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 20,
-   "texto": "Muitos dos judeus leram esse letreiro, porque o lugar onde Jesus foi crucificado ficava perto da cidade, e estava escrito em hebraico, latim e grego.",
+   "texto": "Muitos dos judeus o leram, porque o lugar onde Jesus foi crucificado ficava perto da cidade, e o letreiro estava escrito em hebraico, latim e grego.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 21,
-   "texto": "Os chefes dos sacerdotes dos judeus diziam a Pilatos: “Não escreva: ‘O rei dos judeus’, mas que ele disse: ‘Sou rei dos judeus’”.",
+   "texto": "Os chefes dos sacerdotes dos judeus diziam a Pilatos: “Não escreva ‘O rei dos judeus’, mas que ele disse: ‘Sou rei dos judeus’”.",
    "notas": [],
    "referencias": []
   },
@@ -5843,14 +5843,14 @@
   {
    "capitulo": 19,
    "versiculo": 23,
-   "texto": "Depois de crucificarem Jesus, os soldados pegaram as roupas dele e fizeram quatro partes, uma para cada soldado, e pegaram também a túnica. A túnica não tinha costura, era toda tecida de alto a baixo.",
+   "texto": "Depois de crucificarem Jesus, os soldados pegaram as roupas dele e fizeram quatro partes, uma para cada um. Pegaram também a túnica, que não tinha costura e era toda tecida de alto a baixo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 24,
-   "texto": "Disseram então uns aos outros: “Não vamos rasgá-la, mas vamos sortear para ver de quem será”. Foi para que se cumprisse a Escritura, que diz: “Repartiram entre si as minhas roupas e sobre a minha veste lançaram sortes”. E foi isso que os soldados fizeram.",
+   "texto": "Disseram então uns aos outros: “Não vamos rasgá-la, vamos sortear para ver de quem será”. Foi para que se cumprisse a Escritura, que diz: “Repartiram entre si as minhas roupas e sobre a minha veste lançaram sortes”. E foi isso que os soldados fizeram.",
    "notas": [],
    "referencias": [
     "Salmo 22:18"
@@ -5859,7 +5859,7 @@
   {
    "capitulo": 19,
    "versiculo": 25,
-   "texto": "Junto à cruz de Jesus estavam a sua mãe, a irmã da sua mãe, Maria, mulher de Clopas, e Maria Madalena.",
+   "texto": "Estavam de pé junto à cruz de Jesus a mãe dele, a irmã da mãe, Maria, mulher de Clopas, e Maria Madalena.",
    "notas": [
     "A irmã da sua mãe e Maria, mulher de Clopas, podem ser duas pessoas ou uma só."
    ],
@@ -5868,7 +5868,7 @@
   {
    "capitulo": 19,
    "versiculo": 26,
-   "texto": "Jesus viu a sua mãe e, ali perto, o discípulo que ele amava, e disse à mãe: “Mulher, aí está o seu filho”.",
+   "texto": "Quando Jesus viu a mãe e, ali perto, o discípulo que ele amava, disse a ela: “Mulher, aí está o seu filho”.",
    "notas": [],
    "referencias": []
   },
@@ -5891,7 +5891,7 @@
   {
    "capitulo": 19,
    "versiculo": 29,
-   "texto": "Havia ali uma vasilha cheia de vinagre. Então prenderam num ramo de hissopo uma esponja cheia do vinagre e a levaram à boca de Jesus.",
+   "texto": "Havia ali uma vasilha cheia de vinagre. Então ensoparam nele uma esponja, prenderam-na num ramo de hissopo e a levaram à boca de Jesus.",
    "notas": [
     "Vinho azedo, bebida comum dos soldados."
    ],
@@ -5928,7 +5928,7 @@
   {
    "capitulo": 19,
    "versiculo": 34,
-   "texto": "Um dos soldados, porém, furou o lado dele com uma lança, e imediatamente saiu sangue e água.",
+   "texto": "Um deles, porém, furou-lhe o lado com uma lança, e imediatamente saiu sangue e água.",
    "notas": [],
    "referencias": []
   },
@@ -5942,7 +5942,7 @@
   {
    "capitulo": 19,
    "versiculo": 36,
-   "texto": "Pois isso aconteceu para que se cumprisse a Escritura: “Nenhum osso dele será quebrado”.",
+   "texto": "Isso aconteceu para que se cumprisse a Escritura: “Nenhum osso dele será quebrado”.",
    "notas": [],
    "referencias": [
     "Êxodo 12:46; Salmo 34:20"
@@ -5960,7 +5960,7 @@
   {
    "capitulo": 19,
    "versiculo": 38,
-   "texto": "Depois disso, José de Arimateia pediu a Pilatos para tirar o corpo de Jesus. José era discípulo de Jesus, mas em segredo, por medo dos judeus. Pilatos permitiu, e ele foi e tirou o corpo.",
+   "texto": "Depois disso, José de Arimateia, que era discípulo de Jesus, mas em segredo, por medo dos judeus, pediu a Pilatos para tirar o corpo de Jesus. Pilatos permitiu, e ele foi e tirou o corpo.",
    "notas": [],
    "referencias": []
   },
@@ -5983,21 +5983,21 @@
   {
    "capitulo": 19,
    "versiculo": 41,
-   "texto": "No lugar onde Jesus foi crucificado havia um jardim, e no jardim um túmulo novo, em que ninguém ainda tinha sido posto.",
+   "texto": "No lugar onde Jesus foi crucificado havia um jardim, com um túmulo novo, em que ninguém ainda tinha sido posto.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 42,
-   "texto": "Foi ali que puseram Jesus, por causa do dia da Preparação dos judeus, porque o túmulo ficava perto.",
+   "texto": "Foi ali que puseram Jesus, porque era o dia da Preparação dos judeus e o túmulo ficava perto.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 1,
-   "texto": "No primeiro dia da semana, de manhã cedo, quando ainda estava escuro, Maria Madalena foi ao túmulo e viu que a pedra tinha sido tirada do túmulo.",
+   "texto": "No primeiro dia da semana, de manhã cedo, quando ainda estava escuro, Maria Madalena foi ao túmulo e viu que a pedra tinha sido tirada.",
    "notas": [],
    "referencias": []
   },
@@ -6011,14 +6011,14 @@
   {
    "capitulo": 20,
    "versiculo": 3,
-   "texto": "Pedro e o outro discípulo saíram e foram ao túmulo.",
+   "texto": "Pedro e o outro discípulo saíram e foram para lá.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 4,
-   "texto": "Os dois corriam juntos, mas o outro discípulo correu mais depressa do que Pedro e chegou primeiro ao túmulo.",
+   "texto": "Os dois corriam juntos, mas o outro discípulo correu mais depressa do que Pedro e chegou primeiro.",
    "notas": [],
    "referencias": []
   },
@@ -6032,7 +6032,7 @@
   {
    "capitulo": 20,
    "versiculo": 6,
-   "texto": "Simão Pedro, que o seguia, também chegou e entrou no túmulo. Viu as faixas de linho estendidas ali",
+   "texto": "Simão Pedro, que vinha atrás dele, chegou e entrou no túmulo. Viu as faixas de linho estendidas ali",
    "notas": [],
    "referencias": []
   },
@@ -6046,7 +6046,7 @@
   {
    "capitulo": 20,
    "versiculo": 8,
-   "texto": "Então entrou também o outro discípulo, que tinha chegado primeiro ao túmulo, e viu, e creu.",
+   "texto": "Então entrou também o outro discípulo, que tinha chegado primeiro, e viu, e creu.",
    "notas": [],
    "referencias": []
   },
@@ -6067,7 +6067,7 @@
   {
    "capitulo": 20,
    "versiculo": 11,
-   "texto": "Mas Maria estava do lado de fora, junto ao túmulo, chorando. Enquanto chorava, inclinou-se para dentro do túmulo",
+   "texto": "Mas Maria estava do lado de fora, junto ao túmulo, chorando. Enquanto chorava, inclinou-se para dentro",
    "notas": [],
    "referencias": []
   },
@@ -6081,35 +6081,35 @@
   {
    "capitulo": 20,
    "versiculo": 13,
-   "texto": "Eles lhe disseram: “Mulher, por que você está chorando?”. Ela lhes disse: “Tiraram o meu Senhor, e não sei onde o puseram”.",
+   "texto": "“Mulher, por que você está chorando?”, perguntaram eles. Ela respondeu: “Tiraram o meu Senhor, e não sei onde o puseram”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 14,
-   "texto": "Depois de dizer isso, virou-se para trás e viu Jesus de pé, mas não sabia que era Jesus.",
+   "texto": "Depois de dizer isso, virou-se para trás e viu Jesus de pé, mas não sabia que era ele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 15,
-   "texto": "Jesus lhe disse: “Mulher, por que você está chorando? Quem você procura?”. Ela, pensando que era o jardineiro, lhe disse: “Senhor, se foi o senhor que o levou, diga-me onde o pôs, e eu o levarei”.",
+   "texto": "“Mulher, por que você está chorando?”, perguntou Jesus. “Quem você procura?” Pensando que era o jardineiro, ela disse: “Senhor, se foi o senhor que o levou, diga-me onde o pôs, e eu o levarei”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 16,
-   "texto": "Jesus lhe disse: “Maria!”. Ela se virou e lhe disse em hebraico: “Rabôni!” (que quer dizer Mestre).",
+   "texto": "Jesus lhe disse: “Maria!” Ela se virou e respondeu em hebraico: “Rabôni!” (que quer dizer Mestre).",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 17,
-   "texto": "Jesus lhe disse: “Não me segure, porque ainda não subi para o Pai. Mas vá até os meus irmãos e diga-lhes: ‘Eu subo para o meu Pai e Pai de vocês, para o meu Deus e Deus de vocês’”.",
+   "texto": "Jesus disse: “Não me segure, porque ainda não subi para o Pai. Mas vá até os meus irmãos e diga-lhes: ‘Eu subo para o meu Pai e Pai de vocês, para o meu Deus e Deus de vocês’”.",
    "notas": [
     "Ou: Não me toque"
    ],
@@ -6118,14 +6118,14 @@
   {
    "capitulo": 20,
    "versiculo": 18,
-   "texto": "Maria Madalena foi anunciar aos discípulos: “Eu vi o Senhor!”. E contou o que ele lhe tinha dito.",
+   "texto": "Maria Madalena foi anunciar aos discípulos: “Eu vi o Senhor!” E contou o que ele lhe tinha dito.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 19,
-   "texto": "Ao anoitecer daquele dia, o primeiro da semana, as portas do lugar onde os discípulos estavam tinham sido trancadas, por medo dos judeus. Jesus veio, ficou no meio deles e lhes disse: “A paz esteja com vocês!”.",
+   "texto": "Ao anoitecer daquele dia, o primeiro da semana, os discípulos estavam num lugar com as portas trancadas, por medo dos judeus. Jesus veio, ficou no meio deles e disse: “A paz esteja com vocês!”",
    "notas": [
     "As autoridades. Ver a nota em 1:19."
    ],
@@ -6134,7 +6134,7 @@
   {
    "capitulo": 20,
    "versiculo": 20,
-   "texto": "Depois de dizer isso, mostrou-lhes as mãos e o lado. Os discípulos se alegraram ao ver o Senhor.",
+   "texto": "Então lhes mostrou as mãos e o lado, e os discípulos se alegraram ao ver o Senhor.",
    "notas": [],
    "referencias": []
   },
@@ -6148,14 +6148,14 @@
   {
    "capitulo": 20,
    "versiculo": 22,
-   "texto": "Depois de dizer isso, soprou sobre eles e lhes disse: “Recebam o Espírito Santo.",
+   "texto": "Depois de dizer isso, soprou sobre eles e disse: “Recebam o Espírito Santo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 23,
-   "texto": "Se vocês perdoarem os pecados de alguém, estão perdoados; se os retiverem, estão retidos”.",
+   "texto": "Se vocês perdoarem os pecados de alguém, estão perdoados. Se os retiverem, estão retidos”.",
    "notas": [],
    "referencias": []
   },
@@ -6171,28 +6171,28 @@
   {
    "capitulo": 20,
    "versiculo": 25,
-   "texto": "Os outros discípulos lhe diziam: “Vimos o Senhor!”. Mas ele lhes disse: “Se eu não vir nas mãos dele a marca dos pregos, e não puser o meu dedo na marca dos pregos, e não puser a minha mão no lado dele, não vou crer de modo nenhum”.",
+   "texto": "Os outros discípulos lhe diziam: “Vimos o Senhor!” Mas ele respondeu: “Se eu não vir nas mãos dele a marca dos pregos, e não puser ali o meu dedo, e não puser a minha mão no lado dele, não vou crer de modo nenhum”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 26,
-   "texto": "Oito dias depois, os discípulos estavam de novo dentro da casa, e Tomé com eles. As portas estavam trancadas. Jesus veio, ficou no meio deles e disse: “A paz esteja com vocês!”.",
+   "texto": "Oito dias depois, os discípulos estavam de novo dentro da casa, e Tomé com eles. As portas estavam trancadas, mas Jesus veio, ficou no meio deles e disse: “A paz esteja com vocês!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 27,
-   "texto": "Depois disse a Tomé: “Traga aqui o seu dedo e veja as minhas mãos; traga a sua mão e ponha-a no meu lado. E não seja incrédulo, mas crente”.",
+   "texto": "Depois disse a Tomé: “Traga aqui o seu dedo e veja as minhas mãos. Traga a sua mão e ponha-a no meu lado. E não seja incrédulo, mas crente”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 28,
-   "texto": "Tomé lhe respondeu: “Meu Senhor e meu Deus!”.",
+   "texto": "Tomé lhe respondeu: “Meu Senhor e meu Deus!”",
    "notas": [],
    "referencias": []
   },
@@ -6213,14 +6213,14 @@
   {
    "capitulo": 20,
    "versiculo": 31,
-   "texto": "Mas estes foram escritos para que vocês creiam que Jesus é o Cristo, o Filho de Deus, e para que, crendo, vocês tenham vida no nome dele.",
+   "texto": "Mas estes foram escritos para que vocês creiam que Jesus é o Cristo, o Filho de Deus, e para que, crendo, tenham vida no nome dele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 1,
-   "texto": "Depois disso, Jesus se manifestou de novo aos discípulos, junto ao mar de Tiberíades. E se manifestou assim:",
+   "texto": "Depois disso, Jesus se manifestou de novo aos discípulos, junto ao mar de Tiberíades. Foi assim:",
    "notas": [],
    "referencias": []
   },
@@ -6234,35 +6234,35 @@
   {
    "capitulo": 21,
    "versiculo": 3,
-   "texto": "Simão Pedro lhes disse: “Vou pescar”. Eles lhe disseram: “Nós também vamos com você”. Saíram e entraram no barco, mas naquela noite não pegaram nada.",
+   "texto": "“Vou pescar”, disse Simão Pedro. “Nós também vamos com você”, disseram os outros. Saíram e entraram no barco, mas naquela noite não pegaram nada.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 4,
-   "texto": "Quando já amanhecia, Jesus estava na praia, mas os discípulos não sabiam que era Jesus.",
+   "texto": "Quando já amanhecia, Jesus estava na praia, mas os discípulos não sabiam que era ele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 5,
-   "texto": "Jesus lhes disse: “Filhos, vocês não têm nada para comer?”. Eles lhe responderam: “Não”.",
+   "texto": "“Filhos, vocês não têm nada para comer?”, perguntou Jesus. “Não”, responderam eles.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 6,
-   "texto": "Ele lhes disse: “Joguem a rede do lado direito do barco e vão achar”. Eles a jogaram e já não conseguiam puxá-la, por causa da grande quantidade de peixes.",
+   "texto": "Então ele disse: “Joguem a rede do lado direito do barco e vão achar”. Eles a jogaram e já não conseguiam puxá-la, por causa da grande quantidade de peixes.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 7,
-   "texto": "Então aquele discípulo que Jesus amava disse a Pedro: “É o Senhor!”. Quando Simão Pedro ouviu que era o Senhor, amarrou a roupa de cima na cintura, pois estava despido, e se lançou ao mar.",
+   "texto": "O discípulo que Jesus amava disse a Pedro: “É o Senhor!” Quando Simão Pedro ouviu isso, amarrou a roupa de cima na cintura, pois estava despido, e se lançou ao mar.",
    "notas": [
     "Ou: estava só com a roupa de baixo"
    ],
@@ -6301,7 +6301,7 @@
   {
    "capitulo": 21,
    "versiculo": 12,
-   "texto": "Jesus lhes disse: “Venham comer”. Nenhum dos discípulos se atrevia a lhe perguntar: “Quem é o senhor?”, porque sabiam que era o Senhor.",
+   "texto": "“Venham comer”, disse Jesus. Nenhum dos discípulos se atrevia a lhe perguntar: “Quem é o senhor?”, porque sabiam que era o Senhor.",
    "notas": [],
    "referencias": []
   },
@@ -6322,7 +6322,7 @@
   {
    "capitulo": 21,
    "versiculo": 15,
-   "texto": "Depois que comeram, Jesus disse a Simão Pedro: “Simão, filho de João, você me ama mais do que estes?”. Ele lhe disse: “Sim, Senhor; o senhor sabe que eu o amo”. Jesus lhe disse: “Alimente os meus cordeiros”.",
+   "texto": "Depois que comeram, Jesus perguntou a Simão Pedro: “Simão, filho de João, você me ama mais do que estes?” “Sim, Senhor, o senhor sabe que eu o amo”, respondeu ele. Jesus lhe disse: “Alimente os meus cordeiros”.",
    "notas": [
     "O grego usa dois verbos para “amar”: Jesus usa agapao nas duas primeiras perguntas e phileo na terceira; Pedro responde sempre com phileo. O livro usa os dois com sentido muito próximo. Ver 3:35 e 5:20.",
     "Isto é, mais do que eles me amam. Também pode ser: mais do que a estes, ou do que a estas coisas."
@@ -6332,56 +6332,56 @@
   {
    "capitulo": 21,
    "versiculo": 16,
-   "texto": "Disse-lhe de novo, pela segunda vez: “Simão, filho de João, você me ama?”. Ele lhe disse: “Sim, Senhor; o senhor sabe que eu o amo”. Jesus lhe disse: “Pastoreie as minhas ovelhas”.",
+   "texto": "E perguntou de novo, pela segunda vez: “Simão, filho de João, você me ama?” “Sim, Senhor, o senhor sabe que eu o amo”, respondeu ele. Jesus lhe disse: “Pastoreie as minhas ovelhas”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 17,
-   "texto": "Disse-lhe pela terceira vez: “Simão, filho de João, você me ama?”. Pedro ficou triste porque ele lhe disse pela terceira vez: “Você me ama?”, e lhe disse: “Senhor, o senhor sabe tudo; o senhor bem sabe que eu o amo”. Jesus lhe disse: “Alimente as minhas ovelhas.",
+   "texto": "Pela terceira vez perguntou: “Simão, filho de João, você me ama?” Pedro ficou triste porque pela terceira vez ele lhe perguntou: “Você me ama?”, e respondeu: “Senhor, o senhor sabe tudo, o senhor bem sabe que eu o amo”. Jesus lhe disse: “Alimente as minhas ovelhas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 18,
-   "texto": "Em verdade, em verdade eu lhe digo: quando era mais novo, você mesmo punha o cinto e andava por onde queria. Mas, quando ficar velho, estenderá as mãos, e outro lhe porá o cinto e o levará para onde você não quer”.",
+   "texto": "Em verdade, em verdade eu lhe digo que, quando era mais novo, você mesmo punha o cinto e andava por onde queria. Mas, quando ficar velho, estenderá as mãos, e outro lhe porá o cinto e o levará para onde você não quer”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 19,
-   "texto": "Jesus disse isso para indicar com que tipo de morte Pedro glorificaria a Deus. E, depois de dizer isso, lhe disse: “Siga-me”.",
+   "texto": "Jesus disse isso para indicar com que tipo de morte Pedro glorificaria a Deus. E acrescentou: “Siga-me”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 20,
-   "texto": "Pedro se virou e viu que o discípulo que Jesus amava os seguia. Era aquele que no jantar tinha se inclinado sobre o peito de Jesus e dito: “Senhor, quem é o que vai trair o senhor?”.",
+   "texto": "Pedro se virou e viu que o discípulo que Jesus amava os seguia. Era aquele que no jantar tinha se inclinado sobre o peito de Jesus e perguntado: “Senhor, quem vai trair o senhor?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 21,
-   "texto": "Quando o viu, Pedro disse a Jesus: “Senhor, e este?”.",
+   "texto": "Quando o viu, Pedro perguntou a Jesus: “Senhor, e este?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 22,
-   "texto": "Jesus lhe disse: “Se eu quero que ele permaneça até que eu venha, o que você tem com isso? Siga-me você”.",
+   "texto": "Jesus respondeu: “Se eu quero que ele permaneça até que eu venha, o que você tem com isso? Siga-me você”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 23,
-   "texto": "Então se espalhou entre os irmãos esta palavra: que aquele discípulo não morreria. Mas Jesus não disse a Pedro que ele não morreria. Disse: “Se eu quero que ele permaneça até que eu venha, o que você tem com isso?”.",
+   "texto": "Então se espalhou entre os irmãos a palavra de que aquele discípulo não morreria. Mas Jesus não disse a Pedro que o discípulo não morreria. Disse: “Se eu quero que ele permaneça até que eu venha, o que você tem com isso?”",
    "notas": [],
    "referencias": []
   },
