@@ -11,7 +11,7 @@ Só as passagens em que havia escolha difícil. O nível indicado é o do [méto
 | 1:5; 16:26 | "obediência da fé" | 1 | Genitivo aberto: a obediência que nasce da fé ou que consiste nela. Nota em 1:5 |
 | 1:17 | "justiça de Deus"; "de fé em fé" | 1 | Ambiguidade real. As leituras possíveis vão em nota |
 | 1:20 | "Por isso eles não têm desculpa" | 2 | *Eis to* pode ser resultado ou finalidade. Nota |
-| 2:1, 3 | "ser humano que julga" | 1 | Paulo chama o interlocutor pelo vocativo, como em 9:20 |
+| 2:1, 3 | "ser humano, você que julga" | 1 | Paulo chama o interlocutor pelo vocativo, como em 9:20 |
 | 2:14 | "fazem por natureza" | 2 | "Por natureza" pode ligar-se a "não têm a lei". Nota |
 | 2:17-21 | Frase interrompida | 1 | Paulo não termina a condição |
 | 3:9 | "Levamos alguma vantagem?" | 2 | O verbo tem mais de uma leitura. Nota |
@@ -44,8 +44,8 @@ Só as passagens em que havia escolha difícil. O nível indicado é o do [méto
 | 12:1 | "o culto que a razão pede" | 3 | *Logikos* tem relação com razão. "Espiritual" vai em nota |
 | 12:19 | "à ira de Deus" | 2 | O grego diz só "à ira". Nota |
 | 14:1 | "sem discutir opiniões" | 2 | A expressão também pode ser "julgar o que ele pensa". Nota |
-| 14:20 | "age mal quem come e faz outros tropeçar" | 2 | Pode referir-se à consciência de quem come. Nota |
-| 15:9 | "Fez isso também para que" | 2 | O infinitivo pode depender de "digo", no v. 8. Nota |
+| 14:20 | "age mal quem come fazendo outros tropeçarem" | 2 | Pode referir-se à consciência de quem come. Nota |
+| 15:9 | "e para que" | 2 | O infinitivo pode depender de "digo", no v. 8. Nota |
 | 16:1 | "servidora" | 1 | Pode indicar função na igreja. Nota: "diácona" |
 | 16:7 | "Júnia"; "se destacam entre os apóstolos" | 1 | As outras leituras vão em nota |
 

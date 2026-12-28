@@ -24,7 +24,7 @@
 | 2:8 | Isbosete | O nome é uma troca de "Baal" por "vergonha"; nota |
 | 5:6, 8 | Os cegos, os mancos e o canal de água | Hebraico incerto; as notas dão as outras leituras |
 | 7:19 | "a lei para o ser humano" | Hebraico incerto; nota |
-| 12:11-12 | "um próximo seu", "diante do sol" | As palavras voltam em 16:21-22 |
+| 12:11-12 | "um próximo seu", "à luz do sol" | As palavras voltam em 16:21-22 |
 | 12:13 | "O SENHOR, por sua vez" | Davi confessa, e Deus responde |
 | 13:3; 14:2 | "esperto" e "sábia" | A mesma palavra hebraica; Jonadabe usa a sua para o mal |
 | 21:19 | Golias | O texto diz que Elanã matou Golias; nota com 1 Crônicas 20:5 |

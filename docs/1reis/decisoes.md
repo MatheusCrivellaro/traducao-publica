@@ -42,7 +42,7 @@ Vários termos de construção são incertos. O texto diz o que dá para entende
 | Lugar | Escolha | Razão |
 |---|---|---|
 | 3:27 | "Deem a ela" | O hebraico também não diz qual das duas; nota |
-| 7:1 | "a construiu em treze anos" | Mesma frase de 6:38, para o contraste com os sete anos do templo |
+| 7:1 | "levou treze anos para construir" | Contraste com os sete anos do templo (6:38) |
 | 12:28 | "Aqui estão os seus deuses" | Mesmas palavras de Êxodo 32:4 |
 | 14:10; 21:21 | "todos os homens" | A expressão hebraica é grosseira; a nota explica |
 | 19:12 | "o som de um leve silêncio" | O hebraico junta som e silêncio; nota |

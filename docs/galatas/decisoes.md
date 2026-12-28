@@ -16,7 +16,7 @@ Seguimos o SBLGNT. Estes são os lugares em que ele difere do NA28 e a diferenç
 
 | Passagem | No texto | Motivo |
 |---|---|---|
-| 1:10 | "procuro o favor" | πείθω é "convencer". Dito de Deus, o sentido é conquistar o favor |
+| 1:10 | "procuro agora o favor" | πείθω é "convencer". Dito de Deus, o sentido é conquistar o favor |
 | 1:16 | "revelar o seu Filho em mim" | ἐν ἐμοί pode ser também "a mim". Nota |
 | 2:4 | "Isso, por causa dos falsos irmãos" | A frase grega fica incompleta. Nota |
 | 2:16, 20; 3:22 | fé em Cristo | Como em Romanos. A fidelidade de Cristo vai em nota |

@@ -56,7 +56,7 @@ Frases iguais no hebraico ficam iguais em português: 5:25 e 9:12, 17, 21; 35:10
 | 21:8 | "o vigia" | Manuscrito do mar Morto |
 | 33:2 | "nosso braço" | Traduções antigas |
 | 38:11 | "moradores do mundo" | Manuscritos hebraicos |
-| 40:6 | "eu perguntei" | Manuscrito do mar Morto e Septuaginta |
+| 40:6 | "eu pergunto" | Manuscrito do mar Morto e Septuaginta |
 | 49:24 | "do tirano" | Manuscrito do mar Morto e traduções antigas |
 | 53:11 | "a luz" | Três manuscritos do mar Morto e Septuaginta |
 

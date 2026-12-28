@@ -1,6 +1,6 @@
 {
  "traducao": "Tradução Pública",
- "versao": "0.4",
+ "versao": "0.5",
  "licenca": "CC0 1.0",
  "idioma": "pt-BR",
  "livro": "Eclesiastes",
@@ -50,14 +50,14 @@
   {
    "capitulo": 1,
    "versiculo": 6,
-   "texto": "O vento vai para o sul e faz a volta para o norte; gira e gira, e lá vai o vento, e às suas voltas o vento retorna.",
+   "texto": "O vento vai para o sul e faz a volta para o norte, gira e gira, e lá vai ele, e às suas voltas o vento retorna.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 7,
-   "texto": "Todos os rios vão para o mar, e o mar não se enche; ao lugar para onde os rios vão, para lá eles tornam a ir.",
+   "texto": "Todos os rios vão para o mar, e o mar não se enche. Ao lugar para onde vão, para lá os rios tornam a ir.",
    "notas": [],
    "referencias": []
   },
@@ -73,21 +73,21 @@
   {
    "capitulo": 1,
    "versiculo": 9,
-   "texto": "O que foi é o que será, e o que se fez é o que se fará; não há nada de novo debaixo do sol.",
+   "texto": "O que foi é o que será, e o que se fez é o que se fará. Não há nada de novo debaixo do sol.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 10,
-   "texto": "Se há algo de que se diga: “Veja, isto é novo!”, isso já existiu nos tempos antigos, nos tempos antes de nós.",
+   "texto": "Há alguma coisa de que se diga: “Veja, isto é novo”? Isso já existia nos tempos antigos, nos tempos antes de nós.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 11,
-   "texto": "Não há lembrança dos que viveram antes; e dos que virão depois também não haverá lembrança entre os que vierem por último.",
+   "texto": "Não há lembrança dos que viveram antes, e os que virão depois também não serão lembrados pelos que vierem por último.",
    "notas": [],
    "referencias": []
   },
@@ -101,14 +101,14 @@
   {
    "capitulo": 1,
    "versiculo": 13,
-   "texto": "Dispus o coração a buscar e investigar com sabedoria tudo o que se faz debaixo do céu. É uma ocupação ruim, que Deus deu aos seres humanos para os manter ocupados.",
+   "texto": "Dispus o coração a buscar e investigar com sabedoria tudo o que se faz debaixo do céu. É uma ocupação ruim que Deus deu aos seres humanos para mantê-los ocupados.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 14,
-   "texto": "Vi todas as obras que se fazem debaixo do sol, e veja: tudo é sopro e correr atrás do vento.",
+   "texto": "Vi todas as obras que se fazem debaixo do sol, e tudo é sopro e correr atrás do vento.",
    "notas": [],
    "referencias": []
   },
@@ -122,14 +122,14 @@
   {
    "capitulo": 1,
    "versiculo": 16,
-   "texto": "Falei com o meu coração: “Veja, aumentei muito a minha sabedoria, mais do que todos os que governaram Jerusalém antes de mim. O meu coração viu muita sabedoria e muito conhecimento”.",
+   "texto": "Falei comigo mesmo: “Aumentei muito a minha sabedoria, mais do que todos os que governaram Jerusalém antes de mim. O meu coração viu muita sabedoria e muito conhecimento”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 17,
-   "texto": "Dispus o coração a conhecer a sabedoria, e a conhecer também a loucura e a insensatez. Percebi que isso também é correr atrás do vento.",
+   "texto": "Dispus o coração a conhecer a sabedoria e a conhecer também a loucura e a insensatez, e percebi que isso também é correr atrás do vento.",
    "notas": [],
    "referencias": []
   },
@@ -143,21 +143,21 @@
   {
    "capitulo": 2,
    "versiculo": 1,
-   "texto": "Eu disse a mim mesmo: “Venha, vou pôr você à prova com a alegria. Desfrute do bem!”. E veja: isso também é sopro.",
+   "texto": "Eu disse a mim mesmo: “Venha, vou pôr você à prova com a alegria. Desfrute o que é bom!” E vi que isso também é sopro.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 2,
-   "texto": "Do riso eu disse: “É loucura!”. E da alegria: “De que adianta?”.",
+   "texto": "Do riso eu disse: “É loucura!” E da alegria: “De que adianta?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 3,
-   "texto": "Investiguei no coração como animar o corpo com vinho, enquanto o meu coração me guiava com sabedoria. E procurei abraçar a insensatez, até ver o que é bom para os seres humanos fazerem debaixo do céu, nos dias contados da sua vida.",
+   "texto": "Investiguei no coração como animar o corpo com vinho, enquanto o coração me guiava com sabedoria, e como abraçar a insensatez, até ver o que é bom para os seres humanos fazerem debaixo do céu, nos dias contados da sua vida.",
    "notas": [
     "Hebr.: puxar a minha carne com vinho. O sentido exato é incerto."
    ],
@@ -166,35 +166,35 @@
   {
    "capitulo": 2,
    "versiculo": 4,
-   "texto": "Fiz grandes obras. Construí casas para mim e plantei vinhas para mim.",
+   "texto": "Fiz grandes obras. Construí casas e plantei vinhas para mim.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 5,
-   "texto": "Fiz para mim jardins e pomares e plantei neles árvores com todo tipo de fruto.",
+   "texto": "Fiz para mim jardins e pomares, onde plantei árvores com todo tipo de fruto.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 6,
-   "texto": "Fiz para mim tanques de água, para regar um bosque de árvores que cresciam.",
+   "texto": "Fiz tanques de água para regar um bosque de árvores que cresciam.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 7,
-   "texto": "Comprei escravos e escravas, e tive também os nascidos em casa. Tive ainda muito gado, bois e ovelhas, mais do que todos os que viveram em Jerusalém antes de mim.",
+   "texto": "Comprei escravos e escravas e tive outros, nascidos em casa. Tive também muito gado, bois e ovelhas, mais do que todos os que viveram em Jerusalém antes de mim.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 8,
-   "texto": "Juntei para mim também prata e ouro, tesouros de reis e de províncias. Arranjei para mim cantores e cantoras, e os prazeres dos homens: mulheres e mais mulheres.",
+   "texto": "Juntei ainda para mim prata e ouro, tesouros de reis e de províncias. Tive cantores e cantoras e os prazeres dos homens, mulheres e mais mulheres.",
    "notas": [
     "O sentido do hebraico é incerto; outros entendem cofres e mais cofres."
    ],
@@ -203,21 +203,21 @@
   {
    "capitulo": 2,
    "versiculo": 9,
-   "texto": "Eu me tornei grande, mais do que todos os que viveram em Jerusalém antes de mim. E a minha sabedoria permaneceu comigo.",
+   "texto": "Tornei-me grande, maior do que todos os que viveram em Jerusalém antes de mim, e a minha sabedoria permaneceu comigo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 10,
-   "texto": "Nada do que os meus olhos pediram eu lhes neguei. Não privei o coração de alegria nenhuma. Pois o meu coração se alegrava com todo o meu trabalho, e essa foi a minha parte de todo o meu trabalho.",
+   "texto": "Não neguei aos meus olhos nada do que pediram, nem privei o coração de alegria nenhuma, porque ele se alegrava com todo o meu trabalho, e essa foi a minha parte de todo o meu trabalho.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 11,
-   "texto": "Então me voltei para todas as obras que as minhas mãos tinham feito e para o trabalho que me custaram, e veja: tudo é sopro e correr atrás do vento. Não há vantagem nenhuma debaixo do sol.",
+   "texto": "Então me voltei para todas as obras que as minhas mãos tinham feito e para o trabalho que me custaram, e vi que tudo é sopro e correr atrás do vento. Não há vantagem nenhuma debaixo do sol.",
    "notas": [],
    "referencias": []
   },
@@ -233,35 +233,35 @@
   {
    "capitulo": 2,
    "versiculo": 13,
-   "texto": "E vi que a sabedoria tem vantagem sobre a insensatez, como a luz tem vantagem sobre a escuridão.",
+   "texto": "E vi que a sabedoria tem vantagem sobre a insensatez, como a luz sobre a escuridão.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 14,
-   "texto": "O sábio tem os olhos na cabeça, mas o tolo anda na escuridão. Mas eu também sei que a mesma sorte alcança a todos.",
+   "texto": "O sábio tem os olhos na cabeça, mas o tolo anda na escuridão. Também sei, porém, que a mesma sorte alcança a todos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 15,
-   "texto": "Então eu disse a mim mesmo: “A sorte do tolo vai me alcançar também. De que me valeu, então, ser tão sábio?”. E disse a mim mesmo que isso também é sopro.",
+   "texto": "Então eu disse a mim mesmo: “A sorte do tolo vai me alcançar também. De que me valeu, então, ser tão sábio?” E pensei que isso também é sopro.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 16,
-   "texto": "Porque do sábio, como do tolo, não fica lembrança para sempre. Nos dias que virão, tudo já estará esquecido. Ah, como o sábio morre igual ao tolo!",
+   "texto": "Pois do sábio, como do tolo, não fica lembrança para sempre. Nos dias que virão, tudo já estará esquecido. Ah, como o sábio morre igual ao tolo!",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 17,
-   "texto": "Então odiei a vida, porque achei ruim a obra que se faz debaixo do sol. Pois tudo é sopro e correr atrás do vento.",
+   "texto": "Então odiei a vida, porque achei ruim a obra que se faz debaixo do sol, pois tudo é sopro e correr atrás do vento.",
    "notas": [],
    "referencias": []
   },
@@ -275,7 +275,7 @@
   {
    "capitulo": 2,
    "versiculo": 19,
-   "texto": "E quem sabe se ele será sábio ou insensato? Mas ele terá poder sobre tudo o que fiz, com trabalho e sabedoria, debaixo do sol. Isso também é sopro.",
+   "texto": "E quem sabe se ele será sábio ou insensato? Mas terá poder sobre tudo o que fiz, com trabalho e sabedoria, debaixo do sol. Isso também é sopro.",
    "notas": [],
    "referencias": []
   },
@@ -289,28 +289,28 @@
   {
    "capitulo": 2,
    "versiculo": 21,
-   "texto": "Porque há quem trabalhe com sabedoria, conhecimento e competência, e depois tenha de dar tudo, como parte, a alguém que não trabalhou por isso. Isso também é sopro, e é um grande mal.",
+   "texto": "Pois há quem trabalhe com sabedoria, conhecimento e competência e depois tenha de entregar tudo, para ser a parte de alguém que não trabalhou por isso. Isso também é sopro, e é um grande mal.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 22,
-   "texto": "Pois o que fica para o ser humano de todo o seu trabalho e do correr do seu coração, com que ele se cansa debaixo do sol?",
+   "texto": "Afinal, o que resta ao ser humano de todo o seu trabalho e do correr do seu coração, com que ele se cansa debaixo do sol?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 23,
-   "texto": "Todos os seus dias são dor, e a sua ocupação é desgosto. Nem de noite o seu coração descansa. Isso também é sopro.",
+   "texto": "Os seus dias são todos dor, a sua ocupação é desgosto, e nem de noite o seu coração descansa. Isso também é sopro.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 24,
-   "texto": "Não há nada melhor para o ser humano do que comer, beber e desfrutar do bem no seu trabalho. Também vi que isso vem da mão de Deus.",
+   "texto": "Não há nada melhor para o ser humano do que comer, beber e desfrutar o que é bom no seu trabalho. Também vi que isso vem da mão de Deus.",
    "notas": [
     "O hebraico não traz do que; a comparação é clara em 3:12 e 3:22."
    ],
@@ -393,14 +393,14 @@
   {
    "capitulo": 3,
    "versiculo": 9,
-   "texto": "Quem faz alguma coisa, que vantagem tira do seu trabalho?",
+   "texto": "Que vantagem tira do seu trabalho quem faz alguma coisa?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 10,
-   "texto": "Vi a ocupação que Deus deu aos seres humanos para os manter ocupados.",
+   "texto": "Vi a ocupação que Deus deu aos seres humanos para mantê-los ocupados.",
    "notas": [],
    "referencias": []
   },
@@ -421,7 +421,7 @@
   {
    "capitulo": 3,
    "versiculo": 13,
-   "texto": "E, quando alguém come, bebe e desfruta do bem em todo o seu trabalho, isso também é presente de Deus.",
+   "texto": "E, quando alguém come, bebe e desfruta o que é bom em todo o seu trabalho, isso também é presente de Deus.",
    "notas": [],
    "referencias": []
   },
@@ -469,14 +469,14 @@
   {
    "capitulo": 3,
    "versiculo": 19,
-   "texto": "Porque a sorte dos seres humanos e a sorte dos animais são a mesma: como morre um, assim morre o outro. Todos têm o mesmo fôlego. O ser humano não tem vantagem nenhuma sobre o animal, porque tudo é sopro.",
+   "texto": "Pois a sorte dos seres humanos e a dos animais é a mesma. Como morre um, assim morre o outro, e todos têm o mesmo fôlego. O ser humano não tem vantagem nenhuma sobre o animal, porque tudo é sopro.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 20,
-   "texto": "Todos vão para o mesmo lugar. Todos vieram do pó, e todos voltam ao pó.",
+   "texto": "Todos vão para o mesmo lugar. Todos vieram do pó, e ao pó todos voltam.",
    "notas": [],
    "referencias": [
     "Gênesis 3:19"
@@ -485,7 +485,7 @@
   {
    "capitulo": 3,
    "versiculo": 21,
-   "texto": "Quem sabe se o fôlego dos seres humanos sobe para o alto e se o fôlego dos animais desce para a terra?",
+   "texto": "Quem sabe se o fôlego dos seres humanos sobe para o alto e se o dos animais desce para a terra?",
    "notas": [
     "Ou: o espírito",
     "Com as vogais do texto hebraico: Quem conhece o fôlego dos seres humanos, que sobe para o alto, e o fôlego dos animais, que desce para a terra?"
@@ -502,14 +502,14 @@
   {
    "capitulo": 4,
    "versiculo": 1,
-   "texto": "Olhei de novo e vi todas as opressões que se cometem debaixo do sol. Veja as lágrimas dos oprimidos: eles não têm quem os console. A força está na mão dos opressores, e os oprimidos não têm quem os console.",
+   "texto": "Olhei de novo e vi todas as opressões que se cometem debaixo do sol. Ali estavam as lágrimas dos oprimidos, e eles não têm quem os console. A força está na mão dos opressores, e os oprimidos não têm quem os console.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 2,
-   "texto": "Então elogiei os mortos, que já morreram, mais do que os vivos, que ainda estão vivos.",
+   "texto": "Então elogiei os mortos, que já morreram, mais do que os vivos, que ainda vivem.",
    "notas": [],
    "referencias": []
   },
@@ -537,7 +537,7 @@
   {
    "capitulo": 4,
    "versiculo": 6,
-   "texto": "É melhor um punhado com descanso do que dois punhados com trabalho e correr atrás do vento.",
+   "texto": "É melhor um punhado com descanso do que dois com trabalho e correr atrás do vento.",
    "notas": [],
    "referencias": []
   },
@@ -551,28 +551,28 @@
   {
    "capitulo": 4,
    "versiculo": 8,
-   "texto": "um homem sozinho, sem outro, sem filho nem irmão. O trabalho dele não tem fim, e os seus olhos não se fartam de riqueza. “Mas para quem eu trabalho e me privo do que é bom?” Isso também é sopro e é uma ocupação ruim.",
+   "texto": "um homem sozinho, sem mais ninguém, sem filho nem irmão. O seu trabalho não tem fim, e os seus olhos não se fartam de riqueza. “Mas para quem eu trabalho e me privo do que é bom?” Isso também é sopro e é uma ocupação ruim.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 9,
-   "texto": "É melhor serem dois do que um só, porque os dois têm uma boa recompensa pelo seu trabalho.",
+   "texto": "É melhor serem dois do que um só, porque têm uma boa recompensa pelo seu trabalho.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 10,
-   "texto": "Se um cair, o outro levanta o companheiro. Mas ai de quem está só e cai, sem outro que o levante!",
+   "texto": "Se um cair, o outro levanta o companheiro. Mas ai de quem está só e cai, sem ninguém que o levante!",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 11,
-   "texto": "E, se dois se deitam juntos, eles se aquecem; mas um só, como vai se aquecer?",
+   "texto": "E, se dois se deitam juntos, eles se aquecem. Mas um só, como vai se aquecer?",
    "notas": [],
    "referencias": []
   },
@@ -595,7 +595,7 @@
    "versiculo": 14,
    "texto": "Pois o jovem saiu da prisão para reinar, mesmo tendo nascido pobre no reino do velho.",
    "notas": [
-    "O hebraico só diz no reino dele; não é claro de quem se fala."
+    "O hebraico só diz ele saiu e no reino dele; não é claro de quem se fala."
    ],
    "referencias": []
   },
@@ -611,7 +611,7 @@
   {
    "capitulo": 4,
    "versiculo": 16,
-   "texto": "Não tinha fim todo aquele povo, toda a gente que ele tinha à sua frente. Mas nem os que vierem depois se alegrarão com esse jovem. Pois isso também é sopro e correr atrás do vento.",
+   "texto": "Era um povo sem fim, toda a gente que ele tinha à sua frente. Mas nem os que vierem depois se alegrarão com esse jovem. Pois isso também é sopro e correr atrás do vento.",
    "notas": [],
    "referencias": []
   },
@@ -628,14 +628,14 @@
   {
    "capitulo": 5,
    "versiculo": 2,
-   "texto": "Não se apresse com a boca, nem deixe o coração correr para dizer alguma coisa diante de Deus. Porque Deus está no céu, e você está na terra. Por isso, sejam poucas as suas palavras.",
+   "texto": "Não se apresse com a boca, nem deixe o coração correr para dizer alguma coisa diante de Deus, porque Deus está no céu, e você, na terra. Por isso, sejam poucas as suas palavras.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 3,
-   "texto": "Porque o sonho vem de muita ocupação, e a voz do tolo, de muitas palavras.",
+   "texto": "Pois o sonho vem de muita ocupação, e a voz do tolo, de muitas palavras.",
    "notas": [],
    "referencias": []
   },
@@ -665,7 +665,7 @@
   {
    "capitulo": 5,
    "versiculo": 7,
-   "texto": "Porque muitos sonhos e muitas palavras são sopro. Mas tema a Deus.",
+   "texto": "Pois muitos sonhos e muitas palavras são sopro. Mas tema a Deus.",
    "notas": [
     "O sentido do hebraico é incerto. Outra leitura: Porque em muitos sonhos há sopro, e também em muitas palavras."
    ],
@@ -674,7 +674,7 @@
   {
    "capitulo": 5,
    "versiculo": 8,
-   "texto": "Se você vir numa província o pobre ser oprimido, e o direito e a justiça serem roubados, não se espante com isso. Pois acima de quem está no alto há outro mais alto que vigia, e acima deles há outros mais altos ainda.",
+   "texto": "Se você vir numa província o pobre oprimido e o direito e a justiça roubados, não se espante com isso, porque acima de quem está no alto há outro mais alto que vigia, e acima deles há outros mais altos ainda.",
    "notas": [],
    "referencias": []
   },
@@ -697,7 +697,7 @@
   {
    "capitulo": 5,
    "versiculo": 11,
-   "texto": "Quando os bens aumentam, aumentam os que comem deles. E que proveito tem o dono, além de ver tudo com os seus olhos?",
+   "texto": "Quando os bens aumentam, aumentam os que comem deles. E que proveito tem o dono, além de ver tudo com os próprios olhos?",
    "notas": [],
    "referencias": []
   },
@@ -711,7 +711,7 @@
   {
    "capitulo": 5,
    "versiculo": 13,
-   "texto": "Há um mal doloroso que vi debaixo do sol: a riqueza que o dono guarda para a sua própria desgraça.",
+   "texto": "Há um mal doloroso que vi debaixo do sol: a riqueza que o dono guarda para a própria desgraça.",
    "notas": [],
    "referencias": []
   },
@@ -725,7 +725,7 @@
   {
    "capitulo": 5,
    "versiculo": 15,
-   "texto": "Como saiu do ventre da mãe, nu, assim ele voltará: vai como veio. Do seu trabalho, não levará nada na mão.",
+   "texto": "Nu como saiu do ventre da mãe, assim ele voltará. Vai como veio e, do seu trabalho, não levará nada na mão.",
    "notas": [],
    "referencias": [
     "Jó 1:21"
@@ -734,28 +734,28 @@
   {
    "capitulo": 5,
    "versiculo": 16,
-   "texto": "E este também é um mal doloroso: como ele veio, assim vai. Que vantagem tem em trabalhar para o vento?",
+   "texto": "É também um mal doloroso que ele vá exatamente como veio. Que vantagem tem em trabalhar para o vento?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 17,
-   "texto": "Além disso, todos os seus dias ele come na escuridão, com muito desgosto, doença e ira.",
+   "texto": "Além disso, passa todos os seus dias comendo na escuridão, com muito desgosto, doença e ira.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 18,
-   "texto": "Veja o que eu vi de bom, o que é belo: comer, beber e desfrutar do bem em todo o trabalho que alguém faz debaixo do sol, nos dias contados da vida que Deus lhe deu, porque essa é a sua parte.",
+   "texto": "O que eu vi de bom e de belo é que alguém coma, beba e desfrute o que é bom em todo o trabalho que faz debaixo do sol, nos dias contados da vida que Deus lhe deu, porque essa é a sua parte.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 19,
-   "texto": "E, quando Deus dá a alguém riqueza e bens, e também o poder de comer deles, receber a sua parte e se alegrar no seu trabalho, isso é presente de Deus.",
+   "texto": "E, quando Deus dá a alguém riqueza e bens, e também o poder de comer deles, de receber a sua parte e de se alegrar no seu trabalho, isso é presente de Deus.",
    "notas": [],
    "referencias": []
   },
@@ -771,42 +771,42 @@
   {
    "capitulo": 6,
    "versiculo": 1,
-   "texto": "Há um mal que vi debaixo do sol, e ele pesa muito sobre o ser humano:",
+   "texto": "Há um mal que vi debaixo do sol e que pesa muito sobre o ser humano:",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 2,
-   "texto": "Deus dá a alguém riqueza, bens e honra, e não lhe falta nada de tudo o que deseja. Mas Deus não lhe dá o poder de comer disso: quem come é um estranho. Isso é sopro e é um sofrimento terrível.",
+   "texto": "Deus dá a alguém riqueza, bens e honra, e não lhe falta nada de tudo o que deseja. Mas Deus não lhe dá o poder de comer disso, e quem come é um estranho. Isso é sopro e é um sofrimento terrível.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 3,
-   "texto": "Um homem pode gerar cem filhos e viver muitos anos. Mas, por mais longos que sejam os seus dias, se ele não se fartar do que é bom e nem sepultura tiver, eu digo: a criança que nasceu morta está melhor do que ele.",
+   "texto": "Um homem pode gerar cem filhos e viver muitos anos. Mas, por mais longos que sejam os seus dias, se ele não se fartar do que é bom e nem sepultura tiver, eu digo que a criança que nasceu morta está melhor do que ele,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 4,
-   "texto": "Pois essa criança vem no sopro e vai na escuridão, e na escuridão o seu nome fica coberto.",
+   "texto": "pois ela vem no sopro e vai na escuridão, e na escuridão o seu nome fica coberto.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 5,
-   "texto": "Ela não viu o sol nem conheceu nada, mas tem mais descanso do que aquele homem.",
+   "texto": "Não viu o sol nem conheceu nada, mas tem mais descanso do que aquele homem.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 6,
-   "texto": "Mesmo que ele vivesse duas vezes mil anos, sem desfrutar do bem, não vão todos para o mesmo lugar?",
+   "texto": "Mesmo que ele vivesse duas vezes mil anos sem desfrutar o que é bom, não vão todos para o mesmo lugar?",
    "notas": [],
    "referencias": []
   },
@@ -820,7 +820,7 @@
   {
    "capitulo": 6,
    "versiculo": 8,
-   "texto": "Pois que vantagem tem o sábio sobre o tolo? Que vantagem tem o pobre que sabe andar diante dos vivos?",
+   "texto": "Afinal, que vantagem tem o sábio sobre o tolo? E que vantagem tem o pobre que sabe andar diante dos vivos?",
    "notas": [],
    "referencias": []
   },
@@ -862,7 +862,7 @@
   {
    "capitulo": 7,
    "versiculo": 2,
-   "texto": "É melhor ir à casa onde há luto do que ir à casa onde há festa, porque esse é o fim de todos, e os vivos devem guardar isso no coração.",
+   "texto": "É melhor ir à casa onde há luto do que à casa onde há festa, porque esse é o fim de todos, e os vivos devem guardar isso no coração.",
    "notas": [],
    "referencias": []
   },
@@ -883,14 +883,14 @@
   {
    "capitulo": 7,
    "versiculo": 5,
-   "texto": "É melhor ouvir a repreensão de um sábio do que ouvir a canção dos tolos.",
+   "texto": "É melhor ouvir a repreensão de um sábio do que ouvir a canção dos tolos,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 6,
-   "texto": "Porque, como o estalo dos espinhos debaixo da panela, assim é o riso do tolo. Isso também é sopro.",
+   "texto": "porque, como o estalo dos espinhos debaixo da panela, assim é o riso do tolo. Isso também é sopro.",
    "notas": [],
    "referencias": []
   },
@@ -904,7 +904,7 @@
   {
    "capitulo": 7,
    "versiculo": 8,
-   "texto": "É melhor o fim de uma coisa do que o seu começo; é melhor o espírito paciente do que o espírito orgulhoso.",
+   "texto": "É melhor o fim de uma coisa do que o seu começo, e é melhor o espírito paciente do que o orgulhoso.",
    "notas": [],
    "referencias": []
   },
@@ -920,14 +920,14 @@
   {
    "capitulo": 7,
    "versiculo": 10,
-   "texto": "Não diga: “Por que os dias de antes eram melhores do que estes?” Pois não é por sabedoria que você pergunta isso.",
+   "texto": "Não diga: “Por que os dias de antes eram melhores do que estes?”, porque não é a sabedoria que leva você a perguntar isso.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 11,
-   "texto": "A sabedoria é boa com uma herança, e é vantagem para os que veem o sol.",
+   "texto": "A sabedoria é boa com uma herança, e é vantagem para os que veem o sol,",
    "notas": [
     "Ou: é tão boa quanto uma herança"
    ],
@@ -936,28 +936,28 @@
   {
    "capitulo": 7,
    "versiculo": 12,
-   "texto": "Porque estar à sombra da sabedoria é estar à sombra do dinheiro; mas a vantagem do conhecimento é esta: a sabedoria dá vida a quem a tem.",
+   "texto": "porque estar à sombra da sabedoria é estar à sombra do dinheiro, mas a vantagem do conhecimento é que a sabedoria dá vida a quem a tem.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 13,
-   "texto": "Veja a obra de Deus: quem pode endireitar o que ele entortou?",
+   "texto": "Veja a obra de Deus. Quem pode endireitar o que ele entortou?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 14,
-   "texto": "No dia bom, aproveite o bem; e, no dia mau, veja: Deus fez tanto um como o outro, para que ninguém possa descobrir nada do que virá depois de si.",
+   "texto": "No dia bom, aproveite o bem, e, no dia mau, veja que Deus fez tanto um como o outro, para que ninguém possa descobrir nada do que virá depois de si.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 15,
-   "texto": "Vi de tudo nos meus dias de sopro: há justo que morre apesar da sua justiça, e há ímpio que vive muito apesar da sua maldade.",
+   "texto": "Vi de tudo nos meus dias de sopro. Há justo que morre apesar da sua justiça, e há ímpio que vive muito apesar da sua maldade.",
    "notas": [],
    "referencias": []
   },
@@ -1001,21 +1001,21 @@
   {
    "capitulo": 7,
    "versiculo": 21,
-   "texto": "Também não dê atenção a tudo o que dizem, para não ouvir o seu escravo amaldiçoar você.",
+   "texto": "Também não dê atenção a tudo o que dizem, para não ouvir o seu escravo amaldiçoar você,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 22,
-   "texto": "Porque o seu coração sabe que muitas vezes você também amaldiçoou outros.",
+   "texto": "porque o seu coração sabe que muitas vezes você também amaldiçoou outros.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 23,
-   "texto": "Tudo isso eu pus à prova com a sabedoria. Eu disse: “Vou ser sábio”. Mas a sabedoria ficou longe de mim.",
+   "texto": "Tudo isso eu pus à prova com a sabedoria. Eu disse: “Vou ser sábio”, mas a sabedoria ficou longe de mim.",
    "notas": [],
    "referencias": []
   },
@@ -1029,35 +1029,35 @@
   {
    "capitulo": 7,
    "versiculo": 25,
-   "texto": "Mudei de rumo, eu e o meu coração, para conhecer, investigar e procurar a sabedoria e a razão das coisas, e para saber que a impiedade é tolice e que a insensatez é loucura.",
+   "texto": "Mudei de rumo, eu e o meu coração, para conhecer, investigar e procurar a sabedoria e a razão das coisas, e para saber que a impiedade é tolice, e a insensatez, loucura.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 26,
-   "texto": "E encontrei algo mais amargo do que a morte: a mulher que é uma armadilha. O coração dela é uma rede, e as mãos dela são correntes. Quem agrada a Deus escapa dela, mas o pecador é apanhado por ela.",
+   "texto": "E encontrei algo mais amargo do que a morte: a mulher que é uma armadilha, com um coração que é rede e mãos que são correntes. Quem agrada a Deus escapa dela, mas o pecador fica preso nela.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 27,
-   "texto": "“Veja, isto encontrei”, diz o Mestre, “juntando uma coisa a outra, para encontrar a razão das coisas,",
+   "texto": "“Foi isto que encontrei”, diz o Mestre, “juntando uma coisa a outra, para encontrar a razão das coisas,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 28,
-   "texto": "que ainda procuro e não encontrei: um homem entre mil eu encontrei, mas uma mulher entre todas elas não encontrei.",
+   "texto": "que ainda procuro e não encontrei. Encontrei um homem entre mil, mas uma mulher entre todas elas não encontrei.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 29,
-   "texto": "Veja, só isto encontrei: Deus fez o ser humano reto, mas as pessoas procuraram muitas invenções”.",
+   "texto": "Só isto encontrei: Deus fez o ser humano reto, mas as pessoas procuraram muitas invenções”.",
    "notas": [
     "Ou: planos, cálculos. A palavra hebraica é quase a mesma de razão das coisas em 7:25 e 7:27."
    ],
@@ -1066,7 +1066,7 @@
   {
    "capitulo": 8,
    "versiculo": 1,
-   "texto": "Quem é como o sábio? Quem sabe explicar as coisas? A sabedoria faz brilhar o rosto de uma pessoa, e a dureza do seu rosto se transforma.",
+   "texto": "Quem é como o sábio? Quem sabe explicar as coisas? A sabedoria faz brilhar o rosto de uma pessoa, e a dureza desse rosto se transforma.",
    "notas": [],
    "referencias": []
   },
@@ -1090,14 +1090,14 @@
   {
    "capitulo": 8,
    "versiculo": 4,
-   "texto": "Pois a palavra do rei tem poder, e quem lhe dirá: “O que está fazendo?”.",
+   "texto": "Pois a palavra do rei tem poder, e quem lhe dirá: “O que está fazendo?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 5,
-   "texto": "Quem obedece à ordem não conhecerá mal nenhum, e o coração do sábio conhece o tempo e o modo.",
+   "texto": "Quem obedece à ordem não conhecerá mal nenhum, e o coração do sábio conhece o tempo e o modo,",
    "notas": [
     "Ou: o tempo e o julgamento"
    ],
@@ -1106,23 +1106,23 @@
   {
    "capitulo": 8,
    "versiculo": 6,
-   "texto": "Pois para cada coisa há um tempo e um modo, porque o mal pesa muito sobre o ser humano.",
+   "texto": "porque para cada coisa há um tempo e um modo. É que o mal pesa muito sobre o ser humano,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 7,
-   "texto": "Ele não sabe o que virá. Pois quem lhe dirá como será?",
+   "texto": "porque ele não sabe o que virá. Pois quem lhe dirá como será?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 8,
-   "texto": "Ninguém tem poder sobre o vento, para segurar o vento. Ninguém tem poder sobre o dia da morte. Não há dispensa na guerra, e a impiedade não salva quem a pratica.",
+   "texto": "Ninguém tem poder sobre o vento, para segurá-lo, e ninguém tem poder sobre o dia da morte. Não há dispensa na guerra, e a impiedade não salva quem a pratica.",
    "notas": [
-    "Ou: sobre o fôlego, para segurar o fôlego"
+    "Ou: sobre o fôlego, para segurá-lo"
    ],
    "referencias": []
   },
@@ -1136,7 +1136,7 @@
   {
    "capitulo": 8,
    "versiculo": 10,
-   "texto": "Então vi ímpios serem sepultados. Eles entravam e saíam do lugar santo, e na cidade foi esquecido que tinham agido assim. Isso também é sopro.",
+   "texto": "Então vi ímpios serem sepultados. Eles entravam e saíam do lugar santo, e a cidade esqueceu que tinham agido assim. Isso também é sopro.",
    "notas": [
     "O hebraico é difícil. Outra leitura: e os que tinham agido bem foram esquecidos na cidade. Algumas traduções antigas trazem elogiados em vez de esquecidos."
    ],
@@ -1145,28 +1145,28 @@
   {
    "capitulo": 8,
    "versiculo": 11,
-   "texto": "A sentença contra a obra má não se cumpre depressa. Por isso, o coração dos seres humanos se enche de vontade de fazer o mal.",
+   "texto": "Como a sentença contra a obra má não se cumpre depressa, o coração dos seres humanos se enche de vontade de fazer o mal.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 12,
-   "texto": "O pecador faz o mal cem vezes e vive muito. Mas eu também sei que haverá bem para os que temem a Deus, os que têm temor diante dele.",
+   "texto": "O pecador faz o mal cem vezes e vive muito. Mas eu também sei que o bem virá para os que temem a Deus, os que têm temor diante dele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 13,
-   "texto": "E não haverá bem para o ímpio; como a sombra, os seus dias não serão longos, porque ele não tem temor diante de Deus.",
+   "texto": "Para o ímpio, porém, o bem não virá. Como a sombra, os seus dias não serão longos, porque ele não tem temor diante de Deus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 14,
-   "texto": "Há na terra uma coisa que é sopro: há justos que recebem o que as obras dos ímpios merecem, e há ímpios que recebem o que as obras dos justos merecem. Eu disse que isso também é sopro.",
+   "texto": "Há na terra uma coisa que é sopro: justos que recebem o que as obras dos ímpios merecem, e ímpios que recebem o que as obras dos justos merecem. Eu disse que isso também é sopro.",
    "notas": [
     "Aqui, o que não faz sentido."
    ],
@@ -1189,14 +1189,14 @@
   {
    "capitulo": 8,
    "versiculo": 17,
-   "texto": "E vi toda a obra de Deus: ninguém pode descobrir a obra que se faz debaixo do sol. Por mais que alguém trabalhe para procurá-la, não a descobre. E, mesmo que o sábio diga que a conhece, não pode descobri-la.",
+   "texto": "E vi, em toda a obra de Deus, que ninguém pode descobrir a obra que se faz debaixo do sol. Por mais que alguém trabalhe para procurá-la, não a descobre. E, mesmo que o sábio diga que a conhece, não pode descobri-la.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 1,
-   "texto": "Pois guardei tudo isso no coração e examinei tudo isso: os justos, os sábios e o que eles fazem estão na mão de Deus. Se é amor ou se é ódio, ninguém sabe. Tudo está diante deles.",
+   "texto": "Pois tudo isso eu guardei no coração e examinei: os justos, os sábios e o que eles fazem estão na mão de Deus. Se é amor ou se é ódio, ninguém sabe. Tudo está diante deles.",
    "notas": [
     "O hebraico não diz de quem: o amor e o ódio de Deus ou os das pessoas."
    ],
@@ -1205,21 +1205,21 @@
   {
    "capitulo": 9,
    "versiculo": 2,
-   "texto": "Tudo é igual para todos. A mesma sorte alcança o justo e o ímpio, o bom, o puro e o impuro, quem oferece sacrifício e quem não oferece. O que acontece ao bom acontece ao pecador; o que acontece a quem jura acontece a quem tem medo de jurar.",
+   "texto": "Tudo é igual para todos. A mesma sorte alcança o justo e o ímpio, o bom, o puro e o impuro, quem oferece sacrifício e quem não oferece. O que acontece ao bom acontece ao pecador, e o que acontece a quem jura acontece a quem tem medo de jurar.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 3,
-   "texto": "Este é o mal em tudo o que se faz debaixo do sol: a mesma sorte alcança a todos. E o coração dos seres humanos está cheio de maldade. Há loucura no seu coração enquanto vivem, e depois eles vão para junto dos mortos.",
+   "texto": "Este é o mal em tudo o que se faz debaixo do sol: a mesma sorte alcança a todos. E o coração dos seres humanos está cheio de maldade, há loucura nele enquanto vivem, e depois eles vão para junto dos mortos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 4,
-   "texto": "Mas, para quem está ligado a todos os vivos, há esperança, porque um cão vivo é melhor do que um leão morto.",
+   "texto": "Mas quem está ligado a todos os vivos tem esperança, porque um cão vivo é melhor do que um leão morto.",
    "notas": [],
    "referencias": []
   },
@@ -1233,7 +1233,7 @@
   {
    "capitulo": 9,
    "versiculo": 6,
-   "texto": "O amor deles, o ódio deles e a inveja deles já acabaram. Nunca mais eles terão parte em nada do que se faz debaixo do sol.",
+   "texto": "O amor, o ódio e a inveja deles já acabaram, e eles nunca mais terão parte em nada do que se faz debaixo do sol.",
    "notas": [],
    "referencias": []
   },
@@ -1247,21 +1247,21 @@
   {
    "capitulo": 9,
    "versiculo": 8,
-   "texto": "Que as suas roupas sejam sempre brancas, e que nunca falte óleo na sua cabeça.",
+   "texto": "Que as suas roupas sejam sempre brancas e nunca falte óleo na sua cabeça.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 9,
-   "texto": "Desfrute a vida com a mulher que você ama, todos os dias da vida de sopro que Deus lhe deu debaixo do sol, todos os seus dias de sopro. Porque essa é a sua parte na vida e no trabalho que você faz debaixo do sol.",
+   "texto": "Desfrute a vida com a mulher que você ama, todos os dias da vida de sopro que Deus lhe deu debaixo do sol, todos os seus dias de sopro, porque essa é a sua parte na vida e no trabalho que você faz debaixo do sol.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 10,
-   "texto": "Tudo o que a sua mão encontrar para fazer, faça com a força que você tem. Porque não há obra, nem razão, nem conhecimento, nem sabedoria no mundo dos mortos, para onde você vai.",
+   "texto": "Tudo o que a sua mão encontrar para fazer, faça com a força que você tem, porque no mundo dos mortos, para onde você vai, não há obra, nem razão, nem conhecimento, nem sabedoria.",
    "notas": [
     "Hebr.: Sheol."
    ],
@@ -1270,35 +1270,35 @@
   {
    "capitulo": 9,
    "versiculo": 11,
-   "texto": "Olhei de novo e vi, debaixo do sol, que a corrida não é dos velozes, e a guerra não é dos valentes; o pão também não é dos sábios, a riqueza não é dos inteligentes, e o favor não é dos que têm conhecimento. Porque o tempo e o acaso alcançam a todos.",
+   "texto": "Olhei de novo e vi, debaixo do sol, que a corrida não é dos velozes, nem a guerra, dos valentes; que o pão também não é dos sábios, nem a riqueza, dos inteligentes, nem o favor, dos que têm conhecimento, porque o tempo e o acaso alcançam a todos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 12,
-   "texto": "E também ninguém conhece o seu tempo. Como os peixes apanhados na rede cruel, como os pássaros apanhados no laço, assim os seres humanos ficam presos no tempo mau, quando ele cai de repente sobre eles.",
+   "texto": "Além disso, ninguém conhece o seu tempo. Como os peixes apanhados na rede cruel e os pássaros apanhados no laço, assim os seres humanos ficam presos no tempo mau, quando ele cai de repente sobre eles.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 13,
-   "texto": "Também vi isto debaixo do sol, um caso de sabedoria que me pareceu grande:",
+   "texto": "Vi também, debaixo do sol, um caso de sabedoria que me pareceu grande.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 14,
-   "texto": "Havia uma cidade pequena, com poucos homens. Um grande rei veio contra ela, cercou a cidade e construiu contra ela grandes obras de cerco.",
+   "texto": "Havia uma cidade pequena, com poucos homens. Um grande rei veio até ela, cercou-a e construiu contra ela grandes obras de cerco.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 15,
-   "texto": "Ali se encontrava um homem pobre e sábio, que salvou a cidade com a sua sabedoria. Mas ninguém se lembrou daquele homem pobre.",
+   "texto": "Ali se encontrava um homem pobre e sábio, que salvou a cidade com a sua sabedoria. Mas ninguém se lembrou daquele pobre.",
    "notas": [
     "Ou: que poderia ter salvado a cidade com a sua sabedoria"
    ],
@@ -1307,7 +1307,7 @@
   {
    "capitulo": 9,
    "versiculo": 16,
-   "texto": "Então eu disse: a sabedoria é melhor do que a força, mas a sabedoria do pobre é desprezada, e as palavras dele não são ouvidas.",
+   "texto": "Então eu disse que a sabedoria é melhor do que a força, mas a sabedoria do pobre é desprezada, e ninguém ouve as palavras dele.",
    "notas": [],
    "referencias": []
   },
@@ -1328,7 +1328,7 @@
   {
    "capitulo": 10,
    "versiculo": 1,
-   "texto": "Moscas mortas fazem o óleo do perfumista cheirar mal e fermentar; um pouco de insensatez pesa mais do que a sabedoria e a honra.",
+   "texto": "Moscas mortas fazem o óleo do perfumista cheirar mal e fermentar, e um pouco de insensatez pesa mais do que a sabedoria e a honra.",
    "notas": [],
    "referencias": []
   },
@@ -1377,14 +1377,14 @@
   {
    "capitulo": 10,
    "versiculo": 8,
-   "texto": "Quem cava um buraco pode cair nele; quem derruba um muro pode ser picado por uma cobra.",
+   "texto": "Quem cava um buraco pode cair nele, e quem derruba um muro pode ser picado por uma cobra.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 9,
-   "texto": "Quem arranca pedras pode se ferir com elas; quem racha lenha corre perigo.",
+   "texto": "Quem arranca pedras pode se ferir com elas, e quem racha lenha corre perigo.",
    "notas": [],
    "referencias": []
   },
@@ -1414,21 +1414,21 @@
   {
    "capitulo": 10,
    "versiculo": 13,
-   "texto": "As palavras da sua boca começam em insensatez, e a sua fala termina em loucura perversa.",
+   "texto": "O que a sua boca diz começa em insensatez e termina em loucura perversa.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 14,
-   "texto": "O insensato fala muitas palavras. Ninguém sabe o que virá, e quem lhe dirá o que virá depois dele?",
+   "texto": "O insensato fala muito. Ninguém sabe o que virá, e quem lhe dirá o que virá depois dele?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 15,
-   "texto": "O trabalho dos tolos os deixa exaustos; eles não sabem nem ir à cidade.",
+   "texto": "O trabalho dos tolos os deixa exaustos, e eles não sabem nem ir à cidade.",
    "notas": [],
    "referencias": []
   },
@@ -1449,7 +1449,7 @@
   {
    "capitulo": 10,
    "versiculo": 18,
-   "texto": "Pela preguiça, o teto cede; pelas mãos paradas, a casa tem goteiras.",
+   "texto": "Com a preguiça, o teto cede, e, com as mãos paradas, a casa tem goteiras.",
    "notas": [],
    "referencias": []
   },
@@ -1463,7 +1463,7 @@
   {
    "capitulo": 10,
    "versiculo": 20,
-   "texto": "Nem em pensamento amaldiçoe o rei, nem no quarto onde dorme amaldiçoe o rico, porque um pássaro do céu levará a sua voz, uma criatura de asas contará o que foi dito.",
+   "texto": "Nem em pensamento amaldiçoe o rei, nem no quarto em que você dorme amaldiçoe o rico, porque um pássaro do céu levará a sua voz, uma criatura de asas contará o que foi dito.",
    "notas": [],
    "referencias": []
   },
@@ -1484,21 +1484,21 @@
   {
    "capitulo": 11,
    "versiculo": 3,
-   "texto": "Se as nuvens se enchem de chuva, elas a derramam sobre a terra. Se uma árvore cai para o sul ou para o norte, no lugar onde cai, ali ela fica.",
+   "texto": "Se as nuvens se enchem de chuva, elas a derramam sobre a terra. Se uma árvore cai para o sul ou para o norte, no lugar onde cai, ali fica.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 4,
-   "texto": "Quem fica observando o vento não semeia, e quem fica olhando as nuvens não colhe.",
+   "texto": "Quem vigia o vento não semeia, e quem fica olhando as nuvens não colhe.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 5,
-   "texto": "Você não sabe qual é o caminho do vento, nem como se formam os ossos no ventre da mulher grávida. Assim também não conhece a obra de Deus, que faz tudo.",
+   "texto": "Assim como você não sabe qual é o caminho do vento, nem como se formam os ossos no ventre da mulher grávida, também não conhece a obra de Deus, que faz tudo.",
    "notas": [
     "Outra leitura: como o fôlego entra nos ossos no ventre da mulher grávida."
    ],
@@ -1507,7 +1507,7 @@
   {
    "capitulo": 11,
    "versiculo": 6,
-   "texto": "De manhã, semeie a sua semente, e à tarde não deixe a mão descansar. Porque você não sabe qual delas vai dar certo, esta ou aquela, ou se as duas serão igualmente boas.",
+   "texto": "De manhã, semeie a sua semente, e à tarde não deixe a mão descansar, porque você não sabe qual delas vai dar certo, esta ou aquela, ou se as duas serão igualmente boas.",
    "notas": [],
    "referencias": []
   },
@@ -1528,7 +1528,7 @@
   {
    "capitulo": 11,
    "versiculo": 9,
-   "texto": "Alegre-se, jovem, na sua mocidade, e que o seu coração lhe faça bem nos dias da sua juventude. Siga os caminhos do seu coração e o que os seus olhos veem. Mas saiba que, por todas essas coisas, Deus levará você a julgamento.",
+   "texto": "Alegre-se, jovem, na sua mocidade, e que o coração lhe faça bem nos dias da sua juventude. Siga os caminhos do seu coração e o que os seus olhos veem. Mas saiba que, por todas essas coisas, Deus levará você a julgamento.",
    "notas": [],
    "referencias": []
   },
@@ -1542,7 +1542,7 @@
   {
    "capitulo": 12,
    "versiculo": 1,
-   "texto": "Lembre-se do seu Criador nos dias da sua juventude, antes que venham os dias maus e cheguem os anos em que você dirá: “Não tenho prazer neles”;",
+   "texto": "Lembre-se do seu Criador nos dias da sua juventude, antes que venham os dias maus e cheguem os anos em que você dirá: “Não tenho prazer neles”,",
    "notas": [],
    "referencias": []
   },
@@ -1572,7 +1572,7 @@
   {
    "capitulo": 12,
    "versiculo": 5,
-   "texto": "Terão medo da altura e dos terrores do caminho. A amendoeira florescerá, o gafanhoto se arrastará, e a alcaparra não fará efeito. Porque o ser humano vai para a sua casa eterna, e os que choram os mortos andam pela rua.",
+   "texto": "Terão medo da altura e dos terrores do caminho. A amendoeira florescerá, o gafanhoto se arrastará, e a alcaparra não fará efeito, porque o ser humano vai para a sua casa eterna, e os que choram os mortos andam pela rua.",
    "notas": [
     "Fruto usado para abrir o apetite."
    ],
@@ -1581,7 +1581,7 @@
   {
    "capitulo": 12,
    "versiculo": 6,
-   "texto": "Lembre-se do seu Criador antes que o fio de prata se rompa e a taça de ouro se quebre, antes que o jarro se despedace junto à fonte e a roda se quebre junto ao poço;",
+   "texto": "Lembre-se do seu Criador antes que o fio de prata se rompa e a taça de ouro se quebre, antes que o jarro se despedace junto à fonte e a roda se quebre junto ao poço,",
    "notas": [
     "Estas palavras retomam 12:1; não estão no hebraico deste versículo."
    ],
@@ -1606,7 +1606,7 @@
   {
    "capitulo": 12,
    "versiculo": 9,
-   "texto": "Além de ser sábio, o Mestre ensinou conhecimento ao povo. Ele pesou, examinou e pôs em ordem muitos provérbios.",
+   "texto": "Além de ser sábio, o Mestre ensinou conhecimento ao povo. Pesou, examinou e pôs em ordem muitos provérbios.",
    "notas": [],
    "referencias": []
   },
@@ -1620,7 +1620,7 @@
   {
    "capitulo": 12,
    "versiculo": 11,
-   "texto": "As palavras dos sábios são como aguilhões; as coleções deles são como pregos bem firmes. Foram dadas por um só pastor.",
+   "texto": "As palavras dos sábios são como aguilhões, e as coleções deles, como pregos bem firmes. Foram dadas por um só pastor.",
    "notas": [
     "Varas com ponta de ferro, para tocar o gado."
    ],
@@ -1636,7 +1636,7 @@
   {
    "capitulo": 12,
    "versiculo": 13,
-   "texto": "Fim da questão; tudo foi ouvido. Tema a Deus e guarde os mandamentos dele, porque isto cabe a todos.",
+   "texto": "Fim da questão. Tudo foi ouvido. Tema a Deus e guarde os mandamentos dele, porque isto cabe a todos.",
    "notas": [
     "Hebr.: isto é todo o ser humano. Pode ser o dever de todos ou tudo o que o ser humano é."
    ],

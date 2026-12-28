@@ -39,7 +39,7 @@ Seguimos o SBLGNT, com duas exceções: 2:9 e 12:3.
 |---|---|---|
 | 1:7 | "faz dos seus anjos ventos" | Nota: "espíritos" |
 | 2:7 | "por um pouco, menor do que os anjos" | Pode ser tempo ou medida. Nota |
-| 2:11 | "têm todos uma só origem" | Em grego, "são todos de um só". Nota |
+| 2:11 | "têm todos a mesma origem" | Em grego, "são todos de um só". Nota |
 | 4:8 | "Josué" | Em grego, o mesmo nome de Jesus. Nota |
 | 4:9 | "descanso de sábado" | O grego usa aqui uma palavra própria |
 | 5:7 | "por causa da sua reverência" | Nota: "do seu temor a Deus" |
@@ -61,5 +61,5 @@ Seguimos o SBLGNT, com duas exceções: 2:9 e 12:3.
 
 - **"Pois" perdido** em 2:8, 3:16, 5:1, 6:13, 7:1, 7:13, 8:8, 10:1 e 12:3. O argumento depende dessa ligação.
 - **Finalidade que parecia resultado:** 6:12, 6:18, 9:15 e 13:17.
-- **Medida que parecia causa:** 7:20-22, "na mesma medida".
+- **Medida que parecia causa:** 7:20-22, "nessa mesma medida".
 - **Imagens que voltaram:** 7:5 e 10 (o corpo de Abraão), 12:2 ("desprezando a vergonha"), 12:14 ("corram atrás da paz").

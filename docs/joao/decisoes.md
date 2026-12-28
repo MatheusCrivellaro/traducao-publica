@@ -14,7 +14,7 @@ Seguimos o SBLGNT. Estes são os lugares mais importantes em que ele difere do N
 | 7:53–8:11 | entre colchetes, com nota | O SBLGNT não o traz no texto. Foi traduzido do aparato dele, onde está o grego da edição Robinson-Pierpont |
 | 8:11 | "não a julgo" | "não a condeno", outros manuscritos. Nota |
 | 10:29 | "O meu Pai […] é maior do que todos" | "O que o meu Pai me deu é maior do que tudo", NA28. Nota |
-| 13:26 | "molhou o pedaço de pão e o deu" | "molhou, pegou e deu", NA28 |
+| 13:26 | "molhou o pão e o deu" | "molhou, pegou e deu", NA28 |
 | 14:7 | "Se vocês me conhecessem, conheceriam" | "Se vocês me conhecem, conhecerão", NA28. Nota |
 
 7:53–8:11 é uma exceção ao texto-base, como a doxologia de Romanos. A história falta nos manuscritos mais antigos, mas quase toda Bíblia a traz, e muita gente a procura.

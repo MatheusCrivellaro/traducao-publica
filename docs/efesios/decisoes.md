@@ -17,10 +17,10 @@ Em 1:1, "em Éfeso" está entre colchetes no SBLGNT, porque falta em manuscritos
 
 | Passagem | No texto | Motivo |
 |---|---|---|
-| 1:3-14; 1:15-23; 3:1-13; 4:11-16 | várias frases | No grego são frases únicas e muito longas. Dividimos, com "nele", "em Cristo" e "isso é para que" segurando a ligação |
+| 1:3-14; 1:15-23; 3:1-13; 4:11-16 | várias frases | No grego são frases únicas e muito longas. Dividimos, com "nele", "em Cristo" e "é para que" segurando a ligação |
 | 1:3, 20; 2:6; 3:10; 6:12 | nas regiões celestes | A mesma expressão nas cinco vezes |
 | 1:4-5 | "Em amor, ele nos destinou" | "Em amor" pode ligar-se ao que vem antes. Nota |
-| 1:10 | "reunir em Cristo todas as coisas" | O verbo é "resumir em um ponto principal". Nota |
+| 1:10 | "reunindo em Cristo todas as coisas" | O verbo é "resumir em um ponto principal". Nota |
 | 1:11 | "recebemos a nossa parte na herança" | Pode ser "fomos escolhidos como herança". Nota |
 | 1:10; 3:2, 9 | realizar, administração, "como se realiza" | οἰκονομία não cabe em uma só palavra nas três frases |
 | 2:12, 19 | cidadania, concidadãos | A ligação existe no grego |
@@ -35,7 +35,7 @@ Em 1:1, "em Éfeso" está entre colchetes no SBLGNT, porque falta em manuscritos
 
 ## Iguais a outros livros
 
-Efésios e Colossenses têm muitas frases iguais em grego, e elas ficaram iguais em português: o resgate (1:7 e Colossenses 1:14), o "velho homem" e o "novo homem" (4:22-24 e 3:9-10), salmos, hinos e cânticos (5:19 e 3:16), as instruções da casa (5:22–6:9 e 3:18–4:1), "aproveitem bem o tempo" (5:16 e 4:5) e a notícia sobre Tíquico (6:21-22 e 4:7-8).
+Efésios e Colossenses têm muitas frases iguais em grego, e elas ficaram iguais em português: o resgate (1:7 e Colossenses 1:14), o "velho homem" e o "novo homem" (4:22-24 e 3:9-10), salmos, hinos e cânticos (5:19 e 3:16), as instruções da casa (5:22–6:9 e 3:18–4:1), "aproveitar bem o tempo" (5:16 e 4:5) e a notícia sobre Tíquico (6:21-22 e 4:7-8).
 
 ## O que a conferência mudou
 

@@ -19,7 +19,7 @@
 | 1:8 | "ao lugar de Nínive" | O hebraico diz "dela"; nota |
 | 1:11, 14; 2:1 | "Nínive", "rei da Assíria" | O hebraico só diz "você"; o nome ajuda quem ouve; nota |
 | 2:7 | "Está decidido" | Pode ser o nome de uma rainha; nota |
-| 3:8 | "fazia do mar a sua muralha" | Hebraico tradicional |
+| 3:8 | "o mar por muralha" | Hebraico tradicional |
 
 O acróstico incompleto de 1:2-8 não é imitado; uma nota avisa.
 

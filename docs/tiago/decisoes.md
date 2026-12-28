@@ -6,7 +6,7 @@ O [método](../metodo.md) e o [glossário](../glossario.md) valem aqui como em t
 
 Seguimos o SBLGNT. Em 2:20, muitos manuscritos trazem "está morta" em vez de "não serve para nada". Nota.
 
-Em 5:3, a pontuação do SBLGNT liga "como fogo" a "juntaram tesouros". Preferimos ligar à frase anterior, que fica mais clara: "comerá a carne de vocês como fogo". A outra leitura está em nota.
+Em 5:3, a pontuação do SBLGNT liga "como fogo" a "juntaram tesouros". Preferimos ligar à frase anterior, que fica mais clara: "comerá a sua carne como fogo". A outra leitura está em nota.
 
 ## Escolhas difíceis
 
@@ -35,7 +35,7 @@ Em 5:3, a pontuação do SBLGNT liga "como fogo" a "juntaram tesouros". Preferim
 
 ## O que a conferência mudou
 
-- "Pois" voltou em 2:2; "mas", em 1:26.
+- "Mas" voltou em 1:26.
 - 2:14 ganhou "essa"; 2:19 passou a "Deus é um só".
 - 5:14: orar "sobre ele", como no grego, e não "por ele".
 - A mancha de 1:27 e de 3:6 voltou a ser a mesma imagem.

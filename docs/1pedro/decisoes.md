@@ -34,5 +34,5 @@ Seguimos o SBLGNT. Em 1:22, alguns manuscritos trazem "coração puro"; em 3:18,
 
 - **Finalidade que parecia resultado:** 2:12, 3:1 e 3:16 voltaram a "para que".
 - 1:7 e 1:11-12 foram refeitos para se entenderem na primeira leitura.
-- "Mas" voltou em 2:16 e "pois" em 4:15.
+- "Mas" voltou em 2:16.
 - Saíram reforços sem apoio no grego: "muito mais preciosa" (1:7), "no mundo inteiro" (5:9).

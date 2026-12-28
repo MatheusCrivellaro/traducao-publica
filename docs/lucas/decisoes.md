@@ -13,7 +13,7 @@ Seguimos o SBLGNT. Estes são os lugares mais importantes em que os manuscritos 
 | 10:39 | "aos pés de Jesus" | "do Senhor". Nota |
 | 10:42 | "poucas são necessárias, ou uma só" | "uma só é necessária". Nota |
 | 11:2-4 | a forma curta da oração | Muitos manuscritos completam com as palavras de Mateus |
-| 14:5 | "o filho ou o boi" | "o jumento". Nota |
+| 14:5 | "o seu filho ou o seu boi" | "o jumento". Nota |
 | 15:16 | "encher a barriga" | "matar a fome". Nota |
 | 22:19-20 | "que é dado por vocês… derramado por vocês", entre colchetes | Falta em poucos manuscritos. Nota |
 | 22:43-44 | o anjo e o suor estão no texto | Faltam em alguns dos manuscritos mais antigos. Nota |

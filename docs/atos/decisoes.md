@@ -63,7 +63,7 @@ Os capítulos 9, 22 e 26 repetem frases e trazem diferenças. Onde o grego é ig
 ## O que a conferência mudou
 
 - **Ligações perdidas:** "pois", "mas" e "então" voltaram em mais de trinta lugares, como 2:15, 3:14, 8:39, 12:24, 22:22 e 27:34.
-- **Imagens que voltaram:** "os pés dos que sepultaram" (5:9), "o empurraram para longe" (7:39), "abriu a boca" (8:35), "com o braço levantado" (13:17).
+- **Imagens que voltaram:** "os pés dos que sepultaram" (5:9), "empurraram-no para longe" (7:39), "com o braço levantado" (13:17).
 - **Tentativa que parecia resultado:** "procurava convencer" (13:43; 18:4; 19:8).
 - **Repetições:** "pareceu bem" três vezes em 15:22-28; "saído" em 16:18-19.
 - **Frases embaraçadas:** 1:21-22, 7:44, 13:38-39, 19:33 e 25:21 foram refeitas.

@@ -20,7 +20,7 @@ Traduzido três vezes, do zero, para testar o [método para o hebraico](../metod
 | Lugar | Escolha | Razão |
 |---|---|---|
 | 1:2 | "porque a maldade" | כי pode ser "que" (a mensagem) ou "porque" (o motivo). A mensagem de 3:4 não fala da maldade |
-| 1:6 | "esse deus", minúsculo | Quem fala é um pagão |
+| 1:6 | "ao seu deus", minúsculo | Quem fala é um pagão |
 | 1:14 | "por tirarmos a vida" | O hebraico diz "pela vida deste homem", que em português não se entende |
 | 2:2 | "mundo dos mortos" | *Sheol*, como ᾅδης no Novo Testamento |
 | 2:5 | "até a garganta" | *Nefesh* no sentido concreto; "vida" em nota |

@@ -1,6 +1,6 @@
 {
  "traducao": "Tradução Pública",
- "versao": "0.1",
+ "versao": "0.2",
  "licenca": "CC0 1.0",
  "idioma": "pt-BR",
  "livro": "Lamentações",
@@ -9,7 +9,7 @@
   {
    "capitulo": 1,
    "versiculo": 1,
-   "texto": "Como está sentada sozinha a cidade antes cheia de gente! Ficou como viúva a que era grande entre as nações. A princesa entre as províncias foi posta em trabalhos forçados.",
+   "texto": "Como está sentada sozinha a cidade antes cheia de gente! Ficou como viúva a que era grande entre as nações. A princesa entre as províncias foi sujeita a trabalhos forçados.",
    "notas": [
     "Nos capítulos 1, 2 e 4, cada versículo começa com uma letra do alfabeto hebraico, em ordem. No capítulo 3, são três versículos para cada letra. Nos capítulos 2 a 4, duas letras aparecem em ordem trocada."
    ],
@@ -18,7 +18,7 @@
   {
    "capitulo": 1,
    "versiculo": 2,
-   "texto": "Ela chora e chora, de noite, com lágrimas nas faces. Entre todos os que a amavam, não há quem a console. Todos os seus amigos a traíram, tornaram-se seus inimigos.",
+   "texto": "Ela chora e chora, de noite, com lágrimas nas faces. Entre todos os que a amavam, não há quem a console. Todos os seus amigos a traíram e se tornaram seus inimigos.",
    "notas": [],
    "referencias": []
   },
@@ -34,21 +34,21 @@
   {
    "capitulo": 1,
    "versiculo": 4,
-   "texto": "Os caminhos de Sião estão de luto, porque ninguém vem à festa. Todas as suas portas estão desoladas, os seus sacerdotes gemem. As suas virgens sofrem, e ela mesma está na amargura.",
+   "texto": "Os caminhos de Sião estão de luto, porque ninguém vem à festa. Todas as suas portas estão desoladas, os seus sacerdotes gemem, as suas virgens sofrem, e ela mesma está na amargura.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 5,
-   "texto": "Os seus adversários passaram a dominar, os seus inimigos vivem tranquilos, porque o SENHOR a fez sofrer por causa das suas muitas transgressões. As suas crianças foram para o cativeiro empurradas pelo adversário.",
+   "texto": "Os seus adversários passaram a dominar, os seus inimigos vivem tranquilos, porque o SENHOR a fez sofrer pelas suas muitas transgressões. As suas crianças foram para o cativeiro empurradas pelo adversário.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 6,
-   "texto": "Da filha de Sião se foi todo o seu esplendor. Os seus príncipes ficaram como cervos que não encontram pasto; foram embora sem forças, à frente de quem os perseguia.",
+   "texto": "Da filha de Sião se foi todo o seu esplendor. Os seus príncipes ficaram como cervos que não encontram pasto. Foram embora sem forças, à frente de quem os perseguia.",
    "notas": [
     "Modo poético de falar da cidade e do seu povo como uma mulher. O mesmo vale para “filha de Judá” e “filha do meu povo”."
    ],
@@ -57,7 +57,7 @@
   {
    "capitulo": 1,
    "versiculo": 7,
-   "texto": "Nos dias da sua aflição e das suas andanças, Jerusalém se lembra de todos os tesouros que eram seus desde os tempos antigos. Quando o seu povo caiu nas mãos do adversário, não havia quem a ajudasse. Os adversários a viram e riram da ruína dela.",
+   "texto": "Nos dias da sua aflição e das suas andanças, Jerusalém se lembra de todos os tesouros que eram seus desde os tempos antigos. Quando o seu povo caiu nas mãos do adversário, não havia quem a ajudasse. Os adversários a viram e riram da sua ruína.",
    "notas": [],
    "referencias": []
   },
@@ -73,7 +73,7 @@
   {
    "capitulo": 1,
    "versiculo": 9,
-   "texto": "A sua impureza está na barra das suas saias; ela não pensou no que viria. Caiu de modo espantoso, e não há quem a console. “Vê, SENHOR, a minha aflição, porque o inimigo se engrandeceu.”",
+   "texto": "A sua impureza está na barra das suas saias, e ela não pensou no que viria. Caiu de modo espantoso, e não há quem a console. “Vê, SENHOR, a minha aflição, porque o inimigo se engrandeceu.”",
    "notas": [],
    "referencias": []
   },
@@ -131,21 +131,21 @@
   {
    "capitulo": 1,
    "versiculo": 16,
-   "texto": "Por estas coisas eu choro; dos meus olhos, dos meus olhos corre água, porque está longe de mim quem me console, quem restaure as minhas forças. Os meus filhos estão desolados, porque o inimigo venceu.”",
+   "texto": "Por estas coisas eu choro, e dos meus olhos, dos meus olhos corre água, porque está longe de mim quem me console, quem restaure as minhas forças. Os meus filhos estão desolados, porque o inimigo venceu.”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 17,
-   "texto": "Sião estende as mãos; não há quem a console. O SENHOR deu ordem contra Jacó: que os seus vizinhos se tornassem seus adversários. Jerusalém se tornou coisa impura entre eles.",
+   "texto": "Sião estende as mãos, e não há quem a console. O SENHOR ordenou contra Jacó que os seus vizinhos se tornassem seus adversários. Jerusalém se tornou coisa impura entre eles.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 18,
-   "texto": "“O SENHOR é justo, pois eu me rebelei contra a sua ordem. Ouçam, todos os povos, e vejam a minha dor: as minhas virgens e os meus jovens foram para o cativeiro.",
+   "texto": "“O SENHOR é justo, pois eu me rebelei contra a sua ordem. Ouçam, todos os povos, e vejam a minha dor. As minhas virgens e os meus jovens foram para o cativeiro.",
    "notas": [],
    "referencias": []
   },
@@ -159,14 +159,14 @@
   {
    "capitulo": 1,
    "versiculo": 20,
-   "texto": "Vê, SENHOR, como estou angustiada! As minhas entranhas fervem. O coração se revira dentro de mim, porque, de fato, me rebelei. Lá fora, a espada me tirou os filhos; dentro de casa, só há morte.",
+   "texto": "Vê, SENHOR, como estou angustiada! As minhas entranhas fervem. O coração se revira dentro de mim, porque, de fato, me rebelei. Lá fora, a espada me tirou os filhos, e dentro de casa só há morte.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 21,
-   "texto": "Ouviram que estou gemendo; não há quem me console. Todos os meus inimigos ouviram falar do meu mal e se alegraram, porque foste tu que o fizeste. Faze vir o dia que anunciaste, e que eles fiquem como eu!",
+   "texto": "Ouviram que estou gemendo, e não há quem me console. Todos os meus inimigos ouviram falar do meu mal e se alegraram, porque foste tu que o fizeste. Faze vir o dia que anunciaste, e que eles fiquem como eu!",
    "notas": [
     "Ou: Fizeste vir o dia que anunciaste"
    ],
@@ -175,7 +175,7 @@
   {
    "capitulo": 1,
    "versiculo": 22,
-   "texto": "Que toda a maldade deles chegue à tua presença. Trata-os como me trataste por causa de todas as minhas transgressões. Porque os meus gemidos são muitos, e o meu coração está doente.”",
+   "texto": "Que toda a maldade deles chegue à tua presença. Trata-os como me trataste por causa de todas as minhas transgressões, porque os meus gemidos são muitos, e o meu coração está doente.”",
    "notas": [],
    "referencias": []
   },
@@ -214,7 +214,7 @@
   {
    "capitulo": 2,
    "versiculo": 5,
-   "texto": "O Senhor se tornou como um inimigo: engoliu Israel. Engoliu todos os seus palácios, destruiu as suas fortalezas e multiplicou, na filha de Judá, o choro e o lamento.",
+   "texto": "O Senhor se tornou como um inimigo e engoliu Israel. Engoliu todos os seus palácios, destruiu as suas fortalezas e multiplicou, na filha de Judá, o choro e o lamento.",
    "notas": [],
    "referencias": []
   },
@@ -237,14 +237,14 @@
   {
    "capitulo": 2,
    "versiculo": 8,
-   "texto": "O SENHOR planejou destruir a muralha da filha de Sião. Estendeu o cordel de medir e não recolheu a mão que engolia. Pôs de luto o baluarte e a muralha; juntos, eles definharam.",
+   "texto": "O SENHOR planejou destruir a muralha da filha de Sião. Estendeu o cordel de medir e não recolheu a mão que engolia. Pôs de luto o baluarte e a muralha, e juntos eles definharam.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 9,
-   "texto": "As portas dela afundaram na terra; ele despedaçou e quebrou as trancas. O rei e os príncipes estão entre as nações; não há lei. Também os profetas dela já não recebem visão do SENHOR.",
+   "texto": "As portas dela afundaram na terra, e ele despedaçou e quebrou as trancas. O rei e os príncipes estão entre as nações, e não há lei. Também os profetas dela já não recebem visão do SENHOR.",
    "notas": [],
    "referencias": []
   },
@@ -269,14 +269,14 @@
   {
    "capitulo": 2,
    "versiculo": 12,
-   "texto": "Eles dizem às mães: “Onde há trigo e vinho?”, enquanto desfalecem como feridos nas praças da cidade, enquanto a vida deles se derrama no colo das mães.",
+   "texto": "Eles dizem às mães: “Onde há trigo e vinho?”, desfalecendo como feridos nas praças da cidade, enquanto a vida deles se derrama no colo das mães.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 13,
-   "texto": "O que posso dizer a você? Com quem comparar você, filha de Jerusalém? A quem igualar você, para lhe dar consolo, virgem filha de Sião? Pois a sua ruína é grande como o mar. Quem pode curar você?",
+   "texto": "O que posso lhe dizer? A quem comparar você, filha de Jerusalém? A quem igualar você, para lhe dar consolo, virgem filha de Sião? Pois a sua ruína é grande como o mar. Quem pode curar você?",
    "notas": [
     "Hebr.: Que testemunho lhe darei?"
    ],
@@ -308,7 +308,7 @@
   {
    "capitulo": 2,
    "versiculo": 17,
-   "texto": "O SENHOR fez o que tinha decidido, cumpriu a sua palavra, que ordenou desde os tempos antigos: derrubou sem pena. Fez o inimigo se alegrar contra você, aumentou a força dos seus adversários.",
+   "texto": "O SENHOR fez o que tinha decidido, cumpriu a sua palavra, que ordenou desde os tempos antigos. Derrubou sem pena, fez o inimigo se alegrar contra você e aumentou a força dos seus adversários.",
    "notas": [],
    "referencias": []
   },
@@ -331,7 +331,7 @@
   {
    "capitulo": 2,
    "versiculo": 20,
-   "texto": "“Vê, SENHOR, e olha: a quem trataste assim? Devem mulheres comer os próprios filhos, as crianças que embalaram? Devem sacerdote e profeta ser mortos no santuário do Senhor?",
+   "texto": "“Vê, SENHOR, e olha a quem trataste assim! Devem mulheres comer os próprios filhos, as crianças que embalaram? Devem sacerdote e profeta ser mortos no santuário do Senhor?",
    "notas": [
     "Hebr.: o seu fruto, isto é, o fruto do ventre."
    ],
@@ -364,14 +364,14 @@
   {
    "capitulo": 3,
    "versiculo": 2,
-   "texto": "A mim ele levou e fez andar nas trevas, e não na luz.",
+   "texto": "Foi a mim que ele levou e fez andar nas trevas, e não na luz.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 3,
-   "texto": "Só contra mim ele vira a mão, vez após vez, o dia todo.",
+   "texto": "É só contra mim que ele vira a mão, vez após vez, o dia todo.",
    "notas": [],
    "referencias": []
   },
@@ -399,7 +399,7 @@
   {
    "capitulo": 3,
    "versiculo": 7,
-   "texto": "Ele me fechou com um muro, e não posso sair; fez pesar as minhas correntes.",
+   "texto": "Ele me fechou com um muro, e não posso sair. Fez pesar as minhas correntes.",
    "notas": [],
    "referencias": []
   },
@@ -427,7 +427,7 @@
   {
    "capitulo": 3,
    "versiculo": 11,
-   "texto": "Desviou os meus caminhos e me despedaçou; deixou-me desolado.",
+   "texto": "Desviou os meus caminhos, me despedaçou e me deixou desolado.",
    "notas": [],
    "referencias": []
   },
@@ -508,7 +508,7 @@
   {
    "capitulo": 3,
    "versiculo": 22,
-   "texto": "é pelo amor leal do SENHOR que não fomos consumidos, porque a sua compaixão não chega ao fim;",
+   "texto": "é pelo amor leal do SENHOR que não fomos consumidos, porque a sua compaixão não chega ao fim",
    "notas": [
     "Algumas traduções antigas: o amor leal do SENHOR não se acaba."
    ],
@@ -517,7 +517,7 @@
   {
    "capitulo": 3,
    "versiculo": 23,
-   "texto": "ela é nova a cada manhã. Grande é a tua fidelidade!",
+   "texto": "e é nova a cada manhã. Grande é a tua fidelidade!",
    "notas": [],
    "referencias": []
   },
@@ -580,14 +580,14 @@
   {
    "capitulo": 3,
    "versiculo": 32,
-   "texto": "Pois, ainda que faça sofrer, ele terá compaixão, conforme a grandeza do seu amor leal.",
+   "texto": "Pois, ainda que faça sofrer, ele terá compaixão, conforme a grandeza do seu amor leal,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 33,
-   "texto": "Porque não é de coração que ele aflige e faz sofrer o ser humano.",
+   "texto": "porque não é de coração que ele aflige e faz sofrer o ser humano.",
    "notas": [],
    "referencias": []
   },
@@ -617,7 +617,7 @@
   {
    "capitulo": 3,
    "versiculo": 37,
-   "texto": "Quem pode falar, e acontecer, se o Senhor não ordenou?",
+   "texto": "Quem fala, e acontece, se o Senhor não ordenou?",
    "notas": [],
    "referencias": []
   },
@@ -703,7 +703,7 @@
   {
    "capitulo": 3,
    "versiculo": 49,
-   "texto": "Os meus olhos vertem água e não param, não há trégua,",
+   "texto": "Os meus olhos vertem água sem parar, sem trégua,",
    "notas": [],
    "referencias": []
   },
@@ -775,21 +775,21 @@
   {
    "capitulo": 3,
    "versiculo": 59,
-   "texto": "Viste, SENHOR, a injustiça que me fizeram; faze-me justiça!",
+   "texto": "Viste, SENHOR, a injustiça que me fizeram. Faze-me justiça!",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 60,
-   "texto": "Viste toda a vingança deles, todos os planos deles contra mim.",
+   "texto": "Viste toda a vingança deles, todos os seus planos contra mim.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 61,
-   "texto": "Ouviste as afrontas deles, SENHOR, todos os planos deles contra mim,",
+   "texto": "Ouviste as afrontas deles, SENHOR, todos os seus planos contra mim,",
    "notas": [],
    "referencias": []
   },
@@ -819,7 +819,7 @@
   {
    "capitulo": 3,
    "versiculo": 65,
-   "texto": "Dá-lhes um coração endurecido; caia sobre eles a tua maldição.",
+   "texto": "Dá-lhes um coração endurecido, e que caia sobre eles a tua maldição.",
    "notas": [
     "O sentido da expressão hebraica é incerto."
    ],
@@ -893,7 +893,7 @@
   {
    "capitulo": 4,
    "versiculo": 8,
-   "texto": "O aspecto deles ficou mais escuro que a fuligem; nas ruas, ninguém os reconhece. A pele encolheu sobre os ossos, ficou seca como madeira.",
+   "texto": "O aspecto deles ficou mais escuro que a fuligem, e nas ruas ninguém os reconhece. A pele encolheu sobre os ossos, ficou seca como madeira.",
    "notas": [],
    "referencias": []
   },
@@ -923,7 +923,7 @@
   {
    "capitulo": 4,
    "versiculo": 12,
-   "texto": "Não acreditavam os reis da terra, nem morador nenhum do mundo, que o adversário e o inimigo entrariam pelas portas de Jerusalém.",
+   "texto": "Os reis da terra não acreditavam, nem morador nenhum do mundo, que o adversário e o inimigo entrariam pelas portas de Jerusalém.",
    "notas": [],
    "referencias": []
   },
@@ -951,7 +951,7 @@
   {
    "capitulo": 4,
    "versiculo": 16,
-   "texto": "O próprio SENHOR os espalhou; ele não olhará mais para eles. Ninguém respeitou o rosto dos sacerdotes nem teve misericórdia dos anciãos.",
+   "texto": "O próprio SENHOR os espalhou e não olhará mais para eles. Ninguém respeitou o rosto dos sacerdotes nem teve misericórdia dos anciãos.",
    "notas": [
     "Hebr.: O rosto do SENHOR."
    ],
@@ -999,14 +999,14 @@
   {
    "capitulo": 4,
    "versiculo": 22,
-   "texto": "Filha de Sião, a sua culpa chegou ao fim; Deus não a levará mais para o exílio. Filha de Edom, ele castigará a sua culpa e porá a descoberto os seus pecados.",
+   "texto": "Filha de Sião, a sua culpa chegou ao fim, e Deus não a levará mais para o exílio. Filha de Edom, ele castigará a sua culpa e porá a descoberto os seus pecados.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 1,
-   "texto": "Lembra-te, SENHOR, do que nos aconteceu; olha e vê a nossa afronta.",
+   "texto": "Lembra-te, SENHOR, do que nos aconteceu. Olha e vê a nossa afronta.",
    "notas": [],
    "referencias": []
   },
@@ -1020,21 +1020,21 @@
   {
    "capitulo": 5,
    "versiculo": 3,
-   "texto": "Ficamos órfãos, sem pai; as nossas mães são como viúvas.",
+   "texto": "Ficamos órfãos, sem pai, e as nossas mães são como viúvas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 4,
-   "texto": "A nossa água, nós a bebemos por dinheiro; a nossa lenha, nós a pagamos.",
+   "texto": "Pagamos para beber a nossa água, e a nossa lenha nos custa dinheiro.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 5,
-   "texto": "Os que nos perseguem estão em cima de nós; estamos exaustos e não nos dão descanso.",
+   "texto": "Os que nos perseguem estão em cima de nós. Estamos exaustos, e não nos dão descanso.",
    "notas": [
     "Hebr.: Sobre o nosso pescoço somos perseguidos."
    ],
@@ -1050,14 +1050,14 @@
   {
    "capitulo": 5,
    "versiculo": 7,
-   "texto": "Os nossos pais pecaram e já não existem; nós carregamos as culpas deles.",
+   "texto": "Os nossos pais pecaram e já não existem, e nós carregamos as culpas deles.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 8,
-   "texto": "Escravos nos dominam; não há quem nos livre das mãos deles.",
+   "texto": "Escravos nos dominam, e não há quem nos livre das mãos deles.",
    "notas": [],
    "referencias": []
   },
@@ -1085,7 +1085,7 @@
   {
    "capitulo": 5,
    "versiculo": 12,
-   "texto": "Pelas mãos deles, príncipes foram pendurados; o rosto dos anciãos não foi honrado.",
+   "texto": "Pelas mãos deles, príncipes foram pendurados, e o rosto dos anciãos não foi honrado.",
    "notas": [],
    "referencias": []
   },
@@ -1108,7 +1108,7 @@
   {
    "capitulo": 5,
    "versiculo": 15,
-   "texto": "Acabou a alegria do nosso coração; a nossa dança virou luto.",
+   "texto": "Acabou a alegria do nosso coração, a nossa dança virou luto.",
    "notas": [],
    "referencias": []
   },
@@ -1122,14 +1122,14 @@
   {
    "capitulo": 5,
    "versiculo": 17,
-   "texto": "Por isto o nosso coração está doente, por estas coisas os nossos olhos escureceram:",
+   "texto": "Por isto o nosso coração está doente, por estas coisas os nossos olhos escureceram,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 18,
-   "texto": "pelo monte Sião, que está desolado; raposas andam por ele.",
+   "texto": "pelo monte Sião, que está desolado, onde andam raposas.",
    "notas": [
     "Ou: chacais"
    ],
@@ -1145,7 +1145,7 @@
   {
    "capitulo": 5,
    "versiculo": 20,
-   "texto": "Por que nos esqueces sem fim, nos abandonas por tanto tempo?",
+   "texto": "Por que nos esqueces para sempre e nos abandonas por tanto tempo?",
    "notas": [],
    "referencias": []
   },

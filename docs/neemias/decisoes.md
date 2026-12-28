@@ -22,7 +22,7 @@
 | 3:8; 4:2 | "restauraram" | O verbo hebraico costuma ser "deixar"; aqui o sentido é discutido; nota |
 | 4:5 | "provocaram a tua ira" | O hebraico não diz quem foi provocado; alternativa |
 | 4:23 | "até junto da água" | Hebraico incerto; nota |
-| 5:18 | "se preparava para mim" | O hebraico não fala de custo |
+| 5:18 | "se preparavam para mim" | O hebraico não fala de custo |
 | 7:6-73 | Igual a Esdras 2 | Só muda onde o hebraico muda; números não ajustados |
 | 8:8 | "com clareza" | Também pode ser "parte por parte" ou "traduzindo"; nota |
 | 9:5-37 | "deles", "dela" | Na oração, "seu" podia parecer "de Deus" |

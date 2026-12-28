@@ -28,8 +28,8 @@ Seguimos o SBLGNT. Estes são os lugares em que ele difere do NA28 e a diferenç
 
 ## O que a conferência mudou
 
-- **Ligações perdidas:** "mas" (1:8), "pois" (2:14), "porque" (2:18), "então" (4:1).
+- **Ligações perdidas:** "mas" (1:8), "de fato" (2:14), "porque" (2:18), "então" (4:1).
 - **Agente trocado:** em 2:2, quem teve coragem foram eles.
 - **Passivo virado em ativo:** 2:4 e 3:1.
 - **Palavras iguais para verbos diferentes:** "viver com sossego" (4:11) e "vivam em paz" (5:13); "pedimos" (5:12) e "encorajamos" (5:14).
-- **"Para que" virado em outro pedido:** 3:13.
+- **Finalidade virada em outro pedido:** 3:13.

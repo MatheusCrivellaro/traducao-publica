@@ -23,7 +23,7 @@ Seguimos o SBLGNT. Estes são os lugares em que ele difere do NA28 e a diferenç
 | 2:15 | "maneja corretamente" | O grego diz "corta reto". Nota |
 | 2:20-21 | vaso para honra, para desonra | Como em Romanos 9:21 |
 | 2:26 | "que os capturou para fazerem a vontade dele" | Não é claro de quem é a vontade. Nota |
-| 3:13 | "avançarão para o pior" | O mesmo verbo de 2:16 e 3:9, com ironia |
+| 3:13 | "avançarão de mal a pior" | O mesmo verbo de 2:16 e 3:9, com ironia |
 | 3:15-16 | escritos sagrados, Escritura | São palavras diferentes em grego |
 | 3:16 | "soprada por Deus" | É o que a palavra diz. "Inspirada" vai em nota, com a outra construção da frase |
 | 4:6 | derramado como oferta de bebida | A imagem de Filipenses 2:17. Nota |

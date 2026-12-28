@@ -21,7 +21,7 @@ A tabela cobre os lugares em que o aparato do SBLGNT registra leitura diferente 
 | 7:20 | θέλω | + ἐγώ | Ênfase |
 | 7:25 | χάρις | χάρις δέ | Nenhum |
 | 8:11a | ἐκ νεκρῶν Χριστὸν Ἰησοῦν | Χριστὸν ἐκ νεκρῶν | "Cristo Jesus" em vez de "Cristo" |
-| 8:11b | διὰ τὸ ἐνοικοῦν… πνεῦμα | διὰ τοῦ ἐνοικοῦντος… πνεύματος | "por causa do Espírito dele" em vez de "por meio do". **Nota** |
+| 8:11b | διὰ τὸ ἐνοικοῦν… πνεῦμα | διὰ τοῦ ἐνοικοῦντος… πνεύματος | "por causa desse mesmo Espírito" em vez de "por meio do". **Nota** |
 | 8:14 | υἱοί εἰσιν θεοῦ | υἱοὶ θεοῦ εἰσιν | Nenhum (ordem) |
 | 8:34 | Χριστός | + Ἰησοῦς | "Cristo" em vez de "Cristo Jesus" |
 | 10:3 | ἰδίαν | + δικαιοσύνην | Nenhum; "justiça" fica implícita |

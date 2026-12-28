@@ -1,4 +1,4 @@
-\id SNG Tradução Pública, português do Brasil, versão 0.1, CC0 1.0
+\id SNG Tradução Pública, português do Brasil, versão 0.2, CC0 1.0
 \usfm 3.0
 \ide UTF-8
 \h Cântico dos Cânticos
@@ -11,17 +11,17 @@
 \v 1 O Cântico dos Cânticos,\f + \fr 1.1 \ft Isto é, o mais belo dos cânticos.\f* de Salomão.\f + \fr 1.1 \ft Ou: \fqa para Salomão\ft , ou \fqa sobre Salomão\ft .\f*
 \s1 A amada\f + \fr 1.1 \ft Os títulos que dizem quem fala são nossos. O hebraico em geral o mostra pelas formas masculinas e femininas; em alguns lugares há dúvida.\f*
 \q1
-\v 2 Que ele me beije com os beijos da sua boca!
-\q2 Porque as suas carícias\f + \fr 1.2 \ft Ou: \fqa o seu amor\ft . A palavra hebraica fala do amor físico. A amada passa de “ele” para “você”, mas o homem é o mesmo.\f* são melhores que o vinho.
+\v 2 Que ele me beije com os beijos da sua boca,
+\q2 porque as suas carícias\f + \fr 1.2 \ft Ou: \fqa o seu amor\ft . A palavra hebraica fala do amor físico. A amada passa de “ele” para “você”, mas o homem é o mesmo.\f* são melhores que o vinho!
 \q1
-\v 3 É bom o perfume dos seus óleos;
-\q2 óleo derramado é o seu nome.
+\v 3 É bom o perfume dos seus óleos,
+\q2 e o seu nome é óleo derramado.
 \q2 Por isso as jovens amam você.
 \q1
 \v 4 Puxe-me atrás de você, vamos correr!
 \q2 O rei me levou aos seus quartos.
 \q1 Vamos festejar e nos alegrar com você,
-\q2 vamos lembrar as suas carícias mais que o vinho.
+\q2 lembrar as suas carícias mais que o vinho.
 \q2 Com razão elas amam você.
 \b
 \q1
@@ -33,13 +33,13 @@
 \v 6 Não fiquem me olhando por eu ser escura,
 \q2 porque o sol me queimou.
 \q1 Os filhos da minha mãe se iraram contra mim
-\q2 e me puseram para guardar as vinhas;
-\q2 a minha própria vinha\f + \fr 1.6 \ft A vinha é aqui também imagem da própria moça; ver 8:12.\f* não guardei.
+\q2 e me puseram para guardar as vinhas.
+\q2 A minha própria vinha\f + \fr 1.6 \ft A vinha é aqui também imagem da própria moça; ver 8:12.\f* eu não guardei.
 \b
 \q1
-\v 7 Conte-me, você que a minha alma ama:
-\q2 onde você pastoreia?
-\q2 Onde faz o rebanho descansar ao meio-dia?
+\v 7 Conte-me, você que a minha alma ama,
+\q2 onde pastoreia,
+\q2 onde faz o rebanho descansar ao meio-dia.
 \q1 Por que eu seria como a mulher que se cobre com véu\f + \fr 1.7 \ft Podia ser tomada por prostituta (Gênesis 38:14-15). Algumas traduções antigas: \fqa como quem anda sem rumo\ft .\f*
 \q2 junto aos rebanhos dos seus companheiros?
 \s1 As amigas
@@ -51,11 +51,11 @@
 \q2 junto às tendas dos pastores.
 \s1 O amado
 \q1
-\v 9 A uma égua entre os carros do faraó
-\q2 eu comparo você, minha querida.
+\v 9 Eu comparo você, minha querida,
+\q2 a uma égua entre os carros do faraó.
 \q1
-\v 10 As suas faces são belas entre os pendentes,
-\q2 e o seu pescoço, entre os colares.
+\v 10 As suas faces são belas com os pendentes,
+\q2 e o seu pescoço, com os colares.
 \q1
 \v 11 Pendentes de ouro faremos para você,
 \q2 com contas de prata.
@@ -78,7 +78,7 @@
 \q1
 \v 16 Você é lindo, meu amado,
 \q2 e encantador!
-\q2 O nosso leito é verde;
+\q2 O nosso leito é verde,
 \q1
 \v 17 as vigas da nossa casa são cedros,
 \q2 e o nosso teto, ciprestes.
@@ -108,9 +108,9 @@
 \q2 e o direito me abraça.
 \b
 \q1
-\v 7 Eu lhes peço, filhas de Jerusalém, jurem
-\q2 pelas gazelas ou pelas corças do campo:\f + \fr 2.7 \ft Em hebraico, “gazelas” soa como “Exércitos”, do título de Deus usado em juramentos.\f*
-\q1 não acordem nem despertem o amor
+\v 7 Jurem para mim, filhas de Jerusalém,
+\q2 pelas gazelas ou pelas corças do campo,\f + \fr 2.7 \ft Em hebraico, “gazelas” soa como “Exércitos”, do título de Deus usado em juramentos.\f*
+\q1 que não vão acordar nem despertar o amor
 \q2 até que ele queira.
 \s1 A amada
 \q1
@@ -131,7 +131,7 @@
 \q2 “Levante-se, minha querida,
 \q2 minha linda, e venha!
 \q1
-\v 11 Porque, veja, o inverno passou;
+\v 11 Porque, veja, o inverno passou,
 \q2 a chuva acabou, foi embora.
 \q1
 \v 12 As flores aparecem na terra,
@@ -155,7 +155,7 @@
 \v 15 Peguem para nós\f + \fr 2.15 \ft O hebraico não deixa claro quem diz este versículo.\f* as raposas,
 \q2 as raposas pequenas,
 \q1 que estragam as vinhas,
-\q2 e as nossas vinhas estão em flor.
+\q2 e as nossas estão em flor.
 \b
 \q1
 \v 16 O meu amado é meu, e eu sou dele;
@@ -174,7 +174,7 @@
 \q2 Eu o procurei e não o encontrei.
 \q1
 \v 2 “Vou me levantar e rondar a cidade,
-\q2 pelas ruas e pelas praças;
+\q2 pelas ruas e pelas praças,
 \q2 vou procurar aquele que a minha alma ama”.
 \q2 Eu o procurei e não o encontrei.
 \q1
@@ -189,9 +189,9 @@
 \q2 ao quarto daquela que me concebeu.
 \b
 \q1
-\v 5 Eu lhes peço, filhas de Jerusalém, jurem
-\q2 pelas gazelas ou pelas corças do campo:
-\q1 não acordem nem despertem o amor
+\v 5 Jurem para mim, filhas de Jerusalém,
+\q2 pelas gazelas ou pelas corças do campo,
+\q1 que não vão acordar nem despertar o amor
 \q2 até que ele queira.
 \s1 O cortejo de Salomão\f + \fr 3.5 \ft O hebraico não diz quem fala nos versículos 6-11.\f*
 \q1
@@ -201,7 +201,7 @@
 \q2 de todos os pós do mercador?
 \q1
 \v 7 Vejam, é a liteira de Salomão!
-\q2 Sessenta valentes estão em volta dela,
+\q2 Sessenta valentes a rodeiam,
 \q2 dos valentes de Israel.
 \q1
 \v 8 Todos empunham a espada,
@@ -215,8 +215,8 @@
 \q1
 \v 10 Fez de prata as colunas,
 \q2 de ouro o encosto,
-\q2 de púrpura o assento;
-\q1 o interior foi forrado com amor
+\q2 de púrpura o assento.
+\q1 O interior foi forrado com amor
 \q2 pelas filhas de Jerusalém.
 \q1
 \v 11 Saiam, filhas de Sião,
@@ -235,8 +235,8 @@
 \q2 que descem do monte Gileade.
 \q1
 \v 2 Os seus dentes são como um rebanho de ovelhas tosquiadas
-\q2 que sobem do banho:
-\q1 todas têm gêmeos,
+\q2 que sobem do banho,
+\q1 todas com gêmeos,
 \q2 e nenhuma perdeu a cria.
 \q1
 \v 3 Os seus lábios são como um fio escarlate,
@@ -258,12 +258,12 @@
 \q1 irei ao monte da mirra
 \q2 e à colina do incenso.
 \q1
-\v 7 Você é toda linda, minha querida;
-\q2 em você não há defeito.
+\v 7 Você é toda linda, minha querida,
+\q2 e em você não há defeito.
 \b
 \q1
-\v 8 Comigo do Líbano, minha noiva,
-\q2 comigo do Líbano, venha!
+\v 8 Do Líbano venha comigo, minha noiva,
+\q2 comigo venha do Líbano!
 \q1 Desça\f + \fr 4.8 \ft Ou: \fqa Olhe\f* do alto do Amana,
 \q2 do alto do Senir e do Hermom,\f + \fr 4.8 \ft Montes ao norte de Israel. Senir é outro nome do Hermom, ou de um dos seus picos.\f*
 \q1 das tocas dos leões,
@@ -276,11 +276,11 @@
 \q1
 \v 10 Como são lindas as suas carícias,
 \q2 minha irmã, minha noiva!
-\q1 Como as suas carícias são melhores que o vinho,
+\q1 Como são melhores que o vinho,
 \q2 e o perfume dos seus óleos,
 \q2 melhor que todos os bálsamos!
 \q1
-\v 11 Os seus lábios gotejam mel do favo, minha noiva;
+\v 11 Os seus lábios gotejam mel do favo, minha noiva,
 \q2 mel e leite estão debaixo da sua língua,
 \q1 e o perfume das suas roupas
 \q2 é como o perfume do Líbano.
@@ -316,8 +316,8 @@
 \s1 O amado
 \q1
 \v 1 Entrei no meu jardim,
-\q2 minha irmã, minha noiva;
-\q1 colhi a minha mirra com o meu bálsamo,
+\q2 minha irmã, minha noiva.
+\q1 Colhi a minha mirra com o meu bálsamo,
 \q2 comi o meu favo com o meu mel,
 \q2 bebi o meu vinho com o meu leite.
 \b
@@ -333,9 +333,9 @@
 \q2 e os meus cabelos, das gotas da noite”.
 \b
 \q1
-\v 3 “Tirei a minha túnica;
+\v 3 “Já tirei a túnica,
 \q2 como vou vesti-la?
-\q1 Lavei os meus pés;
+\q1 Já lavei os pés,
 \q2 como vou sujá-los?”
 \q1
 \v 4 O meu amado estendeu a mão pela abertura,
@@ -343,23 +343,23 @@
 \q1
 \v 5 Eu me levantei para abrir ao meu amado,
 \q2 e as minhas mãos gotejavam mirra,
-\q1 e os meus dedos, mirra líquida,
+\q1 os meus dedos, mirra líquida,
 \q2 sobre o puxador da tranca.
 \q1
 \v 6 Abri ao meu amado,
-\q2 mas o meu amado tinha partido, tinha ido embora.
+\q2 mas ele tinha partido, tinha ido embora.
 \q2 A minha alma saiu de mim quando ele falou.
-\q1 Eu o procurei e não o encontrei;
+\q1 Eu o procurei e não o encontrei,
 \q2 eu o chamei, e ele não me respondeu.
 \q1
 \v 7 Os guardas me encontraram,
 \q2 os que rondavam a cidade.
-\q1 Bateram em mim, me feriram;
-\q2 tiraram de mim o meu manto
+\q1 Bateram em mim, me feriram
+\q2 e me tiraram o manto,
 \q2 os guardas dos muros.
 \b
 \q1
-\v 8 Eu lhes peço, filhas de Jerusalém, jurem:
+\v 8 Jurem para mim, filhas de Jerusalém:
 \q2 se encontrarem o meu amado,
 \q1 o que lhe dirão?
 \q2 Que estou doente de amor.
@@ -374,32 +374,32 @@
 \v 10 O meu amado é radiante e corado,
 \q2 destacado entre dez mil.
 \q1
-\v 11 A cabeça dele é ouro, ouro puro;
-\q2 os seus cabelos são ondulados,
+\v 11 A cabeça dele é ouro, ouro puro,
+\q2 e os cabelos são ondulados,
 \q2 negros como o corvo.
 \q1
-\v 12 Os olhos dele são como pombas
+\v 12 Os olhos são como pombas
 \q2 junto a correntes de água,
 \q1 banhadas em leite,
 \q2 pousadas à beira de águas fartas.\f + \fr 5.12 \ft Hebraico incerto. Outros entendem: \fqa engastadas como joias\ft .\f*
 \q1
 \v 13 As faces dele são como um canteiro de bálsamo,
 \q2 como torres de ervas perfumadas.\f + \fr 5.13 \ft Algumas traduções antigas: \fqa que produz ervas perfumadas\ft .\f*
-\q1 Os lábios dele são lírios
+\q1 Os lábios são lírios
 \q2 que gotejam mirra líquida.
 \q1
-\v 14 Os braços dele são bastões de ouro
+\v 14 Os braços são bastões de ouro
 \q2 cravejados de berilo.
-\q1 O ventre dele é uma placa de marfim
+\q1 O ventre é uma placa de marfim
 \q2 coberta de safiras.
 \q1
-\v 15 As pernas dele são colunas de mármore
+\v 15 As pernas são colunas de mármore
 \q2 firmadas em bases de ouro puro.
-\q1 O seu porte é como o Líbano,
+\q1 O porte dele é como o Líbano,
 \q2 sem igual, como os cedros.
 \q1
-\v 16 A boca dele é só doçura;
-\q2 ele é todo desejável.
+\v 16 A boca dele é só doçura,
+\q2 e ele é todo desejável.
 \q1 Este é o meu amado, este é o meu amigo,
 \q2 filhas de Jerusalém.
 \c 6
@@ -430,8 +430,8 @@
 \q2 que descem de Gileade.
 \q1
 \v 6 Os seus dentes são como um rebanho de ovelhas
-\q2 que sobem do banho:
-\q1 todas têm gêmeos,
+\q2 que sobem do banho,
+\q1 todas com gêmeos,
 \q2 e nenhuma perdeu a cria.
 \q1
 \v 7 Como metade de uma romã são as suas têmporas
@@ -445,7 +445,7 @@
 \v 9 Uma só é a minha pomba, a minha perfeita,
 \q2 uma só para a sua mãe,
 \q2 pura para aquela que a deu à luz.
-\q1 As moças a viram e a chamaram feliz;
+\q1 As moças a viram e a chamaram feliz,
 \q2 as rainhas e as concubinas a louvaram.
 \b
 \q1
@@ -476,30 +476,30 @@
 \q1 As curvas das suas coxas são como joias,
 \q2 obra das mãos de um artista.
 \q1
-\v 2 O seu umbigo é uma taça redonda;
-\q2 que nunca lhe falte o vinho temperado!
+\v 2 O seu umbigo é uma taça redonda.
+\q2 Que nunca lhe falte o vinho temperado!
 \q1 O seu ventre é um monte de trigo
 \q2 cercado de lírios.
 \q1
 \v 3 Os seus dois seios são como dois filhotes,
 \q2 gêmeos de uma gazela.
 \q1
-\v 4 O seu pescoço é como a torre de marfim;
-\q2 os seus olhos são os açudes de Hesbom,
-\q2 junto à porta de Bate-Rabim;
-\q1 o seu nariz é como a torre do Líbano,
+\v 4 O seu pescoço é como a torre de marfim.
+\q2 Os seus olhos são os açudes de Hesbom,
+\q2 junto à porta de Bate-Rabim.
+\q1 O seu nariz é como a torre do Líbano,
 \q2 que vigia voltada para Damasco.
 \q1
 \v 5 A sua cabeça se ergue como o Carmelo,
-\q2 e os cabelos da sua cabeça são como púrpura;
-\q2 um rei está preso nas suas tranças.
+\q2 e os seus cabelos são como púrpura.
+\q2 Um rei está preso nas suas tranças.
 \b
 \q1
 \v 6 Como você é linda, como é encantadora,
 \q2 ó amor, entre delícias!
 \q1
 \v 7 Este seu porte é como a palmeira,
-\q2 e os seus seios são como cachos.
+\q2 e os seus seios, como cachos.
 \q1
 \v 8 Eu disse: “Vou subir à palmeira,
 \q2 vou agarrar os seus ramos”.
@@ -519,23 +519,23 @@
 \q2 passar a noite nas aldeias.\f + \fr 7.11 \ft Ou: \fqa entre as flores de hena\f*
 \q1
 \v 12 Vamos cedo às vinhas,
-\q2 vamos ver se a videira floresceu,
+\q2 ver se a videira floresceu,
 \q1 se os seus botões se abriram,
 \q2 se as romãzeiras estão em flor.
 \q2 Ali eu lhe darei as minhas carícias.
 \q1
 \v 13 As mandrágoras\f + \fr 7.13 \ft Planta a que se atribuía o poder de despertar o amor.\f* exalam perfume,
 \q2 e às nossas portas estão todos os melhores frutos,
-\q1 os novos e também os antigos;
-\q2 meu amado, eu os reservei para você.
+\q1 os novos e também os antigos,
+\q2 que reservei para você, meu amado.
 \c 8
 \q1
 \v 1 Quem dera você fosse como um irmão para mim,
 \q2 que mamou nos seios da minha mãe!
-\q1 Eu encontraria você na rua, beijaria você,
+\q1 Eu encontraria você na rua e lhe daria um beijo,
 \q2 e ninguém me desprezaria.
 \q1
-\v 2 Eu conduziria você, levaria você
+\v 2 Eu conduziria e levaria você
 \q2 à casa da minha mãe,
 \q2 e você me ensinaria.\f + \fr 8.2 \ft Ou: \fqa e ela me ensinaria\f*
 \q1 Eu lhe daria a beber vinho perfumado,
@@ -545,20 +545,20 @@
 \q2 e o direito me abraça.
 \b
 \q1
-\v 4 Eu lhes peço, filhas de Jerusalém, jurem:
-\q1 não acordem nem despertem o amor
+\v 4 Jurem para mim, filhas de Jerusalém,
+\q1 que não vão acordar nem despertar o amor
 \q2 até que ele queira.
 \s1 As amigas
 \q1
 \v 5 Quem é esta que sobe do deserto
 \q2 apoiada no seu amado?
 \s1 A amada
-\q1 Debaixo da macieira despertei você;
-\q2 ali a sua mãe teve as dores do parto,
+\q1 Debaixo da macieira despertei você.
+\q2 Ali a sua mãe teve as dores do parto,
 \q2 ali teve as dores aquela que deu você à luz.
 \q1
 \v 6 Ponha-me como um selo sobre o seu coração,
-\q2 como um selo sobre o seu braço;
+\q2 como um selo sobre o seu braço,
 \q1 porque o amor é forte como a morte,
 \q2 e o ciúme\f + \fr 8.6 \ft Ou: \fqa a paixão\f* é duro como o mundo dos mortos.\f + \fr 8.6 \ft Hebr.: \fqa Sheol\ft .\f*
 \q1 As suas labaredas são labaredas de fogo,
@@ -577,8 +577,8 @@
 \q2 no dia em que falarem dela?\f + \fr 8.8 \ft Provavelmente, quando a pedirem em casamento.\f*
 \q1
 \v 9 Se ela for um muro,
-\q2 construiremos sobre ela um parapeito de prata;
-\q1 se ela for uma porta,
+\q2 construiremos sobre ela um parapeito de prata.
+\q1 Se for uma porta,
 \q2 nós a cercaremos com tábuas de cedro.
 \s1 A amada
 \q1
@@ -588,8 +588,8 @@
 \q2 como quem encontra paz.\f + \fr 8.10 \ft Em hebraico, “paz” (\fqa shalom\ft ) lembra os nomes Salomão e Sulamita.\f*
 \b
 \q1
-\v 11 Salomão tinha uma vinha em Baal-Hamom;
-\q2 entregou a vinha a quem a guardasse.
+\v 11 Salomão tinha uma vinha em Baal-Hamom
+\q2 e a entregou a quem a guardasse.
 \q1 Cada um devia trazer, pelo fruto dela,
 \q2 mil peças de prata.
 \q1
@@ -599,8 +599,8 @@
 \s1 O amado
 \q1
 \v 13 Você que mora nos jardins,
-\q2 os companheiros escutam a sua voz;
-\q2 faça-me ouvi-la!
+\q2 os companheiros escutam a sua voz.
+\q2 Faça-me ouvi-la!
 \s1 A amada
 \q1
 \v 14 Fuja, meu amado,

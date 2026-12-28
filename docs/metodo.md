@@ -17,7 +17,7 @@ Estas regras valem para todos os livros. O [guia do Novo Testamento](guia-novo-t
 Cada frase começa no nível 1 e só desce se for preciso.
 
 **Nível 1: manter.** Se o português aceita, a forma fica. Vale para imagens, repetições, termos-chave, ordem do argumento, conectivos e ambiguidades reais.
-> 6:12: "Que o pecado, então, não reine em seu corpo mortal". A imagem do rei fica.
+> 6:12: "Que o pecado, então, não reine no corpo mortal de vocês". A imagem do rei fica.
 
 **Nível 2: ajustar a gramática.** Muda a construção, não a ideia. Antes, uma pergunta: o português **exige** a mudança ou eu apenas a prefiro? Preferência não basta. Motivos aceitos:
 - *a.* o português não tem a construção (genitivo absoluto, infinitivo com artigo)

@@ -14,7 +14,7 @@ Só as passagens em que havia escolha difícil. O nível indicado é o do [méto
 | 5:5 | "destruição da carne" | 1 | Discute-se o que é. O texto não explica |
 | 6:9 | "homens que se entregam a homens" e "os que se deitam com homens" | 2 | Dois termos separados. O alcance de ambos é discutido. Nota |
 | 6:12; 7:1; 8:1, 4; 10:23 | Aspas | 2 | Parecem frases dos coríntios. Nota: podem ser de Paulo |
-| 7:14 | "santificada no irmão, seu marido" | 3 | "No irmão", sozinho, seria entendido como parente |
+| 7:14 | "no irmão, seu marido" | 3 | "No irmão", sozinho, seria entendido como parente |
 | 7:21 | "aproveite a oportunidade" | 3 | O grego diz só "antes, use". A outra leitura, aproveitar a condição de escravo, vai em nota |
 | 7:36-38 | O homem e a sua noiva | 2 | Outra leitura: pai e filha. Notas em 7:36 e 7:38 |
 | 11:3-10 | "cabeça" | 1 | Autoridade, origem ou honra. Nota, sem escolher |

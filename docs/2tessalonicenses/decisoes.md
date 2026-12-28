@@ -16,7 +16,7 @@ Seguimos o SBLGNT. Em 1:2 ele traz "Deus Pai", e o NA28, "Deus, nosso Pai". As o
 | 2:3, 7, 8 | homem da maldade, mistério da maldade, homem mau | As três palavras são da mesma família em grego |
 | 2:6-7 | "o que detém", "aquele que detém" | O grego não diz o que nem quem é. O texto também não |
 | 2:7, 9, 11 | agindo, ação | A mesma família em grego |
-| 3:11 | "não trabalham em nada, mas se metem em tudo" | Refaz um jogo de palavras do grego |
+| 3:11 | "sem trabalhar em nada, mas se metendo em tudo" | Refaz um jogo de palavras do grego |
 
 ## Iguais a outros livros
 
