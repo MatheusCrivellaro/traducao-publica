@@ -36,6 +36,13 @@ TERMOS = {"romanos": TERMOS_COMUNS, "1corintios": {
     r"\bεκκλησι": r"igreja", r"\bσυνειδησ": r"consciência", r"\bμυστηρι": r"mistério",
     r"\bγνωσ(ις|ιν|ει|εως)\b": r"conhecimento", r"\bπερι δε\b": r"^Quanto (a|ao|aos|à|às)\b",
 }}
+TERMOS["2corintios"] = {
+    **TERMOS_COMUNS, r"\bπαρακλησ": r"consol|pedido|insist", r"\bλυπ": r"trist", r"\bκαυχ": r"glori|orgulho",
+    r"\bασθεν": r"frac|fraqueza", r"\bθλι(ψ|β)": r"afli", r"\bδιαθηκ": r"aliança", r"\bσυνειδησ": r"consciência",
+}
+TERMOS["galatas"] = TERMOS_COMUNS
+TERMOS["efesios"] = TERMOS_COMUNS
+TERMOS["colossenses"] = TERMOS_COMUNS
 
 # Conectivo grego -> marcas possíveis em português. A ausência pode ser legítima
 # (dois-pontos, "é que", pergunta); o relatório só pede que se olhe.
@@ -45,6 +52,7 @@ CONECTIVOS = {
     "αρα": r"\b(então|portanto|assim|logo)\b",
     "διο": r"\b(por isso|daí|foi isso)\b",
     "ωστε": r"\b(assim|portanto|modo|de jerusalém)\b",
+    "αλλ(α|ʼ|’)?": r"\b(mas|contrário|em vez|porém|e sim|isto sim|senão|antes|só que|sim|entretanto|ainda assim|além do)\b",
 }
 
 # Palavras gregas que apoiam um conectivo de causa ou conclusão em português.

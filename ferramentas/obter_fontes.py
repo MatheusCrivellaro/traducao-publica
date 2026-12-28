@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Baixa as fontes de consulta para .cache/ (fora do git), em versões fixadas.
+"""Baixa o grego (fontes/) e o material de consulta (.cache/, fora do git), em versões fixadas.
+
+Só baixa o que falta.
 
 Uso: python3 ferramentas/obter_fontes.py
 Licenças e créditos: ver ATRIBUICOES.md.
@@ -29,6 +31,8 @@ FONTES = {
 
 if __name__ == "__main__":
     for destino, caminho in FONTES.items():
+        if destino.exists():  # as versões são fixas: não há o que atualizar
+            continue
         destino.parent.mkdir(parents=True, exist_ok=True)
         with urlopen(f"{GITHUB}/{caminho}", timeout=120) as resposta:
             destino.write_bytes(resposta.read())

@@ -449,17 +449,17 @@ Se a prioridade for ter logo algo para leitores novos, Marcos pode vir depois do
 | Fase | O que se faz | O que se entrega | Só avança se… |
 |---|---|---|---|
 | **1. Preparar** | Baixar grego e aparato; acrescentar o livro às ferramentas (seção 10) | Livro reconhecido por `analisar.py` | o grego do livro aparece completo |
-| **2. Perfil** | Ver como o autor escreve; medir o grego; escolher as técnicas da seção 3; listar repetições, disputas e variantes | `docs/<livro>/perfil.md` | **a pessoa responsável aprovou** |
+| **2. Ler antes** | Ler o grego inteiro e a ficha da seção 7; ver as técnicas da seção 3; listar repetições, disputas, variantes e trechos iguais aos de livros prontos | Lista de trabalho | as passagens difíceis têm decisão |
 | **3. Glossário** | Reunir termos novos; conferir com o que já existe | Glossário atualizado | nenhum termo comum mudou sem registro |
-| **4. Piloto** | Traduzir um trecho típico, de 20 a 30 versículos | Trecho para leitura | passou pela checagem do método |
+| **4. Piloto** | Só em gênero novo (narrativa, apocalipse): traduzir de 20 a 30 versículos | Trecho para leitura | passou pela checagem do método |
 | **5. Tradução** | Bloco por bloco: análise, esboço literal, redação, com as ligações e as palavras pequenas conferidas na hora | USFM completo | cada bloco passou pela checagem do método |
 | **6. Auditoria** | `verificar.py --relatorio`; `repeticoes.py`; notas da SIL e da unfoldingWord como lista de dúvidas | Alertas decididos | nenhum erro; cada alerta foi olhado |
-| **7. Revisões** | Grego contra português; leitura cega; retrotradução | Apontamentos com decisão | nada aceito sem conferir o grego |
+| **7. Revisões** | Grego contra português; leitura cega; retrotradução, se restar dúvida | Apontamentos com decisão | nada aceito sem conferir o grego |
 | **8. Refino** | Cinco passadas, iguais em todos os livros; volta ao grego | Texto refinado | todo versículo mudado foi reconferido |
 | **9. Independência** | `semelhanca.py` | Números no documento jurídico | trechos longos em comum explicados ou refeitos do grego |
 | **10. Leitura final** | Livro inteiro, de uma vez, ao lado dos livros irmãos | Decisões registradas, versão nova | seção 12 cumprida |
 
-**Tamanho do trabalho.** Livros longos vão por blocos de sentido, de até uns 40 versículos, com um commit por bloco pronto. O perfil e a lista de repetições são relidos no começo de cada bloco: é onde a coerência se perde.
+**Tamanho do trabalho.** Livros longos vão por blocos de sentido, de até uns 40 versículos, de cada vez. A lista de repetições é relida no começo de cada bloco: é onde a coerência se perde.
 
 ---
 
@@ -488,38 +488,27 @@ Blocos aceitos no USFM: `p`, `m`, `q1`, `q2`. Outros, como `b` (espaço entre es
 
 ## 11. Modelos prontos
 
-### Perfil do livro (`docs/<livro>/perfil.md`)
+### Decisões do livro (`docs/<livro>/decisoes.md`)
+
+Um só documento, curto. Só entra o que foi próprio do livro; o que vale para todos fica no método e no glossário.
 
 ```markdown
-# <Livro>: perfil
+# <Livro>: decisões
 
-## Em poucas linhas
-Quem fala, para quem, em que situação. O que é certo e o que se discute.
+## Texto grego
+| Versículo | No texto | Outra leitura |
 
-## Como o autor escreve
-Medidas: tamanho das frases, conectivos, palavras repetidas, vocabulário raro.
+## Escolhas difíceis
+| Passagem | No texto | Motivo |
 
-## Dificuldades do grego e técnicas
-| No grego | Exemplos | Técnica (seção 3 do guia) |
+## Iguais a outros livros
+Frases e fórmulas que ficaram iguais, com as referências.
 
-## Repetições que conduzem o texto
-| Grego | Onde | Tradução única |
-
-## Passagens com mais de uma leitura
-| Ref. | Leituras | No texto | Nota |
-
-## Variantes que afetam o sentido
-| Ref. | SBLGNT | Outra leitura | Decisão |
-
-## Ligações com livros já traduzidos
-
-## Perguntas para a pessoa responsável
+## O que a conferência mudou
+As falhas que apareceram nas leituras, com exemplos.
 ```
 
-### Registro por livro
-
-- `docs/<livro>/decisoes-textuais.md`: divergências com o NA28, como em [Romanos](romanos/decisoes-textuais.md)
-- `docs/<livro>/decisoes-de-traducao.md`: escolha, nível e motivo, como em [Romanos](romanos/decisoes-de-traducao.md)
+Exemplos: [2 Coríntios](2corintios/decisoes.md) e [Gálatas](galatas/decisoes.md). Romanos e 1 Coríntios têm documentos mais longos, feitos antes deste modelo.
 
 ### Pedidos aos revisores
 
@@ -537,13 +526,13 @@ Cada revisor trabalha separado, sem ver as conclusões dos outros, e **não edit
 
 - [ ] Todos os versículos do texto-base estão lá, e as ausências têm nota
 - [ ] `verificar.py` sem erros; cada alerta foi decidido no grego
-- [ ] As dificuldades listadas no perfil foram resolvidas com a técnica indicada
+- [ ] As passagens difíceis da ficha foram decididas
 - [ ] Termos comuns iguais aos dos livros anteriores, ou diferença registrada
 - [ ] Passagens paralelas e citações repetidas comparadas
 - [ ] Dúvidas reais em nota; nenhuma explicação dentro do texto
 - [ ] Todo versículo refinado voltou ao grego
 - [ ] Semelhança medida e registrada, com trechos longos explicados
 - [ ] Leitura do livro inteiro, de uma vez
-- [ ] Decisões, glossário e créditos atualizados
+- [ ] `docs/<livro>/decisoes.md`, glossário e créditos atualizados
 
 **O que este guia não resolve.** Fora de Romanos e [1 Coríntios](1corintios/avaliacao-do-metodo.md), as fichas e as propostas de vocabulário ainda não foram testadas em tradução. A cada livro terminado, volte aqui: corrija o que não funcionou e acrescente à seção 2 o que se aprendeu.

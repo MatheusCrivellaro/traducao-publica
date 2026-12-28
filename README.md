@@ -6,11 +6,12 @@ O texto busca duas coisas ao mesmo tempo: dizer o que o grego diz e soar como po
 
 ## Ler
 
-**Romanos** (versão 0.5)
-[1](texto/romanos/01.md) · [2](texto/romanos/02.md) · [3](texto/romanos/03.md) · [4](texto/romanos/04.md) · [5](texto/romanos/05.md) · [6](texto/romanos/06.md) · [7](texto/romanos/07.md) · [8](texto/romanos/08.md) · [9](texto/romanos/09.md) · [10](texto/romanos/10.md) · [11](texto/romanos/11.md) · [12](texto/romanos/12.md) · [13](texto/romanos/13.md) · [14](texto/romanos/14.md) · [15](texto/romanos/15.md) · [16](texto/romanos/16.md)
-
-**1 Coríntios** (versão 0.2)
-[1](texto/1corintios/01.md) · [2](texto/1corintios/02.md) · [3](texto/1corintios/03.md) · [4](texto/1corintios/04.md) · [5](texto/1corintios/05.md) · [6](texto/1corintios/06.md) · [7](texto/1corintios/07.md) · [8](texto/1corintios/08.md) · [9](texto/1corintios/09.md) · [10](texto/1corintios/10.md) · [11](texto/1corintios/11.md) · [12](texto/1corintios/12.md) · [13](texto/1corintios/13.md) · [14](texto/1corintios/14.md) · [15](texto/1corintios/15.md) · [16](texto/1corintios/16.md)
+| Livro | Versão | Capítulos | Decisões |
+|---|---|---|---|
+| **Romanos** | 0.5 | [1](texto/romanos/01.md) · [2](texto/romanos/02.md) · [3](texto/romanos/03.md) · [4](texto/romanos/04.md) · [5](texto/romanos/05.md) · [6](texto/romanos/06.md) · [7](texto/romanos/07.md) · [8](texto/romanos/08.md) · [9](texto/romanos/09.md) · [10](texto/romanos/10.md) · [11](texto/romanos/11.md) · [12](texto/romanos/12.md) · [13](texto/romanos/13.md) · [14](texto/romanos/14.md) · [15](texto/romanos/15.md) · [16](texto/romanos/16.md) | [texto](docs/romanos/decisoes-textuais.md), [tradução](docs/romanos/decisoes-de-traducao.md) |
+| **1 Coríntios** | 0.2 | [1](texto/1corintios/01.md) · [2](texto/1corintios/02.md) · [3](texto/1corintios/03.md) · [4](texto/1corintios/04.md) · [5](texto/1corintios/05.md) · [6](texto/1corintios/06.md) · [7](texto/1corintios/07.md) · [8](texto/1corintios/08.md) · [9](texto/1corintios/09.md) · [10](texto/1corintios/10.md) · [11](texto/1corintios/11.md) · [12](texto/1corintios/12.md) · [13](texto/1corintios/13.md) · [14](texto/1corintios/14.md) · [15](texto/1corintios/15.md) · [16](texto/1corintios/16.md) | [texto](docs/1corintios/decisoes-textuais.md), [tradução](docs/1corintios/decisoes-de-traducao.md) |
+| **2 Coríntios** | 0.1 | [1](texto/2corintios/01.md) · [2](texto/2corintios/02.md) · [3](texto/2corintios/03.md) · [4](texto/2corintios/04.md) · [5](texto/2corintios/05.md) · [6](texto/2corintios/06.md) · [7](texto/2corintios/07.md) · [8](texto/2corintios/08.md) · [9](texto/2corintios/09.md) · [10](texto/2corintios/10.md) · [11](texto/2corintios/11.md) · [12](texto/2corintios/12.md) · [13](texto/2corintios/13.md) | [decisões](docs/2corintios/decisoes.md) |
+| **Gálatas** | 0.1 | [1](texto/galatas/01.md) · [2](texto/galatas/02.md) · [3](texto/galatas/03.md) · [4](texto/galatas/04.md) · [5](texto/galatas/05.md) · [6](texto/galatas/06.md) | [decisões](docs/galatas/decisoes.md) |
 
 Os outros livros do Novo Testamento virão aos poucos.
 

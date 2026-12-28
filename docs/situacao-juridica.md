@@ -18,26 +18,14 @@ A lei não fixa uma porcentagem proibida. O que decide é se uma tradução foi 
 
 ### O que medimos
 
-`ferramentas/semelhanca.py` compara cada versículo com 16 versões. O índice é a parte das nossas sequências de cinco palavras que a outra versão também tem no mesmo versículo.
+`ferramentas/semelhanca.py` compara cada versículo com 16 versões; a tabela mostra dez. O índice é a parte das nossas sequências de cinco palavras que a outra versão também tem no mesmo versículo.
 
-| Versão | Romanos | 1 Coríntios |
-|---|---|---|
-| Nova Almeida Atualizada | 10,9% | 15,6% |
-| Almeida Século 21 | 9,8% | 12,6% |
-| Bíblia Livre (livre) | 9,3% | 9,2% |
-| Almeida Atualizada (JFAA) | 8,4% | 11,4% |
-| NVI (edição da coletânea) | 8,2% | 14,5% |
-| Tradução Brasileira (livre) | 8,1% | 10,6% |
-| Almeida Revista e Atualizada | 7,4% | 9,7% |
-| Almeida Revista e Corrigida | 6,7% | 9,2% |
-| Almeida Corrigida Fiel | 6,5% | 9,5% |
-| King James Atualizada | 6,0% | 8,4% |
-| Nova Versão Transformadora | 3,2% | 5,8% |
-| Nova Bíblia Viva | 3,1% | 4,2% |
-| Almeida 1911 (livre) | 3,0% | 4,9% |
-| Versão Fácil de Ler | 2,8% | 6,8% |
-| NTLH | 2,6% | 6,2% |
-| O Livro | 1,7% | 1,4% |
+| Livro | NAA | NVI | Almeida Séc. 21 | JFAA | ARA | KJA | NVT | NTLH | TB (livre) | Bíblia Livre (livre) |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Romanos | 10,9% | 8,2% | 9,8% | 8,4% | 7,4% | 6,0% | 3,2% | 2,6% | 8,1% | 9,3% |
+| 1 Coríntios | 15,6% | 14,5% | 12,6% | 11,4% | 9,7% | 8,4% | 5,8% | 6,2% | 10,6% | 9,2% |
+| 2 Coríntios | 16,0% | 10,6% | 10,5% | 10,5% | 8,9% | 6,9% | 3,9% | 4,2% | 8,6% | 7,6% |
+| Gálatas | 20,3% | 17,5% | 17,1% | 14,1% | 12,8% | 10,9% | 5,6% | 5,2% | 12,6% | 15,5% |
 
 Duas traduções do mesmo grego sempre coincidem em alguma medida. Pela mesma conta, as Bíblias publicadas também se parecem entre si em 1 Coríntios:
 

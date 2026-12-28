@@ -1,0 +1,1882 @@
+{
+ "traducao": "Tradução Livre",
+ "versao": "0.1",
+ "licenca": "CC0 1.0",
+ "idioma": "pt-BR",
+ "livro": "2 Coríntios",
+ "titulo": "Segunda Carta aos Coríntios",
+ "versiculos": [
+  {
+   "capitulo": 1,
+   "versiculo": 1,
+   "texto": "Paulo, apóstolo de Cristo Jesus pela vontade de Deus, e o irmão Timóteo, à igreja de Deus em Corinto, com todos os santos que estão em toda a Acaia.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 2,
+   "texto": "Graça e paz a vocês, da parte de Deus, nosso Pai, e do Senhor Jesus Cristo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 3,
+   "texto": "Bendito seja o Deus e Pai do nosso Senhor Jesus Cristo, o Pai das misericórdias e Deus de todo consolo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 4,
+   "texto": "Ele nos consola em toda a nossa aflição, para que possamos consolar os que estão em qualquer aflição com o consolo com que nós mesmos somos consolados por Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 5,
+   "texto": "Porque, assim como os sofrimentos de Cristo transbordam para nós, também por meio de Cristo transborda o nosso consolo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 6,
+   "texto": "Se somos afligidos, é para o consolo e a salvação de vocês; se somos consolados, é para o consolo de vocês, que age quando suportam com perseverança os mesmos sofrimentos que nós também sofremos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 7,
+   "texto": "E a nossa esperança a respeito de vocês é firme, porque sabemos que, assim como participam dos sofrimentos, participam também do consolo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 8,
+   "texto": "Pois não queremos, irmãos, que vocês ignorem a aflição que nos veio na Ásia. O peso foi demais, acima das nossas forças, a ponto de perdermos a esperança até de viver.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 9,
+   "texto": "Dentro de nós mesmos já tínhamos a sentença de morte, para não confiarmos em nós, mas no Deus que ressuscita os mortos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 10,
+   "texto": "Ele nos livrou de tão grande morte e nos livrará. Nele temos posto a esperança de que continuará a nos livrar,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 11,
+   "texto": "enquanto vocês também nos ajudam, suplicando por nós. Assim, pelo dom que recebemos com a ajuda de muitos, muitos darão graças por nós.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 12,
+   "texto": "Porque o nosso orgulho é este: a nossa consciência dá testemunho de que nos conduzimos no mundo, e ainda mais com vocês, com a santidade e a sinceridade que vêm de Deus, não com sabedoria carnal, mas com a graça de Deus.",
+   "notas": [
+    "Muitos manuscritos: simplicidade"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 13,
+   "texto": "Pois não lhes escrevemos outra coisa além do que vocês leem e entendem. E espero que entendam até o fim,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 14,
+   "texto": "como em parte já nos entenderam: somos o orgulho de vocês, como vocês também são o nosso, no dia do nosso Senhor Jesus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 15,
+   "texto": "Com essa confiança, eu queria ir primeiro até vocês, para que recebessem uma segunda graça:",
+   "notas": [
+    "Isto é, o benefício de uma segunda visita. Alguns manuscritos: alegria"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 16,
+   "texto": "passar por aí a caminho da Macedônia, voltar da Macedônia para estar com vocês e receber a sua ajuda para seguir até a Judeia.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 17,
+   "texto": "Ao querer isso, então, será que agi com leviandade? Ou será que faço os meus planos segundo a carne, de modo que haja em mim, ao mesmo tempo, o “sim, sim” e o “não, não”?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 18,
+   "texto": "Mas, como Deus é fiel, a nossa palavra a vocês não é “sim” e “não”.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 19,
+   "texto": "Porque o Filho de Deus, Jesus Cristo, que nós, isto é, eu, Silvano e Timóteo, proclamamos entre vocês, não foi “sim” e “não”. Pelo contrário, nele tem sido “sim”.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 20,
+   "texto": "Pois todas as promessas de Deus têm nele o “sim”. Por isso também é por meio dele que dizemos o “Amém” a Deus, para a glória de Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 21,
+   "texto": "É Deus quem nos firma em Cristo, junto com vocês, e foi ele quem nos ungiu,",
+   "notas": [
+    "Em grego, “Cristo” significa “ungido”, e as duas palavras soam parecidas."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 22,
+   "texto": "pôs em nós o seu selo e deu o Espírito em nosso coração como garantia.",
+   "notas": [
+    "O grego arrabon é a primeira parte de um pagamento, dada como garantia do resto. Também em 5:5."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 23,
+   "texto": "Quanto a mim, invoco a Deus como testemunha contra a minha vida: foi para poupar vocês que não voltei a Corinto.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 24,
+   "texto": "Não que sejamos senhores da fé de vocês; somos companheiros de trabalho para a sua alegria, porque é na fé que vocês estão firmes.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 1,
+   "texto": "Pois decidi comigo mesmo que não iria outra vez até vocês em tristeza.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 2,
+   "texto": "Porque, se eu entristeço vocês, quem vai me alegrar, senão aquele que por mim foi entristecido?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 3,
+   "texto": "E escrevi justamente isso para que, ao chegar, eu não recebesse tristeza dos que deviam me dar alegria. Estou confiante em todos vocês: a minha alegria é a de todos vocês.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 4,
+   "texto": "Pois foi com muita aflição e angústia de coração que lhes escrevi, entre muitas lágrimas, não para que se entristecessem, mas para que conhecessem o amor que tenho, tão grande, por vocês.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 5,
+   "texto": "Se alguém causou tristeza, não foi a mim que entristeceu, mas a todos vocês, até certo ponto, para não exagerar.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 6,
+   "texto": "Para essa pessoa basta o castigo que a maioria já lhe deu.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 7,
+   "texto": "Assim, em vez disso, vocês devem perdoá-la e consolá-la, para que ela não seja engolida por uma tristeza excessiva.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 8,
+   "texto": "Por isso eu lhes peço que confirmem o amor por ela.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 9,
+   "texto": "Pois foi também para isto que escrevi: para pôr vocês à prova e saber se são obedientes em tudo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 10,
+   "texto": "A quem vocês perdoam alguma coisa, eu também perdoo. Porque também o que perdoei, se é que perdoei alguma coisa, foi por causa de vocês, na presença de Cristo,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 11,
+   "texto": "para que Satanás não leve vantagem sobre nós, pois não ignoramos as intenções dele.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 12,
+   "texto": "Quando cheguei a Trôade para anunciar o evangelho de Cristo, embora uma porta tivesse sido aberta para mim no Senhor,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 13,
+   "texto": "não tive alívio em meu espírito, porque não encontrei Tito, meu irmão. Mas me despedi das pessoas dali e parti para a Macedônia.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 14,
+   "texto": "Graças, porém, a Deus, que sempre nos conduz em seu cortejo de vitória em Cristo e, por meio de nós, manifesta em todo lugar o cheiro do conhecimento dele!",
+   "notas": [
+    "O grego lembra o desfile do general romano vencedor, que levava também os prisioneiros. Paulo pode falar dos que vencem com Deus ou dos que foram conquistados por ele."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 15,
+   "texto": "Porque somos para Deus o perfume de Cristo entre os que estão sendo salvos e entre os que estão se perdendo:",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 16,
+   "texto": "para estes últimos, cheiro de morte que leva à morte; para os primeiros, cheiro de vida que leva à vida. E quem é capaz disso?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 17,
+   "texto": "Pois não somos como tantos que fazem comércio com a palavra de Deus. Pelo contrário, é com sinceridade, é como quem vem de Deus, que falamos diante de Deus, em Cristo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 1,
+   "texto": "Estamos começando outra vez a recomendar a nós mesmos? Ou será que precisamos, como alguns, de cartas de recomendação para vocês ou da parte de vocês?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 2,
+   "texto": "A nossa carta são vocês, escrita em nosso coração, conhecida e lida por todos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 3,
+   "texto": "Está à vista que vocês são uma carta de Cristo, entregue por meio do nosso ministério, escrita não com tinta, mas com o Espírito do Deus vivo; não em tábuas de pedra, mas em tábuas que são corações de carne.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 4,
+   "texto": "É essa a confiança que temos em Deus, por meio de Cristo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 5,
+   "texto": "Não que sejamos capazes, por nós mesmos, de considerar que alguma coisa vem de nós. Pelo contrário, a nossa capacidade vem de Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 6,
+   "texto": "Foi ele quem nos fez capazes de ser ministros de uma nova aliança, não da letra, mas do Espírito. Porque a letra mata, mas o Espírito dá vida.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 7,
+   "texto": "O ministério da morte, gravado com letras em pedras, veio com glória, a ponto de os israelitas não poderem fixar os olhos no rosto de Moisés, por causa da glória do seu rosto, que se acabava.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 8,
+   "texto": "Se foi assim, como não terá ainda mais glória o ministério do Espírito?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 9,
+   "texto": "Porque, se o ministério da condenação teve glória, com muito mais razão transborda em glória o ministério da justiça.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 10,
+   "texto": "De fato, nesse aspecto, o que teve glória nem chega a ter glória, por causa da glória que o supera.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 11,
+   "texto": "Pois, se o que se acabava veio com glória, com muito mais razão tem glória o que permanece.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 12,
+   "texto": "Então, tendo essa esperança, agimos com muita franqueza.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 13,
+   "texto": "Não fazemos como Moisés, que punha um véu sobre o rosto para que os israelitas não fixassem os olhos no fim do que se acabava.",
+   "notas": [
+    "Ou: na finalidade"
+   ],
+   "referencias": [
+    "Êxodo 34:33-35"
+   ]
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 14,
+   "texto": "Mas a mente deles foi endurecida. Pois até o dia de hoje, quando se lê a antiga aliança, o mesmo véu permanece. Ele não é retirado, porque é em Cristo que ele se acaba.",
+   "notas": [
+    "Ou: permanece, sem que se revele a eles que em Cristo ela se acaba"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 15,
+   "texto": "Pelo contrário, até hoje, sempre que se lê Moisés, há um véu posto sobre o coração deles.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 16,
+   "texto": "Mas, sempre que alguém se volta para o Senhor, o véu é tirado.",
+   "notas": [
+    "O grego diz só “quando se volta”. Pode ser qualquer pessoa, o coração deles ou Moisés, como em Êxodo 34:34."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 17,
+   "texto": "Ora, o Senhor é o Espírito, e, onde está o Espírito do Senhor, há liberdade.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 18,
+   "texto": "E todos nós, com o rosto sem véu, contemplamos como em um espelho a glória do Senhor e somos transformados na mesma imagem, de glória em glória, e isso vem do Senhor, que é o Espírito.",
+   "notas": [
+    "Ou: refletimos como um espelho",
+    "Ou: do Espírito do Senhor"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 1,
+   "texto": "Por isso, tendo esse ministério pela misericórdia que recebemos, não desanimamos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 2,
+   "texto": "Pelo contrário, renunciamos às coisas vergonhosas que se escondem. Não andamos com astúcia nem falsificamos a palavra de Deus. É mostrando a verdade às claras que nos recomendamos à consciência de todos, diante de Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 3,
+   "texto": "E, se o nosso evangelho está encoberto por um véu, é para os que estão se perdendo que está encoberto.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 4,
+   "texto": "São os descrentes: o deus deste tempo cegou a mente deles, para que não vejam brilhar a luz do evangelho da glória de Cristo, que é a imagem de Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 5,
+   "texto": "Porque não proclamamos a nós mesmos, mas a Cristo Jesus como Senhor, e a nós como escravos de vocês por causa de Jesus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 6,
+   "texto": "Pois o Deus que disse: “Das trevas brilhará a luz” foi quem brilhou em nosso coração, para fazer brilhar a luz do conhecimento da glória de Deus no rosto de Cristo.",
+   "notas": [],
+   "referencias": [
+    "Gênesis 1:3"
+   ]
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 7,
+   "texto": "Mas temos esse tesouro em vasos de barro, para que o poder extraordinário seja de Deus e não venha de nós.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 8,
+   "texto": "Em tudo somos afligidos, mas não esmagados; ficamos sem saber o que fazer, mas não sem esperança;",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 9,
+   "texto": "somos perseguidos, mas não abandonados; derrubados, mas não destruídos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 10,
+   "texto": "Levamos sempre no corpo o morrer de Jesus, para que também a vida de Jesus se manifeste em nosso corpo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 11,
+   "texto": "Porque nós, que vivemos, estamos sempre sendo entregues à morte por causa de Jesus, para que também a vida de Jesus se manifeste em nossa carne mortal.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 12,
+   "texto": "Assim, a morte age em nós, mas a vida, em vocês.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 13,
+   "texto": "Temos o mesmo espírito de fé, conforme está escrito: “Cri, por isso falei”. Nós também cremos, e por isso também falamos,",
+   "notas": [],
+   "referencias": [
+    "Salmo 116:10"
+   ]
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 14,
+   "texto": "sabendo que aquele que ressuscitou Jesus ressuscitará também a nós com Jesus e nos apresentará com vocês.",
+   "notas": [
+    "Muitos manuscritos: o Senhor Jesus"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 15,
+   "texto": "Porque tudo isso é por causa de vocês, para que a graça, ao alcançar cada vez mais pessoas, faça transbordar a gratidão, para a glória de Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 16,
+   "texto": "Por isso não desanimamos. Pelo contrário, embora o nosso ser exterior vá se desgastando, o nosso ser interior se renova dia após dia.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 17,
+   "texto": "Pois a nossa aflição, leve e passageira, produz para nós, muito além de toda medida, um peso eterno de glória.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 18,
+   "texto": "E nós não olhamos para o que se vê, mas para o que não se vê. Porque o que se vê dura pouco, mas o que não se vê é eterno.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 1,
+   "texto": "Pois sabemos que, se a nossa casa terrena, esta tenda, for desfeita, temos da parte de Deus um edifício, uma casa eterna nos céus, não feita por mãos humanas.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 2,
+   "texto": "E, de fato, nesta tenda gememos, desejando vestir por cima a nossa habitação que vem do céu,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 3,
+   "texto": "se é que, estando vestidos, não seremos achados nus.",
+   "notas": [
+    "Alguns manuscritos: despidos"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 4,
+   "texto": "Porque nós, que estamos nesta tenda, gememos oprimidos, pois não queremos ser despidos, mas vestidos por cima, para que o que é mortal seja engolido pela vida.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 5,
+   "texto": "E quem nos preparou para isso mesmo foi Deus, que nos deu o Espírito como garantia.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 6,
+   "texto": "Então, estamos sempre confiantes. Sabemos que, enquanto moramos no corpo, estamos longe do Senhor,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 7,
+   "texto": "porque andamos por fé, não pelo que se vê.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 8,
+   "texto": "Mas estamos confiantes e preferimos ficar longe do corpo e morar com o Senhor.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 9,
+   "texto": "Por isso, também nos esforçamos por agradar a ele, quer morando no corpo, quer longe dele.",
+   "notas": [
+    "O grego não diz onde. Ou: quer morando com o Senhor, quer longe dele"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 10,
+   "texto": "Porque todos nós devemos ser postos às claras diante do tribunal de Cristo, para que cada um receba conforme o que fez por meio do corpo, seja o bem, seja o mal.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 11,
+   "texto": "Sabendo, então, o que é o temor do Senhor, procuramos convencer as pessoas. Para Deus já estamos às claras, e espero que o estejamos também para a consciência de vocês.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 12,
+   "texto": "Não estamos outra vez nos recomendando a vocês, mas lhes dando ocasião de se gloriarem de nós, para que tenham o que responder aos que se gloriam da aparência, e não do que está no coração.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 13,
+   "texto": "Pois, se perdemos o juízo, é para Deus; se estamos em nosso juízo, é para vocês.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 14,
+   "texto": "Porque o amor de Cristo nos domina, e chegamos a esta convicção: um só morreu por todos; logo, todos morreram.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 15,
+   "texto": "E por todos ele morreu, para que os que vivem já não vivam para si mesmos, mas para aquele que por eles morreu e foi ressuscitado.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 16,
+   "texto": "Assim, daqui em diante não conhecemos mais ninguém segundo a carne. Mesmo que tenhamos conhecido Cristo segundo a carne, agora já não o conhecemos assim.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 17,
+   "texto": "Portanto, se alguém está em Cristo, é nova criação. O que era antigo passou; vejam, surgiu algo novo!",
+   "notas": [
+    "Ou: há uma nova criação"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 18,
+   "texto": "E tudo isso vem de Deus, que nos reconciliou consigo por meio de Cristo e nos deu o ministério da reconciliação.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 19,
+   "texto": "Quer dizer: em Cristo, Deus estava reconciliando o mundo consigo, sem contar contra as pessoas as suas ofensas, e pôs em nós a palavra da reconciliação.",
+   "notas": [
+    "Ou: Deus estava em Cristo reconciliando"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 20,
+   "texto": "Somos, então, embaixadores em nome de Cristo, como se Deus fizesse o seu apelo por meio de nós. Em nome de Cristo, suplicamos: deixem-se reconciliar com Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 21,
+   "texto": "Aquele que não conheceu pecado, Deus o fez pecado por nós, para que nele nos tornássemos justiça de Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 1,
+   "texto": "Trabalhando junto com ele, também lhes pedimos que não recebam em vão a graça de Deus.",
+   "notas": [
+    "O grego diz só “trabalhando junto”; entende-se com Deus."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 2,
+   "texto": "Pois ele diz: “No tempo favorável eu ouvi você; no dia da salvação eu o socorri”. Vejam: agora é o tempo favorável; vejam: agora é o dia da salvação.",
+   "notas": [],
+   "referencias": [
+    "Isaías 49:8"
+   ]
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 3,
+   "texto": "Em nada damos motivo de tropeço, para que ninguém tenha o que censurar no ministério.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 4,
+   "texto": "Pelo contrário, em tudo nos recomendamos como ministros de Deus: com muita perseverança, em aflições, necessidades e angústias,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 5,
+   "texto": "em açoites, prisões e tumultos, em trabalhos, noites sem dormir e dias sem comer;",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 6,
+   "texto": "com pureza, conhecimento, paciência e bondade, com o Espírito Santo e amor sincero,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 7,
+   "texto": "com a palavra da verdade e o poder de Deus; por meio das armas da justiça, na mão direita e na esquerda;",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 8,
+   "texto": "com honra e com desonra, com má fama e com boa fama; tidos como impostores, mas verdadeiros;",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 9,
+   "texto": "como desconhecidos, mas bem conhecidos; como quem está morrendo, mas vejam: vivemos; como castigados, mas não mortos;",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 10,
+   "texto": "como tristes, mas sempre alegres; como pobres, mas enriquecendo a muitos; como quem não tem nada, mas possui tudo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 11,
+   "texto": "A nossa boca se abriu para vocês, coríntios; o nosso coração se alargou.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 12,
+   "texto": "Não somos nós que lhes damos pouco espaço; o afeto de vocês é que tem pouco espaço.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 13,
+   "texto": "Falo como a filhos: em troca, alarguem vocês também o coração.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 14,
+   "texto": "Não se ponham com os descrentes debaixo de um jugo desigual. Pois que sociedade pode haver entre a justiça e a maldade? Ou que comunhão, entre a luz e as trevas?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 15,
+   "texto": "Que acordo há entre Cristo e Belial? Ou que parte tem quem crê com quem não crê?",
+   "notas": [
+    "Gr.: Beliar, nome dado a Satanás."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 16,
+   "texto": "E que combinação pode haver entre o templo de Deus e os ídolos? Porque nós somos templo do Deus vivo, como Deus disse: “Vou morar e andar entre eles; serei o Deus deles, e eles serão o meu povo”.",
+   "notas": [],
+   "referencias": [
+    "Levítico 26:12; Ezequiel 37:27"
+   ]
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 17,
+   "texto": "“Por isso, saiam do meio deles e separem-se, diz o Senhor. Não toquem em nada impuro, e eu os receberei”.",
+   "notas": [],
+   "referencias": [
+    "Isaías 52:11; Ezequiel 20:34"
+   ]
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 18,
+   "texto": "“Serei para vocês um pai, e vocês serão para mim filhos e filhas, diz o Senhor Todo-Poderoso”.",
+   "notas": [],
+   "referencias": [
+    "2 Samuel 7:14"
+   ]
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 1,
+   "texto": "Então, amados, já que temos essas promessas, vamos nos purificar de tudo o que mancha a carne e o espírito, levando a santidade até o fim no temor de Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 2,
+   "texto": "Abram espaço para nós. A ninguém fizemos injustiça, a ninguém corrompemos, de ninguém nos aproveitamos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 3,
+   "texto": "Não digo isso para condenar, pois já disse que vocês estão em nosso coração, para juntos morrermos e juntos vivermos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 4,
+   "texto": "Falo com muita franqueza com vocês, tenho muito orgulho de vocês; estou cheio de consolo, transbordo de alegria em toda a nossa aflição.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 5,
+   "texto": "De fato, quando chegamos à Macedônia, a nossa carne não teve alívio nenhum. Em tudo éramos afligidos: por fora, lutas; por dentro, temores.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 6,
+   "texto": "Mas Deus, que consola os abatidos, nos consolou com a chegada de Tito;",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 7,
+   "texto": "e não só com a chegada dele, mas também com o consolo que ele recebeu de vocês. Ele nos contou da saudade de vocês, do seu pranto, do seu zelo por mim, e assim a minha alegria foi maior ainda.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 8,
+   "texto": "Porque, mesmo que eu tenha entristecido vocês com a carta, não me arrependo. Se antes até me arrependia, vendo que aquela carta os entristeceu, ainda que por pouco tempo,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 9,
+   "texto": "agora me alegro, não porque vocês ficaram tristes, mas porque a tristeza os levou ao arrependimento. Pois vocês se entristeceram segundo Deus, e assim não sofreram perda nenhuma por nossa causa.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 10,
+   "texto": "Porque a tristeza segundo Deus produz arrependimento para a salvação, e disso ninguém se arrepende; mas a tristeza do mundo produz morte.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 11,
+   "texto": "Pois vejam o que essa mesma tristeza segundo Deus produziu em vocês: quanto empenho! E mais: que defesa, que indignação, que temor, que saudade, que zelo, que punição! Em tudo vocês mostraram que são puros nesse assunto.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 12,
+   "texto": "Assim, se lhes escrevi, não foi por causa de quem fez a injustiça nem por causa de quem a sofreu, mas para que diante de Deus se mostrasse a vocês mesmos o empenho que têm por nós.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 13,
+   "texto": "Por isso fomos consolados. E, além do nosso consolo, muito mais nos alegramos com a alegria de Tito, porque todos vocês aliviaram o espírito dele.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 14,
+   "texto": "Pois, se diante dele me gloriei um pouco de vocês, não passei vergonha. Pelo contrário, assim como lhes falamos tudo com verdade, também o nosso orgulho diante de Tito mostrou ser verdade.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 15,
+   "texto": "E o afeto dele por vocês é ainda maior quando se lembra da obediência de todos vocês, de como o receberam com temor e tremor.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 16,
+   "texto": "Eu me alegro porque em tudo confio em vocês.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 1,
+   "texto": "Irmãos, queremos que vocês conheçam a graça de Deus que foi dada às igrejas da Macedônia.",
+   "notas": [
+    "Nos capítulos 8 e 9 Paulo usa a palavra “graça” (charis) para o que Deus dá, para a oferta e para o agradecimento."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 2,
+   "texto": "No meio de uma grande prova de aflição, a sua alegria transbordante e a sua pobreza profunda transbordaram na riqueza da sua generosidade.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 3,
+   "texto": "Porque deram conforme podiam, sou testemunha, e até acima do que podiam, por vontade própria.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 4,
+   "texto": "Com muita insistência nos suplicavam a graça de participar do serviço em favor dos santos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 5,
+   "texto": "E não foi como esperávamos: foi a si mesmos que deram, primeiro ao Senhor e depois a nós, pela vontade de Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 6,
+   "texto": "Por isso pedimos a Tito que, como já havia começado, também levasse até o fim entre vocês essa graça.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 7,
+   "texto": "Mas, assim como vocês transbordam em tudo, em fé, palavra, conhecimento, em todo empenho e no amor que de nós chegou a vocês, transbordem também nessa graça.",
+   "notas": [
+    "Alguns manuscritos: no amor que vocês têm por nós"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 8,
+   "texto": "Não digo isso como ordem, mas, com o empenho de outros, ponho à prova a sinceridade do amor de vocês.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 9,
+   "texto": "Porque vocês conhecem a graça do nosso Senhor Jesus Cristo: ele, que era rico, por causa de vocês se fez pobre, para que pela pobreza dele vocês se tornassem ricos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 10,
+   "texto": "E nisso dou a minha opinião, porque é o que convém a vocês, que desde o ano passado já tinham começado não só a fazer, mas também a querer.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 11,
+   "texto": "Agora, levem até o fim também o fazer. Assim, como houve prontidão para querer, haverá também para terminar, conforme o que vocês têm.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 12,
+   "texto": "Porque, se há prontidão, ela é bem aceita conforme o que a pessoa tem, não conforme o que não tem.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 13,
+   "texto": "Pois não se trata de dar alívio aos outros e aflição a vocês, mas de igualdade:",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 14,
+   "texto": "no tempo presente, a fartura de vocês supre a falta deles, para que também a fartura deles venha a suprir a falta de vocês. Assim haverá igualdade,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 15,
+   "texto": "como está escrito: “Para quem recolheu muito, não sobrou; e, para quem recolheu pouco, não faltou”.",
+   "notas": [],
+   "referencias": [
+    "Êxodo 16:18"
+   ]
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 16,
+   "texto": "Mas graças a Deus, que põe no coração de Tito o mesmo empenho por vocês!",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 17,
+   "texto": "Porque ele aceitou o nosso pedido e, ainda mais empenhado, parte até vocês por vontade própria.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 18,
+   "texto": "Com ele enviamos o irmão que é elogiado em todas as igrejas pelo seu trabalho no evangelho.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 19,
+   "texto": "E não só isso: ele foi também escolhido pelas igrejas para ser nosso companheiro de viagem ao levarmos esta oferta, que administramos para a glória do próprio Senhor e como sinal da nossa prontidão.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 20,
+   "texto": "Queremos evitar que alguém nos censure por causa dessa grande quantia que administramos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 21,
+   "texto": "Porque nos preocupamos em fazer o que é bom não só diante do Senhor, mas também diante dos homens.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 22,
+   "texto": "Com eles enviamos ainda o nosso irmão cujo empenho pusemos à prova muitas vezes e de muitas maneiras, e que agora está muito mais empenhado, pela grande confiança que tem em vocês.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 23,
+   "texto": "Quanto a Tito, é meu parceiro e companheiro de trabalho junto a vocês; quanto aos nossos irmãos, são enviados das igrejas, glória de Cristo.",
+   "notas": [
+    "Gr.: apóstolos"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 24,
+   "texto": "Então, diante das igrejas, deem a eles a prova do amor de vocês e do orgulho que temos de vocês.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 1,
+   "texto": "Pois, quanto ao serviço em favor dos santos, nem preciso lhes escrever,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 2,
+   "texto": "porque conheço a prontidão de vocês. É dela que me glorio diante dos macedônios, dizendo que a Acaia está preparada desde o ano passado; e o zelo de vocês animou a maioria.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 3,
+   "texto": "Mas enviei os irmãos para que, nesse ponto, o nosso orgulho de vocês não fique vazio, e para que estejam preparados, como eu dizia.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 4,
+   "texto": "Do contrário, se macedônios forem comigo e encontrarem vocês despreparados, nós, para não dizer vocês, passaremos vergonha por essa confiança.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 5,
+   "texto": "Achei necessário, então, pedir aos irmãos que fossem à frente até vocês e deixassem organizada a oferta generosa já prometida, para que ela esteja pronta como bênção, e não como coisa arrancada.",
+   "notas": [
+    "Em grego, eulogia significa tanto “bênção” como “oferta generosa”. A mesma palavra volta no v. 6."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 6,
+   "texto": "Lembrem-se disto: quem semeia pouco, pouco também colherá; e quem semeia com bênçãos, com bênçãos também colherá.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 7,
+   "texto": "Cada um dê conforme decidiu no coração, não com tristeza nem por obrigação, porque Deus ama quem dá com alegria.",
+   "notas": [],
+   "referencias": [
+    "Provérbios 22:8 (grego)"
+   ]
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 8,
+   "texto": "E Deus tem poder para fazer transbordar sobre vocês toda graça, para que, tendo sempre em tudo o suficiente, vocês transbordem em toda boa obra,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 9,
+   "texto": "como está escrito: “Espalhou, deu aos pobres; a sua justiça permanece para sempre”.",
+   "notas": [],
+   "referencias": [
+    "Salmo 112:9"
+   ]
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 10,
+   "texto": "Aquele que dá semente a quem semeia e pão para comer também dará e multiplicará a semente de vocês, e fará crescer os frutos da sua justiça.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 11,
+   "texto": "Em tudo vocês serão enriquecidos para toda generosidade, que por meio de nós produz ação de graças a Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 12,
+   "texto": "Porque a prestação desse serviço não só completa o que falta aos santos, mas também transborda por meio de muitas ações de graças a Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 13,
+   "texto": "Diante da prova que é esse serviço, eles darão glória a Deus pela obediência com que vocês confessam o evangelho de Cristo e pela generosidade com que repartem com eles e com todos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 14,
+   "texto": "E, na súplica que fazem por vocês, têm saudade de vocês, por causa da graça imensa de Deus sobre vocês.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 15,
+   "texto": "Graças a Deus por seu presente, que não se consegue descrever!",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 1,
+   "texto": "Eu mesmo, Paulo, lhes peço, pela mansidão e bondade de Cristo; eu, que sou “humilde” frente a frente com vocês, mas “corajoso” quando estou longe.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 2,
+   "texto": "Suplico que, quando eu estiver aí, não precise usar da coragem com que penso enfrentar alguns que pensam que andamos segundo a carne.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 3,
+   "texto": "Porque, embora andemos na carne, não guerreamos segundo a carne.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 4,
+   "texto": "Pois as armas da nossa guerra não são carnais, mas têm de Deus o poder de derrubar fortalezas. Derrubamos raciocínios",
+   "notas": [
+    "Ou: são poderosas para Deus"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 5,
+   "texto": "e tudo o que se levanta com altivez contra o conhecimento de Deus, e fazemos prisioneiro todo pensamento, para que obedeça a Cristo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 6,
+   "texto": "E estamos prontos para punir toda desobediência, quando a obediência de vocês for completa.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 7,
+   "texto": "Olhem para o que está diante dos olhos. Se alguém está convencido de que é de Cristo, pense de novo consigo mesmo: assim como ele é de Cristo, nós também somos.",
+   "notas": [
+    "Ou: Vocês olham para as aparências"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 8,
+   "texto": "Porque, mesmo que eu me glorie um pouco mais da autoridade que o Senhor nos deu, para edificar vocês e não para derrubá-los, não passarei vergonha.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 9,
+   "texto": "Não quero parecer alguém que os amedronta com as cartas.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 10,
+   "texto": "Porque dizem: “As cartas são pesadas e fortes, mas a presença física é fraca, e a fala, desprezível”.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 11,
+   "texto": "Quem diz isso pense no seguinte: o que somos na palavra, por carta, quando estamos longe, somos também na ação, quando estamos perto.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 12,
+   "texto": "Pois não nos atrevemos a nos igualar nem a nos comparar com alguns que recomendam a si mesmos. Mas eles, ao se medirem por si mesmos e se compararem consigo mesmos, não entendem.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 13,
+   "texto": "Nós, porém, não vamos nos gloriar além da medida, mas conforme a medida do campo que Deus nos repartiu, medida que chega até vocês.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 14,
+   "texto": "Porque não estamos passando do nosso limite, como se não chegássemos até vocês. Pois fomos nós que chegamos até aí com o evangelho de Cristo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 15,
+   "texto": "Não nos gloriamos além da medida, do trabalho dos outros. Mas temos a esperança de que, crescendo a fé de vocês, o nosso campo entre vocês se amplie muito,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 16,
+   "texto": "para anunciarmos o evangelho em lugares além de vocês, sem nos gloriarmos do que já está pronto no campo de outro.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 17,
+   "texto": "Mas “quem se gloria, glorie-se no Senhor”.",
+   "notas": [],
+   "referencias": [
+    "Jeremias 9:24"
+   ]
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 18,
+   "texto": "Porque não é aprovado quem recomenda a si mesmo, mas aquele a quem o Senhor recomenda.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 1,
+   "texto": "Quem dera vocês me suportassem em um pouco de insensatez! Mas vocês já me suportam.",
+   "notas": [
+    "Ou: Suportem-me!"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 2,
+   "texto": "Pois tenho por vocês um zelo que é de Deus, porque os prometi a um só marido, a Cristo, para apresentá-los a ele como uma virgem pura.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 3,
+   "texto": "Mas tenho medo de que, assim como a serpente enganou Eva com a sua astúcia, a mente de vocês seja corrompida e se afaste da simplicidade e da pureza que devem a Cristo.",
+   "notas": [
+    "Alguns manuscritos não trazem e da pureza"
+   ],
+   "referencias": [
+    "Gênesis 3:1-13"
+   ]
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 4,
+   "texto": "Porque, se alguém chega proclamando outro Jesus, que não proclamamos, ou se vocês recebem outro espírito, que não tinham recebido, ou outro evangelho, que não tinham aceitado, vocês o suportam muito bem.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 5,
+   "texto": "Pois considero que em nada sou inferior a esses “superapóstolos”.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 6,
+   "texto": "Se me falta preparo no falar, não me falta no conhecimento. Pelo contrário, em tudo e diante de todos já lhes mostramos isso.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 7,
+   "texto": "Ou será que cometi um pecado ao me rebaixar para que vocês fossem elevados, porque lhes anunciei de graça o evangelho de Deus?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 8,
+   "texto": "Saqueei outras igrejas, recebendo delas salário, para servir a vocês.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 9,
+   "texto": "E, quando estive aí e passei necessidade, não fui peso para ninguém, porque os irmãos que vieram da Macedônia supriram o que me faltava. Em tudo evitei ser um peso para vocês, e vou continuar evitando.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 10,
+   "texto": "Tão certo como a verdade de Cristo está em mim, esse orgulho não será calado em mim nas regiões da Acaia.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 11,
+   "texto": "Por quê? Porque não amo vocês? Deus sabe que amo!",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 12,
+   "texto": "Mas o que faço vou continuar fazendo, para tirar a ocasião dos que procuram ocasião de ser reconhecidos como iguais a nós naquilo de que se gloriam.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 13,
+   "texto": "Porque esses são falsos apóstolos, trabalhadores desonestos, que se disfarçam de apóstolos de Cristo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 14,
+   "texto": "E não é de admirar, pois o próprio Satanás se disfarça de anjo de luz.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 15,
+   "texto": "Não é grande coisa, então, que também os ministros dele se disfarcem de ministros da justiça. O fim deles será conforme as suas obras.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 16,
+   "texto": "Digo outra vez: que ninguém pense que sou insensato. Mas, se pensarem, recebam-me ao menos como insensato, para que eu também me glorie um pouco.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 17,
+   "texto": "O que digo, nesta confiança de me gloriar, não digo segundo o Senhor, mas como quem fala com insensatez.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 18,
+   "texto": "Já que muitos se gloriam segundo a carne, eu também vou me gloriar.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 19,
+   "texto": "Pois vocês, tão sensatos, suportam de boa vontade os insensatos!",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 20,
+   "texto": "De fato, suportam se alguém os escraviza, se alguém os devora, se alguém os explora, se alguém se faz superior, se alguém lhes bate na cara.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 21,
+   "texto": "Para vergonha minha, digo que nós fomos fracos! Mas, naquilo em que alguém se atreve (falo com insensatez), eu também me atrevo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 22,
+   "texto": "São hebreus? Eu também. São israelitas? Eu também. São descendência de Abraão? Eu também.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 23,
+   "texto": "São ministros de Cristo? Falo como louco: eu sou mais! Em trabalhos, muito mais; em prisões, muito mais; em açoites, sem medida; em perigo de morte, muitas vezes.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 24,
+   "texto": "Cinco vezes recebi dos judeus os quarenta açoites menos um.",
+   "notas": [],
+   "referencias": [
+    "Deuteronômio 25:3"
+   ]
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 25,
+   "texto": "Três vezes fui espancado com varas, uma vez fui apedrejado, três vezes naufraguei, passei uma noite e um dia em alto-mar.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 26,
+   "texto": "Muitas vezes em viagens, em perigos de rios, em perigos de assaltantes, em perigos da parte do meu povo, em perigos da parte dos gentios, em perigos na cidade, em perigos no deserto, em perigos no mar, em perigos entre falsos irmãos;",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 27,
+   "texto": "em trabalho e cansaço, muitas vezes sem dormir, com fome e sede, muitas vezes sem comer, com frio e sem roupa.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 28,
+   "texto": "Além de tudo isso, há o que pesa sobre mim todos os dias, a preocupação com todas as igrejas.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 29,
+   "texto": "Quem é fraco, sem que eu também seja fraco? Quem é levado a cair, sem que eu também arda por dentro?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 30,
+   "texto": "Se é preciso gloriar-se, vou me gloriar do que mostra a minha fraqueza.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 31,
+   "texto": "O Deus e Pai do Senhor Jesus, que é bendito para sempre, sabe que não minto.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 32,
+   "texto": "Em Damasco, o governador do rei Aretas vigiava a cidade dos damascenos para me prender,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 33,
+   "texto": "mas por uma janela, em um cesto, fui descido pela muralha e escapei das mãos dele.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 1,
+   "texto": "É preciso gloriar-se. Não convém, mas passarei às visões e revelações do Senhor.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 2,
+   "texto": "Conheço um homem em Cristo que, há catorze anos, foi arrebatado até o terceiro céu. Se foi no corpo, não sei; se foi fora do corpo, não sei; Deus sabe.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 3,
+   "texto": "E sei que esse homem, se no corpo ou sem o corpo, não sei, Deus sabe,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 4,
+   "texto": "foi arrebatado ao paraíso e ouviu palavras indizíveis, que ao ser humano não é permitido falar.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 5,
+   "texto": "Desse homem vou me gloriar, mas de mim mesmo não vou me gloriar, a não ser das fraquezas.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 6,
+   "texto": "Porque, se eu quiser me gloriar, não serei insensato, pois direi a verdade. Mas evito isso, para que ninguém pense de mim mais do que vê em mim ou ouve de mim,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 7,
+   "texto": "inclusive por causa da grandeza das revelações. Por isso, para que eu não me exalte, me foi dado um espinho na carne, um mensageiro de Satanás, para me bater, para que eu não me exalte.",
+   "notas": [
+    "A ligação desta frase é incerta. Pode também abrir a seguinte: E, por causa da grandeza das revelações, para eu não me exaltar…",
+    "Ou: um anjo"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 8,
+   "texto": "Três vezes supliquei ao Senhor que o afastasse de mim.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 9,
+   "texto": "E ele me disse: “A minha graça basta para você, porque o poder se completa na fraqueza”. Então, com o maior prazer, prefiro me gloriar das minhas fraquezas, para que o poder de Cristo arme a sua tenda sobre mim.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 10,
+   "texto": "Por isso sinto prazer em fraquezas, em insultos, em necessidades, em perseguições e angústias, por causa de Cristo. Porque, quando sou fraco, então é que sou forte.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 11,
+   "texto": "Tornei-me insensato; vocês me obrigaram. Pois eu é que devia ser recomendado por vocês, porque em nada fui inferior aos “superapóstolos”, embora eu não seja nada.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 12,
+   "texto": "Os sinais de um apóstolo foram realizados entre vocês com toda perseverança, por sinais, prodígios e milagres.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 13,
+   "texto": "Pois em que vocês ficaram abaixo das outras igrejas, a não ser em que eu mesmo não fui peso para vocês? Perdoem-me essa injustiça!",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 14,
+   "texto": "Vejam: pela terceira vez estou pronto para ir até vocês, e não serei peso. Porque não procuro o que é de vocês, mas vocês mesmos. Pois não são os filhos que devem juntar para os pais, mas os pais para os filhos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 15,
+   "texto": "De minha parte, com o maior prazer gastarei e me deixarei gastar pela vida de vocês. Se eu os amo ainda mais, serei menos amado?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 16,
+   "texto": "Que seja: eu não fui peso para vocês. Mas, “astuto como sou, eu os apanhei com um truque”!",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 17,
+   "texto": "Por acaso me aproveitei de vocês por meio de algum dos que lhes enviei?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 18,
+   "texto": "Pedi a Tito que fosse e com ele enviei o irmão. Por acaso Tito se aproveitou de vocês? Não andamos no mesmo espírito? Não foi nos mesmos passos?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 19,
+   "texto": "Há muito vocês pensam que estamos nos defendendo diante de vocês? É diante de Deus, em Cristo, que falamos. E tudo isso, amados, é para edificar vocês.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 20,
+   "texto": "Porque tenho medo de que, ao chegar, eu não os encontre como quero, e vocês me encontrem como não querem. Tenho medo de que haja brigas, ciúme, acessos de ira, ambição egoísta, difamações, fofocas, arrogância e desordens;",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 21,
+   "texto": "de que, quando eu for outra vez, o meu Deus me humilhe diante de vocês, e eu tenha de chorar por muitos que antes pecaram e não se arrependeram da impureza, da imoralidade sexual e da devassidão que praticaram.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 1,
+   "texto": "É a terceira vez que vou até vocês. “Toda questão será decidida pela palavra de duas ou três testemunhas”.",
+   "notas": [],
+   "referencias": [
+    "Deuteronômio 19:15"
+   ]
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 2,
+   "texto": "Já avisei quando estive aí pela segunda vez e, agora de longe, aviso de novo aos que antes pecaram e a todos os outros: se eu for outra vez, não vou poupar ninguém,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 3,
+   "texto": "já que vocês procuram uma prova de que Cristo fala em mim. Ele não é fraco com vocês, mas é poderoso entre vocês.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 4,
+   "texto": "De fato, ele foi crucificado em fraqueza, mas vive pelo poder de Deus. E nós também somos fracos nele, mas, pelo poder de Deus, viveremos com ele ao tratar com vocês.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 5,
+   "texto": "Examinem a si mesmos para ver se estão na fé; ponham a si mesmos à prova. Ou vocês não reconhecem que Jesus Cristo está em vocês? A não ser que estejam reprovados.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 6,
+   "texto": "Mas espero que saibam que nós não estamos reprovados.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 7,
+   "texto": "E pedimos a Deus que vocês não façam mal nenhum, não para que nós pareçamos aprovados, mas para que vocês façam o bem, mesmo que nós fiquemos como reprovados.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 8,
+   "texto": "Porque nada podemos contra a verdade, mas a favor da verdade.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 9,
+   "texto": "Pois nos alegramos quando nós somos fracos e vocês, fortes. E é isto que pedimos em oração: que vocês sejam restaurados.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 10,
+   "texto": "Por isso escrevo estas coisas de longe, para que, quando estiver aí, eu não precise ser duro no uso da autoridade que o Senhor me deu, para edificar e não para derrubar.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 11,
+   "texto": "Quanto ao mais, irmãos, alegrem-se, deixem-se restaurar, encorajem-se, tenham todos o mesmo modo de pensar, vivam em paz. E o Deus do amor e da paz estará com vocês.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 12,
+   "texto": "Cumprimentem-se com um beijo santo. Todos os santos mandam lembranças a vocês.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 13,
+   "texto": "A graça do Senhor Jesus Cristo, o amor de Deus e a comunhão do Espírito Santo estejam com todos vocês.",
+   "notas": [],
+   "referencias": []
+  }
+ ]
+}

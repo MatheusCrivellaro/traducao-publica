@@ -12,6 +12,10 @@ LIVROS = {
                 "sblgnt": "Rom", "aparato": "Romans", "macula": "ROM", "numero": 45},
     "1corintios": {"usfm": RAIZ / "usfm/47-1CO.usfm", "nome": "1 Coríntios", "versao": "0.2",
                    "sblgnt": "1Cor", "aparato": "1 Corinthians", "macula": "1CO", "numero": 46},
+    "2corintios": {"usfm": RAIZ / "usfm/48-2CO.usfm", "nome": "2 Coríntios", "versao": "0.1",
+                   "sblgnt": "2Cor", "aparato": "2 Corinthians", "macula": "2CO", "numero": 47},
+    "galatas": {"usfm": RAIZ / "usfm/49-GAL.usfm", "nome": "Gálatas", "versao": "0.1",
+                "sblgnt": "Gal", "aparato": "Galatians", "macula": "GAL", "numero": 48},
 }
 BLOCOS = {"p", "m", "q1", "q2"}
 CABECALHO = {"id", "usfm", "ide", "h", "toc1", "toc2", "toc3", "mt1", "mt2"}

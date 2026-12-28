@@ -1,8 +1,8 @@
 # Glossário do Novo Testamento
 
-Vale para todos os livros. Cada **sentido** do grego tem uma tradução preferida, definida a partir do grego e dos domínios de Louw-Nida (L&N). "Também" mostra onde o contexto pede outra palavra, com o livro: **Rm** (Romanos), **1Co** (1 Coríntios).
+Vale para todos os livros. Cada **sentido** do grego tem uma tradução preferida, definida a partir do grego e dos domínios de Louw-Nida (L&N). "Também" mostra onde o contexto pede outra palavra, com o livro: **Rm** (Romanos), **1Co** e **2Co** (Coríntios), **Gl** (Gálatas).
 
-Até aqui cobre os termos desses dois livros. As propostas para os próximos estão no [guia](guia-novo-testamento.md) e passam para cá quando forem usadas. Se um livro novo precisar de outra tradução, ela entra em "Também", com o motivo.
+Até aqui cobre os termos desses livros. As propostas para os próximos estão no [guia](guia-novo-testamento.md) e passam para cá quando forem usadas. Se um livro novo precisar de outra tradução, ela entra em "Também", com o motivo.
 
 ## Salvação e justiça
 
@@ -14,7 +14,7 @@ Até aqui cobre os termos desses dois livros. As propostas para os próximos est
 | πίστις | 31.85; 31.102 | fé | fidelidade (Rm 3:3) | Mesma família de "crer" em grego; em português a ligação se perde |
 | πιστεύω | 31.85 | crer | confiar algo a alguém (Rm 3:2) | |
 | σωτηρία, σῴζω | 21.25-27 | salvação, salvar | | |
-| χάρις | 88.66; 25.89 | graça | "graças a Deus" (Rm 6:17; 7:25), gratidão (1Co 10:30), oferta (1Co 16:3) | |
+| χάρις | 88.66; 25.89 | graça | "graças a Deus" (Rm 6:17; 7:25), gratidão (1Co 10:30), oferta (1Co 16:3; 2Co 8:19) | |
 | χάρισμα | 57.103 | dom | | |
 | ἱλαστήριον | 40.12; 6.120 | lugar de expiação | | Em Êxodo 25 e Hebreus 9:5 é a tampa da arca. Nota |
 | ἀπολύτρωσις | 37.128 | resgate | | Mais concreto que "redenção" e igualmente exato |
@@ -93,8 +93,15 @@ Até aqui cobre os termos desses dois livros. As propostas para os próximos est
 |---|---|---|---|
 | ἐξουσία | autoridade (Rm 13; 1Co 11:10; 15:24) | direito (1Co 8–9), poder (1Co 7:4), domínio (1Co 7:37) | Sentidos diferentes |
 | ναός | templo | | |
-| κενός | vazio | | "Inútil" fica para μάταιος (1Co 15:17) |
+| κενός | vazio | "em vão" (Gl 2:2) | "Inútil" fica para μάταιος (1Co 15:17) |
 | φθαρτός, ἄφθαρτος e família | perecível, imperecível | não se corrompe (Rm 2:7) | Liga 1Co 9:25 a 15:42-54 |
+| παράκλησις, παρακαλέω | encorajamento, encorajar | consolo, consolar (2Co 1 e 7), pedir | Em 2Co 1:3-7 a repetição conduz o texto |
+| διάκονος, διακονία | servidor, ministério | ministro (2Co 3:6; 11:15, 23), serviço (2Co 8:4) | |
+| ἀρραβών | garantia | | Primeira parte de um pagamento. Nota em 2Co 1:22 |
+| στοιχεῖα τοῦ κόσμου | elementos do mundo | | Sentido discutido. Nota em Gl 4:3 |
+| παιδαγωγός | tutor | | Nota em Gl 3:24 |
+| διαθήκη | aliança | | Também "testamento". Nota em Gl 3:15 |
+| ἀσέλγεια, κῶμοι | devassidão, farras | | Listas de Rm 13:13, 2Co 12:21 e Gl 5:19-21 |
 | ἅρπαξ | assaltante | | "Ladrão" fica para κλέπτης |
 | ἰδιώτης | não iniciado | | Nota em 1Co 14:16 |
 
