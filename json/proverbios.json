@@ -1,6 +1,6 @@
 {
  "traducao": "Tradução Pública",
- "versao": "0.1",
+ "versao": "0.2",
  "licenca": "CC0 1.0",
  "idioma": "pt-BR",
  "livro": "Provérbios",
@@ -16,14 +16,14 @@
   {
    "capitulo": 1,
    "versiculo": 2,
-   "texto": "para conhecer a sabedoria e a disciplina, para entender palavras de entendimento;",
+   "texto": "para conhecer a sabedoria e a disciplina, para compreender palavras de entendimento,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 3,
-   "texto": "para receber a disciplina que dá sensatez, a justiça, o direito e a retidão;",
+   "texto": "para receber a disciplina que dá sensatez, a justiça, o direito e a retidão,",
    "notas": [],
    "referencias": []
   },
@@ -51,7 +51,7 @@
   {
    "capitulo": 1,
    "versiculo": 7,
-   "texto": "O temor do SENHOR é o princípio do conhecimento; os insensatos desprezam a sabedoria e a disciplina.",
+   "texto": "O temor do SENHOR é o princípio do conhecimento. Os insensatos desprezam a sabedoria e a disciplina.",
    "notas": [],
    "referencias": []
   },
@@ -79,7 +79,7 @@
   {
    "capitulo": 1,
    "versiculo": 11,
-   "texto": "Se disserem: “Venha conosco! Vamos ficar de tocaia para derramar sangue, vamos espreitar, sem motivo, o inocente.",
+   "texto": "Se disserem: “Venha conosco! Vamos ficar de tocaia para derramar sangue, vamos espreitar o inocente, sem motivo.",
    "notas": [],
    "referencias": []
   },
@@ -102,56 +102,56 @@
   {
    "capitulo": 1,
    "versiculo": 14,
-   "texto": "Lance a sua sorte entre nós; uma só bolsa será de todos”,",
+   "texto": "Lance a sua sorte entre nós, e teremos todos uma só bolsa”,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 15,
-   "texto": "meu filho, não ande no caminho com eles; afaste o seu pé da trilha deles.",
+   "texto": "meu filho, não ande no caminho com eles, afaste o pé da trilha deles,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 16,
-   "texto": "Porque os pés deles correm para o mal e se apressam para derramar sangue.",
+   "texto": "porque os pés deles correm para o mal e têm pressa de derramar sangue.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 17,
-   "texto": "Pois é inútil estender a rede à vista de qualquer ave.",
+   "texto": "É inútil, afinal, estender a rede à vista de qualquer ave,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 18,
-   "texto": "Mas eles ficam de tocaia para derramar o próprio sangue, espreitam a própria vida.",
+   "texto": "mas eles ficam de tocaia para derramar o próprio sangue e espreitam a própria vida.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 19,
-   "texto": "Assim são os caminhos de todo ganancioso: a ganância tira a vida do próprio dono.",
+   "texto": "Assim são os caminhos de todo ganancioso. A ganância tira a vida do próprio dono.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 20,
-   "texto": "A sabedoria grita na rua, nas praças levanta a voz;",
+   "texto": "A sabedoria grita na rua, levanta a voz nas praças,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 21,
-   "texto": "na entrada das ruas barulhentas ela clama, junto às portas da cidade diz as suas palavras:",
+   "texto": "clama na entrada das ruas barulhentas e, junto às portas da cidade, diz as suas palavras:",
    "notas": [],
    "referencias": []
   },
@@ -165,7 +165,7 @@
   {
    "capitulo": 1,
    "versiculo": 23,
-   "texto": "Voltem-se para a minha repreensão! Vejam, vou derramar sobre vocês o meu espírito, vou lhes dar a conhecer as minhas palavras.",
+   "texto": "Voltem-se para a minha repreensão! Vejam, vou derramar sobre vocês o meu espírito e lhes dar a conhecer as minhas palavras.",
    "notas": [],
    "referencias": []
   },
@@ -179,28 +179,28 @@
   {
    "capitulo": 1,
    "versiculo": 25,
-   "texto": "porque vocês desprezaram todo o meu conselho e não quiseram a minha repreensão,",
+   "texto": "e vocês desprezaram todo o meu conselho e não quiseram a minha repreensão,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 26,
-   "texto": "eu também vou rir na desgraça de vocês, vou zombar quando chegar o pavor de vocês,",
+   "texto": "eu também vou rir da desgraça de vocês, vou zombar quando lhes chegar o pavor,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 27,
-   "texto": "quando o pavor chegar como tempestade e a desgraça vier como redemoinho, quando vierem sobre vocês a aflição e a angústia.",
+   "texto": "quando ele chegar como tempestade, e a desgraça vier como redemoinho, quando a aflição e a angústia caírem sobre vocês.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 28,
-   "texto": "Então eles vão me chamar, e eu não responderei; vão me procurar, e não me encontrarão.",
+   "texto": "Então eles vão me chamar, e eu não responderei, vão me procurar, e não me encontrarão.",
    "notas": [
     "A sabedoria passa a falar deles, e não mais com eles."
    ],
@@ -223,7 +223,7 @@
   {
    "capitulo": 1,
    "versiculo": 31,
-   "texto": "comerão do fruto do seu caminho e se fartarão dos seus próprios planos.",
+   "texto": "vão comer do fruto do seu caminho e se fartar dos próprios planos.",
    "notas": [],
    "referencias": []
   },
@@ -251,7 +251,7 @@
   {
    "capitulo": 2,
    "versiculo": 2,
-   "texto": "dando ouvidos à sabedoria e inclinando o coração ao entendimento;",
+   "texto": "dando ouvidos à sabedoria e inclinando o coração ao entendimento,",
    "notas": [],
    "referencias": []
   },
@@ -265,7 +265,7 @@
   {
    "capitulo": 2,
    "versiculo": 4,
-   "texto": "se buscar a sabedoria como se busca a prata e a procurar como se procuram tesouros escondidos,",
+   "texto": "se buscar a sabedoria como se busca a prata e a procurar como a um tesouro escondido,",
    "notas": [],
    "referencias": []
   },
@@ -279,7 +279,7 @@
   {
    "capitulo": 2,
    "versiculo": 6,
-   "texto": "Porque o SENHOR dá a sabedoria; da boca dele vêm o conhecimento e o entendimento.",
+   "texto": "Porque o SENHOR dá a sabedoria, e da sua boca vêm o conhecimento e o entendimento.",
    "notas": [],
    "referencias": []
   },
@@ -307,14 +307,14 @@
   {
    "capitulo": 2,
    "versiculo": 10,
-   "texto": "Porque a sabedoria entrará no seu coração, e o conhecimento será agradável para você.",
+   "texto": "Porque a sabedoria entrará no seu coração, e você terá prazer no conhecimento.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 11,
-   "texto": "O bom senso guardará você, o entendimento vai protegê-lo,",
+   "texto": "O bom senso o guardará, e o entendimento o protegerá,",
    "notas": [],
    "referencias": []
   },
@@ -335,14 +335,14 @@
   {
    "capitulo": 2,
    "versiculo": 14,
-   "texto": "que se alegram em fazer o mal e festejam a perversidade do mal,",
+   "texto": "que se alegram em fazer o mal e festejam as perversidades do mal,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 15,
-   "texto": "que seguem veredas tortas e se desviam nas suas trilhas;",
+   "texto": "que seguem veredas tortas e se desviam nas suas trilhas,",
    "notas": [],
    "referencias": []
   },
@@ -372,7 +372,7 @@
   {
    "capitulo": 2,
    "versiculo": 19,
-   "texto": "De todos os que vão a ela, nenhum volta nem alcança as veredas da vida.",
+   "texto": "Nenhum dos que vão a ela volta nem alcança as veredas da vida.",
    "notas": [],
    "referencias": []
   },
@@ -386,7 +386,7 @@
   {
    "capitulo": 2,
    "versiculo": 21,
-   "texto": "Porque os corretos morarão na terra, e os íntegros ficarão nela;",
+   "texto": "Porque os corretos morarão na terra, e os íntegros ficarão nela,",
    "notas": [],
    "referencias": []
   },
@@ -414,7 +414,7 @@
   {
    "capitulo": 3,
    "versiculo": 3,
-   "texto": "Que o amor e a fidelidade não deixem você; amarre-os ao pescoço, escreva-os na tábua do coração.",
+   "texto": "Que o amor e a fidelidade não abandonem você. Amarre-os ao pescoço, escreva-os na tábua do coração.",
    "notas": [],
    "referencias": []
   },
@@ -444,7 +444,7 @@
   {
    "capitulo": 3,
    "versiculo": 7,
-   "texto": "Não seja sábio aos seus próprios olhos; tema o SENHOR e se afaste do mal.",
+   "texto": "Não seja sábio aos seus próprios olhos, tema o SENHOR e se afaste do mal.",
    "notas": [],
    "referencias": []
   },
@@ -460,14 +460,14 @@
   {
    "capitulo": 3,
    "versiculo": 9,
-   "texto": "Honre o SENHOR com a sua riqueza e com os primeiros frutos de toda a sua colheita;",
+   "texto": "Honre o SENHOR com a sua riqueza e com os primeiros frutos de toda a sua colheita,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 10,
-   "texto": "assim os seus celeiros se encherão com fartura, e os seus tanques transbordarão de vinho novo.",
+   "texto": "e os seus celeiros se encherão com fartura, e os seus tanques transbordarão de vinho novo.",
    "notas": [],
    "referencias": []
   },
@@ -497,28 +497,28 @@
   {
    "capitulo": 3,
    "versiculo": 14,
-   "texto": "Porque o lucro que ela dá é melhor do que o da prata, e a sua renda, melhor do que o ouro.",
+   "texto": "Porque ela dá lucro melhor do que o da prata e renda melhor do que o ouro.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 15,
-   "texto": "Ela é mais preciosa do que os corais; nada do que você deseja se compara a ela.",
+   "texto": "Ela é mais preciosa do que os corais, e nada do que você deseja se compara a ela.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 16,
-   "texto": "Na mão direita ela tem longos dias; na esquerda, riqueza e honra.",
+   "texto": "Na mão direita ela tem longos dias, na esquerda, riqueza e honra.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 17,
-   "texto": "Os caminhos dela são caminhos agradáveis, e todas as suas trilhas são paz.",
+   "texto": "Os caminhos dela são agradáveis, e todas as suas trilhas são de paz.",
    "notas": [],
    "referencias": []
   },
@@ -546,7 +546,7 @@
   {
    "capitulo": 3,
    "versiculo": 21,
-   "texto": "Meu filho, guarde a sensatez e o bom senso; que eles não se afastem dos seus olhos.",
+   "texto": "Meu filho, guarde a sensatez e o bom senso e não os perca de vista.",
    "notas": [],
    "referencias": []
   },
@@ -567,7 +567,7 @@
   {
    "capitulo": 3,
    "versiculo": 24,
-   "texto": "Quando se deitar, não terá medo; você se deitará, e o seu sono será doce.",
+   "texto": "Ao se deitar, você não terá medo. Vai se deitar, e o seu sono será doce.",
    "notas": [],
    "referencias": []
   },
@@ -595,7 +595,7 @@
   {
    "capitulo": 3,
    "versiculo": 28,
-   "texto": "Não diga ao seu próximo: “Vá e volte; amanhã eu dou”, se você já tem consigo o que dar.",
+   "texto": "Não diga ao seu próximo: “Vá e volte, que amanhã eu dou”, se você já tem consigo o que dar.",
    "notas": [],
    "referencias": []
   },
@@ -609,7 +609,7 @@
   {
    "capitulo": 3,
    "versiculo": 30,
-   "texto": "Não brigue com ninguém sem motivo, se essa pessoa não lhe fez mal.",
+   "texto": "Não brigue sem motivo com quem não lhe fez mal nenhum.",
    "notas": [],
    "referencias": []
   },
@@ -660,7 +660,7 @@
   {
    "capitulo": 4,
    "versiculo": 2,
-   "texto": "porque eu lhes dou boa instrução: não deixem o meu ensino.",
+   "texto": "porque é boa a instrução que eu lhes dou. Não abandonem o meu ensino.",
    "notas": [],
    "referencias": []
   },
@@ -674,42 +674,42 @@
   {
    "capitulo": 4,
    "versiculo": 4,
-   "texto": "ele me ensinava e me dizia: “Que o seu coração segure firme as minhas palavras; guarde os meus mandamentos e viva.",
+   "texto": "ele me ensinava e me dizia: “Que o seu coração segure firme as minhas palavras. Guarde os meus mandamentos e viva.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 5,
-   "texto": "Adquira sabedoria, adquira entendimento; não se esqueça das palavras da minha boca nem se desvie delas.",
+   "texto": "Adquira sabedoria, adquira entendimento, não se esqueça das palavras da minha boca nem se desvie delas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 6,
-   "texto": "Não deixe a sabedoria, e ela guardará você; ame-a, e ela o protegerá.",
+   "texto": "Não abandone a sabedoria, e ela o guardará, ame-a, e ela o protegerá.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 7,
-   "texto": "O princípio da sabedoria é este: adquira sabedoria; com tudo o que você possui, adquira entendimento.",
+   "texto": "O princípio da sabedoria é este: adquira sabedoria e, com tudo o que você possui, adquira entendimento.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 8,
-   "texto": "Dê-lhe valor, e ela o exaltará; ela o honrará, se você a abraçar.",
+   "texto": "Dê-lhe valor, e ela o exaltará, e o honrará, se você a abraçar.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 9,
-   "texto": "Porá na sua cabeça uma bela grinalda, vai lhe dar uma coroa de esplendor”.",
+   "texto": "Porá na sua cabeça uma bela grinalda e lhe dará uma coroa de esplendor”.",
    "notas": [],
    "referencias": []
   },
@@ -723,21 +723,21 @@
   {
    "capitulo": 4,
    "versiculo": 11,
-   "texto": "Eu lhe ensinei o caminho da sabedoria, conduzi você por trilhas retas.",
+   "texto": "Eu lhe ensinei o caminho da sabedoria e o conduzi por trilhas retas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 12,
-   "texto": "Quando andar, os seus passos não ficarão presos, e, se correr, você não tropeçará.",
+   "texto": "Quando andar, você não terá os passos presos, e, se correr, não tropeçará.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 13,
-   "texto": "Agarre-se à disciplina, não a solte; proteja-a, porque ela é a sua vida.",
+   "texto": "Agarre-se à disciplina e não a solte. Proteja-a, porque ela é a sua vida.",
    "notas": [],
    "referencias": []
   },
@@ -751,56 +751,56 @@
   {
    "capitulo": 4,
    "versiculo": 15,
-   "texto": "Evite-o, não passe por ele; desvie-se dele e siga adiante.",
+   "texto": "Evite-o, não passe por ele, desvie-se e siga adiante.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 16,
-   "texto": "Porque eles não dormem se não fizerem o mal; perdem o sono se não fizerem alguém tropeçar.",
+   "texto": "Porque eles não dormem enquanto não fazem o mal e perdem o sono quando não fazem ninguém tropeçar,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 17,
-   "texto": "Pois comem o pão da impiedade e bebem o vinho da violência.",
+   "texto": "pois comem o pão da impiedade e bebem o vinho da violência.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 18,
-   "texto": "Mas a vereda dos justos é como a luz da aurora, que brilha cada vez mais, até o dia ficar claro.",
+   "texto": "Mas a vereda dos justos é como a luz da aurora, que vai ficando mais clara, até ser dia pleno.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 19,
-   "texto": "O caminho dos ímpios é como a escuridão: eles não sabem em que tropeçam.",
+   "texto": "O caminho dos ímpios é como a escuridão, e eles não sabem em que tropeçam.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 20,
-   "texto": "Meu filho, preste atenção às minhas palavras; incline o ouvido ao que eu digo.",
+   "texto": "Meu filho, preste atenção às minhas palavras, incline o ouvido ao que eu digo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 21,
-   "texto": "Que elas não se afastem dos seus olhos; guarde-as no fundo do coração.",
+   "texto": "Não as perca de vista, guarde-as no fundo do coração,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 22,
-   "texto": "Porque são vida para quem as encontra e cura para o corpo inteiro.",
+   "texto": "porque são vida para quem as encontra e cura para o corpo inteiro.",
    "notas": [],
    "referencias": []
   },
@@ -814,14 +814,14 @@
   {
    "capitulo": 4,
    "versiculo": 24,
-   "texto": "Afaste de si a fala torta e mantenha longe de você os lábios falsos.",
+   "texto": "Afaste de si a fala torta e mantenha longe os lábios falsos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 25,
-   "texto": "Que os seus olhos olhem para a frente, e que o seu olhar siga reto adiante de você.",
+   "texto": "Que os seus olhos mirem em frente, e que o seu olhar siga reto adiante.",
    "notas": [],
    "referencias": []
   },
@@ -839,28 +839,28 @@
   {
    "capitulo": 4,
    "versiculo": 27,
-   "texto": "Não se desvie para a direita nem para a esquerda; afaste o seu pé do mal.",
+   "texto": "Não vire à direita nem à esquerda, afaste o pé do mal.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 1,
-   "texto": "Meu filho, preste atenção à minha sabedoria; incline o ouvido ao meu entendimento,",
+   "texto": "Meu filho, preste atenção à minha sabedoria, incline o ouvido ao meu entendimento,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 2,
-   "texto": "para conservar o bom senso e para que os seus lábios guardem o conhecimento.",
+   "texto": "para conservar o bom senso e guardar nos lábios o conhecimento.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 3,
-   "texto": "Porque os lábios da mulher de outro gotejam mel, e a sua fala é mais macia do que o azeite;",
+   "texto": "Porque os lábios da mulher de outro gotejam mel, e a sua fala é mais macia do que o azeite,",
    "notas": [],
    "referencias": []
   },
@@ -874,14 +874,14 @@
   {
    "capitulo": 5,
    "versiculo": 5,
-   "texto": "Os pés dela descem para a morte; os seus passos vão direto ao mundo dos mortos.",
+   "texto": "Os pés dela descem para a morte, os seus passos vão direto ao mundo dos mortos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 6,
-   "texto": "A vereda da vida ela não examina; as suas trilhas vacilam, e ela não sabe.",
+   "texto": "Ela não examina a vereda da vida, as suas trilhas vacilam, e ela não sabe.",
    "notas": [
     "O hebraico desta linha é incerto. Ou: Para que você não examine a vereda da vida."
    ],
@@ -897,14 +897,14 @@
   {
    "capitulo": 5,
    "versiculo": 8,
-   "texto": "Mantenha longe dela o seu caminho e não se aproxime da porta da casa dela,",
+   "texto": "Mantenha o seu caminho longe dessa mulher e não chegue perto da porta da casa dela,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 9,
-   "texto": "para não entregar a outros o seu vigor e os seus anos a um homem cruel;",
+   "texto": "para não entregar a outros o seu vigor nem os seus anos a um homem cruel,",
    "notas": [],
    "referencias": []
   },
@@ -946,7 +946,7 @@
   {
    "capitulo": 5,
    "versiculo": 15,
-   "texto": "Beba a água da sua própria cisterna, a água que corre do seu próprio poço.",
+   "texto": "Beba a água da sua cisterna, a que corre do seu próprio poço.",
    "notas": [],
    "referencias": []
   },
@@ -962,21 +962,21 @@
   {
    "capitulo": 5,
    "versiculo": 17,
-   "texto": "Que eles sejam só para você, e não para estranhos junto com você.",
+   "texto": "Que sejam só seus, e não também de estranhos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 18,
-   "texto": "Que a sua fonte seja abençoada; alegre-se com a mulher da sua juventude,",
+   "texto": "Que a sua fonte seja abençoada. Alegre-se com a mulher da sua juventude,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 19,
-   "texto": "corça amorosa, gazela graciosa. Que os seios dela sempre o saciem; perca-se sempre no amor dela.",
+   "texto": "corça amorosa, gazela graciosa. Que os seios dela sempre o saciem, e que você sempre se perca no amor dela.",
    "notas": [],
    "referencias": []
   },
@@ -997,14 +997,14 @@
   {
    "capitulo": 5,
    "versiculo": 22,
-   "texto": "O ímpio é apanhado pelas suas próprias culpas e fica preso nas cordas do seu pecado.",
+   "texto": "O ímpio é apanhado pelas próprias culpas e fica preso nas cordas do seu pecado.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 23,
-   "texto": "Ele morrerá por falta de disciplina e se perderá na sua grande insensatez.",
+   "texto": "Morrerá por falta de disciplina e se perderá na sua grande insensatez.",
    "notas": [],
    "referencias": []
   },
@@ -1025,7 +1025,7 @@
   {
    "capitulo": 6,
    "versiculo": 3,
-   "texto": "então faça isto, meu filho, para se livrar, porque você caiu nas mãos do seu próximo: vá, humilhe-se e insista com ele.",
+   "texto": "então faça isto, meu filho, e livre-se, porque você caiu nas mãos do seu próximo. Vá, humilhe-se e insista com ele.",
    "notas": [],
    "referencias": []
   },
@@ -1046,7 +1046,7 @@
   {
    "capitulo": 6,
    "versiculo": 6,
-   "texto": "Vá até a formiga, preguiçoso; observe os caminhos dela e seja sábio.",
+   "texto": "Vá até a formiga, preguiçoso, observe os caminhos dela e seja sábio.",
    "notas": [],
    "referencias": []
   },
@@ -1060,7 +1060,7 @@
   {
    "capitulo": 6,
    "versiculo": 8,
-   "texto": "ela prepara no verão o seu alimento e ajunta na colheita a sua comida.",
+   "texto": "ela prepara o alimento no verão e ajunta a comida na colheita.",
    "notas": [],
    "referencias": []
   },
@@ -1088,28 +1088,28 @@
   {
    "capitulo": 6,
    "versiculo": 12,
-   "texto": "O homem perverso, o homem mau, anda com fala torta;",
+   "texto": "O homem perverso, o homem mau, anda com fala torta,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 13,
-   "texto": "pisca o olho, faz sinais com os pés, aponta com os dedos;",
+   "texto": "pisca o olho, faz sinais com os pés, aponta com os dedos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 14,
-   "texto": "há perversidade no seu coração, ele planeja o mal o tempo todo e semeia brigas.",
+   "texto": "Com perversidade no coração, planeja o mal o tempo todo e semeia brigas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 15,
-   "texto": "Por isso, a desgraça dele virá de repente; num instante ele será quebrado, sem remédio.",
+   "texto": "Por isso, a desgraça virá sobre ele de repente, e num instante ele será quebrado, sem remédio.",
    "notas": [],
    "referencias": []
   },
@@ -1158,7 +1158,7 @@
   {
    "capitulo": 6,
    "versiculo": 22,
-   "texto": "Quando você andar, eles o guiarão; quando se deitar, guardarão você; quando acordar, conversarão com você.",
+   "texto": "Quando você andar, eles o guiarão, quando se deitar, eles o guardarão, quando acordar, conversarão com você.",
    "notas": [],
    "referencias": []
   },
@@ -1209,28 +1209,28 @@
   {
    "capitulo": 6,
    "versiculo": 29,
-   "texto": "Assim é quem se deita com a mulher do próximo: quem toca nela não ficará sem castigo.",
+   "texto": "Assim é quem se deita com a mulher do próximo. Ninguém que toca nela ficará sem castigo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 30,
-   "texto": "Ninguém despreza o ladrão quando ele rouba para encher o estômago, porque tem fome;",
+   "texto": "Ninguém despreza o ladrão quando ele rouba para encher o estômago, porque tem fome,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 31,
-   "texto": "mas, se é apanhado, paga sete vezes; entrega todos os bens da sua casa.",
+   "texto": "mas, se é apanhado, paga sete vezes e entrega todos os bens da sua casa.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 32,
-   "texto": "Quem comete adultério com uma mulher não tem juízo; quem faz isso destrói a si mesmo.",
+   "texto": "Quem comete adultério com uma mulher não tem juízo, e destrói a si mesmo quem faz isso.",
    "notas": [],
    "referencias": []
   },
@@ -1258,14 +1258,14 @@
   {
    "capitulo": 7,
    "versiculo": 1,
-   "texto": "Meu filho, guarde as minhas palavras; guarde consigo, como tesouro, os meus mandamentos.",
+   "texto": "Meu filho, guarde as minhas palavras e tenha consigo, como tesouro, os meus mandamentos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 2,
-   "texto": "Guarde os meus mandamentos e viva; guarde o meu ensino como a menina dos seus olhos.",
+   "texto": "Guarde os meus mandamentos e viva. Guarde o meu ensino como a menina dos seus olhos.",
    "notas": [],
    "referencias": []
   },
@@ -1321,14 +1321,14 @@
   {
    "capitulo": 7,
    "versiculo": 10,
-   "texto": "De repente, uma mulher veio ao encontro dele, vestida como prostituta, de coração astuto.",
+   "texto": "Então uma mulher veio ao encontro dele, vestida como prostituta, de coração astuto.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 11,
-   "texto": "Ela é barulhenta e rebelde; os pés dela não param em casa.",
+   "texto": "Ela é barulhenta e rebelde, e os seus pés não param em casa.",
    "notas": [],
    "referencias": []
   },
@@ -1349,7 +1349,7 @@
   {
    "capitulo": 7,
    "versiculo": 14,
-   "texto": "“Eu devia sacrifícios de comunhão; hoje cumpri os meus votos.",
+   "texto": "“Eu devia sacrifícios de comunhão e hoje cumpri os meus votos.",
    "notas": [
     "Quem oferecia esse sacrifício comia parte da carne no mesmo dia ou, no caso de voto, também no dia seguinte. Ver Levítico 7:15-16."
    ],
@@ -1358,7 +1358,7 @@
   {
    "capitulo": 7,
    "versiculo": 15,
-   "texto": "Por isso saí ao seu encontro, à sua procura, e encontrei você.",
+   "texto": "Por isso saí ao seu encontro, procurei por você e o encontrei.",
    "notas": [],
    "referencias": []
   },
@@ -1379,21 +1379,21 @@
   {
    "capitulo": 7,
    "versiculo": 18,
-   "texto": "Venha, vamos nos embriagar de carícias até de manhã, vamos nos deliciar com amores.",
+   "texto": "Venha, vamos nos embriagar de carícias até de manhã, vamos nos deliciar de amor.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 19,
-   "texto": "Porque o meu marido não está em casa; partiu para uma viagem distante.",
+   "texto": "Porque o meu marido não está em casa, partiu para uma viagem distante.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 20,
-   "texto": "Levou na mão a bolsa de dinheiro; voltará para casa no dia da lua cheia”.",
+   "texto": "Levou na mão a bolsa de dinheiro e volta para casa no dia da lua cheia”.",
    "notas": [],
    "referencias": []
   },
@@ -1430,35 +1430,35 @@
   {
    "capitulo": 7,
    "versiculo": 25,
-   "texto": "Que o seu coração não se desvie para os caminhos dela; não se extravie nas trilhas dela.",
+   "texto": "Que o seu coração não se desvie para os caminhos dela nem se perca nas suas trilhas,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 26,
-   "texto": "Porque muitos são os que ela derrubou feridos de morte, e são uma multidão todos os que ela matou.",
+   "texto": "porque são muitos os que ela derrubou feridos de morte, e todos os que ela matou são uma multidão.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 27,
-   "texto": "A casa dela é caminho para o mundo dos mortos, caminho que desce às salas da morte.",
+   "texto": "A casa dela é caminho para o mundo dos mortos, que desce até as salas da morte.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 1,
-   "texto": "Não está clamando a sabedoria? O entendimento não levanta a voz?",
+   "texto": "Não é a sabedoria que clama? Não é o entendimento que levanta a voz?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 2,
-   "texto": "Nos pontos mais altos, à beira do caminho, no encontro das trilhas ela se põe;",
+   "texto": "Nos pontos mais altos, à beira do caminho, no encontro das trilhas ela se põe,",
    "notas": [],
    "referencias": []
   },
@@ -1472,14 +1472,14 @@
   {
    "capitulo": 8,
    "versiculo": 4,
-   "texto": "“É a vocês, homens, que eu clamo; a minha voz se dirige aos seres humanos.",
+   "texto": "“Homens, é a vocês que eu clamo, e a minha voz se dirige aos seres humanos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 5,
-   "texto": "Ingênuos, aprendam a prudência; tolos, aprendam a ter juízo.",
+   "texto": "Ingênuos, aprendam a prudência, e vocês, tolos, aprendam a ter juízo.",
    "notas": [],
    "referencias": []
   },
@@ -1500,7 +1500,7 @@
   {
    "capitulo": 8,
    "versiculo": 8,
-   "texto": "Todas as palavras da minha boca são justas; nelas não há nada torto nem falso.",
+   "texto": "Todas as palavras da minha boca são justas, e nelas não há nada torto nem falso.",
    "notas": [],
    "referencias": []
   },
@@ -1514,14 +1514,14 @@
   {
    "capitulo": 8,
    "versiculo": 10,
-   "texto": "Aceitem a minha disciplina, e não a prata, e o conhecimento, mais do que o ouro escolhido.",
+   "texto": "Aceitem a minha disciplina, e não a prata, e o conhecimento, mais do que o ouro escolhido,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 11,
-   "texto": "Porque a sabedoria é melhor do que os corais, e nada do que se deseja se compara a ela.",
+   "texto": "porque a sabedoria é melhor do que os corais, e nada do que se deseja se compara a ela.",
    "notas": [],
    "referencias": []
   },
@@ -1542,7 +1542,7 @@
   {
    "capitulo": 8,
    "versiculo": 14,
-   "texto": "Meus são o conselho e o bom êxito; eu sou o entendimento, minha é a força.",
+   "texto": "Meus são o conselho e o bom êxito, eu sou o entendimento, minha é a força.",
    "notas": [],
    "referencias": []
   },
@@ -1635,7 +1635,7 @@
   {
    "capitulo": 8,
    "versiculo": 27,
-   "texto": "Quando ele firmou os céus, eu estava lá; quando traçou um círculo sobre a face do abismo,",
+   "texto": "Eu estava lá quando ele firmou os céus, quando traçou um círculo sobre a face do abismo,",
    "notas": [],
    "referencias": []
   },
@@ -1656,7 +1656,7 @@
   {
    "capitulo": 8,
    "versiculo": 30,
-   "texto": "eu estava ao lado dele, como artífice; era a sua alegria, dia após dia, brincando diante dele o tempo todo,",
+   "texto": "eu estava ao lado dele, como artífice, e era a sua alegria, dia após dia, brincando diante dele o tempo todo,",
    "notas": [
     "Ou: como criança querida"
    ],
@@ -1672,14 +1672,14 @@
   {
    "capitulo": 8,
    "versiculo": 32,
-   "texto": "Agora, filhos, ouçam-me: felizes os que guardam os meus caminhos!",
+   "texto": "Agora, filhos, ouçam-me. Felizes os que guardam os meus caminhos!",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 33,
-   "texto": "Ouçam a correção e sejam sábios; não a desprezem.",
+   "texto": "Ouçam a correção e sejam sábios, não a desprezem.",
    "notas": [],
    "referencias": []
   },
@@ -1693,14 +1693,14 @@
   {
    "capitulo": 8,
    "versiculo": 35,
-   "texto": "Porque quem me encontra encontra a vida e alcança o favor do SENHOR;",
+   "texto": "Porque quem me encontra encontra a vida e alcança o favor do SENHOR,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 36,
-   "texto": "mas quem peca contra mim faz violência a si mesmo; todos os que me odeiam amam a morte”.",
+   "texto": "mas quem peca contra mim faz violência a si mesmo, e todos os que me odeiam amam a morte”.",
    "notas": [
     "Ou: quem não me acha"
    ],
@@ -1716,7 +1716,7 @@
   {
    "capitulo": 9,
    "versiculo": 2,
-   "texto": "Matou os seus animais, misturou o seu vinho e também pôs a mesa.",
+   "texto": "Matou os animais, misturou o vinho e também pôs a mesa.",
    "notas": [
     "Com especiarias ou com água."
    ],
@@ -1746,7 +1746,7 @@
   {
    "capitulo": 9,
    "versiculo": 6,
-   "texto": "Deixem a ingenuidade e vivam; sigam pelo caminho do entendimento.",
+   "texto": "Deixem a ingenuidade e vivam, e sigam pelo caminho do entendimento.",
    "notas": [],
    "referencias": []
   },
@@ -1760,14 +1760,14 @@
   {
    "capitulo": 9,
    "versiculo": 8,
-   "texto": "Não repreenda o zombador, para que ele não odeie você; repreenda o sábio, e ele amará você.",
+   "texto": "Não repreenda o zombador, para que ele não odeie você. Repreenda o sábio, e ele o amará.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 9,
-   "texto": "Ensine o sábio, e ele ficará ainda mais sábio; instrua o justo, e ele aumentará o seu saber.",
+   "texto": "Ensine o sábio, e ele ficará ainda mais sábio, instrua o justo, e ele aumentará o seu saber.",
    "notas": [],
    "referencias": []
   },
@@ -1781,14 +1781,14 @@
   {
    "capitulo": 9,
    "versiculo": 11,
-   "texto": "Porque por mim os seus dias serão muitos, e anos de vida lhe serão acrescentados.",
+   "texto": "Porque por mim os seus dias serão muitos, e você ganhará mais anos de vida.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 12,
-   "texto": "Se você for sábio, será sábio para o seu próprio bem; se for zombador, sofrerá sozinho”.",
+   "texto": "Se você for sábio, será sábio para o seu próprio bem. Se for zombador, sofrerá sozinho”.",
    "notas": [],
    "referencias": []
   },
@@ -1837,7 +1837,7 @@
   {
    "capitulo": 10,
    "versiculo": 1,
-   "texto": "Provérbios de Salomão. Um filho sábio alegra o pai, mas um filho tolo é a tristeza da mãe.",
+   "texto": "Provérbios de Salomão. Filho sábio alegra o pai, filho tolo é a tristeza da mãe.",
    "notas": [],
    "referencias": []
   },
@@ -1858,14 +1858,14 @@
   {
    "capitulo": 10,
    "versiculo": 4,
-   "texto": "Mão negligente traz pobreza, mas mão esforçada traz riqueza.",
+   "texto": "Mão negligente traz pobreza, mão esforçada traz riqueza.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 5,
-   "texto": "Quem ajunta no verão é filho sensato; quem dorme na colheita é filho que envergonha.",
+   "texto": "Filho sensato é o que ajunta no verão, filho que envergonha é o que dorme na colheita.",
    "notas": [],
    "referencias": []
   },
@@ -1879,14 +1879,14 @@
   {
    "capitulo": 10,
    "versiculo": 7,
-   "texto": "A lembrança do justo é bênção, mas o nome dos ímpios apodrece.",
+   "texto": "A lembrança do justo é bênção, o nome dos ímpios apodrece.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 8,
-   "texto": "Quem tem coração sábio aceita mandamentos, mas quem tem lábios insensatos se arruína.",
+   "texto": "O sábio de coração aceita mandamentos, mas o de lábios insensatos se arruína.",
    "notas": [],
    "referencias": []
   },
@@ -1900,7 +1900,7 @@
   {
    "capitulo": 10,
    "versiculo": 10,
-   "texto": "Quem pisca o olho causa dor, e quem tem lábios insensatos se arruína.",
+   "texto": "Quem pisca o olho causa dor, e o de lábios insensatos se arruína.",
    "notas": [
     "Sinal de más intenções, como em 6:13."
    ],
@@ -1925,28 +1925,28 @@
   {
    "capitulo": 10,
    "versiculo": 13,
-   "texto": "Nos lábios de quem tem entendimento se encontra sabedoria, mas a vara é para as costas de quem não tem juízo.",
+   "texto": "Há sabedoria nos lábios de quem tem entendimento e vara para as costas de quem não tem juízo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 14,
-   "texto": "Os sábios guardam o conhecimento, mas a boca do insensato é ruína próxima.",
+   "texto": "Os sábios guardam o conhecimento, mas a boca do insensato é ruína iminente.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 15,
-   "texto": "A riqueza do rico é a sua cidade forte; a ruína dos fracos é a sua pobreza.",
+   "texto": "A riqueza do rico é a sua cidade forte, e a pobreza é a ruína dos fracos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 16,
-   "texto": "O salário do justo leva à vida; a renda do ímpio, ao pecado.",
+   "texto": "O salário do justo leva à vida, e a renda do ímpio, ao pecado.",
    "notas": [],
    "referencias": []
   },
@@ -1969,14 +1969,14 @@
   {
    "capitulo": 10,
    "versiculo": 19,
-   "texto": "Onde há muitas palavras não falta transgressão, mas quem controla os lábios é sensato.",
+   "texto": "Onde sobram palavras não falta transgressão, mas quem controla os lábios é sensato.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 20,
-   "texto": "A língua do justo é prata escolhida; o coração dos ímpios vale pouco.",
+   "texto": "A língua do justo é prata escolhida, mas o coração dos ímpios vale pouco.",
    "notas": [],
    "referencias": []
   },
@@ -1990,7 +1990,7 @@
   {
    "capitulo": 10,
    "versiculo": 22,
-   "texto": "É a bênção do SENHOR que enriquece, e ele não acrescenta a ela nenhum sofrimento.",
+   "texto": "É a bênção do SENHOR que enriquece, e ele não acrescenta a ela sofrimento nenhum.",
    "notas": [
     "Ou: e o trabalho duro nada acrescenta a ela"
    ],
@@ -1999,7 +1999,7 @@
   {
    "capitulo": 10,
    "versiculo": 23,
-   "texto": "Para o tolo, praticar a maldade é como brincadeira; para quem tem entendimento, assim é a sabedoria.",
+   "texto": "O tolo se diverte praticando a maldade, e quem tem entendimento, com a sabedoria.",
    "notas": [],
    "referencias": []
   },
@@ -2020,7 +2020,7 @@
   {
    "capitulo": 10,
    "versiculo": 26,
-   "texto": "Como vinagre para os dentes e fumaça para os olhos, assim é o preguiçoso para quem o envia.",
+   "texto": "Como vinagre nos dentes e fumaça nos olhos, assim é o preguiçoso para quem o envia.",
    "notas": [],
    "referencias": []
   },
@@ -2034,14 +2034,14 @@
   {
    "capitulo": 10,
    "versiculo": 28,
-   "texto": "A expectativa dos justos é alegria, mas a esperança dos ímpios se perde.",
+   "texto": "A expectativa dos justos é alegria, a esperança dos ímpios se perde.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 29,
-   "texto": "O caminho do SENHOR é fortaleza para o íntegro, mas é ruína para os que praticam a maldade.",
+   "texto": "O caminho do SENHOR é fortaleza para o íntegro, mas ruína para os que praticam a maldade.",
    "notas": [],
    "referencias": []
   },
@@ -2062,21 +2062,21 @@
   {
    "capitulo": 10,
    "versiculo": 32,
-   "texto": "Os lábios do justo conhecem o que agrada, mas a boca dos ímpios é perversidade.",
+   "texto": "Os lábios do justo conhecem o que agrada, mas a boca dos ímpios, a perversidade.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 1,
-   "texto": "O SENHOR detesta balanças enganosas, mas o peso exato é do agrado dele.",
+   "texto": "O SENHOR detesta balanças enganosas, mas se agrada do peso exato.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 2,
-   "texto": "Chega a arrogância, chega a vergonha; mas com os humildes está a sabedoria.",
+   "texto": "Chega a arrogância, chega a vergonha, mas com os humildes está a sabedoria.",
    "notas": [],
    "referencias": []
   },
@@ -2090,14 +2090,14 @@
   {
    "capitulo": 11,
    "versiculo": 4,
-   "texto": "A riqueza de nada vale no dia da ira, mas a justiça livra da morte.",
+   "texto": "De nada vale a riqueza no dia da ira, mas a justiça livra da morte.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 5,
-   "texto": "A justiça do íntegro endireita o seu caminho, mas o ímpio cai pela sua própria impiedade.",
+   "texto": "A justiça do íntegro lhe endireita o caminho, mas o ímpio cai pela própria impiedade.",
    "notas": [],
    "referencias": []
   },
@@ -2111,7 +2111,7 @@
   {
    "capitulo": 11,
    "versiculo": 7,
-   "texto": "Quando morre o ímpio, a sua esperança se perde, e se perde a expectativa que vinha da força.",
+   "texto": "Quando o ímpio morre, a sua esperança acaba, e acaba a expectativa que vinha da força.",
    "notas": [
     "Ou: a expectativa dos maus"
    ],
@@ -2127,14 +2127,14 @@
   {
    "capitulo": 11,
    "versiculo": 9,
-   "texto": "Com a boca, o infiel destrói o seu próximo, mas pelo conhecimento os justos se livram.",
+   "texto": "Com a boca, o infiel destrói o próximo, mas os justos se livram pelo conhecimento.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 10,
-   "texto": "Com o bem dos justos, a cidade festeja; quando os ímpios perecem, há gritos de alegria.",
+   "texto": "Quando os justos vão bem, a cidade festeja, e, quando os ímpios perecem, há gritos de alegria.",
    "notas": [],
    "referencias": []
   },
@@ -2148,7 +2148,7 @@
   {
    "capitulo": 11,
    "versiculo": 12,
-   "texto": "Quem despreza o próximo não tem juízo, mas quem tem entendimento fica calado.",
+   "texto": "Quem despreza o próximo não tem juízo, mas o homem de entendimento fica calado.",
    "notas": [],
    "referencias": []
   },
@@ -2162,7 +2162,7 @@
   {
    "capitulo": 11,
    "versiculo": 14,
-   "texto": "Sem orientação, um povo cai; com muitos conselheiros, há salvação.",
+   "texto": "Sem orientação, o povo cai, mas com muitos conselheiros há salvação.",
    "notas": [],
    "referencias": []
   },
@@ -2176,14 +2176,14 @@
   {
    "capitulo": 11,
    "versiculo": 16,
-   "texto": "A mulher graciosa alcança honra, e os violentos alcançam riqueza.",
+   "texto": "A mulher graciosa alcança honra, e os violentos, riqueza.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 17,
-   "texto": "Quem é bondoso faz bem a si mesmo, mas o cruel faz mal ao próprio corpo.",
+   "texto": "O homem bondoso faz bem a si mesmo, mas o cruel faz mal ao próprio corpo.",
    "notas": [],
    "referencias": []
   },
@@ -2197,21 +2197,21 @@
   {
    "capitulo": 11,
    "versiculo": 19,
-   "texto": "Quem é firme na justiça vai para a vida, mas quem corre atrás do mal vai para a morte.",
+   "texto": "A justiça firme leva à vida, mas quem corre atrás do mal vai para a morte.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 20,
-   "texto": "O SENHOR detesta os de coração torto, mas os de caminho íntegro são do agrado dele.",
+   "texto": "O SENHOR detesta os de coração torto, mas se agrada dos que têm caminho íntegro.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 21,
-   "texto": "Pode ter certeza: o mau não ficará sem castigo, mas a descendência dos justos escapará.",
+   "texto": "Pode ter certeza de que o mau não ficará sem castigo, mas a descendência dos justos escapará.",
    "notas": [
     "Hebr.: Mão na mão, talvez o gesto de quem fecha um acordo."
    ],
@@ -2227,7 +2227,7 @@
   {
    "capitulo": 11,
    "versiculo": 23,
-   "texto": "O desejo dos justos acaba só em bem; a esperança dos ímpios, em ira.",
+   "texto": "O desejo dos justos acaba só em bem, mas a esperança dos ímpios, em ira.",
    "notas": [],
    "referencias": []
   },
@@ -2241,7 +2241,7 @@
   {
    "capitulo": 11,
    "versiculo": 25,
-   "texto": "Quem abençoa terá fartura, e quem dá de beber também terá de beber.",
+   "texto": "Quem abençoa terá fartura, e quem dá de beber também beberá.",
    "notas": [],
    "referencias": []
   },
@@ -2255,7 +2255,7 @@
   {
    "capitulo": 11,
    "versiculo": 27,
-   "texto": "Quem se empenha pelo bem busca o que agrada, mas, sobre quem procura o mal, o mal virá.",
+   "texto": "Quem se empenha pelo bem busca o que agrada, mas o mal virá sobre quem o procura.",
    "notas": [],
    "referencias": []
   },
@@ -2269,7 +2269,7 @@
   {
    "capitulo": 11,
    "versiculo": 29,
-   "texto": "Quem arruína a própria casa herdará vento, e o insensato será escravo de quem tem coração sábio.",
+   "texto": "Quem arruína a própria casa herdará vento, e o insensato será escravo do sábio de coração.",
    "notas": [],
    "referencias": []
   },
@@ -2320,7 +2320,7 @@
   {
    "capitulo": 12,
    "versiculo": 5,
-   "texto": "Os pensamentos dos justos são justiça; a orientação dos ímpios é engano.",
+   "texto": "Os pensamentos dos justos são justiça, a orientação dos ímpios é engano.",
    "notas": [],
    "referencias": []
   },
@@ -2341,7 +2341,7 @@
   {
    "capitulo": 12,
    "versiculo": 8,
-   "texto": "Cada um é elogiado conforme a sua sensatez, mas quem tem coração torcido será desprezado.",
+   "texto": "Cada um é elogiado conforme a sua sensatez, mas o de coração torcido será desprezado.",
    "notas": [],
    "referencias": []
   },
@@ -2378,21 +2378,21 @@
   {
    "capitulo": 12,
    "versiculo": 13,
-   "texto": "Para o mau, a transgressão dos lábios é armadilha, mas o justo sai da aflição.",
+   "texto": "A transgressão dos lábios é armadilha para o mau, mas o justo sai da aflição.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 14,
-   "texto": "Do fruto da sua boca cada um se farta de bem, e o que as suas mãos fizeram lhe será retribuído.",
+   "texto": "Cada um se farta de bem com o fruto da sua boca e recebe de volta o que as suas mãos fizeram.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 15,
-   "texto": "O caminho do insensato é reto aos olhos dele, mas quem ouve conselho é sábio.",
+   "texto": "Aos olhos do insensato, o seu caminho é reto, mas quem ouve conselho é sábio.",
    "notas": [],
    "referencias": []
   },
@@ -2406,7 +2406,7 @@
   {
    "capitulo": 12,
    "versiculo": 17,
-   "texto": "Quem fala a verdade declara o que é justo, mas a testemunha falsa declara engano.",
+   "texto": "Quem fala a verdade declara o que é justo, mas a testemunha falsa, o engano.",
    "notas": [],
    "referencias": []
   },
@@ -2427,7 +2427,7 @@
   {
    "capitulo": 12,
    "versiculo": 20,
-   "texto": "Há engano no coração dos que planejam o mal, mas há alegria para os que aconselham a paz.",
+   "texto": "Há engano no coração dos que planejam o mal, mas alegria para os que aconselham a paz.",
    "notas": [],
    "referencias": []
   },
@@ -2441,7 +2441,7 @@
   {
    "capitulo": 12,
    "versiculo": 22,
-   "texto": "O SENHOR detesta lábios mentirosos, mas os que agem com fidelidade são do agrado dele.",
+   "texto": "O SENHOR detesta lábios mentirosos, mas se agrada dos que agem com fidelidade.",
    "notas": [],
    "referencias": []
   },
@@ -2508,7 +2508,7 @@
   {
    "capitulo": 13,
    "versiculo": 3,
-   "texto": "Quem vigia a boca guarda a vida; quem escancara os lábios traz a própria ruína.",
+   "texto": "Quem vigia a boca guarda a vida, mas quem escancara os lábios acaba em ruína.",
    "notas": [],
    "referencias": []
   },
@@ -2564,14 +2564,14 @@
   {
    "capitulo": 13,
    "versiculo": 11,
-   "texto": "A riqueza que vem como um sopro diminui, mas quem ajunta aos poucos a aumenta.",
+   "texto": "Riqueza que vem como um sopro vai minguando, mas quem ajunta aos poucos a aumenta.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 12,
-   "texto": "Expectativa que demora adoece o coração, mas desejo alcançado é árvore de vida.",
+   "texto": "Expectativa que demora adoece o coração, desejo alcançado é árvore de vida.",
    "notas": [],
    "referencias": []
   },
@@ -2608,7 +2608,7 @@
   {
    "capitulo": 13,
    "versiculo": 17,
-   "texto": "O mensageiro ímpio cai na desgraça, mas o enviado fiel traz cura.",
+   "texto": "O mensageiro ímpio cai na desgraça, o enviado fiel traz cura.",
    "notas": [],
    "referencias": []
   },
@@ -2685,7 +2685,7 @@
   {
    "capitulo": 14,
    "versiculo": 3,
-   "texto": "Na boca do insensato há uma vara de orgulho, mas os sábios são guardados pelos seus lábios.",
+   "texto": "Na boca do insensato há uma vara de orgulho, mas os lábios dos sábios os guardam.",
    "notas": [],
    "referencias": []
   },
@@ -2699,21 +2699,21 @@
   {
    "capitulo": 14,
    "versiculo": 5,
-   "texto": "A testemunha fiel não mente, mas a testemunha falsa espalha mentiras.",
+   "texto": "A testemunha fiel não mente, mas a falsa espalha mentiras.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 6,
-   "texto": "O zombador busca sabedoria e não acha, mas para quem tem entendimento o conhecimento é fácil.",
+   "texto": "O zombador busca sabedoria e não acha, mas o conhecimento é fácil para quem tem entendimento.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 7,
-   "texto": "Afaste-se do homem tolo; nos lábios dele você não achará conhecimento.",
+   "texto": "Afaste-se do homem tolo. Nos lábios dele você não achará conhecimento.",
    "notas": [],
    "referencias": []
   },
@@ -2771,7 +2771,7 @@
   {
    "capitulo": 14,
    "versiculo": 15,
-   "texto": "O ingênuo acredita em toda palavra, mas o prudente examina os seus passos.",
+   "texto": "O ingênuo acredita em tudo o que dizem, mas o prudente examina os próprios passos.",
    "notas": [],
    "referencias": []
   },
@@ -2862,7 +2862,7 @@
   {
    "capitulo": 14,
    "versiculo": 28,
-   "texto": "Na multidão do povo está a glória do rei, mas a falta de povo é a ruína do príncipe.",
+   "texto": "Povo numeroso é a glória do rei, mas a falta de povo é a ruína do príncipe.",
    "notas": [],
    "referencias": []
   },
@@ -2876,7 +2876,7 @@
   {
    "capitulo": 14,
    "versiculo": 30,
-   "texto": "Coração tranquilo é vida para o corpo, mas a inveja é podridão nos ossos.",
+   "texto": "Coração tranquilo é vida para o corpo, inveja é podridão nos ossos.",
    "notas": [],
    "referencias": []
   },
@@ -2899,7 +2899,7 @@
   {
    "capitulo": 14,
    "versiculo": 33,
-   "texto": "No coração de quem tem entendimento descansa a sabedoria, e entre os tolos ela se dá a conhecer.",
+   "texto": "A sabedoria descansa no coração de quem tem entendimento e entre os tolos se dá a conhecer.",
    "notas": [
     "A Septuaginta e a Siríaca trazem ela não é conhecida."
    ],
@@ -2915,7 +2915,7 @@
   {
    "capitulo": 14,
    "versiculo": 35,
-   "texto": "O favor do rei é para o servo sensato, mas a ira dele é para quem envergonha.",
+   "texto": "O favor do rei é para o servo sensato, mas a ira dele é para o que envergonha.",
    "notas": [],
    "referencias": []
   },
@@ -2971,7 +2971,7 @@
   {
    "capitulo": 15,
    "versiculo": 8,
-   "texto": "O SENHOR detesta o sacrifício dos ímpios, mas a oração dos corretos é do agrado dele.",
+   "texto": "O SENHOR detesta o sacrifício dos ímpios, mas se agrada da oração dos corretos.",
    "notas": [],
    "referencias": []
   },
@@ -2985,14 +2985,14 @@
   {
    "capitulo": 15,
    "versiculo": 10,
-   "texto": "Há dura correção para quem deixa a vereda; quem odeia a repreensão morrerá.",
+   "texto": "A correção é dura para quem deixa a vereda, e quem odeia a repreensão morrerá.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 11,
-   "texto": "O mundo dos mortos e o abismo da destruição estão diante do SENHOR; quanto mais o coração dos seres humanos!",
+   "texto": "O mundo dos mortos e o abismo da destruição estão diante do SENHOR, quanto mais o coração dos seres humanos!",
    "notas": [
     "Hebr.: Sheol e Abadom."
    ],
@@ -3001,28 +3001,28 @@
   {
    "capitulo": 15,
    "versiculo": 12,
-   "texto": "O zombador não gosta de ser repreendido; não vai até os sábios.",
+   "texto": "O zombador não gosta de ser repreendido nem vai até os sábios.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 13,
-   "texto": "Coração alegre ilumina o rosto, mas a dor do coração abate o espírito.",
+   "texto": "Coração alegre ilumina o rosto, dor no coração abate o espírito.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 14,
-   "texto": "O coração de quem tem entendimento busca o conhecimento, mas a boca dos tolos se alimenta de insensatez.",
+   "texto": "O coração que entende busca o conhecimento, mas a boca dos tolos se alimenta de insensatez.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 15,
-   "texto": "Todos os dias do aflito são maus, mas o coração contente está sempre em festa.",
+   "texto": "Para o aflito, todos os dias são maus, mas o coração contente está sempre em festa.",
    "notas": [],
    "referencias": []
   },
@@ -3057,7 +3057,7 @@
   {
    "capitulo": 15,
    "versiculo": 20,
-   "texto": "Um filho sábio alegra o pai, mas um homem tolo despreza a mãe.",
+   "texto": "Filho sábio alegra o pai, mas o homem tolo despreza a mãe.",
    "notas": [],
    "referencias": []
   },
@@ -3071,7 +3071,7 @@
   {
    "capitulo": 15,
    "versiculo": 22,
-   "texto": "Sem conselho, os planos fracassam; com muitos conselheiros, dão certo.",
+   "texto": "Sem conselho, os planos fracassam, mas com muitos conselheiros dão certo.",
    "notas": [],
    "referencias": []
   },
@@ -3162,7 +3162,7 @@
   {
    "capitulo": 16,
    "versiculo": 2,
-   "texto": "Todos os caminhos do homem são puros aos olhos dele, mas quem pesa os espíritos é o SENHOR.",
+   "texto": "Aos olhos do homem, todos os seus caminhos são puros, mas quem pesa os espíritos é o SENHOR.",
    "notas": [],
    "referencias": []
   },
@@ -3183,7 +3183,7 @@
   {
    "capitulo": 16,
    "versiculo": 5,
-   "texto": "O SENHOR detesta todo coração orgulhoso; pode ter certeza: não ficará sem castigo.",
+   "texto": "O SENHOR detesta todo coração orgulhoso. Pode ter certeza de que não ficará sem castigo.",
    "notas": [
     "Hebr.: mão na mão, como em 11:21."
    ],
@@ -3213,21 +3213,21 @@
   {
    "capitulo": 16,
    "versiculo": 9,
-   "texto": "O coração do ser humano planeja o seu caminho, mas é o SENHOR que lhe firma os passos.",
+   "texto": "O coração humano planeja o seu caminho, mas é o SENHOR que lhe firma os passos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 10,
-   "texto": "Há um oráculo nos lábios do rei; quando ele julga, a sua boca não é infiel.",
+   "texto": "Há um oráculo nos lábios do rei, e, quando ele julga, a sua boca não é infiel.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 11,
-   "texto": "A balança e os pratos justos são do SENHOR; todos os pesos da bolsa são obra dele.",
+   "texto": "A balança e os pratos justos são do SENHOR, e todos os pesos da bolsa são obra dele.",
    "notas": [],
    "referencias": []
   },
@@ -3241,7 +3241,7 @@
   {
    "capitulo": 16,
    "versiculo": 13,
-   "texto": "Lábios justos são do agrado dos reis; eles amam quem fala com retidão.",
+   "texto": "Os reis se agradam de lábios justos e amam quem fala com retidão.",
    "notas": [],
    "referencias": []
   },
@@ -3262,21 +3262,21 @@
   {
    "capitulo": 16,
    "versiculo": 16,
-   "texto": "Como é melhor adquirir sabedoria do que ouro! Adquirir entendimento é preferível à prata.",
+   "texto": "Como é melhor adquirir sabedoria do que ouro, e entendimento do que prata!",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 17,
-   "texto": "A estrada dos corretos é se afastar do mal; guarda a vida quem vigia o seu caminho.",
+   "texto": "A estrada dos corretos se afasta do mal, e quem vigia o seu caminho guarda a vida.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 18,
-   "texto": "Antes da ruína vem o orgulho; antes do tropeço, o espírito altivo.",
+   "texto": "Antes da ruína vem o orgulho, e antes do tropeço, o espírito altivo.",
    "notas": [],
    "referencias": []
   },
@@ -3290,14 +3290,14 @@
   {
    "capitulo": 16,
    "versiculo": 20,
-   "texto": "Quem presta atenção à palavra encontra o bem, e feliz quem confia no SENHOR!",
+   "texto": "Quem presta atenção à palavra encontra o bem, e é feliz quem confia no SENHOR.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 21,
-   "texto": "Quem tem coração sábio será chamado de entendido, e a doçura dos lábios aumenta o saber.",
+   "texto": "O sábio de coração será chamado de entendido, e a doçura dos lábios aumenta o saber.",
    "notas": [],
    "referencias": []
   },
@@ -3311,7 +3311,7 @@
   {
    "capitulo": 16,
    "versiculo": 23,
-   "texto": "O coração do sábio torna sensata a sua boca e aumenta o saber nos seus lábios.",
+   "texto": "O coração do sábio põe sensatez na sua boca e mais saber nos seus lábios.",
    "notas": [],
    "referencias": []
   },
@@ -3339,7 +3339,7 @@
   {
    "capitulo": 16,
    "versiculo": 27,
-   "texto": "O homem perverso cava a desgraça, e nos seus lábios há como que um fogo que queima.",
+   "texto": "O homem perverso cava a desgraça e tem nos lábios como que um fogo que queima.",
    "notas": [],
    "referencias": []
   },
@@ -3360,14 +3360,14 @@
   {
    "capitulo": 16,
    "versiculo": 30,
-   "texto": "Quem fecha os olhos planeja perversidades; quem aperta os lábios já consumou o mal.",
+   "texto": "Quem fecha os olhos planeja perversidades, quem aperta os lábios já consumou o mal.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 31,
-   "texto": "Os cabelos brancos são coroa de esplendor; no caminho da justiça eles se encontram.",
+   "texto": "Os cabelos brancos são coroa de esplendor, que se encontra no caminho da justiça.",
    "notas": [],
    "referencias": []
   },
@@ -3409,14 +3409,14 @@
   {
    "capitulo": 17,
    "versiculo": 4,
-   "texto": "O malfeitor presta atenção aos lábios maldosos; o mentiroso dá ouvidos à língua que destrói.",
+   "texto": "O malfeitor presta atenção aos lábios maldosos, e o mentiroso dá ouvidos à língua que destrói.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 5,
-   "texto": "Quem zomba do pobre insulta o Criador dele; quem se alegra com a desgraça não ficará sem castigo.",
+   "texto": "Quem zomba do pobre insulta o Criador dele, e quem se alegra com a desgraça não ficará sem castigo.",
    "notas": [],
    "referencias": []
   },
@@ -3437,7 +3437,7 @@
   {
    "capitulo": 17,
    "versiculo": 8,
-   "texto": "O suborno é pedra mágica aos olhos de quem o dá; para onde quer que se volte, tem êxito.",
+   "texto": "O suborno é pedra mágica aos olhos de quem o dá, e tem êxito para onde quer que se volte.",
    "notas": [],
    "referencias": []
   },
@@ -3465,7 +3465,7 @@
   {
    "capitulo": 17,
    "versiculo": 12,
-   "texto": "Antes encontrar uma ursa que perdeu os filhotes do que um tolo na sua insensatez.",
+   "texto": "Antes topar com uma ursa que perdeu os filhotes do que com um tolo na sua insensatez.",
    "notas": [],
    "referencias": []
   },
@@ -3479,14 +3479,14 @@
   {
    "capitulo": 17,
    "versiculo": 14,
-   "texto": "Começar uma briga é como abrir passagem à água; antes que a disputa estoure, desista dela.",
+   "texto": "Começar uma briga é como abrir passagem à água. Antes que a disputa estoure, desista dela.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 15,
-   "texto": "Quem absolve o ímpio e quem condena o justo: o SENHOR detesta os dois.",
+   "texto": "Quem absolve o ímpio e quem condena o justo, o SENHOR detesta os dois.",
    "notas": [],
    "referencias": []
   },
@@ -3514,7 +3514,7 @@
   {
    "capitulo": 17,
    "versiculo": 19,
-   "texto": "Quem ama a transgressão ama a discórdia; quem faz alta a sua porta busca a ruína.",
+   "texto": "Quem ama a transgressão ama a discórdia, e quem faz alta a sua porta busca a ruína.",
    "notas": [
     "Provável imagem do orgulho."
    ],
@@ -3523,21 +3523,21 @@
   {
    "capitulo": 17,
    "versiculo": 20,
-   "texto": "Quem tem coração torto não encontra o bem, e quem tem língua perversa cai na desgraça.",
+   "texto": "O de coração torto não encontra o bem, e o de língua perversa cai na desgraça.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 21,
-   "texto": "Quem gera um tolo terá tristeza; o pai do infame não tem alegria.",
+   "texto": "Quem gera um tolo terá tristeza, e o pai do infame não tem alegria.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 22,
-   "texto": "Coração alegre faz bem à saúde, mas espírito abatido seca os ossos.",
+   "texto": "Coração alegre faz bem à saúde, espírito abatido seca os ossos.",
    "notas": [],
    "referencias": []
   },
@@ -3551,7 +3551,7 @@
   {
    "capitulo": 17,
    "versiculo": 24,
-   "texto": "Quem tem entendimento tem a sabedoria diante de si, mas os olhos do tolo estão nos confins da terra.",
+   "texto": "Quem entende tem a sabedoria diante de si, mas os olhos do tolo estão nos confins da terra.",
    "notas": [],
    "referencias": []
   },
@@ -3572,21 +3572,21 @@
   {
    "capitulo": 17,
    "versiculo": 27,
-   "texto": "Quem tem conhecimento controla as palavras, e quem tem entendimento é de espírito comedido.",
+   "texto": "Quem tem conhecimento poupa as palavras, e o homem de entendimento tem espírito sereno.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 28,
-   "texto": "Até o insensato, quando se cala, passa por sábio; quem fecha os lábios passa por entendido.",
+   "texto": "Até o insensato, calado, passa por sábio e, de lábios fechados, por entendido.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 1,
-   "texto": "Quem se isola busca o seu próprio desejo e estoura contra toda sensatez.",
+   "texto": "Quem se isola busca o próprio desejo e investe contra toda sensatez.",
    "notas": [],
    "referencias": []
   },
@@ -3607,7 +3607,7 @@
   {
    "capitulo": 18,
    "versiculo": 4,
-   "texto": "As palavras da boca do homem são águas profundas; a fonte da sabedoria é ribeiro que jorra.",
+   "texto": "São águas profundas as palavras da boca do homem, e da fonte da sabedoria jorra um ribeiro.",
    "notas": [],
    "referencias": []
   },
@@ -3621,7 +3621,7 @@
   {
    "capitulo": 18,
    "versiculo": 6,
-   "texto": "Os lábios do tolo entram em briga, e a sua boca chama pancadas.",
+   "texto": "Os lábios do tolo entram em briga, e a sua boca pede pancadas.",
    "notas": [],
    "referencias": []
   },
@@ -3635,28 +3635,28 @@
   {
    "capitulo": 18,
    "versiculo": 8,
-   "texto": "As palavras do difamador são como petiscos: descem até o mais íntimo.",
+   "texto": "As palavras do difamador são como petiscos, que descem até o mais íntimo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 9,
-   "texto": "Quem é desleixado no seu trabalho também é irmão de quem destrói.",
+   "texto": "Quem é desleixado no trabalho também é irmão de quem destrói.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 10,
-   "texto": "O nome do SENHOR é torre forte; o justo corre para ela e fica em segurança.",
+   "texto": "O nome do SENHOR é torre forte, para onde o justo corre e fica em segurança.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 11,
-   "texto": "A riqueza do rico é a sua cidade forte; é como muralha alta na imaginação dele.",
+   "texto": "A riqueza do rico é a sua cidade forte, e, na imaginação dele, é como muralha alta.",
    "notas": [],
    "referencias": []
   },
@@ -3684,7 +3684,7 @@
   {
    "capitulo": 18,
    "versiculo": 15,
-   "texto": "O coração de quem tem entendimento adquire conhecimento, e o ouvido dos sábios busca o conhecimento.",
+   "texto": "O coração que entende adquire conhecimento, e o ouvido dos sábios o procura.",
    "notas": [],
    "referencias": []
   },
@@ -3721,14 +3721,14 @@
   {
    "capitulo": 18,
    "versiculo": 20,
-   "texto": "Do fruto da sua boca cada um enche o ventre; com a colheita dos seus lábios se farta.",
+   "texto": "Cada um enche o ventre com o fruto da sua boca e se farta com a colheita dos seus lábios.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 21,
-   "texto": "A morte e a vida estão em poder da língua; quem a ama comerá do seu fruto.",
+   "texto": "A morte e a vida estão em poder da língua, e quem a ama comerá do seu fruto.",
    "notas": [],
    "referencias": []
   },
@@ -3779,7 +3779,7 @@
   {
    "capitulo": 19,
    "versiculo": 4,
-   "texto": "A riqueza traz muitos amigos, mas o amigo do pobre se afasta dele.",
+   "texto": "A riqueza traz muitos amigos, mas do pobre o amigo se afasta.",
    "notas": [],
    "referencias": []
   },
@@ -3800,7 +3800,7 @@
   {
    "capitulo": 19,
    "versiculo": 7,
-   "texto": "Todos os irmãos do pobre o odeiam; quanto mais se afastam dele os seus amigos! Ele vai atrás deles com palavras, mas eles não estão lá.",
+   "texto": "O pobre é odiado por todos os irmãos, quanto mais os amigos se afastam dele! Vai atrás deles com palavras, mas eles não estão lá.",
    "notas": [
     "O hebraico desta linha é incerto."
    ],
@@ -3809,7 +3809,7 @@
   {
    "capitulo": 19,
    "versiculo": 8,
-   "texto": "Quem adquire juízo ama a si mesmo; quem guarda o entendimento encontra o bem.",
+   "texto": "Quem adquire juízo ama a si mesmo, e quem guarda o entendimento encontra o bem.",
    "notas": [],
    "referencias": []
   },
@@ -3865,14 +3865,14 @@
   {
    "capitulo": 19,
    "versiculo": 16,
-   "texto": "Quem guarda o mandamento guarda a vida; quem despreza os seus próprios caminhos morrerá.",
+   "texto": "Quem guarda o mandamento guarda a vida, mas quem despreza os próprios caminhos morrerá.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 17,
-   "texto": "Quem tem misericórdia do pobre empresta ao SENHOR, e ele lhe pagará esse bem.",
+   "texto": "Quem tem misericórdia do pobre empresta ao SENHOR, e ele lhe pagará o bem que fez.",
    "notas": [],
    "referencias": []
   },
@@ -3886,14 +3886,14 @@
   {
    "capitulo": 19,
    "versiculo": 19,
-   "texto": "Quem tem grande furor sofre o castigo; se você o livrar, terá de livrá-lo de novo.",
+   "texto": "Quem tem grande furor sofre o castigo, e, se você o livrar, terá de livrá-lo de novo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 20,
-   "texto": "Ouça o conselho e aceite a disciplina, para que no futuro você seja sábio.",
+   "texto": "Ouça o conselho e aceite a disciplina, para ser sábio no futuro.",
    "notas": [],
    "referencias": []
   },
@@ -3907,14 +3907,14 @@
   {
    "capitulo": 19,
    "versiculo": 22,
-   "texto": "O que se deseja de uma pessoa é a lealdade; é melhor ser pobre do que mentiroso.",
+   "texto": "O que se deseja de uma pessoa é a lealdade, e é melhor ser pobre do que mentiroso.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 23,
-   "texto": "O temor do SENHOR leva à vida; quem o tem dorme saciado, e o mal não o visita.",
+   "texto": "O temor do SENHOR leva à vida, e quem o tem dorme saciado, sem que o mal o visite.",
    "notas": [],
    "referencias": []
   },
@@ -3928,7 +3928,7 @@
   {
    "capitulo": 19,
    "versiculo": 25,
-   "texto": "Bata no zombador, e o ingênuo ficará prudente; repreenda quem tem entendimento, e ele ganhará conhecimento.",
+   "texto": "Bata no zombador, e o ingênuo ficará prudente. Repreenda quem entende, e ele ganhará conhecimento.",
    "notas": [],
    "referencias": []
   },
@@ -3963,14 +3963,14 @@
   {
    "capitulo": 20,
    "versiculo": 1,
-   "texto": "O vinho é zombador, a bebida forte é barulhenta; quem se perde por causa deles não é sábio.",
+   "texto": "O vinho é zombador, a bebida forte é barulhenta, e quem se perde por causa deles não é sábio.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 2,
-   "texto": "O terror que o rei causa é como rugido de leão novo; quem o enfurece peca contra a própria vida.",
+   "texto": "O terror que o rei causa é como rugido de leão novo, e quem o enfurece peca contra a própria vida.",
    "notas": [],
    "referencias": []
   },
@@ -3984,7 +3984,7 @@
   {
    "capitulo": 20,
    "versiculo": 4,
-   "texto": "No inverno, o preguiçoso não lavra a terra; na colheita, procura e nada encontra.",
+   "texto": "No inverno, o preguiçoso não lavra a terra, e na colheita procura e nada encontra.",
    "notas": [],
    "referencias": []
   },
@@ -4005,7 +4005,7 @@
   {
    "capitulo": 20,
    "versiculo": 7,
-   "texto": "O justo anda com integridade; felizes os seus filhos depois dele!",
+   "texto": "O justo anda com integridade. Felizes os seus filhos depois dele!",
    "notas": [],
    "referencias": []
   },
@@ -4026,7 +4026,7 @@
   {
    "capitulo": 20,
    "versiculo": 10,
-   "texto": "Pesos diferentes e medidas diferentes: o SENHOR detesta os dois.",
+   "texto": "Pesos diferentes e medidas diferentes, o SENHOR detesta os dois.",
    "notas": [
     "Uns para comprar e outros para vender."
    ],
@@ -4042,21 +4042,21 @@
   {
    "capitulo": 20,
    "versiculo": 12,
-   "texto": "O ouvido que ouve e o olho que vê: o SENHOR fez os dois.",
+   "texto": "O ouvido que ouve e o olho que vê, o SENHOR fez os dois.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 13,
-   "texto": "Não ame o sono, para não ficar pobre; abra os olhos e farte-se de pão.",
+   "texto": "Não ame o sono, para não ficar pobre. Abra os olhos e farte-se de pão.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 14,
-   "texto": "“Ruim, ruim!”, diz quem compra; depois vai embora e se gaba.",
+   "texto": "“Ruim, ruim!”, diz quem compra, e depois vai embora e se gaba.",
    "notas": [],
    "referencias": []
   },
@@ -4070,7 +4070,7 @@
   {
    "capitulo": 20,
    "versiculo": 16,
-   "texto": "Tome a roupa de quem ficou fiador de um estranho; fique com ela em penhor, se a fiança foi por uma estranha.",
+   "texto": "Tome a roupa de quem ficou fiador de um estranho e fique com ela em penhor, se a fiança foi por uma estranha.",
    "notas": [
     "A roupa podia servir de garantia de uma dívida (Êxodo 22:26-27)."
    ],
@@ -4079,21 +4079,21 @@
   {
    "capitulo": 20,
    "versiculo": 17,
-   "texto": "O pão da mentira é doce para o homem, mas depois a sua boca se encherá de cascalho.",
+   "texto": "O pão da mentira é doce para o homem, mas depois lhe enche a boca de cascalho.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 18,
-   "texto": "Os planos se firmam com conselho; faça a guerra com boa orientação.",
+   "texto": "Os planos se firmam com conselho. Faça a guerra com boa orientação.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 19,
-   "texto": "Quem anda espalhando intrigas revela segredos; não se junte a quem fala demais.",
+   "texto": "Quem anda espalhando intrigas revela segredos. Não se junte a quem fala demais.",
    "notas": [],
    "referencias": []
   },
@@ -4128,14 +4128,14 @@
   {
    "capitulo": 20,
    "versiculo": 24,
-   "texto": "Os passos do homem vêm do SENHOR; como pode alguém entender o seu próprio caminho?",
+   "texto": "Os passos do homem vêm do SENHOR. Como pode alguém entender o próprio caminho?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 25,
-   "texto": "É armadilha para a pessoa dizer sem pensar: “É consagrado!” e depois refletir sobre os votos.",
+   "texto": "Cai em armadilha quem diz sem pensar: “É consagrado!” e só depois reflete sobre os votos.",
    "notas": [],
    "referencias": []
   },
@@ -4151,7 +4151,7 @@
   {
    "capitulo": 20,
    "versiculo": 27,
-   "texto": "O sopro do ser humano é a lâmpada do SENHOR: sonda tudo, até o mais íntimo.",
+   "texto": "O sopro do ser humano é a lâmpada do SENHOR, que sonda tudo, até o mais íntimo.",
    "notas": [
     "O sopro que Deus deu ao ser humano (Gênesis 2:7)."
    ],
@@ -4160,7 +4160,7 @@
   {
    "capitulo": 20,
    "versiculo": 28,
-   "texto": "O amor e a fidelidade guardam o rei; é com amor que ele sustenta o seu trono.",
+   "texto": "O amor e a fidelidade guardam o rei, e é com amor que ele sustenta o trono.",
    "notas": [],
    "referencias": []
   },
@@ -4174,21 +4174,21 @@
   {
    "capitulo": 20,
    "versiculo": 30,
-   "texto": "As feridas dos golpes limpam o mal, e as pancadas limpam até o mais íntimo.",
+   "texto": "As feridas dos golpes limpam o mal, e as pancadas, o mais íntimo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 1,
-   "texto": "O coração do rei é como canais de água na mão do SENHOR: ele o inclina para onde quer.",
+   "texto": "Na mão do SENHOR, o coração do rei é como canais de água, que ele inclina para onde quer.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 2,
-   "texto": "Todo caminho do homem é reto aos olhos dele, mas quem pesa os corações é o SENHOR.",
+   "texto": "Aos olhos do homem, todo caminho seu é reto, mas quem pesa os corações é o SENHOR.",
    "notas": [],
    "referencias": []
   },
@@ -4202,7 +4202,7 @@
   {
    "capitulo": 21,
    "versiculo": 4,
-   "texto": "Olhos orgulhosos e coração arrogante: a lâmpada dos ímpios é pecado.",
+   "texto": "Olhos orgulhosos e coração arrogante, a lâmpada dos ímpios, são pecado.",
    "notas": [
     "Ou: a lavoura"
    ],
@@ -4246,14 +4246,14 @@
   {
    "capitulo": 21,
    "versiculo": 10,
-   "texto": "O ímpio deseja o mal; o seu próximo não encontra misericórdia nos olhos dele.",
+   "texto": "O ímpio deseja o mal, e o próximo não encontra misericórdia nos olhos dele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 11,
-   "texto": "Quando o zombador é castigado, o ingênuo fica sábio; quando o sábio é instruído, recebe conhecimento.",
+   "texto": "Quando o zombador é castigado, o ingênuo fica sábio, e, quando o sábio é instruído, recebe conhecimento.",
    "notas": [],
    "referencias": []
   },
@@ -4276,7 +4276,7 @@
   {
    "capitulo": 21,
    "versiculo": 14,
-   "texto": "O presente dado em segredo acalma a ira, e o suborno às escondidas acalma o furor violento.",
+   "texto": "Presente dado em segredo acalma a ira, e suborno às escondidas, o furor violento.",
    "notas": [],
    "referencias": []
   },
@@ -4297,7 +4297,7 @@
   {
    "capitulo": 21,
    "versiculo": 17,
-   "texto": "Quem ama a festa acabará na miséria; quem ama o vinho e o azeite não ficará rico.",
+   "texto": "Quem ama a festa acabará na miséria, quem ama o vinho e o azeite não ficará rico.",
    "notas": [],
    "referencias": []
   },
@@ -4339,7 +4339,7 @@
   {
    "capitulo": 21,
    "versiculo": 23,
-   "texto": "Quem guarda a boca e a língua guarda das aflições a própria vida.",
+   "texto": "Quem guarda a boca e a língua guarda a própria vida das aflições.",
    "notas": [],
    "referencias": []
   },
@@ -4402,14 +4402,14 @@
   {
    "capitulo": 22,
    "versiculo": 1,
-   "texto": "Um bom nome vale mais do que muita riqueza; ser estimado é melhor do que prata e ouro.",
+   "texto": "Um bom nome vale mais do que muita riqueza, e ser estimado é melhor do que prata e ouro.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 2,
-   "texto": "O rico e o pobre se encontram: o SENHOR fez todos eles.",
+   "texto": "O rico e o pobre se encontram, e quem fez todos eles é o SENHOR.",
    "notas": [],
    "referencias": []
   },
@@ -4430,7 +4430,7 @@
   {
    "capitulo": 22,
    "versiculo": 5,
-   "texto": "Há espinhos e laços no caminho do homem torto; quem guarda a própria vida fica longe deles.",
+   "texto": "Há espinhos e laços no caminho do homem torto, mas quem guarda a própria vida fica longe deles.",
    "notas": [],
    "referencias": []
   },
@@ -4467,7 +4467,7 @@
   {
    "capitulo": 22,
    "versiculo": 10,
-   "texto": "Expulse o zombador, e a briga irá embora; acabarão a disputa e a desonra.",
+   "texto": "Expulse o zombador, e a briga irá embora, e acabarão a disputa e a desonra.",
    "notas": [],
    "referencias": []
   },
@@ -4495,7 +4495,7 @@
   {
    "capitulo": 22,
    "versiculo": 14,
-   "texto": "A boca das mulheres de outros é cova profunda; quem está sob a ira do SENHOR cairá ali.",
+   "texto": "A boca das mulheres de outros é cova profunda, e quem está sob a ira do SENHOR cairá nela.",
    "notas": [],
    "referencias": []
   },
@@ -4516,14 +4516,14 @@
   {
    "capitulo": 22,
    "versiculo": 17,
-   "texto": "Incline o ouvido e ouça as palavras dos sábios; aplique o coração ao meu conhecimento.",
+   "texto": "Incline o ouvido, ouça as palavras dos sábios e aplique o coração ao meu conhecimento,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 18,
-   "texto": "Porque será agradável se você as guardar no íntimo e as tiver todas prontas nos lábios.",
+   "texto": "porque será agradável guardá-las no íntimo e tê-las todas prontas nos lábios.",
    "notas": [],
    "referencias": []
   },
@@ -4604,7 +4604,7 @@
   {
    "capitulo": 22,
    "versiculo": 29,
-   "texto": "Você viu um homem habilidoso no seu trabalho? Ele estará a serviço de reis; não estará a serviço de gente obscura.",
+   "texto": "Você viu um homem habilidoso no seu trabalho? Ele estará a serviço de reis, e não de gente obscura.",
    "notas": [],
    "referencias": []
   },
@@ -4634,7 +4634,7 @@
   {
    "capitulo": 23,
    "versiculo": 4,
-   "texto": "Não se canse para ficar rico; use o entendimento e pare.",
+   "texto": "Não se canse para ficar rico, use o entendimento e pare.",
    "notas": [
     "Ou: pare de confiar no seu próprio entendimento"
    ],
@@ -4643,7 +4643,7 @@
   {
    "capitulo": 23,
    "versiculo": 5,
-   "texto": "Os seus olhos voam até a riqueza, e ela já não existe, porque ela cria asas e, como águia, voa para o céu.",
+   "texto": "Os seus olhos voam até a riqueza, e ela já não existe, porque cria asas e, como águia, voa para o céu.",
    "notas": [],
    "referencias": []
   },
@@ -4694,14 +4694,14 @@
   {
    "capitulo": 23,
    "versiculo": 12,
-   "texto": "Leve o coração à disciplina e os ouvidos às palavras do conhecimento.",
+   "texto": "Entregue o coração à disciplina e os ouvidos às palavras do conhecimento.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 23,
    "versiculo": 13,
-   "texto": "Não negue disciplina à criança; se você lhe bater com a vara, ela não morrerá.",
+   "texto": "Não negue disciplina à criança. Se você lhe bater com a vara, ela não morrerá.",
    "notas": [],
    "referencias": []
   },
@@ -4715,14 +4715,14 @@
   {
    "capitulo": 23,
    "versiculo": 15,
-   "texto": "Meu filho, se o seu coração for sábio, também o meu coração se alegrará.",
+   "texto": "Meu filho, se o seu coração for sábio, também o meu coração se alegrará,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 23,
    "versiculo": 16,
-   "texto": "O meu íntimo festejará quando os seus lábios falarem o que é reto.",
+   "texto": "e o meu íntimo festejará quando os seus lábios falarem o que é reto.",
    "notas": [],
    "referencias": []
   },
@@ -4743,7 +4743,7 @@
   {
    "capitulo": 23,
    "versiculo": 19,
-   "texto": "Ouça você, meu filho, e seja sábio; conduza o seu coração pelo caminho.",
+   "texto": "Ouça você, meu filho, e seja sábio, e conduza o coração pelo caminho.",
    "notas": [],
    "referencias": []
   },
@@ -4771,14 +4771,14 @@
   {
    "capitulo": 23,
    "versiculo": 23,
-   "texto": "Adquira a verdade e não a venda; adquira sabedoria, disciplina e entendimento.",
+   "texto": "Adquira a verdade e não a venda, adquira sabedoria, disciplina e entendimento.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 23,
    "versiculo": 24,
-   "texto": "O pai do justo festejará muito; quem gerou um sábio se alegrará com ele.",
+   "texto": "O pai do justo festejará muito, e quem gerou um sábio se alegrará com ele.",
    "notas": [],
    "referencias": []
   },
@@ -4792,14 +4792,14 @@
   {
    "capitulo": 23,
    "versiculo": 26,
-   "texto": "Meu filho, dê-me o seu coração, e que os seus olhos guardem os meus caminhos.",
+   "texto": "Meu filho, dê-me o seu coração, e que os seus olhos guardem os meus caminhos,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 23,
    "versiculo": 27,
-   "texto": "Porque a prostituta é cova profunda, e a estranha é poço estreito.",
+   "texto": "porque a prostituta é cova profunda, e a estranha, poço estreito.",
    "notas": [],
    "referencias": []
   },
@@ -4848,7 +4848,7 @@
   {
    "capitulo": 23,
    "versiculo": 34,
-   "texto": "Você será como quem se deita no meio do mar, como quem se deita no alto do mastro.",
+   "texto": "Você será como quem se deita no meio do mar ou no alto do mastro.",
    "notas": [],
    "referencias": []
   },
@@ -4904,7 +4904,7 @@
   {
    "capitulo": 24,
    "versiculo": 7,
-   "texto": "A sabedoria é alta demais para o insensato; na porta da cidade ele não abre a boca.",
+   "texto": "A sabedoria é alta demais para o insensato, e na porta da cidade ele não abre a boca.",
    "notas": [],
    "referencias": []
   },
@@ -4932,14 +4932,14 @@
   {
    "capitulo": 24,
    "versiculo": 11,
-   "texto": "Livre os que são levados para a morte; não deixe de socorrer os que cambaleiam para a matança.",
+   "texto": "Livre os que são levados para a morte, não deixe de socorrer os que cambaleiam para a matança.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 24,
    "versiculo": 12,
-   "texto": "Se você disser: “Mas nós não sabíamos disso”, será que não entende aquele que pesa os corações? Será que não sabe aquele que guarda a sua vida? Ele retribuirá a cada um segundo as suas obras.",
+   "texto": "Se você disser: “Mas nós não sabíamos disso”, será que aquele que pesa os corações não entende, e aquele que guarda a sua vida não sabe? Ele retribuirá a cada um segundo as suas obras.",
    "notas": [],
    "referencias": [
     "Romanos 2:6"
@@ -4948,14 +4948,14 @@
   {
    "capitulo": 24,
    "versiculo": 13,
-   "texto": "Meu filho, coma mel, porque é bom; o mel do favo é doce ao seu paladar.",
+   "texto": "Meu filho, coma mel, porque é bom, e o mel do favo é doce ao paladar.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 24,
    "versiculo": 14,
-   "texto": "Saiba que assim é a sabedoria para a sua vida: se você a encontrar, há um futuro, e a sua esperança não será cortada.",
+   "texto": "Saiba que assim é a sabedoria para a sua vida. Se você a encontrar, há um futuro, e a sua esperança não será cortada.",
    "notas": [],
    "referencias": []
   },
@@ -4969,14 +4969,14 @@
   {
    "capitulo": 24,
    "versiculo": 16,
-   "texto": "porque sete vezes o justo cai e se levanta, mas os ímpios tropeçam na desgraça.",
+   "texto": "porque o justo cai sete vezes e se levanta, mas os ímpios tropeçam na desgraça.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 24,
    "versiculo": 17,
-   "texto": "Quando o seu inimigo cair, não se alegre; quando ele tropeçar, que o seu coração não festeje.",
+   "texto": "Quando o seu inimigo cair, não se alegre, e, quando ele tropeçar, que o seu coração não festeje.",
    "notas": [],
    "referencias": []
   },
@@ -4997,14 +4997,14 @@
   {
    "capitulo": 24,
    "versiculo": 20,
-   "texto": "porque não há futuro para o mau; a lâmpada dos ímpios se apaga.",
+   "texto": "porque o mau não tem futuro, e a lâmpada dos ímpios se apaga.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 24,
    "versiculo": 21,
-   "texto": "Meu filho, tema o SENHOR e o rei; não se junte aos rebeldes,",
+   "texto": "Meu filho, tema o SENHOR e o rei e não se junte aos rebeldes,",
    "notas": [
     "Hebr.: os que mudam. O sentido é incerto."
    ],
@@ -5050,7 +5050,7 @@
   {
    "capitulo": 24,
    "versiculo": 27,
-   "texto": "Cuide do seu trabalho lá fora e deixe tudo pronto no campo; depois, construa a sua casa.",
+   "texto": "Cuide do seu trabalho lá fora e deixe tudo pronto no campo, depois construa a sua casa.",
    "notas": [],
    "referencias": []
   },
@@ -5064,7 +5064,7 @@
   {
    "capitulo": 24,
    "versiculo": 29,
-   "texto": "Não diga: “Como ele me fez, assim farei a ele; vou retribuir a esse homem segundo as suas obras”.",
+   "texto": "Não diga: “Vou fazer com ele o que ele fez comigo, vou retribuir a esse homem segundo as suas obras”.",
    "notas": [],
    "referencias": []
   },
@@ -5085,7 +5085,7 @@
   {
    "capitulo": 24,
    "versiculo": 32,
-   "texto": "Observei e pensei nisso; vi e recebi a lição:",
+   "texto": "Observei e pensei nisso, vi e tirei a lição:",
    "notas": [],
    "referencias": []
   },
@@ -5113,14 +5113,14 @@
   {
    "capitulo": 25,
    "versiculo": 2,
-   "texto": "A glória de Deus é encobrir as coisas; a glória dos reis é investigar as coisas.",
+   "texto": "A glória de Deus é encobrir as coisas, e a glória dos reis é investigá-las.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 25,
    "versiculo": 3,
-   "texto": "Os céus, pela altura, a terra, pela profundeza, e o coração dos reis: ninguém os pode investigar.",
+   "texto": "A altura dos céus, a profundeza da terra e o coração dos reis, ninguém os pode investigar.",
    "notas": [],
    "referencias": []
   },
@@ -5159,7 +5159,7 @@
   {
    "capitulo": 25,
    "versiculo": 8,
-   "texto": "Não entre depressa numa disputa; senão, o que você fará no fim, quando o seu próximo o envergonhar?",
+   "texto": "Não entre depressa numa disputa. Senão, o que você fará no fim, quando o seu próximo o envergonhar?",
    "notas": [],
    "referencias": []
   },
@@ -5180,28 +5180,28 @@
   {
    "capitulo": 25,
    "versiculo": 11,
-   "texto": "Maçãs de ouro em enfeites de prata: assim é a palavra dita no momento certo.",
+   "texto": "Como maçãs de ouro em enfeites de prata é a palavra dita no momento certo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 25,
    "versiculo": 12,
-   "texto": "Brinco de ouro e joia de ouro puro: assim é o sábio que repreende um ouvido atento.",
+   "texto": "Brinco de ouro, joia de ouro puro é o sábio que repreende um ouvido atento.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 25,
    "versiculo": 13,
-   "texto": "Como o frescor da neve no dia da colheita, assim é o enviado fiel para quem o envia: ele reanima o seu senhor.",
+   "texto": "Como o frescor da neve no dia da colheita é o enviado fiel para quem o envia, e ele reanima o seu senhor.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 25,
    "versiculo": 14,
-   "texto": "Nuvens e vento, mas nada de chuva: assim é quem se gaba de presentes que não dá.",
+   "texto": "Nuvens e vento, mas nada de chuva, assim é quem se gaba de presentes que não dá.",
    "notas": [],
    "referencias": []
   },
@@ -5222,28 +5222,28 @@
   {
    "capitulo": 25,
    "versiculo": 17,
-   "texto": "Não ponha o pé muitas vezes na casa do seu próximo, para que ele não se farte de você e passe a odiá-lo.",
+   "texto": "Não ponha o pé muitas vezes na casa do seu próximo, para que ele não se farte e acabe odiando você.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 25,
    "versiculo": 18,
-   "texto": "Porrete, espada e flecha afiada: assim é quem dá falso testemunho contra o seu próximo.",
+   "texto": "Porrete, espada e flecha afiada é quem dá falso testemunho contra o próximo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 25,
    "versiculo": 19,
-   "texto": "Dente quebrado e pé que vacila: assim é a confiança no traidor no dia da aflição.",
+   "texto": "É dente quebrado e pé que vacila a confiança no traidor no dia da aflição.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 25,
    "versiculo": 20,
-   "texto": "Tirar a roupa em dia de frio, pôr vinagre sobre soda: assim é cantar canções para um coração triste.",
+   "texto": "Como tirar a roupa em dia de frio ou pôr vinagre sobre soda é cantar canções para um coração triste.",
    "notas": [
     "Mineral usado como sabão, que o vinagre faz ferver e estraga."
    ],
@@ -5252,14 +5252,14 @@
   {
    "capitulo": 25,
    "versiculo": 21,
-   "texto": "Se o seu inimigo tiver fome, dê-lhe pão para comer; se tiver sede, dê-lhe água para beber.",
+   "texto": "Se o seu inimigo tiver fome, dê-lhe pão, se tiver sede, dê-lhe água,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 25,
    "versiculo": 22,
-   "texto": "Porque assim você juntará brasas sobre a cabeça dele, e o SENHOR recompensará você.",
+   "texto": "porque assim você juntará brasas sobre a cabeça dele, e o SENHOR recompensará você.",
    "notas": [],
    "referencias": [
     "Romanos 12:20"
@@ -5268,7 +5268,7 @@
   {
    "capitulo": 25,
    "versiculo": 23,
-   "texto": "O vento norte traz a chuva, e a língua que fala às escondidas traz rostos irados.",
+   "texto": "O vento norte traz a chuva, e a língua que fala às escondidas, rostos irados.",
    "notas": [],
    "referencias": []
   },
@@ -5282,14 +5282,14 @@
   {
    "capitulo": 25,
    "versiculo": 25,
-   "texto": "Água fresca para quem está exausto: assim é a boa notícia que vem de uma terra distante.",
+   "texto": "Água fresca para quem está exausto é a boa notícia que vem de uma terra distante.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 25,
    "versiculo": 26,
-   "texto": "Fonte turva e nascente poluída: assim é o justo que vacila diante do ímpio.",
+   "texto": "Fonte turva, nascente poluída, assim é o justo que vacila diante do ímpio.",
    "notas": [],
    "referencias": []
   },
@@ -5305,7 +5305,7 @@
   {
    "capitulo": 25,
    "versiculo": 28,
-   "texto": "Cidade arrombada, sem muralha: assim é quem não domina o próprio espírito.",
+   "texto": "Cidade arrombada, sem muralha, é quem não domina o próprio espírito.",
    "notas": [],
    "referencias": []
   },
@@ -5356,7 +5356,7 @@
   {
    "capitulo": 26,
    "versiculo": 7,
-   "texto": "As pernas do manco pendem sem força: assim é o provérbio na boca dos tolos.",
+   "texto": "Como as pernas do manco, que pendem sem força, é o provérbio na boca dos tolos.",
    "notas": [],
    "referencias": []
   },
@@ -5370,7 +5370,7 @@
   {
    "capitulo": 26,
    "versiculo": 9,
-   "texto": "Espinho que entra na mão do bêbado: assim é o provérbio na boca dos tolos.",
+   "texto": "Espinho que entra na mão do bêbado é o provérbio na boca dos tolos.",
    "notas": [],
    "referencias": []
   },
@@ -5451,28 +5451,28 @@
   {
    "capitulo": 26,
    "versiculo": 20,
-   "texto": "Sem lenha, o fogo se apaga; sem difamador, a briga se acalma.",
+   "texto": "Sem lenha, o fogo se apaga, e sem difamador a briga se acalma.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 26,
    "versiculo": 21,
-   "texto": "Carvão para a brasa e lenha para o fogo: assim é o homem briguento para acender a disputa.",
+   "texto": "Carvão para a brasa, lenha para o fogo e homem briguento para acender a disputa.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 26,
    "versiculo": 22,
-   "texto": "As palavras do difamador são como petiscos: descem até o mais íntimo.",
+   "texto": "As palavras do difamador são como petiscos, que descem até o mais íntimo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 26,
    "versiculo": 23,
-   "texto": "Prata impura que recobre um vaso de barro: assim são os lábios ardentes com um coração mau.",
+   "texto": "Vaso de barro recoberto de prata impura são os lábios ardentes com um coração mau.",
    "notas": [],
    "referencias": []
   },
@@ -5493,7 +5493,7 @@
   {
    "capitulo": 26,
    "versiculo": 26,
-   "texto": "O ódio dele pode se encobrir com fingimento, mas a sua maldade será revelada na assembleia.",
+   "texto": "Ele pode encobrir o ódio com fingimento, mas a sua maldade será revelada na assembleia.",
    "notas": [],
    "referencias": []
   },
@@ -5521,14 +5521,14 @@
   {
    "capitulo": 27,
    "versiculo": 2,
-   "texto": "Que outro elogie você, e não a sua própria boca; um estranho, e não os seus próprios lábios.",
+   "texto": "Que outro elogie você, e não a sua própria boca, um estranho, e não os seus próprios lábios.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 27,
    "versiculo": 3,
-   "texto": "A pedra é pesada, e a areia pesa, mas a irritação que o insensato causa pesa mais do que as duas.",
+   "texto": "A pedra é pesada, e a areia também, mas a irritação que o insensato causa pesa mais do que as duas.",
    "notas": [],
    "referencias": []
   },
@@ -5581,7 +5581,7 @@
   {
    "capitulo": 27,
    "versiculo": 10,
-   "texto": "Não abandone o seu amigo nem o amigo do seu pai, e não vá à casa do seu irmão no dia da desgraça. É melhor um vizinho perto do que um irmão longe.",
+   "texto": "Não abandone o seu amigo nem o amigo do seu pai, e não vá à casa do seu irmão no dia da desgraça. Mais vale vizinho perto do que irmão longe.",
    "notas": [],
    "referencias": []
   },
@@ -5602,21 +5602,21 @@
   {
    "capitulo": 27,
    "versiculo": 13,
-   "texto": "Tome a roupa de quem ficou fiador de um estranho; fique com ela em penhor, se a fiança foi por uma estranha.",
+   "texto": "Tome a roupa de quem ficou fiador de um estranho e fique com ela em penhor, se a fiança foi por uma estranha.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 27,
    "versiculo": 14,
-   "texto": "Se alguém abençoa o seu próximo em voz alta, de manhã bem cedo, isso será contado como maldição.",
+   "texto": "Se alguém abençoa o próximo em voz alta, de manhã bem cedo, isso lhe será contado como maldição.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 27,
    "versiculo": 15,
-   "texto": "Goteira sem fim em dia de chuva forte e mulher briguenta são iguais;",
+   "texto": "Goteira sem fim em dia de chuva forte e mulher briguenta são iguais,",
    "notas": [],
    "referencias": []
   },
@@ -5646,14 +5646,14 @@
   {
    "capitulo": 27,
    "versiculo": 19,
-   "texto": "Como na água o rosto reflete o rosto, assim o coração do ser humano reflete o ser humano.",
+   "texto": "Como na água o rosto reflete o rosto, assim o coração do homem reflete o homem.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 27,
    "versiculo": 20,
-   "texto": "O mundo dos mortos e o abismo da destruição nunca se fartam, e os olhos do ser humano nunca se fartam.",
+   "texto": "O mundo dos mortos e o abismo da destruição nunca se fartam, nem se fartam os olhos do ser humano.",
    "notas": [
     "Hebr.: Sheol e Abadom."
    ],
@@ -5718,7 +5718,7 @@
   {
    "capitulo": 28,
    "versiculo": 2,
-   "texto": "Quando uma terra é rebelde, são muitos os seus chefes; mas um homem de entendimento e conhecimento a faz durar.",
+   "texto": "Quando uma terra é rebelde, são muitos os seus chefes, mas um homem de entendimento e conhecimento a faz durar.",
    "notas": [],
    "referencias": []
   },
@@ -5732,7 +5732,7 @@
   {
    "capitulo": 28,
    "versiculo": 4,
-   "texto": "Os que abandonam a lei elogiam os ímpios, mas os que guardam a lei lutam contra eles.",
+   "texto": "Os que abandonam a lei elogiam os ímpios, mas os que a guardam lutam contra eles.",
    "notas": [],
    "referencias": []
   },
@@ -5788,7 +5788,7 @@
   {
    "capitulo": 28,
    "versiculo": 12,
-   "texto": "Quando os justos festejam, há grande glória; quando os ímpios sobem ao poder, é preciso procurar as pessoas.",
+   "texto": "Quando os justos festejam, há grande glória, mas, quando os ímpios sobem ao poder, é preciso procurar as pessoas.",
    "notas": [
     "Porque elas se escondem, como em 28:28."
    ],
@@ -5811,7 +5811,7 @@
   {
    "capitulo": 28,
    "versiculo": 15,
-   "texto": "Leão que ruge e urso que ataca: assim é o ímpio que governa um povo pobre.",
+   "texto": "Leão que ruge e urso que ataca é o ímpio que governa um povo pobre.",
    "notas": [],
    "referencias": []
   },
@@ -5825,14 +5825,14 @@
   {
    "capitulo": 28,
    "versiculo": 17,
-   "texto": "Quem carrega a culpa de ter tirado uma vida fugirá até a cova; que ninguém o ampare!",
+   "texto": "Quem carrega a culpa de ter tirado uma vida fugirá até a cova. Que ninguém o ampare!",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 28,
    "versiculo": 18,
-   "texto": "Quem anda com integridade será salvo, mas quem segue caminhos tortos cairá de uma vez.",
+   "texto": "Quem anda com integridade será salvo, mas o de caminhos tortos cairá de uma vez.",
    "notas": [],
    "referencias": []
   },
@@ -5846,7 +5846,7 @@
   {
    "capitulo": 28,
    "versiculo": 20,
-   "texto": "O homem fiel terá muitas bênçãos, mas quem tem pressa de ficar rico não ficará sem castigo.",
+   "texto": "O homem fiel terá muitas bênçãos, mas não ficará sem castigo quem tem pressa de enriquecer.",
    "notas": [],
    "referencias": []
   },
@@ -5860,7 +5860,7 @@
   {
    "capitulo": 28,
    "versiculo": 22,
-   "texto": "Quem tem olhar mesquinho corre atrás da riqueza e não sabe que a escassez virá sobre ele.",
+   "texto": "O homem de olhar mesquinho corre atrás da riqueza e não sabe que a escassez virá sobre ele.",
    "notas": [],
    "referencias": []
   },
@@ -5902,7 +5902,7 @@
   {
    "capitulo": 28,
    "versiculo": 28,
-   "texto": "Quando os ímpios sobem ao poder, as pessoas se escondem; quando eles perecem, os justos se multiplicam.",
+   "texto": "As pessoas se escondem quando os ímpios sobem ao poder, mas, quando eles perecem, os justos se multiplicam.",
    "notas": [],
    "referencias": []
   },
@@ -5916,7 +5916,7 @@
   {
    "capitulo": 29,
    "versiculo": 2,
-   "texto": "Quando os justos se multiplicam, o povo se alegra; quando o ímpio governa, o povo geme.",
+   "texto": "Quando os justos se multiplicam, o povo se alegra, mas, quando o ímpio governa, o povo geme.",
    "notas": [],
    "referencias": []
   },
@@ -5951,7 +5951,7 @@
   {
    "capitulo": 29,
    "versiculo": 7,
-   "texto": "O justo conhece a causa dos pobres; o ímpio não tem esse entendimento.",
+   "texto": "O justo conhece a causa dos pobres, mas o ímpio não tem esse entendimento.",
    "notas": [],
    "referencias": []
   },
@@ -5995,7 +5995,7 @@
   {
    "capitulo": 29,
    "versiculo": 13,
-   "texto": "O pobre e o opressor se encontram: o SENHOR dá luz aos olhos dos dois.",
+   "texto": "O pobre e o opressor se encontram, e quem dá luz aos olhos dos dois é o SENHOR.",
    "notas": [],
    "referencias": []
   },
@@ -6076,7 +6076,7 @@
   {
    "capitulo": 29,
    "versiculo": 24,
-   "texto": "Quem reparte com o ladrão odeia a si mesmo; ouve a maldição e nada conta.",
+   "texto": "Quem reparte com o ladrão odeia a si mesmo, ouve a maldição e nada conta.",
    "notas": [
     "Maldição lançada em público contra quem soubesse de um crime e não contasse (Levítico 5:1)."
    ],
@@ -6137,7 +6137,7 @@
   {
    "capitulo": 30,
    "versiculo": 5,
-   "texto": "Toda palavra de Deus é provada no fogo; ele é escudo para os que nele se refugiam.",
+   "texto": "Toda palavra de Deus é provada no fogo, e ele é escudo para os que nele se refugiam.",
    "notas": [],
    "referencias": []
   },
@@ -6151,14 +6151,14 @@
   {
    "capitulo": 30,
    "versiculo": 7,
-   "texto": "Duas coisas eu te peço; não as negues a mim antes que eu morra:",
+   "texto": "Duas coisas eu te peço, não as negues a mim antes que eu morra:",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 30,
    "versiculo": 8,
-   "texto": "afasta de mim a falsidade e a palavra mentirosa; não me dês nem pobreza nem riqueza; dá-me o pão que me cabe,",
+   "texto": "afasta de mim a falsidade e a palavra mentirosa, não me dês nem pobreza nem riqueza, dá-me o pão que me cabe,",
    "notas": [],
    "referencias": []
   },
@@ -6193,7 +6193,7 @@
   {
    "capitulo": 30,
    "versiculo": 13,
-   "texto": "Há uma geração de olhos altivos: como ela ergue as pálpebras!",
+   "texto": "Há uma geração de olhos tão altivos, de pálpebras tão erguidas!",
    "notas": [],
    "referencias": []
   },
@@ -6207,7 +6207,7 @@
   {
    "capitulo": 30,
    "versiculo": 15,
-   "texto": "A sanguessuga tem duas filhas: “Dê!” e “Dê!”. Três coisas nunca se fartam; quatro nunca dizem “Basta”:",
+   "texto": "A sanguessuga tem duas filhas: “Dê!” e “Dê!” Três coisas nunca se fartam, e quatro nunca dizem “Basta”:",
    "notas": [],
    "referencias": []
   },
@@ -6242,14 +6242,14 @@
   {
    "capitulo": 30,
    "versiculo": 20,
-   "texto": "Assim é o caminho da mulher adúltera: ela come, limpa a boca e diz: “Não fiz nada de mau”.",
+   "texto": "Assim é o caminho da mulher adúltera, que come, limpa a boca e diz: “Não fiz nada de mau”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 30,
    "versiculo": 21,
-   "texto": "Debaixo de três coisas a terra treme, e debaixo de quatro ela não aguenta:",
+   "texto": "Três coisas fazem a terra tremer, e quatro ela não consegue suportar:",
    "notas": [],
    "referencias": []
   },
@@ -6305,7 +6305,7 @@
   {
    "capitulo": 30,
    "versiculo": 29,
-   "texto": "Três seres têm belo passo, e quatro têm belo andar:",
+   "texto": "Três seres têm belo passo, e quatro, belo andar:",
    "notas": [],
    "referencias": []
   },
@@ -6374,7 +6374,7 @@
   {
    "capitulo": 31,
    "versiculo": 5,
-   "texto": "para que não bebam e se esqueçam do que foi decretado e torçam a causa de todos os aflitos.",
+   "texto": "para que, bebendo, não se esqueçam do que foi decretado nem torçam a causa de todos os aflitos.",
    "notas": [],
    "referencias": []
   },
@@ -6439,7 +6439,7 @@
   {
    "capitulo": 31,
    "versiculo": 14,
-   "texto": "É como os navios de um mercador: traz de longe o seu pão.",
+   "texto": "É como os navios de um mercador, e traz de longe o seu pão.",
    "notas": [],
    "referencias": []
   },
@@ -6453,7 +6453,7 @@
   {
    "capitulo": 31,
    "versiculo": 16,
-   "texto": "Pensa num campo e o adquire; com o fruto das suas mãos planta uma vinha.",
+   "texto": "Pensa num campo e o adquire, e com o fruto das suas mãos planta uma vinha.",
    "notas": [],
    "referencias": []
   },
@@ -6467,7 +6467,7 @@
   {
    "capitulo": 31,
    "versiculo": 18,
-   "texto": "Percebe que o seu comércio vai bem; de noite a sua lâmpada não se apaga.",
+   "texto": "Percebe que o seu comércio vai bem, e de noite a sua lâmpada não se apaga.",
    "notas": [],
    "referencias": []
   },
@@ -6488,14 +6488,14 @@
   {
    "capitulo": 31,
    "versiculo": 21,
-   "texto": "Quando neva, não teme pela sua casa, porque toda a sua casa se veste de escarlate.",
+   "texto": "Quando neva, não teme pela sua casa, porque todos ali se vestem de escarlate.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 31,
    "versiculo": 22,
-   "texto": "Faz colchas para si; veste-se de linho fino e de púrpura.",
+   "texto": "Faz colchas para si e se veste de linho fino e de púrpura.",
    "notas": [],
    "referencias": []
   },
@@ -6537,7 +6537,7 @@
   {
    "capitulo": 31,
    "versiculo": 28,
-   "texto": "Os filhos se levantam e a chamam de feliz; o marido a elogia:",
+   "texto": "Os filhos se levantam e a chamam de feliz, e o marido a elogia:",
    "notas": [],
    "referencias": []
   },

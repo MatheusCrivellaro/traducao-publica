@@ -1,4 +1,4 @@
-\id PRO Tradução Pública, português do Brasil, versão 0.1, CC0 1.0
+\id PRO Tradução Pública, português do Brasil, versão 0.2, CC0 1.0
 \usfm 3.0
 \ide UTF-8
 \h Provérbios
@@ -13,10 +13,10 @@
 \q2 rei de Israel,
 \q1
 \v 2 para conhecer a sabedoria e a disciplina,
-\q2 para entender palavras de entendimento;
+\q2 para compreender palavras de entendimento,
 \q1
 \v 3 para receber a disciplina que dá sensatez,
-\q2 a justiça, o direito e a retidão;
+\q2 a justiça, o direito e a retidão,
 \q1
 \v 4 para dar prudência aos ingênuos,
 \q2 conhecimento e bom senso ao jovem.
@@ -28,8 +28,8 @@
 \q2 as palavras dos sábios e os seus enigmas.
 \b
 \q1
-\v 7 O temor do SENHOR é o princípio do conhecimento;
-\q2 os insensatos desprezam a sabedoria e a disciplina.
+\v 7 O temor do SENHOR é o princípio do conhecimento.
+\q2 Os insensatos desprezam a sabedoria e a disciplina.
 \s1 O convite dos pecadores
 \q1
 \v 8 Ouça, meu filho, a correção do seu pai
@@ -44,7 +44,7 @@
 \q1
 \v 11 Se disserem: “Venha conosco!
 \q2 Vamos ficar de tocaia para derramar sangue,
-\q2 vamos espreitar, sem motivo, o inocente.
+\q2 vamos espreitar o inocente, sem motivo.
 \q1
 \v 12 Como o mundo dos mortos,\f + \fr 1.12 \ft Hebr.: \fqa Sheol\ft .\f* vamos engoli-los vivos,
 \q2 inteiros, como os que descem à cova.
@@ -52,30 +52,30 @@
 \v 13 Vamos achar todo tipo de bens preciosos
 \q2 e encher de despojo as nossas casas.
 \q1
-\v 14 Lance a sua sorte entre nós;
-\q2 uma só bolsa será de todos”,
+\v 14 Lance a sua sorte entre nós,
+\q2 e teremos todos uma só bolsa”,
 \q1
-\v 15 meu filho, não ande no caminho com eles;
-\q2 afaste o seu pé da trilha deles.
+\v 15 meu filho, não ande no caminho com eles,
+\q2 afaste o pé da trilha deles,
 \q1
-\v 16 Porque os pés deles correm para o mal
-\q2 e se apressam para derramar sangue.
+\v 16 porque os pés deles correm para o mal
+\q2 e têm pressa de derramar sangue.
 \q1
-\v 17 Pois é inútil estender a rede
-\q2 à vista de qualquer ave.
+\v 17 É inútil, afinal, estender a rede
+\q2 à vista de qualquer ave,
 \q1
-\v 18 Mas eles ficam de tocaia para derramar o próprio sangue,
-\q2 espreitam a própria vida.
+\v 18 mas eles ficam de tocaia para derramar o próprio sangue
+\q2 e espreitam a própria vida.
 \q1
-\v 19 Assim são os caminhos de todo ganancioso:
-\q2 a ganância tira a vida do próprio dono.
+\v 19 Assim são os caminhos de todo ganancioso.
+\q2 A ganância tira a vida do próprio dono.
 \s1 A sabedoria clama nas ruas
 \q1
 \v 20 A sabedoria grita na rua,
-\q2 nas praças levanta a voz;
+\q2 levanta a voz nas praças,
 \q1
-\v 21 na entrada das ruas barulhentas ela clama,
-\q2 junto às portas da cidade diz as suas palavras:
+\v 21 clama na entrada das ruas barulhentas
+\q2 e, junto às portas da cidade, diz as suas palavras:
 \b
 \q1
 \v 22 “Até quando, ingênuos, vocês vão amar a ingenuidade?
@@ -83,25 +83,25 @@
 \q2 e os tolos odiarão o conhecimento?
 \q1
 \v 23 Voltem-se para a minha repreensão!
-\q2 Vejam, vou derramar sobre vocês o meu espírito,
-\q2 vou lhes dar a conhecer as minhas palavras.
+\q2 Vejam, vou derramar sobre vocês o meu espírito
+\q2 e lhes dar a conhecer as minhas palavras.
 \b
 \q1
 \v 24 Porque eu chamei, e vocês recusaram,
 \q2 estendi a mão, e ninguém prestou atenção,
 \q1
-\v 25 porque vocês desprezaram todo o meu conselho
+\v 25 e vocês desprezaram todo o meu conselho
 \q2 e não quiseram a minha repreensão,
 \q1
-\v 26 eu também vou rir na desgraça de vocês,
-\q2 vou zombar quando chegar o pavor de vocês,
+\v 26 eu também vou rir da desgraça de vocês,
+\q2 vou zombar quando lhes chegar o pavor,
 \q1
-\v 27 quando o pavor chegar como tempestade
+\v 27 quando ele chegar como tempestade,
 \q2 e a desgraça vier como redemoinho,
-\q2 quando vierem sobre vocês a aflição e a angústia.
+\q2 quando a aflição e a angústia caírem sobre vocês.
 \b
 \q1
-\v 28 Então eles\f + \fr 1.28 \ft A sabedoria passa a falar \fqa deles\ft , e não mais com eles.\f* vão me chamar, e eu não responderei;
+\v 28 Então eles\f + \fr 1.28 \ft A sabedoria passa a falar \fqa deles\ft , e não mais com eles.\f* vão me chamar, e eu não responderei,
 \q2 vão me procurar, e não me encontrarão.
 \q1
 \v 29 Porque odiaram o conhecimento
@@ -110,8 +110,8 @@
 \v 30 não quiseram o meu conselho
 \q2 e desprezaram toda a minha repreensão,
 \q1
-\v 31 comerão do fruto do seu caminho
-\q2 e se fartarão dos seus próprios planos.
+\v 31 vão comer do fruto do seu caminho
+\q2 e se fartar dos próprios planos.
 \b
 \q1
 \v 32 Porque o desvio dos ingênuos os mata,
@@ -126,20 +126,20 @@
 \q2 e guardar consigo, como tesouro, os meus mandamentos,
 \q1
 \v 2 dando ouvidos à sabedoria
-\q2 e inclinando o coração ao entendimento;
+\q2 e inclinando o coração ao entendimento,
 \q1
 \v 3 sim, se clamar pelo discernimento
 \q2 e levantar a voz pelo entendimento,
 \q1
 \v 4 se buscar a sabedoria como se busca a prata
-\q2 e a procurar como se procuram tesouros escondidos,
+\q2 e a procurar como a um tesouro escondido,
 \q1
 \v 5 então você entenderá o temor do SENHOR
 \q2 e encontrará o conhecimento de Deus.
 \b
 \q1
-\v 6 Porque o SENHOR dá a sabedoria;
-\q2 da boca dele vêm o conhecimento e o entendimento.
+\v 6 Porque o SENHOR dá a sabedoria,
+\q2 e da sua boca vêm o conhecimento e o entendimento.
 \q1
 \v 7 Ele guarda bom êxito para os corretos,
 \q2 é escudo para os que andam com integridade,
@@ -152,10 +152,10 @@
 \q2 a retidão e todo bom caminho.
 \q1
 \v 10 Porque a sabedoria entrará no seu coração,
-\q2 e o conhecimento será agradável para você.
+\q2 e você terá prazer no conhecimento.
 \q1
-\v 11 O bom senso guardará você,
-\q2 o entendimento vai protegê-lo,
+\v 11 O bom senso o guardará,
+\q2 e o entendimento o protegerá,
 \b
 \q1
 \v 12 para livrar você do caminho do mal,
@@ -165,10 +165,10 @@
 \q2 para andar por caminhos de escuridão,
 \q1
 \v 14 que se alegram em fazer o mal
-\q2 e festejam a perversidade do mal,
+\q2 e festejam as perversidades do mal,
 \q1
 \v 15 que seguem veredas tortas
-\q2 e se desviam nas suas trilhas;
+\q2 e se desviam nas suas trilhas,
 \b
 \q1
 \v 16 para livrar você da mulher de outro,\f + \fr 2.16 \ft Hebr.: \fqa estranha\ft . Na linha seguinte, a palavra hebraica é \fqa estrangeira\ft . As duas indicam aqui a mulher que não é a do próprio homem.\f*
@@ -180,7 +180,7 @@
 \v 18 Porque a casa dela se inclina para a morte,
 \q2 e as suas trilhas, para os mortos.
 \q1
-\v 19 De todos os que vão a ela, nenhum volta
+\v 19 Nenhum dos que vão a ela volta
 \q2 nem alcança as veredas da vida.
 \b
 \q1
@@ -188,7 +188,7 @@
 \q2 e guarde as veredas dos justos.
 \q1
 \v 21 Porque os corretos morarão na terra,
-\q2 e os íntegros ficarão nela;
+\q2 e os íntegros ficarão nela,
 \q1
 \v 22 mas os ímpios serão eliminados da terra,
 \q2 e os traidores serão arrancados dela.
@@ -201,8 +201,8 @@
 \v 2 porque eles lhe darão longos dias,
 \q2 mais anos de vida e paz.
 \q1
-\v 3 Que o amor e a fidelidade não deixem você;
-\q2 amarre-os ao pescoço,
+\v 3 Que o amor e a fidelidade não abandonem você.
+\q2 Amarre-os ao pescoço,
 \q2 escreva-os na tábua do coração.
 \q1
 \v 4 Assim você terá favor e bom nome\f + \fr 3.4 \ft Ou: \fqa favor e bom entendimento\f*
@@ -215,7 +215,7 @@
 \v 6 Conheça-o em todos os seus caminhos,
 \q2 e ele endireitará as suas veredas.
 \q1
-\v 7 Não seja sábio aos seus próprios olhos;
+\v 7 Não seja sábio aos seus próprios olhos,
 \q2 tema o SENHOR e se afaste do mal.
 \q1
 \v 8 Isso será cura para o seu corpo\f + \fr 3.8 \ft Hebr.: \fqa o seu umbigo\ft .\f*
@@ -223,9 +223,9 @@
 \b
 \q1
 \v 9 Honre o SENHOR com a sua riqueza
-\q2 e com os primeiros frutos de toda a sua colheita;
+\q2 e com os primeiros frutos de toda a sua colheita,
 \q1
-\v 10 assim os seus celeiros se encherão com fartura,
+\v 10 e os seus celeiros se encherão com fartura,
 \q2 e os seus tanques transbordarão de vinho novo.
 \b
 \q1
@@ -239,17 +239,17 @@
 \v 13 Feliz quem encontra a sabedoria,
 \q2 quem alcança o entendimento!
 \q1
-\v 14 Porque o lucro que ela dá é melhor do que o da prata,
-\q2 e a sua renda, melhor do que o ouro.
+\v 14 Porque ela dá lucro melhor do que o da prata
+\q2 e renda melhor do que o ouro.
 \q1
-\v 15 Ela é mais preciosa do que os corais;
-\q2 nada do que você deseja se compara a ela.
+\v 15 Ela é mais preciosa do que os corais,
+\q2 e nada do que você deseja se compara a ela.
 \q1
-\v 16 Na mão direita ela tem longos dias;
+\v 16 Na mão direita ela tem longos dias,
 \q2 na esquerda, riqueza e honra.
 \q1
-\v 17 Os caminhos dela são caminhos agradáveis,
-\q2 e todas as suas trilhas são paz.
+\v 17 Os caminhos dela são agradáveis,
+\q2 e todas as suas trilhas são de paz.
 \q1
 \v 18 Ela é árvore de vida para os que a agarram,
 \q2 e são felizes os que a seguram firme.
@@ -262,8 +262,8 @@
 \q2 e as nuvens gotejam orvalho.
 \b
 \q1
-\v 21 Meu filho, guarde a sensatez e o bom senso;
-\q2 que eles não se afastem dos seus olhos.
+\v 21 Meu filho, guarde a sensatez e o bom senso
+\q2 e não os perca de vista.
 \q1
 \v 22 Eles serão vida para você
 \q2 e enfeite para o seu pescoço.
@@ -271,8 +271,8 @@
 \v 23 Então você seguirá seguro o seu caminho,
 \q2 e o seu pé não tropeçará.
 \q1
-\v 24 Quando se deitar, não terá medo;
-\q2 você se deitará, e o seu sono será doce.
+\v 24 Ao se deitar, você não terá medo.
+\q2 Vai se deitar, e o seu sono será doce.
 \q1
 \v 25 Não tenha medo do pavor repentino
 \q2 nem da destruição dos ímpios, quando ela vier,
@@ -285,14 +285,14 @@
 \q2 quando estiver na sua mão fazê-lo.
 \q1
 \v 28 Não diga ao seu próximo:
-\q2 “Vá e volte; amanhã eu dou”,
+\q2 “Vá e volte, que amanhã eu dou”,
 \q2 se você já tem consigo o que dar.
 \q1
 \v 29 Não planeje o mal contra o seu próximo,
 \q2 que mora confiante ao seu lado.
 \q1
-\v 30 Não brigue com ninguém sem motivo,
-\q2 se essa pessoa não lhe fez mal.
+\v 30 Não brigue sem motivo
+\q2 com quem não lhe fez mal nenhum.
 \q1
 \v 31 Não tenha inveja do homem violento
 \q2 nem escolha nenhum dos caminhos dele,
@@ -314,119 +314,119 @@
 \v 1 Ouçam, filhos, a correção de um pai
 \q2 e prestem atenção, para conhecer o entendimento,
 \q1
-\v 2 porque eu lhes dou boa instrução:
-\q2 não deixem o meu ensino.
+\v 2 porque é boa a instrução que eu lhes dou.
+\q2 Não abandonem o meu ensino.
 \q1
 \v 3 Quando eu era filho junto do meu pai,
 \q2 pequeno e único diante da minha mãe,
 \q1
 \v 4 ele me ensinava e me dizia:
-\q2 “Que o seu coração segure firme as minhas palavras;
-\q2 guarde os meus mandamentos e viva.
+\q2 “Que o seu coração segure firme as minhas palavras.
+\q2 Guarde os meus mandamentos e viva.
 \q1
-\v 5 Adquira sabedoria, adquira entendimento;
+\v 5 Adquira sabedoria, adquira entendimento,
 \q2 não se esqueça das palavras da minha boca
 \q2 nem se desvie delas.
 \q1
-\v 6 Não deixe a sabedoria, e ela guardará você;
+\v 6 Não abandone a sabedoria, e ela o guardará,
 \q2 ame-a, e ela o protegerá.
 \q1
-\v 7 O princípio da sabedoria é este: adquira sabedoria;
-\q2 com tudo o que você possui, adquira entendimento.
+\v 7 O princípio da sabedoria é este: adquira sabedoria
+\q2 e, com tudo o que você possui, adquira entendimento.
 \q1
-\v 8 Dê-lhe valor, e ela o exaltará;
-\q2 ela o honrará, se você a abraçar.
+\v 8 Dê-lhe valor, e ela o exaltará,
+\q2 e o honrará, se você a abraçar.
 \q1
-\v 9 Porá na sua cabeça uma bela grinalda,
-\q2 vai lhe dar uma coroa de esplendor”.
+\v 9 Porá na sua cabeça uma bela grinalda
+\q2 e lhe dará uma coroa de esplendor”.
 \s1 Dois caminhos
 \q1
 \v 10 Ouça, meu filho, e aceite as minhas palavras,
 \q2 e serão muitos os anos da sua vida.
 \q1
-\v 11 Eu lhe ensinei o caminho da sabedoria,
-\q2 conduzi você por trilhas retas.
+\v 11 Eu lhe ensinei o caminho da sabedoria
+\q2 e o conduzi por trilhas retas.
 \q1
-\v 12 Quando andar, os seus passos não ficarão presos,
-\q2 e, se correr, você não tropeçará.
+\v 12 Quando andar, você não terá os passos presos,
+\q2 e, se correr, não tropeçará.
 \q1
-\v 13 Agarre-se à disciplina, não a solte;
-\q2 proteja-a, porque ela é a sua vida.
+\v 13 Agarre-se à disciplina e não a solte.
+\q2 Proteja-a, porque ela é a sua vida.
 \b
 \q1
 \v 14 Não entre na vereda dos ímpios
 \q2 nem siga pelo caminho dos maus.
 \q1
-\v 15 Evite-o, não passe por ele;
-\q2 desvie-se dele e siga adiante.
+\v 15 Evite-o, não passe por ele,
+\q2 desvie-se e siga adiante.
 \q1
-\v 16 Porque eles não dormem se não fizerem o mal;
-\q2 perdem o sono se não fizerem alguém tropeçar.
+\v 16 Porque eles não dormem enquanto não fazem o mal
+\q2 e perdem o sono quando não fazem ninguém tropeçar,
 \q1
-\v 17 Pois comem o pão da impiedade
+\v 17 pois comem o pão da impiedade
 \q2 e bebem o vinho da violência.
 \b
 \q1
 \v 18 Mas a vereda dos justos é como a luz da aurora,
-\q2 que brilha cada vez mais, até o dia ficar claro.
+\q2 que vai ficando mais clara, até ser dia pleno.
 \q1
-\v 19 O caminho dos ímpios é como a escuridão:
-\q2 eles não sabem em que tropeçam.
+\v 19 O caminho dos ímpios é como a escuridão,
+\q2 e eles não sabem em que tropeçam.
 \s1 Proteja o coração
 \q1
-\v 20 Meu filho, preste atenção às minhas palavras;
+\v 20 Meu filho, preste atenção às minhas palavras,
 \q2 incline o ouvido ao que eu digo.
 \q1
-\v 21 Que elas não se afastem dos seus olhos;
-\q2 guarde-as no fundo do coração.
+\v 21 Não as perca de vista,
+\q2 guarde-as no fundo do coração,
 \q1
-\v 22 Porque são vida para quem as encontra
+\v 22 porque são vida para quem as encontra
 \q2 e cura para o corpo inteiro.
 \q1
 \v 23 Mais do que tudo o que se guarda, proteja o coração,
 \q2 porque é dele que brota a vida.
 \q1
 \v 24 Afaste de si a fala torta
-\q2 e mantenha longe de você os lábios falsos.
+\q2 e mantenha longe os lábios falsos.
 \q1
-\v 25 Que os seus olhos olhem para a frente,
-\q2 e que o seu olhar siga reto adiante de você.
+\v 25 Que os seus olhos mirem em frente,
+\q2 e que o seu olhar siga reto adiante.
 \q1
 \v 26 Aplaine\f + \fr 4.26 \ft Ou: \fqa Examine bem\f* a trilha dos seus pés,
 \q2 e todos os seus caminhos serão firmes.\x - \xo 4.26 \xt Hebreus 12:13\x*
 \q1
-\v 27 Não se desvie para a direita nem para a esquerda;
-\q2 afaste o seu pé do mal.
+\v 27 Não vire à direita nem à esquerda,
+\q2 afaste o pé do mal.
 \c 5
 \s1 Cuidado com a mulher de outro
 \q1
-\v 1 Meu filho, preste atenção à minha sabedoria;
+\v 1 Meu filho, preste atenção à minha sabedoria,
 \q2 incline o ouvido ao meu entendimento,
 \q1
 \v 2 para conservar o bom senso
-\q2 e para que os seus lábios guardem o conhecimento.
+\q2 e guardar nos lábios o conhecimento.
 \q1
 \v 3 Porque os lábios da mulher de outro gotejam mel,
-\q2 e a sua fala é mais macia do que o azeite;
+\q2 e a sua fala é mais macia do que o azeite,
 \q1
 \v 4 mas o fim dela é amargo como o absinto,
 \q2 afiado como espada de dois gumes.
 \q1
-\v 5 Os pés dela descem para a morte;
+\v 5 Os pés dela descem para a morte,
 \q2 os seus passos vão direto ao mundo dos mortos.
 \q1
-\v 6 A vereda da vida ela não examina;\f + \fr 5.6 \ft O hebraico desta linha é incerto. Ou: \fqa Para que você não examine a vereda da vida\ft .\f*
+\v 6 Ela não examina a vereda da vida,\f + \fr 5.6 \ft O hebraico desta linha é incerto. Ou: \fqa Para que você não examine a vereda da vida\ft .\f*
 \q2 as suas trilhas vacilam, e ela não sabe.
 \b
 \q1
 \v 7 Agora, filhos, ouçam-me
 \q2 e não se afastem das palavras da minha boca.
 \q1
-\v 8 Mantenha longe dela o seu caminho
-\q2 e não se aproxime da porta da casa dela,
+\v 8 Mantenha o seu caminho longe dessa mulher
+\q2 e não chegue perto da porta da casa dela,
 \q1
 \v 9 para não entregar a outros o seu vigor
-\q2 e os seus anos a um homem cruel;
+\q2 nem os seus anos a um homem cruel,
 \q1
 \v 10 para que estranhos não se fartem da sua força,
 \q2 nem o fruto do seu trabalho fique em casa alheia.
@@ -444,21 +444,21 @@
 \q2 no meio da assembleia e da comunidade”.
 \s1 A alegria com a própria mulher
 \q1
-\v 15 Beba a água da sua própria cisterna,
-\q2 a água que corre do seu próprio poço.
+\v 15 Beba a água da sua cisterna,
+\q2 a que corre do seu próprio poço.
 \q1
 \v 16 Será que as suas fontes devem se espalhar pela rua,
 \q2 e os seus ribeiros, pelas praças?\f + \fr 5.16 \ft Ou: \fqa As suas fontes se espalharão pela rua, e os seus ribeiros, pelas praças.\f*
 \q1
-\v 17 Que eles sejam só para você,
-\q2 e não para estranhos junto com você.
+\v 17 Que sejam só seus,
+\q2 e não também de estranhos.
 \q1
-\v 18 Que a sua fonte seja abençoada;
-\q2 alegre-se com a mulher da sua juventude,
+\v 18 Que a sua fonte seja abençoada.
+\q2 Alegre-se com a mulher da sua juventude,
 \q1
 \v 19 corça amorosa, gazela graciosa.
-\q2 Que os seios dela sempre o saciem;
-\q2 perca-se sempre no amor dela.
+\q2 Que os seios dela sempre o saciem,
+\q2 e que você sempre se perca no amor dela.
 \q1
 \v 20 Por que, meu filho, se perder com a mulher de outro
 \q2 e abraçar o peito de uma estranha?
@@ -467,10 +467,10 @@
 \v 21 Pois o SENHOR tem diante dos olhos os caminhos do homem
 \q2 e examina todas as trilhas dele.
 \q1
-\v 22 O ímpio é apanhado pelas suas próprias culpas
+\v 22 O ímpio é apanhado pelas próprias culpas
 \q2 e fica preso nas cordas do seu pecado.
 \q1
-\v 23 Ele morrerá por falta de disciplina
+\v 23 Morrerá por falta de disciplina
 \q2 e se perderá na sua grande insensatez.
 \c 6
 \s1 Quatro advertências
@@ -481,9 +481,9 @@
 \v 2 se caiu na armadilha das palavras da sua boca,
 \q2 se ficou preso pelas palavras da sua boca,
 \q1
-\v 3 então faça isto, meu filho, para se livrar,
-\q2 porque você caiu nas mãos do seu próximo:
-\q2 vá, humilhe-se e insista com ele.
+\v 3 então faça isto, meu filho, e livre-se,
+\q2 porque você caiu nas mãos do seu próximo.
+\q2 Vá, humilhe-se e insista com ele.
 \q1
 \v 4 Não dê sono aos seus olhos
 \q2 nem cochilo às suas pálpebras.
@@ -492,14 +492,14 @@
 \q2 como o pássaro que escapa da mão do caçador.
 \b
 \q1
-\v 6 Vá até a formiga, preguiçoso;
+\v 6 Vá até a formiga, preguiçoso,
 \q2 observe os caminhos dela e seja sábio.
 \q1
 \v 7 Sem ter comandante,
 \q2 nem oficial, nem governante,
 \q1
-\v 8 ela prepara no verão o seu alimento
-\q2 e ajunta na colheita a sua comida.
+\v 8 ela prepara o alimento no verão
+\q2 e ajunta a comida na colheita.
 \q1
 \v 9 Até quando, preguiçoso, você vai ficar deitado?
 \q2 Quando vai se levantar do sono?
@@ -512,17 +512,17 @@
 \b
 \q1
 \v 12 O homem perverso, o homem mau,
-\q2 anda com fala torta;
+\q2 anda com fala torta,
 \q1
 \v 13 pisca o olho, faz sinais com os pés,
-\q2 aponta com os dedos;
+\q2 aponta com os dedos.
 \q1
-\v 14 há perversidade no seu coração,
-\q2 ele planeja o mal o tempo todo
+\v 14 Com perversidade no coração,
+\q2 planeja o mal o tempo todo
 \q2 e semeia brigas.
 \q1
-\v 15 Por isso, a desgraça dele virá de repente;
-\q2 num instante ele será quebrado, sem remédio.
+\v 15 Por isso, a desgraça virá sobre ele de repente,
+\q2 e num instante ele será quebrado, sem remédio.
 \b
 \q1
 \v 16 Seis coisas o SENHOR odeia,
@@ -544,8 +544,8 @@
 \v 21 Amarre-os para sempre ao coração,
 \q2 prenda-os ao pescoço.
 \q1
-\v 22 Quando você andar, eles o guiarão;
-\q2 quando se deitar, guardarão você;
+\v 22 Quando você andar, eles o guiarão,
+\q2 quando se deitar, eles o guardarão,
 \q2 quando acordar, conversarão com você.
 \q1
 \v 23 Porque o mandamento é lâmpada, e o ensino é luz,
@@ -567,17 +567,17 @@
 \v 28 Pode alguém andar sobre brasas
 \q2 sem queimar os pés?
 \q1
-\v 29 Assim é quem se deita com a mulher do próximo:
-\q2 quem toca nela não ficará sem castigo.
+\v 29 Assim é quem se deita com a mulher do próximo.
+\q2 Ninguém que toca nela ficará sem castigo.
 \q1
 \v 30 Ninguém despreza o ladrão quando ele rouba
-\q2 para encher o estômago, porque tem fome;
+\q2 para encher o estômago, porque tem fome,
 \q1
-\v 31 mas, se é apanhado, paga sete vezes;
-\q2 entrega todos os bens da sua casa.
+\v 31 mas, se é apanhado, paga sete vezes
+\q2 e entrega todos os bens da sua casa.
 \q1
-\v 32 Quem comete adultério com uma mulher não tem juízo;
-\q2 quem faz isso destrói a si mesmo.
+\v 32 Quem comete adultério com uma mulher não tem juízo,
+\q2 e destrói a si mesmo quem faz isso.
 \q1
 \v 33 Encontrará ferida e vergonha,
 \q2 e a sua desonra não se apagará.
@@ -590,11 +590,11 @@
 \c 7
 \s1 O jovem sem juízo
 \q1
-\v 1 Meu filho, guarde as minhas palavras;
-\q2 guarde consigo, como tesouro, os meus mandamentos.
+\v 1 Meu filho, guarde as minhas palavras
+\q2 e tenha consigo, como tesouro, os meus mandamentos.
 \q1
-\v 2 Guarde os meus mandamentos e viva;
-\q2 guarde o meu ensino como a menina dos seus olhos.
+\v 2 Guarde os meus mandamentos e viva.
+\q2 Guarde o meu ensino como a menina dos seus olhos.
 \q1
 \v 3 Amarre-os aos dedos,
 \q2 escreva-os na tábua do coração.
@@ -620,11 +620,11 @@
 \q2 no meio da noite e da escuridão.
 \b
 \q1
-\v 10 De repente, uma mulher veio ao encontro dele,
+\v 10 Então uma mulher veio ao encontro dele,
 \q2 vestida como prostituta, de coração astuto.
 \q1
-\v 11 Ela é barulhenta e rebelde;
-\q2 os pés dela não param em casa.
+\v 11 Ela é barulhenta e rebelde,
+\q2 e os seus pés não param em casa.
 \q1
 \v 12 Ora na rua, ora nas praças,
 \q2 fica à espreita em cada esquina.
@@ -633,11 +633,11 @@
 \q2 e, com rosto atrevido, lhe disse:
 \b
 \q1
-\v 14 “Eu devia sacrifícios de comunhão;\f + \fr 7.14 \ft Quem oferecia esse sacrifício comia parte da carne no mesmo dia ou, no caso de voto, também no dia seguinte. Ver Levítico 7:15-16.\f*
-\q2 hoje cumpri os meus votos.
+\v 14 “Eu devia sacrifícios de comunhão\f + \fr 7.14 \ft Quem oferecia esse sacrifício comia parte da carne no mesmo dia ou, no caso de voto, também no dia seguinte. Ver Levítico 7:15-16.\f*
+\q2 e hoje cumpri os meus votos.
 \q1
 \v 15 Por isso saí ao seu encontro,
-\q2 à sua procura, e encontrei você.
+\q2 procurei por você e o encontrei.
 \q1
 \v 16 Cobri a minha cama com colchas,
 \q2 com linho colorido do Egito.
@@ -646,13 +646,13 @@
 \q2 com mirra, aloés e canela.
 \q1
 \v 18 Venha, vamos nos embriagar de carícias até de manhã,
-\q2 vamos nos deliciar com amores.
+\q2 vamos nos deliciar de amor.
 \q1
-\v 19 Porque o meu marido não está em casa;
+\v 19 Porque o meu marido não está em casa,
 \q2 partiu para uma viagem distante.
 \q1
-\v 20 Levou na mão a bolsa de dinheiro;
-\q2 voltará para casa no dia da lua cheia”.
+\v 20 Levou na mão a bolsa de dinheiro
+\q2 e volta para casa no dia da lua cheia”.
 \b
 \q1
 \v 21 Com muita conversa ela o convenceu,
@@ -670,31 +670,31 @@
 \v 24 Agora, filhos, ouçam-me
 \q2 e prestem atenção às palavras da minha boca.
 \q1
-\v 25 Que o seu coração não se desvie para os caminhos dela;
-\q2 não se extravie nas trilhas dela.
+\v 25 Que o seu coração não se desvie para os caminhos dela
+\q2 nem se perca nas suas trilhas,
 \q1
-\v 26 Porque muitos são os que ela derrubou feridos de morte,
-\q2 e são uma multidão todos os que ela matou.
+\v 26 porque são muitos os que ela derrubou feridos de morte,
+\q2 e todos os que ela matou são uma multidão.
 \q1
 \v 27 A casa dela é caminho para o mundo dos mortos,
-\q2 caminho que desce às salas da morte.
+\q2 que desce até as salas da morte.
 \c 8
 \s1 O chamado da sabedoria
 \q1
-\v 1 Não está clamando a sabedoria?
-\q2 O entendimento não levanta a voz?
+\v 1 Não é a sabedoria que clama?
+\q2 Não é o entendimento que levanta a voz?
 \q1
 \v 2 Nos pontos mais altos, à beira do caminho,
-\q2 no encontro das trilhas ela se põe;
+\q2 no encontro das trilhas ela se põe,
 \q1
 \v 3 ao lado das portas, na entrada da cidade,
 \q2 no acesso dos portões, ela grita:
 \q1
-\v 4 “É a vocês, homens, que eu clamo;
-\q2 a minha voz se dirige aos seres humanos.
+\v 4 “Homens, é a vocês que eu clamo,
+\q2 e a minha voz se dirige aos seres humanos.
 \q1
-\v 5 Ingênuos, aprendam a prudência;
-\q2 tolos, aprendam a ter juízo.
+\v 5 Ingênuos, aprendam a prudência,
+\q2 e vocês, tolos, aprendam a ter juízo.
 \q1
 \v 6 Ouçam, porque vou falar coisas nobres,
 \q2 e dos meus lábios sairá o que é reto.
@@ -702,16 +702,16 @@
 \v 7 Porque a minha boca fala a verdade,
 \q2 e os meus lábios detestam a impiedade.
 \q1
-\v 8 Todas as palavras da minha boca são justas;
-\q2 nelas não há nada torto nem falso.
+\v 8 Todas as palavras da minha boca são justas,
+\q2 e nelas não há nada torto nem falso.
 \q1
 \v 9 Todas são claras para quem entende
 \q2 e retas para quem encontrou o conhecimento.
 \q1
 \v 10 Aceitem a minha disciplina, e não a prata,
-\q2 e o conhecimento, mais do que o ouro escolhido.
+\q2 e o conhecimento, mais do que o ouro escolhido,
 \q1
-\v 11 Porque a sabedoria é melhor do que os corais,
+\v 11 porque a sabedoria é melhor do que os corais,
 \q2 e nada do que se deseja se compara a ela.
 \b
 \q1
@@ -722,7 +722,7 @@
 \q2 Eu odeio o orgulho e a arrogância,
 \q2 o mau caminho e a boca perversa.
 \q1
-\v 14 Meus são o conselho e o bom êxito;
+\v 14 Meus são o conselho e o bom êxito,
 \q2 eu sou o entendimento, minha é a força.
 \q1
 \v 15 Por mim reinam os reis,
@@ -763,7 +763,7 @@
 \q2 nem o primeiro pó do mundo.
 \b
 \q1
-\v 27 Quando ele firmou os céus, eu estava lá;
+\v 27 Eu estava lá quando ele firmou os céus,
 \q2 quando traçou um círculo sobre a face do abismo,
 \q1
 \v 28 quando fixou as nuvens no alto,
@@ -773,18 +773,18 @@
 \q2 para que as águas não desobedecessem à sua ordem,
 \q2 quando traçou os fundamentos da terra,
 \q1
-\v 30 eu estava ao lado dele, como artífice;\f + \fr 8.30 \ft Ou: \fqa como criança querida\f*
-\q2 era a sua alegria, dia após dia,
+\v 30 eu estava ao lado dele, como artífice,\f + \fr 8.30 \ft Ou: \fqa como criança querida\f*
+\q2 e era a sua alegria, dia após dia,
 \q2 brincando diante dele o tempo todo,
 \q1
 \v 31 brincando no mundo, na terra que é dele,
 \q2 e a minha alegria estava com os seres humanos.
 \b
 \q1
-\v 32 Agora, filhos, ouçam-me:
-\q2 felizes os que guardam os meus caminhos!
+\v 32 Agora, filhos, ouçam-me.
+\q2 Felizes os que guardam os meus caminhos!
 \q1
-\v 33 Ouçam a correção e sejam sábios;
+\v 33 Ouçam a correção e sejam sábios,
 \q2 não a desprezem.
 \q1
 \v 34 Feliz quem me ouve,
@@ -792,17 +792,17 @@
 \q2 guardando os batentes da minha entrada!
 \q1
 \v 35 Porque quem me encontra encontra a vida
-\q2 e alcança o favor do SENHOR;
+\q2 e alcança o favor do SENHOR,
 \q1
-\v 36 mas quem peca contra mim\f + \fr 8.36 \ft Ou: \fqa quem não me acha\f* faz violência a si mesmo;
-\q2 todos os que me odeiam amam a morte”.
+\v 36 mas quem peca contra mim\f + \fr 8.36 \ft Ou: \fqa quem não me acha\f* faz violência a si mesmo,
+\q2 e todos os que me odeiam amam a morte”.
 \c 9
 \s1 O convite da sabedoria
 \q1
 \v 1 A sabedoria construiu a sua casa,
 \q2 talhou as suas sete colunas.
 \q1
-\v 2 Matou os seus animais, misturou o seu vinho\f + \fr 9.2 \ft Com especiarias ou com água.\f*
+\v 2 Matou os animais, misturou o vinho\f + \fr 9.2 \ft Com especiarias ou com água.\f*
 \q2 e também pôs a mesa.
 \q1
 \v 3 Mandou as suas criadas e clama
@@ -814,17 +814,17 @@
 \v 5 “Venham, comam do meu pão
 \q2 e bebam do vinho que misturei.
 \q1
-\v 6 Deixem a ingenuidade e vivam;
-\q2 sigam pelo caminho do entendimento.
+\v 6 Deixem a ingenuidade e vivam,
+\q2 e sigam pelo caminho do entendimento.
 \b
 \q1
 \v 7 Quem corrige um zombador recebe vergonha,
 \q2 e quem repreende um ímpio acaba manchado.
 \q1
-\v 8 Não repreenda o zombador, para que ele não odeie você;
-\q2 repreenda o sábio, e ele amará você.
+\v 8 Não repreenda o zombador, para que ele não odeie você.
+\q2 Repreenda o sábio, e ele o amará.
 \q1
-\v 9 Ensine o sábio, e ele ficará ainda mais sábio;
+\v 9 Ensine o sábio, e ele ficará ainda mais sábio,
 \q2 instrua o justo, e ele aumentará o seu saber.
 \b
 \q1
@@ -832,10 +832,10 @@
 \q2 e o conhecimento do Santo é entendimento.
 \q1
 \v 11 Porque por mim os seus dias serão muitos,
-\q2 e anos de vida lhe serão acrescentados.
+\q2 e você ganhará mais anos de vida.
 \q1
-\v 12 Se você for sábio, será sábio para o seu próprio bem;
-\q2 se for zombador, sofrerá sozinho”.
+\v 12 Se você for sábio, será sábio para o seu próprio bem.
+\q2 Se for zombador, sofrerá sozinho”.
 \s1 O convite da tolice
 \q1
 \v 13 A tolice é uma mulher barulhenta,
@@ -859,8 +859,8 @@
 \s1 Primeira coleção de Salomão
 \p
 \v 1 Provérbios de Salomão.
-\q1 Um filho sábio alegra o pai,
-\q2 mas um filho tolo é a tristeza da mãe.
+\q1 Filho sábio alegra o pai,
+\q2 filho tolo é a tristeza da mãe.
 \q1
 \v 2 De nada valem os tesouros da impiedade,
 \q2 mas a justiça livra da morte.
@@ -869,25 +869,25 @@
 \q2 mas rejeita a cobiça dos ímpios.
 \q1
 \v 4 Mão negligente traz pobreza,
-\q2 mas mão esforçada traz riqueza.
+\q2 mão esforçada traz riqueza.
 \q1
-\v 5 Quem ajunta no verão é filho sensato;
-\q2 quem dorme na colheita é filho que envergonha.
+\v 5 Filho sensato é o que ajunta no verão,
+\q2 filho que envergonha é o que dorme na colheita.
 \q1
 \v 6 Há bênçãos sobre a cabeça do justo,
 \q2 mas a boca dos ímpios encobre violência.
 \q1
 \v 7 A lembrança do justo é bênção,
-\q2 mas o nome dos ímpios apodrece.
+\q2 o nome dos ímpios apodrece.
 \q1
-\v 8 Quem tem coração sábio aceita mandamentos,
-\q2 mas quem tem lábios insensatos se arruína.
+\v 8 O sábio de coração aceita mandamentos,
+\q2 mas o de lábios insensatos se arruína.
 \q1
 \v 9 Quem anda com integridade anda seguro,
 \q2 mas quem entorta os seus caminhos será descoberto.
 \q1
 \v 10 Quem pisca o olho\f + \fr 10.10 \ft Sinal de más intenções, como em 6:13.\f* causa dor,
-\q2 e quem tem lábios insensatos se arruína.
+\q2 e o de lábios insensatos se arruína.
 \q1
 \v 11 A boca do justo é fonte de vida,
 \q2 mas a boca dos ímpios encobre violência.
@@ -895,17 +895,17 @@
 \v 12 O ódio provoca brigas,
 \q2 mas o amor cobre todas as transgressões.\x - \xo 10.12 \xt 1 Pedro 4:8\x*
 \q1
-\v 13 Nos lábios de quem tem entendimento se encontra sabedoria,
-\q2 mas a vara é para as costas de quem não tem juízo.
+\v 13 Há sabedoria nos lábios de quem tem entendimento
+\q2 e vara para as costas de quem não tem juízo.
 \q1
 \v 14 Os sábios guardam o conhecimento,
-\q2 mas a boca do insensato é ruína próxima.
+\q2 mas a boca do insensato é ruína iminente.
 \q1
-\v 15 A riqueza do rico é a sua cidade forte;
-\q2 a ruína dos fracos é a sua pobreza.
+\v 15 A riqueza do rico é a sua cidade forte,
+\q2 e a pobreza é a ruína dos fracos.
 \q1
-\v 16 O salário do justo leva à vida;
-\q2 a renda do ímpio, ao pecado.
+\v 16 O salário do justo leva à vida,
+\q2 e a renda do ímpio, ao pecado.
 \q1
 \v 17 Quem guarda a disciplina está no caminho da vida,
 \q2 mas quem deixa a repreensão se perde.\f + \fr 10.17 \ft Ou: \fqa faz outros se perderem\f*
@@ -913,20 +913,20 @@
 \v 18 Quem encobre o ódio tem lábios mentirosos,
 \q2 e quem espalha calúnia é tolo.
 \q1
-\v 19 Onde há muitas palavras não falta transgressão,
+\v 19 Onde sobram palavras não falta transgressão,
 \q2 mas quem controla os lábios é sensato.
 \q1
-\v 20 A língua do justo é prata escolhida;
-\q2 o coração dos ímpios vale pouco.
+\v 20 A língua do justo é prata escolhida,
+\q2 mas o coração dos ímpios vale pouco.
 \q1
 \v 21 Os lábios do justo alimentam muitos,
 \q2 mas os insensatos morrem por falta de juízo.
 \q1
 \v 22 É a bênção do SENHOR que enriquece,
-\q2 e ele não acrescenta a ela nenhum sofrimento.\f + \fr 10.22 \ft Ou: \fqa e o trabalho duro nada acrescenta a ela\f*
+\q2 e ele não acrescenta a ela sofrimento nenhum.\f + \fr 10.22 \ft Ou: \fqa e o trabalho duro nada acrescenta a ela\f*
 \q1
-\v 23 Para o tolo, praticar a maldade é como brincadeira;
-\q2 para quem tem entendimento, assim é a sabedoria.
+\v 23 O tolo se diverte praticando a maldade,
+\q2 e quem tem entendimento, com a sabedoria.
 \q1
 \v 24 O que o ímpio teme virá sobre ele,
 \q2 mas o que os justos desejam lhes será dado.
@@ -934,17 +934,17 @@
 \v 25 Quando passa a tempestade, o ímpio já não existe,
 \q2 mas o justo é alicerce eterno.
 \q1
-\v 26 Como vinagre para os dentes e fumaça para os olhos,
+\v 26 Como vinagre nos dentes e fumaça nos olhos,
 \q2 assim é o preguiçoso para quem o envia.
 \q1
 \v 27 O temor do SENHOR aumenta os dias,
 \q2 mas os anos dos ímpios serão encurtados.
 \q1
 \v 28 A expectativa dos justos é alegria,
-\q2 mas a esperança dos ímpios se perde.
+\q2 a esperança dos ímpios se perde.
 \q1
 \v 29 O caminho do SENHOR é fortaleza para o íntegro,
-\q2 mas é ruína para os que praticam a maldade.
+\q2 mas ruína para os que praticam a maldade.
 \q1
 \v 30 O justo nunca será abalado,
 \q2 mas os ímpios não morarão na terra.
@@ -953,95 +953,95 @@
 \q2 mas a língua perversa será cortada.
 \q1
 \v 32 Os lábios do justo conhecem o que agrada,
-\q2 mas a boca dos ímpios é perversidade.
+\q2 mas a boca dos ímpios, a perversidade.
 \c 11
 \q1
 \v 1 O SENHOR detesta balanças enganosas,
-\q2 mas o peso exato é do agrado dele.
+\q2 mas se agrada do peso exato.
 \q1
-\v 2 Chega a arrogância, chega a vergonha;
+\v 2 Chega a arrogância, chega a vergonha,
 \q2 mas com os humildes está a sabedoria.
 \q1
 \v 3 A integridade guia os corretos,
 \q2 mas a falsidade destrói os traidores.
 \q1
-\v 4 A riqueza de nada vale no dia da ira,
+\v 4 De nada vale a riqueza no dia da ira,
 \q2 mas a justiça livra da morte.
 \q1
-\v 5 A justiça do íntegro endireita o seu caminho,
-\q2 mas o ímpio cai pela sua própria impiedade.
+\v 5 A justiça do íntegro lhe endireita o caminho,
+\q2 mas o ímpio cai pela própria impiedade.
 \q1
 \v 6 A justiça dos corretos os livra,
 \q2 mas os traidores são apanhados pela própria cobiça.
 \q1
-\v 7 Quando morre o ímpio, a sua esperança se perde,
-\q2 e se perde a expectativa que vinha da força.\f + \fr 11.7 \ft Ou: \fqa a expectativa dos maus\f*
+\v 7 Quando o ímpio morre, a sua esperança acaba,
+\q2 e acaba a expectativa que vinha da força.\f + \fr 11.7 \ft Ou: \fqa a expectativa dos maus\f*
 \q1
 \v 8 O justo é livrado da aflição,
 \q2 e o ímpio fica no lugar dele.
 \q1
-\v 9 Com a boca, o infiel destrói o seu próximo,
-\q2 mas pelo conhecimento os justos se livram.
+\v 9 Com a boca, o infiel destrói o próximo,
+\q2 mas os justos se livram pelo conhecimento.
 \q1
-\v 10 Com o bem dos justos, a cidade festeja;
-\q2 quando os ímpios perecem, há gritos de alegria.
+\v 10 Quando os justos vão bem, a cidade festeja,
+\q2 e, quando os ímpios perecem, há gritos de alegria.
 \q1
 \v 11 Pela bênção dos corretos, a cidade se ergue,
 \q2 mas pela boca dos ímpios é destruída.
 \q1
 \v 12 Quem despreza o próximo não tem juízo,
-\q2 mas quem tem entendimento fica calado.
+\q2 mas o homem de entendimento fica calado.
 \q1
 \v 13 Quem anda espalhando intrigas revela segredos,
 \q2 mas quem tem espírito fiel encobre o assunto.
 \q1
-\v 14 Sem orientação, um povo cai;
-\q2 com muitos conselheiros, há salvação.
+\v 14 Sem orientação, o povo cai,
+\q2 mas com muitos conselheiros há salvação.
 \q1
 \v 15 Quem fica fiador de um estranho acaba mal,
 \q2 mas quem odeia dar fiança vive seguro.
 \q1
 \v 16 A mulher graciosa alcança honra,
-\q2 e os violentos alcançam riqueza.
+\q2 e os violentos, riqueza.
 \q1
-\v 17 Quem é bondoso faz bem a si mesmo,
+\v 17 O homem bondoso faz bem a si mesmo,
 \q2 mas o cruel faz mal ao próprio corpo.
 \q1
 \v 18 O ímpio recebe um salário falso,
 \q2 mas quem semeia justiça tem recompensa verdadeira.
 \q1
-\v 19 Quem é firme na justiça vai para a vida,
+\v 19 A justiça firme leva à vida,
 \q2 mas quem corre atrás do mal vai para a morte.
 \q1
 \v 20 O SENHOR detesta os de coração torto,
-\q2 mas os de caminho íntegro são do agrado dele.
+\q2 mas se agrada dos que têm caminho íntegro.
 \q1
-\v 21 Pode ter certeza:\f + \fr 11.21 \ft Hebr.: \fqa Mão na mão\ft , talvez o gesto de quem fecha um acordo.\f* o mau não ficará sem castigo,
+\v 21 Pode ter certeza\f + \fr 11.21 \ft Hebr.: \fqa Mão na mão\ft , talvez o gesto de quem fecha um acordo.\f* de que o mau não ficará sem castigo,
 \q2 mas a descendência dos justos escapará.
 \q1
 \v 22 Anel de ouro em focinho de porco
 \q2 é a mulher bonita sem discernimento.
 \q1
-\v 23 O desejo dos justos acaba só em bem;
-\q2 a esperança dos ímpios, em ira.
+\v 23 O desejo dos justos acaba só em bem,
+\q2 mas a esperança dos ímpios, em ira.
 \q1
 \v 24 Há quem reparta e fique com mais ainda,
 \q2 e há quem guarde mais do que é justo e só empobreça.
 \q1
 \v 25 Quem abençoa terá fartura,
-\q2 e quem dá de beber também terá de beber.
+\q2 e quem dá de beber também beberá.
 \q1
 \v 26 O povo amaldiçoa quem retém o trigo,
 \q2 mas há bênção sobre a cabeça de quem o vende.
 \q1
 \v 27 Quem se empenha pelo bem busca o que agrada,
-\q2 mas, sobre quem procura o mal, o mal virá.
+\q2 mas o mal virá sobre quem o procura.
 \q1
 \v 28 Quem confia na sua riqueza cairá,
 \q2 mas os justos brotarão como folhas novas.
 \q1
 \v 29 Quem arruína a própria casa herdará vento,
-\q2 e o insensato será escravo de quem tem coração sábio.
+\q2 e o insensato será escravo do sábio de coração.
 \q1
 \v 30 O fruto do justo é árvore de vida,
 \q2 e o sábio conquista pessoas.
@@ -1062,7 +1062,7 @@
 \v 4 A mulher de valor é a coroa do marido,
 \q2 mas a que envergonha é como podridão nos ossos dele.
 \q1
-\v 5 Os pensamentos dos justos são justiça;
+\v 5 Os pensamentos dos justos são justiça,
 \q2 a orientação dos ímpios é engano.
 \q1
 \v 6 As palavras dos ímpios são tocaia para derramar sangue,
@@ -1072,7 +1072,7 @@
 \q2 mas a casa dos justos fica de pé.
 \q1
 \v 8 Cada um é elogiado conforme a sua sensatez,
-\q2 mas quem tem coração torcido será desprezado.
+\q2 mas o de coração torcido será desprezado.
 \q1
 \v 9 É melhor ser pouco estimado e ter um escravo
 \q2 do que se fazer de importante e não ter pão.
@@ -1086,20 +1086,20 @@
 \v 12 O ímpio cobiça o que os maus apanham,
 \q2 mas a raiz dos justos dá fruto.\f + \fr 12.12 \ft O hebraico deste versículo é incerto.\f*
 \q1
-\v 13 Para o mau, a transgressão dos lábios é armadilha,
+\v 13 A transgressão dos lábios é armadilha para o mau,
 \q2 mas o justo sai da aflição.
 \q1
-\v 14 Do fruto da sua boca cada um se farta de bem,
-\q2 e o que as suas mãos fizeram lhe será retribuído.
+\v 14 Cada um se farta de bem com o fruto da sua boca
+\q2 e recebe de volta o que as suas mãos fizeram.
 \q1
-\v 15 O caminho do insensato é reto aos olhos dele,
+\v 15 Aos olhos do insensato, o seu caminho é reto,
 \q2 mas quem ouve conselho é sábio.
 \q1
 \v 16 O insensato mostra na hora a sua irritação,
 \q2 mas o prudente encobre a ofensa.
 \q1
 \v 17 Quem fala a verdade declara o que é justo,
-\q2 mas a testemunha falsa declara engano.
+\q2 mas a testemunha falsa, o engano.
 \q1
 \v 18 Há quem fale sem pensar e fira como espada,
 \q2 mas a língua dos sábios traz cura.
@@ -1108,13 +1108,13 @@
 \q2 mas a língua mentirosa dura um instante.
 \q1
 \v 20 Há engano no coração dos que planejam o mal,
-\q2 mas há alegria para os que aconselham a paz.
+\q2 mas alegria para os que aconselham a paz.
 \q1
 \v 21 Nenhum mal atinge o justo,
 \q2 mas os ímpios estão cheios de desgraça.
 \q1
 \v 22 O SENHOR detesta lábios mentirosos,
-\q2 mas os que agem com fidelidade são do agrado dele.
+\q2 mas se agrada dos que agem com fidelidade.
 \q1
 \v 23 O prudente encobre o que sabe,
 \q2 mas o coração dos tolos grita insensatez.
@@ -1141,8 +1141,8 @@
 \v 2 Do fruto da sua boca cada um come o bem,
 \q2 mas o desejo dos traidores é a violência.
 \q1
-\v 3 Quem vigia a boca guarda a vida;
-\q2 quem escancara os lábios traz a própria ruína.
+\v 3 Quem vigia a boca guarda a vida,
+\q2 mas quem escancara os lábios acaba em ruína.
 \q1
 \v 4 O preguiçoso deseja e nada tem,
 \q2 mas os esforçados terão fartura.
@@ -1165,11 +1165,11 @@
 \v 10 A arrogância só produz discórdia,
 \q2 mas a sabedoria está com os que aceitam conselho.
 \q1
-\v 11 A riqueza que vem como um sopro diminui,
+\v 11 Riqueza que vem como um sopro vai minguando,
 \q2 mas quem ajunta aos poucos a aumenta.
 \q1
 \v 12 Expectativa que demora adoece o coração,
-\q2 mas desejo alcançado é árvore de vida.
+\q2 desejo alcançado é árvore de vida.
 \q1
 \v 13 Quem despreza a palavra se arruína por isso,
 \q2 mas quem teme o mandamento será recompensado.
@@ -1184,7 +1184,7 @@
 \q2 mas o tolo espalha insensatez.
 \q1
 \v 17 O mensageiro ímpio cai na desgraça,
-\q2 mas o enviado fiel traz cura.
+\q2 o enviado fiel traz cura.
 \q1
 \v 18 Pobreza e vergonha para quem despreza a disciplina,
 \q2 mas honra para quem guarda a repreensão.
@@ -1218,19 +1218,19 @@
 \q2 mas quem se desvia nos seus caminhos o despreza.
 \q1
 \v 3 Na boca do insensato há uma vara de orgulho,
-\q2 mas os sábios são guardados pelos seus lábios.
+\q2 mas os lábios dos sábios os guardam.
 \q1
 \v 4 Sem bois, o cocho fica limpo,
 \q2 mas da força do boi vem muita colheita.
 \q1
 \v 5 A testemunha fiel não mente,
-\q2 mas a testemunha falsa espalha mentiras.
+\q2 mas a falsa espalha mentiras.
 \q1
 \v 6 O zombador busca sabedoria e não acha,
-\q2 mas para quem tem entendimento o conhecimento é fácil.
+\q2 mas o conhecimento é fácil para quem tem entendimento.
 \q1
-\v 7 Afaste-se do homem tolo;
-\q2 nos lábios dele você não achará conhecimento.
+\v 7 Afaste-se do homem tolo.
+\q2 Nos lábios dele você não achará conhecimento.
 \q1
 \v 8 A sabedoria do prudente é entender o seu caminho,
 \q2 mas a insensatez dos tolos é engano.
@@ -1253,8 +1253,8 @@
 \v 14 Quem tem coração infiel se farta dos seus caminhos,
 \q2 e o homem bom, do que vem de si mesmo.
 \q1
-\v 15 O ingênuo acredita em toda palavra,
-\q2 mas o prudente examina os seus passos.
+\v 15 O ingênuo acredita em tudo o que dizem,
+\q2 mas o prudente examina os próprios passos.
 \q1
 \v 16 O sábio teme e se afasta do mal,
 \q2 mas o tolo se irrita e se sente seguro.
@@ -1292,14 +1292,14 @@
 \v 27 O temor do SENHOR é fonte de vida
 \q2 para afastar das armadilhas da morte.
 \q1
-\v 28 Na multidão do povo está a glória do rei,
+\v 28 Povo numeroso é a glória do rei,
 \q2 mas a falta de povo é a ruína do príncipe.
 \q1
 \v 29 Quem é lento para a ira tem grande entendimento,
 \q2 mas o impaciente exalta a insensatez.
 \q1
 \v 30 Coração tranquilo é vida para o corpo,
-\q2 mas a inveja é podridão nos ossos.
+\q2 inveja é podridão nos ossos.
 \q1
 \v 31 Quem oprime o fraco insulta o Criador dele,
 \q2 mas quem tem misericórdia do necessitado honra o Criador.
@@ -1307,14 +1307,14 @@
 \v 32 O ímpio é derrubado pela sua própria maldade,
 \q2 mas o justo, ao morrer,\f + \fr 14.32 \ft A Septuaginta traz \fqa na sua integridade\ft .\f* tem refúgio.
 \q1
-\v 33 No coração de quem tem entendimento descansa a sabedoria,
-\q2 e entre os tolos ela se dá a conhecer.\f + \fr 14.33 \ft A Septuaginta e a Siríaca trazem \fqa ela não é conhecida\ft .\f*
+\v 33 A sabedoria descansa no coração de quem tem entendimento
+\q2 e entre os tolos se dá a conhecer.\f + \fr 14.33 \ft A Septuaginta e a Siríaca trazem \fqa ela não é conhecida\ft .\f*
 \q1
 \v 34 A justiça eleva uma nação,
 \q2 mas o pecado é a vergonha dos povos.
 \q1
 \v 35 O favor do rei é para o servo sensato,
-\q2 mas a ira dele é para quem envergonha.
+\q2 mas a ira dele é para o que envergonha.
 \c 15
 \q1
 \v 1 A resposta branda desvia o furor,
@@ -1339,27 +1339,27 @@
 \q2 mas o coração dos tolos não é assim.
 \q1
 \v 8 O SENHOR detesta o sacrifício dos ímpios,
-\q2 mas a oração dos corretos é do agrado dele.
+\q2 mas se agrada da oração dos corretos.
 \q1
 \v 9 O SENHOR detesta o caminho do ímpio,
 \q2 mas ama quem segue a justiça.
 \q1
-\v 10 Há dura correção para quem deixa a vereda;
-\q2 quem odeia a repreensão morrerá.
+\v 10 A correção é dura para quem deixa a vereda,
+\q2 e quem odeia a repreensão morrerá.
 \q1
-\v 11 O mundo dos mortos e o abismo da destruição\f + \fr 15.11 \ft Hebr.: \fqa Sheol \ft e \fqa Abadom\ft .\f* estão diante do SENHOR;
+\v 11 O mundo dos mortos e o abismo da destruição\f + \fr 15.11 \ft Hebr.: \fqa Sheol \ft e \fqa Abadom\ft .\f* estão diante do SENHOR,
 \q2 quanto mais o coração dos seres humanos!
 \q1
-\v 12 O zombador não gosta de ser repreendido;
-\q2 não vai até os sábios.
+\v 12 O zombador não gosta de ser repreendido
+\q2 nem vai até os sábios.
 \q1
 \v 13 Coração alegre ilumina o rosto,
-\q2 mas a dor do coração abate o espírito.
+\q2 dor no coração abate o espírito.
 \q1
-\v 14 O coração de quem tem entendimento busca o conhecimento,
+\v 14 O coração que entende busca o conhecimento,
 \q2 mas a boca dos tolos se alimenta de insensatez.
 \q1
-\v 15 Todos os dias do aflito são maus,
+\v 15 Para o aflito, todos os dias são maus,
 \q2 mas o coração contente está sempre em festa.
 \q1
 \v 16 É melhor o pouco com o temor do SENHOR
@@ -1374,14 +1374,14 @@
 \v 19 O caminho do preguiçoso é como uma cerca de espinhos,
 \q2 mas a vereda dos corretos é estrada aberta.
 \q1
-\v 20 Um filho sábio alegra o pai,
-\q2 mas um homem tolo despreza a mãe.
+\v 20 Filho sábio alegra o pai,
+\q2 mas o homem tolo despreza a mãe.
 \q1
 \v 21 A insensatez é alegria para quem não tem juízo,
 \q2 mas quem tem entendimento anda direito.
 \q1
-\v 22 Sem conselho, os planos fracassam;
-\q2 com muitos conselheiros, dão certo.
+\v 22 Sem conselho, os planos fracassam,
+\q2 mas com muitos conselheiros dão certo.
 \q1
 \v 23 Dar uma boa resposta é uma alegria,
 \q2 e como é boa a palavra na hora certa!
@@ -1420,7 +1420,7 @@
 \v 1 Ao ser humano pertencem os planos do coração,
 \q2 mas do SENHOR vem a resposta da língua.
 \q1
-\v 2 Todos os caminhos do homem são puros aos olhos dele,
+\v 2 Aos olhos do homem, todos os seus caminhos são puros,
 \q2 mas quem pesa os espíritos é o SENHOR.
 \q1
 \v 3 Entregue ao SENHOR as suas obras,
@@ -1429,8 +1429,8 @@
 \v 4 O SENHOR fez tudo com um propósito,
 \q2 até o ímpio, para o dia da desgraça.
 \q1
-\v 5 O SENHOR detesta todo coração orgulhoso;
-\q2 pode ter certeza:\f + \fr 16.5 \ft Hebr.: \fqa mão na mão\ft , como em 11:21.\f* não ficará sem castigo.
+\v 5 O SENHOR detesta todo coração orgulhoso.
+\q2 Pode ter certeza\f + \fr 16.5 \ft Hebr.: \fqa mão na mão\ft , como em 11:21.\f* de que não ficará sem castigo.
 \q1
 \v 6 Com amor e fidelidade se faz expiação da culpa,
 \q2 e pelo temor do SENHOR a pessoa se afasta do mal.
@@ -1441,20 +1441,20 @@
 \v 8 É melhor o pouco com justiça
 \q2 do que muita renda contra o direito.
 \q1
-\v 9 O coração do ser humano planeja o seu caminho,
+\v 9 O coração humano planeja o seu caminho,
 \q2 mas é o SENHOR que lhe firma os passos.
 \q1
-\v 10 Há um oráculo nos lábios do rei;
-\q2 quando ele julga, a sua boca não é infiel.
+\v 10 Há um oráculo nos lábios do rei,
+\q2 e, quando ele julga, a sua boca não é infiel.
 \q1
-\v 11 A balança e os pratos justos são do SENHOR;
-\q2 todos os pesos da bolsa são obra dele.
+\v 11 A balança e os pratos justos são do SENHOR,
+\q2 e todos os pesos da bolsa são obra dele.
 \q1
 \v 12 Os reis detestam que se pratique a impiedade,
 \q2 porque é pela justiça que o trono se firma.
 \q1
-\v 13 Lábios justos são do agrado dos reis;
-\q2 eles amam quem fala com retidão.
+\v 13 Os reis se agradam de lábios justos
+\q2 e amam quem fala com retidão.
 \q1
 \v 14 O furor do rei é mensageiro da morte,
 \q2 mas o homem sábio o aplaca.
@@ -1462,29 +1462,29 @@
 \v 15 Na luz do rosto do rei há vida,
 \q2 e o seu favor é como nuvem da chuva da primavera.
 \q1
-\v 16 Como é melhor adquirir sabedoria do que ouro!
-\q2 Adquirir entendimento é preferível à prata.
+\v 16 Como é melhor adquirir sabedoria do que ouro,
+\q2 e entendimento do que prata!
 \q1
-\v 17 A estrada dos corretos é se afastar do mal;
-\q2 guarda a vida quem vigia o seu caminho.
+\v 17 A estrada dos corretos se afasta do mal,
+\q2 e quem vigia o seu caminho guarda a vida.
 \q1
-\v 18 Antes da ruína vem o orgulho;
-\q2 antes do tropeço, o espírito altivo.
+\v 18 Antes da ruína vem o orgulho,
+\q2 e antes do tropeço, o espírito altivo.
 \q1
 \v 19 É melhor ter espírito modesto com os humildes
 \q2 do que repartir o despojo com os orgulhosos.
 \q1
 \v 20 Quem presta atenção à palavra encontra o bem,
-\q2 e feliz quem confia no SENHOR!
+\q2 e é feliz quem confia no SENHOR.
 \q1
-\v 21 Quem tem coração sábio será chamado de entendido,
+\v 21 O sábio de coração será chamado de entendido,
 \q2 e a doçura dos lábios aumenta o saber.
 \q1
 \v 22 A sensatez é fonte de vida para quem a tem,
 \q2 mas a insensatez é o castigo dos insensatos.
 \q1
-\v 23 O coração do sábio torna sensata a sua boca
-\q2 e aumenta o saber nos seus lábios.
+\v 23 O coração do sábio põe sensatez na sua boca
+\q2 e mais saber nos seus lábios.
 \q1
 \v 24 Palavras agradáveis são favo de mel,
 \q2 doces ao paladar e cura para os ossos.
@@ -1495,8 +1495,8 @@
 \v 26 O apetite do trabalhador trabalha por ele,
 \q2 porque a boca o obriga.
 \q1
-\v 27 O homem perverso cava a desgraça,
-\q2 e nos seus lábios há como que um fogo que queima.
+\v 27 O homem perverso cava a desgraça
+\q2 e tem nos lábios como que um fogo que queima.
 \q1
 \v 28 O homem falso semeia briga,
 \q2 e o difamador separa amigos íntimos.
@@ -1504,11 +1504,11 @@
 \v 29 O homem violento seduz o seu próximo
 \q2 e o leva por um caminho que não é bom.
 \q1
-\v 30 Quem fecha os olhos planeja perversidades;
+\v 30 Quem fecha os olhos planeja perversidades,
 \q2 quem aperta os lábios já consumou o mal.
 \q1
-\v 31 Os cabelos brancos são coroa de esplendor;
-\q2 no caminho da justiça eles se encontram.
+\v 31 Os cabelos brancos são coroa de esplendor,
+\q2 que se encontra no caminho da justiça.
 \q1
 \v 32 É melhor ser lento para a ira do que ser guerreiro,
 \q2 e dominar o próprio espírito do que conquistar uma cidade.
@@ -1526,11 +1526,11 @@
 \v 3 O crisol é para a prata, e o forno, para o ouro,
 \q2 mas quem prova os corações é o SENHOR.
 \q1
-\v 4 O malfeitor presta atenção aos lábios maldosos;
-\q2 o mentiroso dá ouvidos à língua que destrói.
+\v 4 O malfeitor presta atenção aos lábios maldosos,
+\q2 e o mentiroso dá ouvidos à língua que destrói.
 \q1
-\v 5 Quem zomba do pobre insulta o Criador dele;
-\q2 quem se alegra com a desgraça não ficará sem castigo.
+\v 5 Quem zomba do pobre insulta o Criador dele,
+\q2 e quem se alegra com a desgraça não ficará sem castigo.
 \q1
 \v 6 A coroa dos velhos são os filhos dos filhos,
 \q2 e a glória dos filhos são os seus pais.
@@ -1538,8 +1538,8 @@
 \v 7 Não fica bem ao infame a fala elevada,
 \q2 muito menos ao nobre a fala mentirosa.
 \q1
-\v 8 O suborno é pedra mágica aos olhos de quem o dá;
-\q2 para onde quer que se volte, tem êxito.
+\v 8 O suborno é pedra mágica aos olhos de quem o dá,
+\q2 e tem êxito para onde quer que se volte.
 \q1
 \v 9 Quem encobre uma transgressão busca o amor,
 \q2 mas quem volta ao assunto separa amigos íntimos.
@@ -1550,16 +1550,16 @@
 \v 11 O mau só busca a rebeldia,
 \q2 e um mensageiro cruel será enviado contra ele.
 \q1
-\v 12 Antes encontrar uma ursa que perdeu os filhotes
-\q2 do que um tolo na sua insensatez.
+\v 12 Antes topar com uma ursa que perdeu os filhotes
+\q2 do que com um tolo na sua insensatez.
 \q1
 \v 13 Se alguém paga o bem com o mal,
 \q2 o mal não se afastará da casa dele.
 \q1
-\v 14 Começar uma briga é como abrir passagem à água;
-\q2 antes que a disputa estoure, desista dela.
+\v 14 Começar uma briga é como abrir passagem à água.
+\q2 Antes que a disputa estoure, desista dela.
 \q1
-\v 15 Quem absolve o ímpio e quem condena o justo:
+\v 15 Quem absolve o ímpio e quem condena o justo,
 \q2 o SENHOR detesta os dois.
 \q1
 \v 16 De que serve o dinheiro na mão do tolo
@@ -1571,22 +1571,22 @@
 \v 18 Não tem juízo quem aperta a mão em garantia
 \q2 e fica fiador diante do seu próximo.
 \q1
-\v 19 Quem ama a transgressão ama a discórdia;
-\q2 quem faz alta a sua porta\f + \fr 17.19 \ft Provável imagem do orgulho.\f* busca a ruína.
+\v 19 Quem ama a transgressão ama a discórdia,
+\q2 e quem faz alta a sua porta\f + \fr 17.19 \ft Provável imagem do orgulho.\f* busca a ruína.
 \q1
-\v 20 Quem tem coração torto não encontra o bem,
-\q2 e quem tem língua perversa cai na desgraça.
+\v 20 O de coração torto não encontra o bem,
+\q2 e o de língua perversa cai na desgraça.
 \q1
-\v 21 Quem gera um tolo terá tristeza;
-\q2 o pai do infame não tem alegria.
+\v 21 Quem gera um tolo terá tristeza,
+\q2 e o pai do infame não tem alegria.
 \q1
 \v 22 Coração alegre faz bem à saúde,
-\q2 mas espírito abatido seca os ossos.
+\q2 espírito abatido seca os ossos.
 \q1
 \v 23 O ímpio aceita suborno às escondidas
 \q2 para torcer as veredas do direito.
 \q1
-\v 24 Quem tem entendimento tem a sabedoria diante de si,
+\v 24 Quem entende tem a sabedoria diante de si,
 \q2 mas os olhos do tolo estão nos confins da terra.
 \q1
 \v 25 O filho tolo é desgosto para o pai
@@ -1595,15 +1595,15 @@
 \v 26 Também não é bom castigar o justo
 \q2 nem ferir os nobres por causa da sua retidão.
 \q1
-\v 27 Quem tem conhecimento controla as palavras,
-\q2 e quem tem entendimento é de espírito comedido.
+\v 27 Quem tem conhecimento poupa as palavras,
+\q2 e o homem de entendimento tem espírito sereno.
 \q1
-\v 28 Até o insensato, quando se cala, passa por sábio;
-\q2 quem fecha os lábios passa por entendido.
+\v 28 Até o insensato, calado, passa por sábio
+\q2 e, de lábios fechados, por entendido.
 \c 18
 \q1
-\v 1 Quem se isola busca o seu próprio desejo
-\q2 e estoura contra toda sensatez.
+\v 1 Quem se isola busca o próprio desejo
+\q2 e investe contra toda sensatez.
 \q1
 \v 2 O tolo não tem prazer no entendimento,
 \q2 mas só em mostrar o que pensa.
@@ -1611,29 +1611,29 @@
 \v 3 Quando chega o ímpio, chega também o desprezo,
 \q2 e com a desonra vem o insulto.
 \q1
-\v 4 As palavras da boca do homem são águas profundas;
-\q2 a fonte da sabedoria é ribeiro que jorra.
+\v 4 São águas profundas as palavras da boca do homem,
+\q2 e da fonte da sabedoria jorra um ribeiro.
 \q1
 \v 5 Não é bom favorecer o ímpio
 \q2 nem torcer a causa do justo no julgamento.
 \q1
 \v 6 Os lábios do tolo entram em briga,
-\q2 e a sua boca chama pancadas.
+\q2 e a sua boca pede pancadas.
 \q1
 \v 7 A boca do tolo é a sua ruína,
 \q2 e os seus lábios são armadilha para a sua vida.
 \q1
-\v 8 As palavras do difamador são como petiscos:
-\q2 descem até o mais íntimo.
+\v 8 As palavras do difamador são como petiscos,
+\q2 que descem até o mais íntimo.
 \q1
-\v 9 Quem é desleixado no seu trabalho
+\v 9 Quem é desleixado no trabalho
 \q2 também é irmão de quem destrói.
 \q1
-\v 10 O nome do SENHOR é torre forte;
-\q2 o justo corre para ela e fica em segurança.
+\v 10 O nome do SENHOR é torre forte,
+\q2 para onde o justo corre e fica em segurança.
 \q1
-\v 11 A riqueza do rico é a sua cidade forte;
-\q2 é como muralha alta na imaginação dele.
+\v 11 A riqueza do rico é a sua cidade forte,
+\q2 e, na imaginação dele, é como muralha alta.
 \q1
 \v 12 Antes da ruína, o coração do homem se orgulha,
 \q2 e antes da honra vem a humildade.
@@ -1644,8 +1644,8 @@
 \v 14 O espírito da pessoa a sustenta na doença,
 \q2 mas o espírito abatido, quem o suporta?
 \q1
-\v 15 O coração de quem tem entendimento adquire conhecimento,
-\q2 e o ouvido dos sábios busca o conhecimento.
+\v 15 O coração que entende adquire conhecimento,
+\q2 e o ouvido dos sábios o procura.
 \q1
 \v 16 O presente abre caminho para quem o dá
 \q2 e o leva à presença dos grandes.
@@ -1659,11 +1659,11 @@
 \v 19 Um irmão ofendido resiste mais do que uma cidade forte,\f + \fr 18.19 \ft O hebraico desta linha é incerto.\f*
 \q2 e as brigas são como a tranca de uma fortaleza.
 \q1
-\v 20 Do fruto da sua boca cada um enche o ventre;
-\q2 com a colheita dos seus lábios se farta.
+\v 20 Cada um enche o ventre com o fruto da sua boca
+\q2 e se farta com a colheita dos seus lábios.
 \q1
-\v 21 A morte e a vida estão em poder da língua;
-\q2 quem a ama comerá do seu fruto.
+\v 21 A morte e a vida estão em poder da língua,
+\q2 e quem a ama comerá do seu fruto.
 \q1
 \v 22 Quem encontra uma esposa encontra o bem
 \q2 e alcança o favor do SENHOR.
@@ -1685,7 +1685,7 @@
 \q2 mas é contra o SENHOR que o coração dele se enfurece.
 \q1
 \v 4 A riqueza traz muitos amigos,
-\q2 mas o amigo do pobre se afasta dele.
+\q2 mas do pobre o amigo se afasta.
 \q1
 \v 5 A testemunha falsa não ficará sem castigo,
 \q2 e quem espalha mentiras não escapará.
@@ -1693,12 +1693,12 @@
 \v 6 Muitos buscam o favor do nobre,
 \q2 e todos são amigos de quem dá presentes.
 \q1
-\v 7 Todos os irmãos do pobre o odeiam;
-\q2 quanto mais se afastam dele os seus amigos!
-\q2 Ele vai atrás deles com palavras, mas eles não estão lá.\f + \fr 19.7 \ft O hebraico desta linha é incerto.\f*
+\v 7 O pobre é odiado por todos os irmãos,
+\q2 quanto mais os amigos se afastam dele!
+\q2 Vai atrás deles com palavras, mas eles não estão lá.\f + \fr 19.7 \ft O hebraico desta linha é incerto.\f*
 \q1
-\v 8 Quem adquire juízo ama a si mesmo;
-\q2 quem guarda o entendimento encontra o bem.
+\v 8 Quem adquire juízo ama a si mesmo,
+\q2 e quem guarda o entendimento encontra o bem.
 \q1
 \v 9 A testemunha falsa não ficará sem castigo,
 \q2 e quem espalha mentiras perecerá.
@@ -1721,35 +1721,35 @@
 \v 15 A preguiça faz cair em sono profundo,
 \q2 e o negligente passará fome.
 \q1
-\v 16 Quem guarda o mandamento guarda a vida;
-\q2 quem despreza os seus próprios caminhos morrerá.
+\v 16 Quem guarda o mandamento guarda a vida,
+\q2 mas quem despreza os próprios caminhos morrerá.
 \q1
 \v 17 Quem tem misericórdia do pobre empresta ao SENHOR,
-\q2 e ele lhe pagará esse bem.
+\q2 e ele lhe pagará o bem que fez.
 \q1
 \v 18 Discipline o seu filho enquanto há esperança,
 \q2 mas não deseje a morte dele.
 \q1
-\v 19 Quem tem grande furor sofre o castigo;
-\q2 se você o livrar, terá de livrá-lo de novo.
+\v 19 Quem tem grande furor sofre o castigo,
+\q2 e, se você o livrar, terá de livrá-lo de novo.
 \q1
 \v 20 Ouça o conselho e aceite a disciplina,
-\q2 para que no futuro você seja sábio.
+\q2 para ser sábio no futuro.
 \q1
 \v 21 São muitos os planos no coração do homem,
 \q2 mas é o propósito do SENHOR que fica de pé.
 \q1
-\v 22 O que se deseja de uma pessoa é a lealdade;
-\q2 é melhor ser pobre do que mentiroso.
+\v 22 O que se deseja de uma pessoa é a lealdade,
+\q2 e é melhor ser pobre do que mentiroso.
 \q1
-\v 23 O temor do SENHOR leva à vida;
-\q2 quem o tem dorme saciado, e o mal não o visita.
+\v 23 O temor do SENHOR leva à vida,
+\q2 e quem o tem dorme saciado, sem que o mal o visite.
 \q1
 \v 24 O preguiçoso mergulha a mão no prato
 \q2 e nem sequer a leva de volta à boca.
 \q1
-\v 25 Bata no zombador, e o ingênuo ficará prudente;
-\q2 repreenda quem tem entendimento, e ele ganhará conhecimento.
+\v 25 Bata no zombador, e o ingênuo ficará prudente.
+\q2 Repreenda quem entende, e ele ganhará conhecimento.
 \q1
 \v 26 Quem arruína o pai e expulsa a mãe
 \q2 é filho que envergonha e desonra.
@@ -1764,17 +1764,17 @@
 \q2 e as pancadas, para as costas dos tolos.
 \c 20
 \q1
-\v 1 O vinho é zombador, a bebida forte é barulhenta;
-\q2 quem se perde por causa deles não é sábio.
+\v 1 O vinho é zombador, a bebida forte é barulhenta,
+\q2 e quem se perde por causa deles não é sábio.
 \q1
-\v 2 O terror que o rei causa é como rugido de leão novo;
-\q2 quem o enfurece peca contra a própria vida.
+\v 2 O terror que o rei causa é como rugido de leão novo,
+\q2 e quem o enfurece peca contra a própria vida.
 \q1
 \v 3 É honra para o homem ficar longe da briga,
 \q2 mas todo insensato estoura.
 \q1
-\v 4 No inverno, o preguiçoso não lavra a terra;
-\q2 na colheita, procura e nada encontra.
+\v 4 No inverno, o preguiçoso não lavra a terra,
+\q2 e na colheita procura e nada encontra.
 \q1
 \v 5 O propósito no coração do homem é água profunda,
 \q2 mas quem tem entendimento sabe tirá-la.
@@ -1782,8 +1782,8 @@
 \v 6 Muitos proclamam a própria lealdade,
 \q2 mas um homem fiel, quem o encontrará?
 \q1
-\v 7 O justo anda com integridade;
-\q2 felizes os seus filhos depois dele!
+\v 7 O justo anda com integridade.
+\q2 Felizes os seus filhos depois dele!
 \q1
 \v 8 O rei que se senta no trono para julgar
 \q2 peneira todo mal com os olhos.
@@ -1791,35 +1791,35 @@
 \v 9 Quem pode dizer: “Purifiquei o meu coração,
 \q2 estou limpo do meu pecado”?
 \q1
-\v 10 Pesos diferentes e medidas diferentes:\f + \fr 20.10 \ft Uns para comprar e outros para vender.\f*
+\v 10 Pesos diferentes e medidas diferentes,\f + \fr 20.10 \ft Uns para comprar e outros para vender.\f*
 \q2 o SENHOR detesta os dois.
 \q1
 \v 11 Até a criança se dá a conhecer pelo que faz,
 \q2 se a sua conduta é pura e correta.
 \q1
-\v 12 O ouvido que ouve e o olho que vê:
+\v 12 O ouvido que ouve e o olho que vê,
 \q2 o SENHOR fez os dois.
 \q1
-\v 13 Não ame o sono, para não ficar pobre;
-\q2 abra os olhos e farte-se de pão.
+\v 13 Não ame o sono, para não ficar pobre.
+\q2 Abra os olhos e farte-se de pão.
 \q1
-\v 14 “Ruim, ruim!”, diz quem compra;
-\q2 depois vai embora e se gaba.
+\v 14 “Ruim, ruim!”, diz quem compra,
+\q2 e depois vai embora e se gaba.
 \q1
 \v 15 Há ouro e muitos corais,
 \q2 mas os lábios com conhecimento são joia preciosa.
 \q1
-\v 16 Tome a roupa\f + \fr 20.16 \ft A roupa podia servir de garantia de uma dívida (Êxodo 22:26-27).\f* de quem ficou fiador de um estranho;
-\q2 fique com ela em penhor, se a fiança foi por uma estranha.
+\v 16 Tome a roupa\f + \fr 20.16 \ft A roupa podia servir de garantia de uma dívida (Êxodo 22:26-27).\f* de quem ficou fiador de um estranho
+\q2 e fique com ela em penhor, se a fiança foi por uma estranha.
 \q1
 \v 17 O pão da mentira é doce para o homem,
-\q2 mas depois a sua boca se encherá de cascalho.
+\q2 mas depois lhe enche a boca de cascalho.
 \q1
-\v 18 Os planos se firmam com conselho;
-\q2 faça a guerra com boa orientação.
+\v 18 Os planos se firmam com conselho.
+\q2 Faça a guerra com boa orientação.
 \q1
-\v 19 Quem anda espalhando intrigas revela segredos;
-\q2 não se junte a quem fala demais.
+\v 19 Quem anda espalhando intrigas revela segredos.
+\q2 Não se junte a quem fala demais.
 \q1
 \v 20 A lâmpada de quem amaldiçoa o pai ou a mãe
 \q2 se apagará em plena escuridão.
@@ -1833,39 +1833,39 @@
 \v 23 O SENHOR detesta pesos diferentes,
 \q2 e não é bom usar balanças enganosas.
 \q1
-\v 24 Os passos do homem vêm do SENHOR;
-\q2 como pode alguém entender o seu próprio caminho?
+\v 24 Os passos do homem vêm do SENHOR.
+\q2 Como pode alguém entender o próprio caminho?
 \q1
-\v 25 É armadilha para a pessoa dizer sem pensar: “É consagrado!”
-\q2 e depois refletir sobre os votos.
+\v 25 Cai em armadilha quem diz sem pensar: “É consagrado!”
+\q2 e só depois reflete sobre os votos.
 \q1
 \v 26 O rei sábio peneira os ímpios
 \q2 e faz passar sobre eles a roda.\f + \fr 20.26 \ft A roda do carro que debulhava o trigo.\f*
 \q1
-\v 27 O sopro\f + \fr 20.27 \ft O \fqa sopro \ft que Deus deu ao ser humano (Gênesis 2:7).\f* do ser humano é a lâmpada do SENHOR:
-\q2 sonda tudo, até o mais íntimo.
+\v 27 O sopro\f + \fr 20.27 \ft O \fqa sopro \ft que Deus deu ao ser humano (Gênesis 2:7).\f* do ser humano é a lâmpada do SENHOR,
+\q2 que sonda tudo, até o mais íntimo.
 \q1
-\v 28 O amor e a fidelidade guardam o rei;
-\q2 é com amor que ele sustenta o seu trono.
+\v 28 O amor e a fidelidade guardam o rei,
+\q2 e é com amor que ele sustenta o trono.
 \q1
 \v 29 A glória dos jovens é a sua força,
 \q2 e o esplendor dos velhos, os cabelos brancos.
 \q1
 \v 30 As feridas dos golpes limpam o mal,
-\q2 e as pancadas limpam até o mais íntimo.
+\q2 e as pancadas, o mais íntimo.
 \c 21
 \q1
-\v 1 O coração do rei é como canais de água na mão do SENHOR:
-\q2 ele o inclina para onde quer.
+\v 1 Na mão do SENHOR, o coração do rei é como canais de água,
+\q2 que ele inclina para onde quer.
 \q1
-\v 2 Todo caminho do homem é reto aos olhos dele,
+\v 2 Aos olhos do homem, todo caminho seu é reto,
 \q2 mas quem pesa os corações é o SENHOR.
 \q1
 \v 3 Praticar a justiça e o direito
 \q2 agrada mais ao SENHOR do que o sacrifício.
 \q1
-\v 4 Olhos orgulhosos e coração arrogante:
-\q2 a lâmpada\f + \fr 21.4 \ft Ou: \fqa a lavoura\f* dos ímpios é pecado.
+\v 4 Olhos orgulhosos e coração arrogante,
+\q2 a lâmpada\f + \fr 21.4 \ft Ou: \fqa a lavoura\f* dos ímpios, são pecado.
 \q1
 \v 5 Os planos do esforçado só trazem proveito,
 \q2 mas todo apressado só acaba na miséria.
@@ -1882,11 +1882,11 @@
 \v 9 É melhor morar num canto do terraço
 \q2 do que dividir a casa com uma mulher briguenta.
 \q1
-\v 10 O ímpio deseja o mal;
-\q2 o seu próximo não encontra misericórdia nos olhos dele.
+\v 10 O ímpio deseja o mal,
+\q2 e o próximo não encontra misericórdia nos olhos dele.
 \q1
-\v 11 Quando o zombador é castigado, o ingênuo fica sábio;
-\q2 quando o sábio é instruído, recebe conhecimento.
+\v 11 Quando o zombador é castigado, o ingênuo fica sábio,
+\q2 e, quando o sábio é instruído, recebe conhecimento.
 \q1
 \v 12 O Justo\f + \fr 21.12 \ft Provavelmente Deus. Outros entendem \fqa o homem justo\ft .\f* observa a casa do ímpio
 \q2 e derruba os ímpios na desgraça.
@@ -1894,8 +1894,8 @@
 \v 13 Quem fecha o ouvido ao grito do pobre
 \q2 também clamará e não terá resposta.
 \q1
-\v 14 O presente dado em segredo acalma a ira,
-\q2 e o suborno às escondidas acalma o furor violento.
+\v 14 Presente dado em segredo acalma a ira,
+\q2 e suborno às escondidas, o furor violento.
 \q1
 \v 15 Praticar a justiça é alegria para o justo,
 \q2 mas é ruína para os que praticam a maldade.
@@ -1903,7 +1903,7 @@
 \v 16 Quem se desvia do caminho da sensatez
 \q2 descansará na assembleia dos mortos.
 \q1
-\v 17 Quem ama a festa acabará na miséria;
+\v 17 Quem ama a festa acabará na miséria,
 \q2 quem ama o vinho e o azeite não ficará rico.
 \q1
 \v 18 O ímpio é o resgate do justo,
@@ -1922,7 +1922,7 @@
 \q2 e derruba a fortaleza em que ela confiava.
 \q1
 \v 23 Quem guarda a boca e a língua
-\q2 guarda das aflições a própria vida.
+\q2 guarda a própria vida das aflições.
 \q1
 \v 24 Zombador é o nome do soberbo arrogante,
 \q2 que age com o furor da arrogância.
@@ -1949,11 +1949,11 @@
 \q2 mas do SENHOR vem a vitória.
 \c 22
 \q1
-\v 1 Um bom nome vale mais do que muita riqueza;
-\q2 ser estimado é melhor do que prata e ouro.
+\v 1 Um bom nome vale mais do que muita riqueza,
+\q2 e ser estimado é melhor do que prata e ouro.
 \q1
-\v 2 O rico e o pobre se encontram:
-\q2 o SENHOR fez todos eles.
+\v 2 O rico e o pobre se encontram,
+\q2 e quem fez todos eles é o SENHOR.
 \q1
 \v 3 O prudente vê o mal e se esconde,
 \q2 mas os ingênuos seguem adiante e pagam por isso.
@@ -1961,8 +1961,8 @@
 \v 4 A recompensa da humildade e do temor do SENHOR
 \q2 é riqueza, honra e vida.
 \q1
-\v 5 Há espinhos e laços no caminho do homem torto;
-\q2 quem guarda a própria vida fica longe deles.
+\v 5 Há espinhos e laços no caminho do homem torto,
+\q2 mas quem guarda a própria vida fica longe deles.
 \q1
 \v 6 Eduque a criança no caminho que ela deve seguir,\f + \fr 22.6 \ft Hebr.: \fqa no caminho dela\ft . Pode ser também o jeito próprio da criança.\f*
 \q2 e mesmo na velhice ela não se desviará dele.
@@ -1976,8 +1976,8 @@
 \v 9 Quem tem olhar generoso será abençoado,
 \q2 porque reparte o seu pão com o pobre.
 \q1
-\v 10 Expulse o zombador, e a briga irá embora;
-\q2 acabarão a disputa e a desonra.
+\v 10 Expulse o zombador, e a briga irá embora,
+\q2 e acabarão a disputa e a desonra.
 \q1
 \v 11 Quem ama a pureza de coração e tem lábios graciosos
 \q2 terá o rei como amigo.
@@ -1988,8 +1988,8 @@
 \v 13 O preguiçoso diz: “Há um leão lá fora!
 \q2 Vou ser morto no meio da praça!”
 \q1
-\v 14 A boca das mulheres de outros é cova profunda;
-\q2 quem está sob a ira do SENHOR cairá ali.
+\v 14 A boca das mulheres de outros é cova profunda,
+\q2 e quem está sob a ira do SENHOR cairá nela.
 \q1
 \v 15 A insensatez está presa ao coração da criança,
 \q2 mas a vara da disciplina a afastará dele.
@@ -1998,11 +1998,11 @@
 \q2 e quem dá presentes ao rico só acabam na miséria.
 \s1 As palavras dos sábios
 \q1
-\v 17 Incline o ouvido e ouça as palavras dos sábios;
-\q2 aplique o coração ao meu conhecimento.
+\v 17 Incline o ouvido, ouça as palavras dos sábios
+\q2 e aplique o coração ao meu conhecimento,
 \q1
-\v 18 Porque será agradável se você as guardar no íntimo
-\q2 e as tiver todas prontas nos lábios.
+\v 18 porque será agradável guardá-las no íntimo
+\q2 e tê-las todas prontas nos lábios.
 \q1
 \v 19 Para que a sua confiança esteja no SENHOR,
 \q2 é a você, sim, a você que hoje eu as ensino.
@@ -2040,8 +2040,8 @@
 \b
 \q1
 \v 29 Você viu um homem habilidoso no seu trabalho?
-\q2 Ele estará a serviço de reis;
-\q2 não estará a serviço de gente obscura.
+\q2 Ele estará a serviço de reis,
+\q2 e não de gente obscura.
 \c 23
 \q1
 \v 1 Quando você se sentar para comer com quem governa,
@@ -2054,11 +2054,11 @@
 \q2 que são comida enganosa.
 \b
 \q1
-\v 4 Não se canse para ficar rico;
+\v 4 Não se canse para ficar rico,
 \q2 use o entendimento e pare.\f + \fr 23.4 \ft Ou: \fqa pare de confiar no seu próprio entendimento\f*
 \q1
 \v 5 Os seus olhos voam até a riqueza, e ela já não existe,
-\q2 porque ela cria asas
+\q2 porque cria asas
 \q2 e, como águia, voa para o céu.
 \b
 \q1
@@ -2084,20 +2084,20 @@
 \q2 e defenderá a causa deles contra você.
 \s1 Conselhos a um filho
 \q1
-\v 12 Leve o coração à disciplina
+\v 12 Entregue o coração à disciplina
 \q2 e os ouvidos às palavras do conhecimento.
 \q1
-\v 13 Não negue disciplina à criança;
-\q2 se você lhe bater com a vara, ela não morrerá.
+\v 13 Não negue disciplina à criança.
+\q2 Se você lhe bater com a vara, ela não morrerá.
 \q1
 \v 14 Bata nela com a vara,
 \q2 e você livrará a vida dela do mundo dos mortos.
 \b
 \q1
 \v 15 Meu filho, se o seu coração for sábio,
-\q2 também o meu coração se alegrará.
+\q2 também o meu coração se alegrará,
 \q1
-\v 16 O meu íntimo festejará
+\v 16 e o meu íntimo festejará
 \q2 quando os seus lábios falarem o que é reto.
 \b
 \q1
@@ -2108,8 +2108,8 @@
 \q2 e a sua esperança não será cortada.
 \b
 \q1
-\v 19 Ouça você, meu filho, e seja sábio;
-\q2 conduza o seu coração pelo caminho.
+\v 19 Ouça você, meu filho, e seja sábio,
+\q2 e conduza o coração pelo caminho.
 \q1
 \v 20 Não esteja entre os que se embriagam de vinho,
 \q2 entre os que se empanturram de carne,
@@ -2121,21 +2121,21 @@
 \v 22 Ouça o seu pai, que gerou você,
 \q2 e não despreze a sua mãe quando ela envelhecer.
 \q1
-\v 23 Adquira a verdade e não a venda;
+\v 23 Adquira a verdade e não a venda,
 \q2 adquira sabedoria, disciplina e entendimento.
 \q1
-\v 24 O pai do justo festejará muito;
-\q2 quem gerou um sábio se alegrará com ele.
+\v 24 O pai do justo festejará muito,
+\q2 e quem gerou um sábio se alegrará com ele.
 \q1
 \v 25 Que o seu pai e a sua mãe se alegrem,
 \q2 e que festeje aquela que deu você à luz!
 \b
 \q1
 \v 26 Meu filho, dê-me o seu coração,
-\q2 e que os seus olhos guardem os meus caminhos.
+\q2 e que os seus olhos guardem os meus caminhos,
 \q1
-\v 27 Porque a prostituta é cova profunda,
-\q2 e a estranha é poço estreito.
+\v 27 porque a prostituta é cova profunda,
+\q2 e a estranha, poço estreito.
 \q1
 \v 28 Ela também fica de tocaia, como um ladrão,
 \q2 e aumenta entre os homens o número dos traidores.
@@ -2159,8 +2159,8 @@
 \v 33 Os seus olhos verão coisas estranhas,
 \q2 e o seu coração falará perversidades.
 \q1
-\v 34 Você será como quem se deita no meio do mar,
-\q2 como quem se deita no alto do mastro.
+\v 34 Você será como quem se deita no meio do mar
+\q2 ou no alto do mastro.
 \q1
 \v 35 “Bateram em mim, e não doeu!
 \q2 Espancaram-me, e não senti!
@@ -2189,8 +2189,8 @@
 \q2 e com muitos conselheiros há salvação.
 \b
 \q1
-\v 7 A sabedoria é alta demais para o insensato;
-\q2 na porta da cidade ele não abre a boca.
+\v 7 A sabedoria é alta demais para o insensato,
+\q2 e na porta da cidade ele não abre a boca.
 \b
 \q1
 \v 8 Quem planeja fazer o mal
@@ -2203,32 +2203,32 @@
 \v 10 Se você fraqueja no dia da aflição,
 \q2 é pequena a sua força.
 \q1
-\v 11 Livre os que são levados para a morte;
+\v 11 Livre os que são levados para a morte,
 \q2 não deixe de socorrer os que cambaleiam para a matança.
 \q1
 \v 12 Se você disser: “Mas nós não sabíamos disso”,
-\q2 será que não entende aquele que pesa os corações?
-\q2 Será que não sabe aquele que guarda a sua vida?
+\q2 será que aquele que pesa os corações não entende,
+\q2 e aquele que guarda a sua vida não sabe?
 \q2 Ele retribuirá a cada um segundo as suas obras.\x - \xo 24.12 \xt Romanos 2:6\x*
 \b
 \q1
-\v 13 Meu filho, coma mel, porque é bom;
-\q2 o mel do favo é doce ao seu paladar.
+\v 13 Meu filho, coma mel, porque é bom,
+\q2 e o mel do favo é doce ao paladar.
 \q1
-\v 14 Saiba que assim é a sabedoria para a sua vida:
-\q2 se você a encontrar, há um futuro,
+\v 14 Saiba que assim é a sabedoria para a sua vida.
+\q2 Se você a encontrar, há um futuro,
 \q2 e a sua esperança não será cortada.
 \b
 \q1
 \v 15 Não fique de tocaia, ímpio, contra a morada do justo
 \q2 nem destrua o lugar onde ele descansa,
 \q1
-\v 16 porque sete vezes o justo cai e se levanta,
+\v 16 porque o justo cai sete vezes e se levanta,
 \q2 mas os ímpios tropeçam na desgraça.
 \b
 \q1
-\v 17 Quando o seu inimigo cair, não se alegre;
-\q2 quando ele tropeçar, que o seu coração não festeje.
+\v 17 Quando o seu inimigo cair, não se alegre,
+\q2 e, quando ele tropeçar, que o seu coração não festeje.
 \q1
 \v 18 Senão o SENHOR verá isso com desagrado
 \q2 e desviará do inimigo a sua ira.
@@ -2237,12 +2237,12 @@
 \v 19 Não se irrite por causa dos maus
 \q2 nem tenha inveja dos ímpios,
 \q1
-\v 20 porque não há futuro para o mau;
-\q2 a lâmpada dos ímpios se apaga.
+\v 20 porque o mau não tem futuro,
+\q2 e a lâmpada dos ímpios se apaga.
 \b
 \q1
-\v 21 Meu filho, tema o SENHOR e o rei;
-\q2 não se junte aos rebeldes,\f + \fr 24.21 \ft Hebr.: \fqa os que mudam\ft . O sentido é incerto.\f*
+\v 21 Meu filho, tema o SENHOR e o rei
+\q2 e não se junte aos rebeldes,\f + \fr 24.21 \ft Hebr.: \fqa os que mudam\ft . O sentido é incerto.\f*
 \q1
 \v 22 porque a desgraça deles virá de repente,
 \q2 e quem sabe a ruína que os dois\f + \fr 24.22 \ft O SENHOR e o rei.\f* podem trazer?
@@ -2263,14 +2263,14 @@
 \b
 \q1
 \v 27 Cuide do seu trabalho lá fora
-\q2 e deixe tudo pronto no campo;
-\q2 depois, construa a sua casa.
+\q2 e deixe tudo pronto no campo,
+\q2 depois construa a sua casa.
 \b
 \q1
 \v 28 Não seja testemunha sem motivo contra o seu próximo
 \q2 nem use os lábios para enganar.
 \q1
-\v 29 Não diga: “Como ele me fez, assim farei a ele;
+\v 29 Não diga: “Vou fazer com ele o que ele fez comigo,
 \q2 vou retribuir a esse homem segundo as suas obras”.
 \b
 \q1
@@ -2281,8 +2281,8 @@
 \q2 as urtigas cobriam o chão,
 \q2 e o muro de pedra estava caído.
 \q1
-\v 32 Observei e pensei nisso;
-\q2 vi e recebi a lição:
+\v 32 Observei e pensei nisso,
+\q2 vi e tirei a lição:
 \q1
 \v 33 um pouco de sono, um pouco de cochilo,
 \q2 um pouco de braços cruzados para descansar,
@@ -2294,11 +2294,11 @@
 \p
 \v 1 Estes também são provérbios de Salomão, copiados pelos homens de Ezequias, rei de Judá.
 \q1
-\v 2 A glória de Deus é encobrir as coisas;
-\q2 a glória dos reis é investigar as coisas.
+\v 2 A glória de Deus é encobrir as coisas,
+\q2 e a glória dos reis é investigá-las.
 \q1
-\v 3 Os céus, pela altura, a terra, pela profundeza,
-\q2 e o coração dos reis: ninguém os pode investigar.
+\v 3 A altura dos céus, a profundeza da terra
+\q2 e o coração dos reis, ninguém os pode investigar.
 \q1
 \v 4 Tire as impurezas da prata,
 \q2 e dela sairá um vaso para o ourives.
@@ -2313,8 +2313,8 @@
 \q2 do que ser humilhado diante de um nobre\x - \xo 25.7 \xt Lucas 14:8-10\x*
 \q2 que os seus olhos viram.\f + \fr 25.7 \ft Outros ligam esta linha ao versículo 8: \fqa O que os seus olhos viram, não leve depressa à disputa\ft .\f*
 \q1
-\v 8 Não entre depressa numa disputa;
-\q2 senão, o que você fará no fim,
+\v 8 Não entre depressa numa disputa.
+\q2 Senão, o que você fará no fim,
 \q2 quando o seu próximo o envergonhar?
 \q1
 \v 9 Discuta a sua causa com o seu próximo,
@@ -2323,17 +2323,17 @@
 \v 10 para que quem ouvir não envergonhe você,
 \q2 e a sua má fama não fique para sempre.
 \q1
-\v 11 Maçãs de ouro em enfeites de prata:
-\q2 assim é a palavra dita no momento certo.
+\v 11 Como maçãs de ouro em enfeites de prata
+\q2 é a palavra dita no momento certo.
 \q1
-\v 12 Brinco de ouro e joia de ouro puro:
-\q2 assim é o sábio que repreende um ouvido atento.
+\v 12 Brinco de ouro, joia de ouro puro
+\q2 é o sábio que repreende um ouvido atento.
 \q1
-\v 13 Como o frescor da neve no dia da colheita,
-\q2 assim é o enviado fiel para quem o envia:
-\q2 ele reanima o seu senhor.
+\v 13 Como o frescor da neve no dia da colheita
+\q2 é o enviado fiel para quem o envia,
+\q2 e ele reanima o seu senhor.
 \q1
-\v 14 Nuvens e vento, mas nada de chuva:
+\v 14 Nuvens e vento, mas nada de chuva,
 \q2 assim é quem se gaba de presentes que não dá.
 \q1
 \v 15 Com paciência se convence o governante,
@@ -2343,41 +2343,41 @@
 \q2 para não se fartar dele e vomitar.
 \q1
 \v 17 Não ponha o pé muitas vezes na casa do seu próximo,
-\q2 para que ele não se farte de você e passe a odiá-lo.
+\q2 para que ele não se farte e acabe odiando você.
 \q1
-\v 18 Porrete, espada e flecha afiada:
-\q2 assim é quem dá falso testemunho contra o seu próximo.
+\v 18 Porrete, espada e flecha afiada
+\q2 é quem dá falso testemunho contra o próximo.
 \q1
-\v 19 Dente quebrado e pé que vacila:
-\q2 assim é a confiança no traidor no dia da aflição.
+\v 19 É dente quebrado e pé que vacila
+\q2 a confiança no traidor no dia da aflição.
 \q1
-\v 20 Tirar a roupa em dia de frio,
-\q2 pôr vinagre sobre soda:\f + \fr 25.20 \ft Mineral usado como sabão, que o vinagre faz ferver e estraga.\f*
-\q2 assim é cantar canções para um coração triste.
+\v 20 Como tirar a roupa em dia de frio
+\q2 ou pôr vinagre sobre soda\f + \fr 25.20 \ft Mineral usado como sabão, que o vinagre faz ferver e estraga.\f*
+\q2 é cantar canções para um coração triste.
 \q1
-\v 21 Se o seu inimigo tiver fome, dê-lhe pão para comer;
-\q2 se tiver sede, dê-lhe água para beber.
+\v 21 Se o seu inimigo tiver fome, dê-lhe pão,
+\q2 se tiver sede, dê-lhe água,
 \q1
-\v 22 Porque assim você juntará brasas sobre a cabeça dele,
+\v 22 porque assim você juntará brasas sobre a cabeça dele,
 \q2 e o SENHOR recompensará você.\x - \xo 25.22 \xt Romanos 12:20\x*
 \q1
 \v 23 O vento norte traz a chuva,
-\q2 e a língua que fala às escondidas traz rostos irados.
+\q2 e a língua que fala às escondidas, rostos irados.
 \q1
 \v 24 É melhor morar num canto do terraço
 \q2 do que dividir a casa com uma mulher briguenta.
 \q1
-\v 25 Água fresca para quem está exausto:
-\q2 assim é a boa notícia que vem de uma terra distante.
+\v 25 Água fresca para quem está exausto
+\q2 é a boa notícia que vem de uma terra distante.
 \q1
-\v 26 Fonte turva e nascente poluída:
+\v 26 Fonte turva, nascente poluída,
 \q2 assim é o justo que vacila diante do ímpio.
 \q1
 \v 27 Não é bom comer mel demais,
 \q2 nem é glória buscar a própria glória.\f + \fr 25.27 \ft O hebraico desta linha é incerto.\f*
 \q1
-\v 28 Cidade arrombada, sem muralha:
-\q2 assim é quem não domina o próprio espírito.
+\v 28 Cidade arrombada, sem muralha,
+\q2 é quem não domina o próprio espírito.
 \c 26
 \q1
 \v 1 Como a neve no verão e a chuva na colheita,
@@ -2398,14 +2398,14 @@
 \v 6 Corta os próprios pés e bebe violência
 \q2 quem manda mensagem pela mão de um tolo.
 \q1
-\v 7 As pernas do manco pendem sem força:
-\q2 assim é o provérbio na boca dos tolos.
+\v 7 Como as pernas do manco, que pendem sem força,
+\q2 é o provérbio na boca dos tolos.
 \q1
 \v 8 Como quem amarra a pedra na funda,
 \q2 assim é quem dá honra ao tolo.
 \q1
-\v 9 Espinho que entra na mão do bêbado:
-\q2 assim é o provérbio na boca dos tolos.
+\v 9 Espinho que entra na mão do bêbado
+\q2 é o provérbio na boca dos tolos.
 \q1
 \v 10 Como arqueiro que fere todo mundo,
 \q2 assim é quem contrata um tolo ou quem vai passando.\f + \fr 26.10 \ft O hebraico deste versículo é incerto.\f*
@@ -2437,17 +2437,17 @@
 \v 19 assim é quem engana o seu próximo
 \q2 e diz: “Não era brincadeira?”
 \q1
-\v 20 Sem lenha, o fogo se apaga;
-\q2 sem difamador, a briga se acalma.
+\v 20 Sem lenha, o fogo se apaga,
+\q2 e sem difamador a briga se acalma.
 \q1
-\v 21 Carvão para a brasa e lenha para o fogo:
-\q2 assim é o homem briguento para acender a disputa.
+\v 21 Carvão para a brasa, lenha para o fogo
+\q2 e homem briguento para acender a disputa.
 \q1
-\v 22 As palavras do difamador são como petiscos:
-\q2 descem até o mais íntimo.
+\v 22 As palavras do difamador são como petiscos,
+\q2 que descem até o mais íntimo.
 \q1
-\v 23 Prata impura que recobre um vaso de barro:
-\q2 assim são os lábios ardentes com um coração mau.
+\v 23 Vaso de barro recoberto de prata impura
+\q2 são os lábios ardentes com um coração mau.
 \q1
 \v 24 Quem odeia disfarça com os lábios,
 \q2 mas no íntimo guarda engano.
@@ -2455,7 +2455,7 @@
 \v 25 Se ele falar com voz suave, não acredite nele,
 \q2 porque há sete coisas detestáveis no coração dele.
 \q1
-\v 26 O ódio dele pode se encobrir com fingimento,
+\v 26 Ele pode encobrir o ódio com fingimento,
 \q2 mas a sua maldade será revelada na assembleia.
 \q1
 \v 27 Quem cava uma cova cai nela,
@@ -2468,10 +2468,10 @@
 \v 1 Não se gabe do dia de amanhã,
 \q2 porque você não sabe o que um dia pode trazer.
 \q1
-\v 2 Que outro elogie você, e não a sua própria boca;
+\v 2 Que outro elogie você, e não a sua própria boca,
 \q2 um estranho, e não os seus próprios lábios.
 \q1
-\v 3 A pedra é pesada, e a areia pesa,
+\v 3 A pedra é pesada, e a areia também,
 \q2 mas a irritação que o insensato causa pesa mais do que as duas.
 \q1
 \v 4 O furor é cruel, e a ira é uma enchente,
@@ -2494,7 +2494,7 @@
 \q1
 \v 10 Não abandone o seu amigo nem o amigo do seu pai,
 \q2 e não vá à casa do seu irmão no dia da desgraça.
-\q2 É melhor um vizinho perto do que um irmão longe.
+\q2 Mais vale vizinho perto do que irmão longe.
 \q1
 \v 11 Seja sábio, meu filho, e alegre o meu coração,
 \q2 para que eu tenha resposta para quem me insulta.
@@ -2502,14 +2502,14 @@
 \v 12 O prudente vê o mal e se esconde,
 \q2 mas os ingênuos seguem adiante e pagam por isso.
 \q1
-\v 13 Tome a roupa de quem ficou fiador de um estranho;
-\q2 fique com ela em penhor, se a fiança foi por uma estranha.
+\v 13 Tome a roupa de quem ficou fiador de um estranho
+\q2 e fique com ela em penhor, se a fiança foi por uma estranha.
 \q1
-\v 14 Se alguém abençoa o seu próximo em voz alta, de manhã bem cedo,
-\q2 isso será contado como maldição.
+\v 14 Se alguém abençoa o próximo em voz alta, de manhã bem cedo,
+\q2 isso lhe será contado como maldição.
 \q1
 \v 15 Goteira sem fim em dia de chuva forte
-\q2 e mulher briguenta são iguais;
+\q2 e mulher briguenta são iguais,
 \q1
 \v 16 quem quer segurá-la segura o vento
 \q2 e pega óleo com a mão direita.\f + \fr 27.16 \ft O hebraico deste versículo é incerto.\f*
@@ -2521,10 +2521,10 @@
 \q2 e quem zela pelo seu senhor será honrado.
 \q1
 \v 19 Como na água o rosto reflete o rosto,
-\q2 assim o coração do ser humano reflete o ser humano.
+\q2 assim o coração do homem reflete o homem.
 \q1
 \v 20 O mundo dos mortos e o abismo da destruição\f + \fr 27.20 \ft Hebr.: \fqa Sheol \ft e \fqa Abadom\ft .\f* nunca se fartam,
-\q2 e os olhos do ser humano nunca se fartam.
+\q2 nem se fartam os olhos do ser humano.
 \q1
 \v 21 O crisol é para a prata, e o forno, para o ouro,
 \q2 e o homem se prova pelo elogio que recebe.
@@ -2554,14 +2554,14 @@
 \v 1 O ímpio foge sem que ninguém o persiga,
 \q2 mas os justos são confiantes como um leão novo.
 \q1
-\v 2 Quando uma terra é rebelde, são muitos os seus chefes;
+\v 2 Quando uma terra é rebelde, são muitos os seus chefes,
 \q2 mas um homem de entendimento e conhecimento a faz durar.
 \q1
 \v 3 O homem pobre que oprime os fracos
 \q2 é chuva que arrasa e não deixa pão.
 \q1
 \v 4 Os que abandonam a lei elogiam os ímpios,
-\q2 mas os que guardam a lei lutam contra eles.
+\q2 mas os que a guardam lutam contra eles.
 \q1
 \v 5 Os homens maus não entendem a justiça,
 \q2 mas os que buscam o SENHOR entendem tudo.
@@ -2585,8 +2585,8 @@
 \v 11 O rico é sábio aos seus próprios olhos,
 \q2 mas o pobre que tem entendimento o examina.
 \q1
-\v 12 Quando os justos festejam, há grande glória;
-\q2 quando os ímpios sobem ao poder, é preciso procurar as pessoas.\f + \fr 28.12 \ft Porque elas se escondem, como em 28:28.\f*
+\v 12 Quando os justos festejam, há grande glória,
+\q2 mas, quando os ímpios sobem ao poder, é preciso procurar as pessoas.\f + \fr 28.12 \ft Porque elas se escondem, como em 28:28.\f*
 \q1
 \v 13 Quem encobre as suas transgressões não prosperará,
 \q2 mas quem as confessa e as deixa receberá compaixão.
@@ -2594,29 +2594,29 @@
 \v 14 Feliz quem está sempre em temor,
 \q2 mas quem endurece o coração cairá na desgraça.
 \q1
-\v 15 Leão que ruge e urso que ataca:
-\q2 assim é o ímpio que governa um povo pobre.
+\v 15 Leão que ruge e urso que ataca
+\q2 é o ímpio que governa um povo pobre.
 \q1
 \v 16 O príncipe sem entendimento aumenta a opressão,
 \q2 mas quem odeia o lucro desonesto terá longa vida.
 \q1
 \v 17 Quem carrega a culpa de ter tirado uma vida
-\q2 fugirá até a cova;
-\q2 que ninguém o ampare!
+\q2 fugirá até a cova.
+\q2 Que ninguém o ampare!
 \q1
 \v 18 Quem anda com integridade será salvo,
-\q2 mas quem segue caminhos tortos cairá de uma vez.
+\q2 mas o de caminhos tortos cairá de uma vez.
 \q1
 \v 19 Quem cultiva a sua terra se farta de pão,
 \q2 mas quem corre atrás de ilusões se farta de pobreza.
 \q1
 \v 20 O homem fiel terá muitas bênçãos,
-\q2 mas quem tem pressa de ficar rico não ficará sem castigo.
+\q2 mas não ficará sem castigo quem tem pressa de enriquecer.
 \q1
 \v 21 Não é bom favorecer ninguém,
 \q2 mas por um pedaço de pão um homem comete transgressão.
 \q1
-\v 22 Quem tem olhar mesquinho corre atrás da riqueza
+\v 22 O homem de olhar mesquinho corre atrás da riqueza
 \q2 e não sabe que a escassez virá sobre ele.
 \q1
 \v 23 Quem repreende alguém terá depois mais favor
@@ -2634,15 +2634,15 @@
 \v 27 Quem dá ao pobre não passará miséria,
 \q2 mas quem fecha os olhos terá muitas maldições.
 \q1
-\v 28 Quando os ímpios sobem ao poder, as pessoas se escondem;
-\q2 quando eles perecem, os justos se multiplicam.
+\v 28 As pessoas se escondem quando os ímpios sobem ao poder,
+\q2 mas, quando eles perecem, os justos se multiplicam.
 \c 29
 \q1
 \v 1 Quem é muito repreendido e continua teimoso
 \q2 num instante será quebrado, sem remédio.
 \q1
-\v 2 Quando os justos se multiplicam, o povo se alegra;
-\q2 quando o ímpio governa, o povo geme.
+\v 2 Quando os justos se multiplicam, o povo se alegra,
+\q2 mas, quando o ímpio governa, o povo geme.
 \q1
 \v 3 Quem ama a sabedoria alegra o pai,
 \q2 mas quem anda com prostitutas acaba com a riqueza.
@@ -2656,8 +2656,8 @@
 \v 6 Na transgressão do homem mau há uma armadilha,
 \q2 mas o justo canta e se alegra.
 \q1
-\v 7 O justo conhece a causa dos pobres;
-\q2 o ímpio não tem esse entendimento.
+\v 7 O justo conhece a causa dos pobres,
+\q2 mas o ímpio não tem esse entendimento.
 \q1
 \v 8 Os zombadores incendeiam a cidade,
 \q2 mas os sábios desviam a ira.
@@ -2674,8 +2674,8 @@
 \v 12 Se quem governa dá atenção à mentira,
 \q2 todos os seus servidores são ímpios.
 \q1
-\v 13 O pobre e o opressor se encontram:
-\q2 o SENHOR dá luz aos olhos dos dois.
+\v 13 O pobre e o opressor se encontram,
+\q2 e quem dá luz aos olhos dos dois é o SENHOR.
 \q1
 \v 14 Se o rei julga os pobres com fidelidade,
 \q2 o trono dele se firmará para sempre.
@@ -2707,7 +2707,7 @@
 \v 23 O orgulho rebaixa a pessoa,
 \q2 mas quem tem espírito modesto alcança honra.
 \q1
-\v 24 Quem reparte com o ladrão odeia a si mesmo;
+\v 24 Quem reparte com o ladrão odeia a si mesmo,
 \q2 ouve a maldição e nada conta.\f + \fr 29.24 \ft Maldição lançada em público contra quem soubesse de um crime e não contasse (Levítico 5:1).\f*
 \q1
 \v 25 Ter medo das pessoas é uma armadilha,
@@ -2737,19 +2737,19 @@
 \q2 Com certeza você sabe!
 \b
 \q1
-\v 5 Toda palavra de Deus é provada no fogo;
-\q2 ele é escudo para os que nele se refugiam.
+\v 5 Toda palavra de Deus é provada no fogo,
+\q2 e ele é escudo para os que nele se refugiam.
 \q1
 \v 6 Não acrescente nada às palavras dele,
 \q2 para que ele não repreenda você
 \q2 e você não passe por mentiroso.
 \b
 \q1
-\v 7 Duas coisas eu te peço;
+\v 7 Duas coisas eu te peço,
 \q2 não as negues a mim antes que eu morra:
 \q1
-\v 8 afasta de mim a falsidade e a palavra mentirosa;
-\q2 não me dês nem pobreza nem riqueza;
+\v 8 afasta de mim a falsidade e a palavra mentirosa,
+\q2 não me dês nem pobreza nem riqueza,
 \q2 dá-me o pão que me cabe,
 \q1
 \v 9 para que eu, farto, não te negue
@@ -2769,8 +2769,8 @@
 \v 12 Há uma geração que é pura aos seus próprios olhos,
 \q2 mas não se lavou da sua imundície.
 \q1
-\v 13 Há uma geração de olhos altivos:
-\q2 como ela ergue as pálpebras!
+\v 13 Há uma geração de olhos tão altivos,
+\q2 de pálpebras tão erguidas!
 \q1
 \v 14 Há uma geração que tem espadas por dentes
 \q2 e facas por presas,
@@ -2779,9 +2779,9 @@
 \b
 \q1
 \v 15 A sanguessuga tem duas filhas:
-\q2 “Dê!” e “Dê!”.
-\q2 Três coisas nunca se fartam;
-\q2 quatro nunca dizem “Basta”:
+\q2 “Dê!” e “Dê!”
+\q2 Três coisas nunca se fartam,
+\q2 e quatro nunca dizem “Basta”:
 \q1
 \v 16 o mundo dos mortos e o ventre estéril,
 \q2 a terra, que não se farta de água,
@@ -2802,13 +2802,13 @@
 \q2 o caminho do navio no meio do mar
 \q2 e o caminho do homem com a moça.
 \q1
-\v 20 Assim é o caminho da mulher adúltera:
-\q2 ela come, limpa a boca
+\v 20 Assim é o caminho da mulher adúltera,
+\q2 que come, limpa a boca
 \q2 e diz: “Não fiz nada de mau”.
 \b
 \q1
-\v 21 Debaixo de três coisas a terra treme,
-\q2 e debaixo de quatro ela não aguenta:
+\v 21 Três coisas fazem a terra tremer,
+\q2 e quatro ela não consegue suportar:
 \q1
 \v 22 o escravo quando se torna rei,
 \q2 o infame quando se farta de pão,
@@ -2834,7 +2834,7 @@
 \b
 \q1
 \v 29 Três seres têm belo passo,
-\q2 e quatro têm belo andar:
+\q2 e quatro, belo andar:
 \q1
 \v 30 o leão, o mais forte dos animais,
 \q2 que não recua diante de nada;
@@ -2865,8 +2865,8 @@
 \q2 não é para os reis beber vinho,
 \q2 nem é para os governantes a bebida forte,
 \q1
-\v 5 para que não bebam e se esqueçam do que foi decretado
-\q2 e torçam a causa de todos os aflitos.
+\v 5 para que, bebendo, não se esqueçam do que foi decretado
+\q2 nem torçam a causa de todos os aflitos.
 \q1
 \v 6 Deem bebida forte a quem está perecendo
 \q2 e vinho a quem tem a alma amargurada.
@@ -2894,21 +2894,21 @@
 \v 13 Procura lã e linho
 \q2 e com gosto trabalha com as mãos.
 \q1
-\v 14 É como os navios de um mercador:
-\q2 traz de longe o seu pão.
+\v 14 É como os navios de um mercador,
+\q2 e traz de longe o seu pão.
 \q1
 \v 15 Levanta-se quando ainda é noite,
 \q2 dá alimento à sua casa
 \q2 e a porção devida às suas criadas.
 \q1
-\v 16 Pensa num campo e o adquire;
-\q2 com o fruto das suas mãos planta uma vinha.
+\v 16 Pensa num campo e o adquire,
+\q2 e com o fruto das suas mãos planta uma vinha.
 \q1
 \v 17 Cinge de força a cintura
 \q2 e fortalece os braços.
 \q1
-\v 18 Percebe que o seu comércio vai bem;
-\q2 de noite a sua lâmpada não se apaga.
+\v 18 Percebe que o seu comércio vai bem,
+\q2 e de noite a sua lâmpada não se apaga.
 \q1
 \v 19 Estende as mãos para a roca,
 \q2 e as suas palmas seguram o fuso.
@@ -2917,10 +2917,10 @@
 \q2 e estende as mãos para o necessitado.
 \q1
 \v 21 Quando neva, não teme pela sua casa,
-\q2 porque toda a sua casa se veste de escarlate.
+\q2 porque todos ali se vestem de escarlate.
 \q1
-\v 22 Faz colchas para si;
-\q2 veste-se de linho fino e de púrpura.
+\v 22 Faz colchas para si
+\q2 e se veste de linho fino e de púrpura.
 \q1
 \v 23 O marido é conhecido às portas da cidade,
 \q2 quando se senta com os anciãos da terra.
@@ -2937,8 +2937,8 @@
 \v 27 Vigia o andamento da sua casa
 \q2 e não come o pão da preguiça.
 \q1
-\v 28 Os filhos se levantam e a chamam de feliz;
-\q2 o marido a elogia:
+\v 28 Os filhos se levantam e a chamam de feliz,
+\q2 e o marido a elogia:
 \q1
 \v 29 “Muitas mulheres agiram com valor,
 \q2 mas você supera todas elas”.
