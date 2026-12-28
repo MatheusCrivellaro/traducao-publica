@@ -80,7 +80,7 @@ rute 08-RUT Rute Ruth 0.1
 2reis 12-2KI 2_Reis 2Kgs 0.1
 1cronicas 13-1CH 1_Crônicas 1Chr -
 2cronicas 14-2CH 2_Crônicas 2Chr -
-esdras 15-EZR Esdras Ezra -
+esdras 15-EZR Esdras Ezra 0.1
 neemias 16-NEH Neemias Neh -
 ester 17-EST Ester Esth 0.1
 jo 18-JOB Jó Job -

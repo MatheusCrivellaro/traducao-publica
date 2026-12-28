@@ -131,7 +131,7 @@ Cada **sentido** tem uma tradução preferida. "Também" mostra onde o contexto 
 | מות יומת | terá de ser morto |
 | נכרתה מעמיה | será eliminado do seu povo |
 | סלה | *Selá* |
-| למנצח | Ao regente do coro |
+| למנצח | Para o mestre de música |
 | כי לעולם חסדו | porque o seu amor leal dura para sempre |
 
 ## Lugares, gente e natureza
