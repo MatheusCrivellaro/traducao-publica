@@ -73,8 +73,9 @@ Cada linha é um problema que apareceu e a regra que ficou.
 | Imagens viraram ideias gerais (Fp 2:25; 4:10) | Se a imagem se entende em português, ela fica |
 | Duas palavras gregas próximas receberam a mesma tradução e criaram ligação falsa (1Ts 4:11 e 5:13; 2Ts 2:8 e 3:2) | Comparar também palavras gregas **diferentes** que ficaram iguais em português |
 | Cartas irmãs repetem frases inteiras (Efésios e Colossenses; 1 e 2 Tessalonicenses; 1 e 2 Timóteo e Tito) | Traduzir com a carta irmã aberta e conferir as fórmulas no fim |
+| Em diálogo, a mesma pergunta ou resposta curta soa estranha se for literal demais (Jo 4:17; 14:22) | Ler as falas em voz alta e conferir quem fala |
 
-**Um limite importante.** As cartas são sobretudo argumento e instrução. Pouco do que fizemos foi testado em narrativa, parábola ou visão. Os primeiros capítulos de cada gênero novo devem ser tratados como piloto.
+**Um limite importante.** Já trabalhamos cartas e a narrativa de João. Falta testar as parábolas dos Sinóticos e as visões do Apocalipse. Os primeiros capítulos de cada gênero novo devem ser tratados como piloto.
 
 ---
 
@@ -148,7 +149,7 @@ A técnica se decide **no versículo**, pelo que está no grego. A tabela só av
 
 ## 5. Decisões que valem para o NT inteiro
 
-O [glossário](glossario.md) já cobre os termos das cartas de Paulo. Faltam palavras frequentes nos outros livros. **As propostas abaixo ainda não foram testadas em tradução.** Devem ser confirmadas no primeiro livro em que aparecerem e então passar para o glossário.
+O [glossário](glossario.md) já cobre os termos das cartas de Paulo e dos escritos de João. Faltam palavras frequentes nos outros livros. **As propostas abaixo ainda não foram testadas em tradução.** Devem ser confirmadas no primeiro livro em que aparecerem e então passar para o glossário.
 
 ### Termos
 
@@ -173,20 +174,22 @@ O [glossário](glossario.md) já cobre os termos das cartas de Paulo. Faltam pal
 | αἰώνιος | 69 | eterno | |
 | ᾅδης, γέεννα | 10; 12 | Hades, geena | Lugares diferentes; não juntar em "inferno". Nota na primeira vez |
 
-### Questões abertas, para decidir uma vez
+### Decisões para os Evangelhos
 
-Estas afetam muitos versículos. Devem ser apresentadas ao responsável pelo projeto **antes** do primeiro Evangelho.
+Tomadas em João. Valem para Mateus, Marcos, Lucas e Atos.
 
-| Questão | Opções | Recomendação |
-|---|---|---|
-| **Como as pessoas tratam Jesus** | "tu"; "você"; "o senhor" | "O senhor" para quem o respeita, "você" para adversários e parentes. "Tu" fica para oração. É o que um brasileiro faria |
-| **Κύριε** | "Senhor"; "senhor" | Minúscula quando quem fala só está sendo cortês; maiúscula quando o texto mostra fé. Nota onde a dúvida pesa |
-| **Ἀμὴν λέγω ὑμῖν** | "Em verdade…"; "Amém, eu digo a vocês"; "Eu garanto a vocês" | O uso é estranho também em grego, e isso conta a favor de "Amém". Seja qual for, igual sempre, e dobrado em João |
-| **Χριστός** | "Cristo"; "Messias" | "Cristo" sempre, com nota no primeiro uso como título em cada Evangelho |
-| **Υἱὸς τοῦ ἀνθρώπου** | "Filho do Homem" | Manter. É expressão semítica e título discutido. Nota |
-| **Ἰουδαῖοι em João** | "os judeus"; "as autoridades judaicas" | "Os judeus", com nota: muitas vezes designa líderes, não o povo. Sem interpretar no texto |
-| **Dinheiro, medidas e horas** | nome antigo; valor atual | Nome antigo no texto, equivalência em nota |
-| **Nomes** | tradicionais; mais próximos do grego | Forma corrente no Brasil (Tiago, João, Judas). Se o grego varia (Simão, Pedro, Cefas), variamos |
+| Questão | Decisão |
+|---|---|
+| **Como as pessoas tratam Jesus** | "O senhor" para quem fala com respeito: discípulos, quem pede ajuda, a multidão. "Você" para parentes, adversários e Pilatos |
+| **Como se fala com Deus** | "Tu", também nas orações de Jesus |
+| **Como Jesus fala com os outros** | "Você" e "vocês"; "o senhor" para autoridades, como Pilatos e o sumo sacerdote |
+| **Κύριε** | "Senhor" quando o texto mostra fé; "senhor" quando é só cortesia |
+| **Ἀμὴν λέγω ὑμῖν** | "Em verdade eu lhes digo", sempre igual; dobrado em João |
+| **Χριστός** | "Cristo" sempre, com nota no primeiro uso em cada Evangelho |
+| **Υἱὸς τοῦ ἀνθρώπου** | "Filho do Homem", com nota na primeira vez |
+| **Ἰουδαῖοι em João** | "Os judeus", com nota: muitas vezes são as autoridades, não o povo |
+| **Dinheiro, medidas e horas** | Nome antigo no texto, valor aproximado em nota |
+| **Nomes** | Forma corrente no Brasil (Tiago, João, Judas). Se o grego varia (Simão, Pedro, Cefas), variamos |
 
 ### Passagens repetidas
 
@@ -223,9 +226,7 @@ A numeração tradicional os conta, mas o texto-base não os traz: Mt 17:21; 18:
 | Trecho | No SBLGNT | Proposta |
 |---|---|---|
 | **Marcos 16:9-20** | No texto, entre colchetes duplos ⟦ ⟧. O "final curto" também aparece, junto do v. 8 | Traduzir entre colchetes, com título próprio e nota. Final curto em nota |
-| **João 7:53–8:11** | **Não está no texto.** O grego aparece só no aparato, pela edição Robinson-Pierpont | Traduzir do aparato, entre colchetes, com nota. É exceção ao texto-base e deve ser registrada, como a doxologia de Romanos |
-
-As duas propostas precisam da aprovação do responsável pelo projeto.
+| **João 7:53–8:11** | **Não está no texto.** O grego aparece só no aparato, pela edição Robinson-Pierpont | Feito: traduzido do aparato, entre colchetes, com nota. É exceção ao texto-base, como a doxologia de Romanos |
 
 ### Onde o SBLGNT surpreende
 
@@ -246,7 +247,7 @@ O aparato registra cerca de 550 pontos em que o SBLGNT se afasta do NA28 **[D]**
 | Ap 5:10 | "reinam" | "reinarão" |
 | Ap 15:3 | "Rei dos séculos" | "Rei das nações" |
 
-Em Mc 1:41, Jo 1:34 e Hb 2:9 o SBLGNT segue leituras com pouco apoio de outras edições. São casos para decidir com calma: seguir com nota ou abrir exceção.
+Em Mc 1:41, Jo 1:34 e Hb 2:9 o SBLGNT segue leituras com pouco apoio de outras edições. Em João seguimos o SBLGNT, com nota; os outros dois ficam para quando chegar a vez deles.
 
 **Outras variantes conhecidas, também com nota:** Mt 6:13 (final do Pai-Nosso); Mt 27:16 (Jesus Barrabás); Lc 2:14; 22:43-44; 23:34; Jo 1:18; At 20:28; Ef 1:1; 2Ts 2:13 ("primeiros frutos" ou "desde o princípio"); 1Tm 3:16; 1Pe 3:18 ("sofreu" ou "morreu"); Jd 5. Em 1Jo 5:7-8, o acréscimo sobre o Pai, a Palavra e o Espírito não está no SBLGNT nem no aparato; vale nota, porque muitos leitores o conhecem.
 
@@ -308,7 +309,7 @@ As técnicas são as da seção 3. Ao começar um livro, confirme e complete a f
 **João**
 - *Como o autor escreve:* Vocabulário pequeno e repetido: "crer" 98 vezes, "Pai" 136, "mundo" 78. Οὖν aparece 198 vezes, em geral só como sequência.
 - *Técnica de tradução:* Mesma palavra para o mesmo sentido. Οὖν conforme a função. Presente histórico no passado. Duplo sentido em nota.
-- *Passagens difíceis:* 1:14; 1:18; 1:34; 2:4; 3:3 (ἄνωθεν, "de novo" e "do alto"); 7:53–8:11; 21:15-17 (dois verbos para amar).
+- *Passagens difíceis:* Já traduzido. Ver [decisões](joao/decisoes.md).
 
 **Atos**
 - *Como o autor escreve:* Frase média de 25 palavras, muitos particípios e 421 palavras que só aparecem ali, várias de navegação e administração.
@@ -407,17 +408,17 @@ As técnicas são as da seção 3. Ao começar um livro, confirme e complete a f
 **1 João**
 - *Como o autor escreve:* Só 193 palavras de conteúdo diferentes. "Amar" e "amor" somam 46 usos, "conhecer" 25, "permanecer" 24.
 - *Técnica de tradução:* Mesma palavra para o mesmo sentido, sem trocar por sinônimo. Mesmos termos do Evangelho de João.
-- *Passagens difíceis:* 2:2 e 4:10 (ἱλασμός, a comparar com Rm 3:25); 3:6 e 3:9 (tensão com 1:8); 5:7-8; 5:18.
+- *Passagens difíceis:* Já traduzido. Ver [decisões](1joao/decisoes.md).
 
 **2 João**
 - *Como o autor escreve:* Vocabulário de 1 João: "verdade" 5 vezes, "mandamento" 4.
 - *Técnica de tradução:* Mesmos termos de 1 João.
-- *Passagens difíceis:* v. 1 ("senhora eleita": pessoa ou igreja).
+- *Passagens difíceis:* Já traduzido. Ver [decisões](2joao/decisoes.md).
 
 **3 João**
 - *Como o autor escreve:* Carta pessoal curta, com três nomes: Gaio, Diótrefes e Demétrio.
 - *Técnica de tradução:* Mesmos termos de 1 João. Deixar claro de quem se fala.
-- *Passagens difíceis:* v. 2 (fórmula comum de saudação em cartas).
+- *Passagens difíceis:* Já traduzido. Ver [decisões](3joao/decisoes.md).
 
 **Judas**
 - *Como o autor escreve:* A maior proporção de particípios do NT. Muitos exemplos em série. "Estes" aparece 9 vezes.
@@ -435,16 +436,13 @@ As técnicas são as da seção 3. Ao começar um livro, confirme e complete a f
 
 ## 8. Ordem sugerida
 
-As treze cartas de Paulo estão traduzidas. O que falta, começando pelo que está mais perto do que já sabemos:
+As treze cartas de Paulo, o Evangelho e as três cartas de João estão traduzidos. O que falta, começando pelo que está mais perto do que já sabemos:
 
 | Etapa | Livros | Por quê |
 |---|---|---|
-| 1. João | 1–3 João, depois o Evangelho | Grego simples; fixa as palavras-guia antes do livro maior |
-| 2. Narrativa | Marcos, Mateus, Lucas, Atos | Marcos primeiro: boa parte dele reaparece nos outros dois |
-| 3. Gerais | Tiago, 1 Pedro, Judas, 2 Pedro, Hebreus | Vocabulário mais raro |
-| 4. Final | Apocalipse | Retoma imagens de quase todos os outros |
-
-Se a prioridade for ter logo algo para leitores novos, Marcos pode vir primeiro. As questões abertas da seção 5 precisam ser decididas antes do primeiro Evangelho.
+| 1. Narrativa | Marcos, Mateus, Lucas, Atos | Marcos primeiro: boa parte dele reaparece nos outros dois |
+| 2. Gerais | Tiago, 1 Pedro, Judas, 2 Pedro, Hebreus | Vocabulário mais raro |
+| 3. Final | Apocalipse | Retoma imagens de quase todos os outros |
 
 ---
 

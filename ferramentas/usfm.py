@@ -40,6 +40,8 @@ LIVROS = {
               "sblgnt": "2John", "aparato": "2 John", "macula": "2JN", "numero": 63},
     "3joao": {"usfm": RAIZ / "usfm/65-3JN.usfm", "nome": "3 João", "versao": "0.1",
               "sblgnt": "3John", "aparato": "3 John", "macula": "3JN", "numero": 64},
+    "joao": {"usfm": RAIZ / "usfm/44-JHN.usfm", "nome": "João", "versao": "0.1",
+             "sblgnt": "John", "aparato": "John", "macula": "JHN", "numero": 43},
 }
 BLOCOS = {"p", "m", "q1", "q2"}
 CABECALHO = {"id", "usfm", "ide", "h", "toc1", "toc2", "toc3", "mt1", "mt2"}

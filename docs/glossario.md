@@ -1,6 +1,6 @@
 # Glossário do Novo Testamento
 
-Vale para todos os livros. Cada **sentido** do grego tem uma tradução preferida, definida a partir do grego e dos domínios de Louw-Nida (L&N). "Também" mostra onde o contexto pede outra palavra, com o livro: **Rm** (Romanos), **1Co** e **2Co** (Coríntios), **Gl** (Gálatas), **Ef** (Efésios), **Fp** (Filipenses), **Cl** (Colossenses), **1Ts** e **2Ts** (1 e 2 Tessalonicenses), **1Tm** e **2Tm** (1 e 2 Timóteo), **Tt** (Tito), **Fm** (Filemom), **1Jo**, **2Jo** e **3Jo** (1, 2 e 3 João).
+Vale para todos os livros. Cada **sentido** do grego tem uma tradução preferida, definida a partir do grego e dos domínios de Louw-Nida (L&N). "Também" mostra onde o contexto pede outra palavra, com o livro: **Rm** (Romanos), **1Co** e **2Co** (Coríntios), **Gl** (Gálatas), **Ef** (Efésios), **Fp** (Filipenses), **Cl** (Colossenses), **1Ts** e **2Ts** (1 e 2 Tessalonicenses), **1Tm** e **2Tm** (1 e 2 Timóteo), **Tt** (Tito), **Fm** (Filemom), **1Jo**, **2Jo** e **3Jo** (1, 2 e 3 João), **Jo** (João).
 
 Até aqui cobre os termos desses livros. As propostas para os próximos estão no [guia](guia-novo-testamento.md) e passam para cá quando forem usadas. Se um livro novo precisar de outra tradução, ela entra em "Também", com o motivo.
 
@@ -128,25 +128,38 @@ Até aqui cobre os termos desses livros. As propostas para os próximos estão n
 | ἅρπαξ | assaltante | | "Ladrão" fica para κλέπτης |
 | ἰδιώτης | não iniciado | | Nota em 1Co 14:16 |
 
-## Palavras das cartas de João
+## Evangelho e cartas de João
 
 | Grego | Tradução | Também | Motivo |
 |---|---|---|---|
-| λόγος (de Cristo) | Palavra | | 1Jo 1:1 |
-| μένω | permanecer | | Repetido sempre que o português aceita |
-| σκοτία, σκότος | escuridão | trevas nas cartas de Paulo | Palavra de uso comum, ao lado de "luz" |
-| παράκλητος | Defensor | | Nota em 1Jo 2:1 |
+| λόγος (de Cristo) | Palavra | | Jo 1:1, 14; 1Jo 1:1. Nota: "Verbo" |
+| μένω | permanecer | ficar, estar hospedado (Jo 1:38-39; 2:12; 4:40) | Repetido sempre que o português aceita |
+| σκοτία, σκότος | escuridão | "trevas" em algumas cartas de Paulo | Palavra de uso comum, ao lado de "luz" |
+| παράκλητος | Defensor | | Nota em Jo 14:16 e 1Jo 2:1 |
 | ἱλασμός | expiação | | Mesma família de ἱλαστήριον. Nota em 1Jo 2:2 |
-| μονογενής | único | | 1Jo 4:9 |
+| μονογενής | único | | "Filho único" |
 | ὁ πονηρός | o Maligno | | |
 | χρῖσμα | unção | | Nota em 1Jo 2:20 |
 | τεκνία; παιδία | filhinhos; filhos | | Palavras diferentes ficam diferentes |
 | ἐν τούτῳ | é assim que | é nisto que | Fórmula que se repete em 1 João |
+| σημεῖον | sinal | | Em João, nunca "milagre" |
+| ὑψόω | levantar | | Jo 3:14; 8:28; 12:32-34. Nota: também "exaltar" |
+| ἄρχων | líder; governante | | Líderes dos judeus; "governante deste mundo" |
+| ἀρχιερεύς | sumo sacerdote | "chefes dos sacerdotes", no plural | |
+| γραμματεύς | escriba | | |
+| ὑπηρέτης | guarda | | |
+| ἱερόν, ναός | templo | | Nota em Jo 2:19 |
+| ἀποσυνάγωγος | expulso da sinagoga | | |
+| παροιμία | comparação | | |
+| λῃστής | assaltante | | "Ladrão" fica para κλέπτης |
+| ὑγιής | são | | |
 
 ## Expressões
 
 | Grego | Tradução | Motivo |
 |---|---|---|
+| ἀμὴν ἀμὴν λέγω ὑμῖν | Em verdade, em verdade eu lhes digo | Sempre igual; com uma só pessoa, "eu lhe digo" |
+| υἱὸς τοῦ ἀνθρώπου | Filho do Homem | Título. Nota em Jo 1:51 |
 | μὴ γένοιτο | Longe disso! | Curto e enfático como no grego; o literal é "que não aconteça!" |
 | τί οὖν ἐροῦμεν; | O que diremos, então? | Fórmula repetida, sempre igual |
 | ἢ ἀγνοεῖτε; | Ou vocês não sabem…? | |
