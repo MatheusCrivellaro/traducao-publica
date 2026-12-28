@@ -119,3 +119,7 @@ O método foi testado em livros de estilos e épocas diferentes. Jonas, Isaías 
 | **1 Crônicas** | Nome com grafia diferente em outro livro fica como está no hebraico daquele livro. Em genealogia, "Estes são" abre a lista e "Esses são" fecha |
 | **Cântico dos Cânticos** | Quando a voz muda no meio do versículo, o título de quem fala entra ali, sempre depois de ponto |
 | **Oseias** | Nota de "hebraico incerto" diz qual palavra é incerta ou dá a outra leitura |
+| **Provérbios** | Provérbio repetido sai igual. *Naval* é "infame", *kesil* é "tolo" e *beliya'al* é "perverso", para não se misturarem |
+| **Jó** | Quando alguém cita outra pessoa sem verbo de fala, o verbo entra, com nota, se quem só ouve não perceberia a citação |
+| **Joel, Obadias, Sofonias** | Oráculo sem fórmula fica sem aspas; com "declara o SENHOR" ou "o SENHOR falou", leva aspas |
+| **Miqueias, Naum, Habacuque** | Quando o hebraico só diz "você" ou "ele", o nome entra se o ouvinte se perderia, com nota. *Mishpat* sozinho pode ser "justiça" quando "praticar o direito" soaria como advocacia |

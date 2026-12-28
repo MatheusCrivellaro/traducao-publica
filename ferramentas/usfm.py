@@ -85,7 +85,7 @@ neemias 16-NEH Neemias Neh 0.1
 ester 17-EST Ester Esth 0.1
 jo 18-JOB Jó Job -
 salmos 19-PSA Salmos Ps -
-proverbios 20-PRO Provérbios Prov -
+proverbios 20-PRO Provérbios Prov 0.1
 eclesiastes 21-ECC Eclesiastes Eccl 0.3
 cantico 22-SNG Cântico_dos_Cânticos Song 0.1
 isaias 23-ISA Isaías Isa 0.3
