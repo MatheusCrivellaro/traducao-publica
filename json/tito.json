@@ -1,6 +1,6 @@
 {
  "traducao": "Tradução Pública",
- "versao": "0.1",
+ "versao": "0.2",
  "licenca": "CC0 1.0",
  "idioma": "pt-BR",
  "livro": "Tito",
@@ -18,14 +18,14 @@
   {
    "capitulo": 1,
    "versiculo": 2,
-   "texto": "na esperança da vida eterna. Deus, que não mente, prometeu essa vida antes dos tempos eternos,",
+   "texto": "na esperança da vida eterna, prometida antes dos tempos eternos por Deus, que não mente.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 3,
-   "texto": "mas, no tempo próprio, manifestou a sua palavra na proclamação que me foi confiada por ordem de Deus, nosso Salvador.",
+   "texto": "No tempo próprio, ele manifestou a sua palavra por meio da proclamação que me foi confiada por ordem de Deus, nosso Salvador.",
    "notas": [],
    "referencias": []
   },
@@ -39,7 +39,7 @@
   {
    "capitulo": 1,
    "versiculo": 5,
-   "texto": "Foi por esta razão que deixei você em Creta: para que você pusesse em ordem o que faltava e nomeasse presbíteros em cada cidade, como lhe ordenei:",
+   "texto": "Deixei você em Creta para que pusesse em ordem o que faltava e nomeasse presbíteros em cada cidade, como lhe ordenei.",
    "notas": [
     "Gr.: presbyteros, “mais velho”, título dos líderes da igreja. No versículo 7 eles são chamados de supervisores."
    ],
@@ -48,7 +48,7 @@
   {
    "capitulo": 1,
    "versiculo": 6,
-   "texto": "alguém que seja sem culpa, homem de uma só mulher, com filhos que creem e que não sejam acusados de vida desregrada nem rebeldes.",
+   "texto": "Cada um deles deve ser sem culpa, homem de uma só mulher, com filhos que creem e que não sejam acusados de vida desregrada nem de rebeldia.",
    "notas": [
     "Ou: filhos fiéis"
    ],
@@ -57,7 +57,7 @@
   {
    "capitulo": 1,
    "versiculo": 7,
-   "texto": "Pois é preciso que o supervisor seja sem culpa, como administrador de Deus, não teimoso, não irritadiço, não dado ao vinho, não violento, não dado ao lucro desonesto.",
+   "texto": "Porque o supervisor, como administrador de Deus, precisa ser sem culpa. Não pode ser teimoso, irritadiço, dado ao vinho, violento nem ávido por lucro desonesto,",
    "notas": [
     "Gr.: episkopos, palavra de onde vem “bispo”."
    ],
@@ -66,28 +66,28 @@
   {
    "capitulo": 1,
    "versiculo": 8,
-   "texto": "Em vez disso, seja hospitaleiro, amigo do bem, sensato, justo, santo, com domínio de si.",
+   "texto": "mas hospitaleiro, amigo do bem, sensato, justo, santo e com domínio de si.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 9,
-   "texto": "Deve se segurar na palavra digna de confiança, conforme foi ensinada, para poder tanto encorajar com o ensino sadio como repreender os que falam contra esse ensino.",
+   "texto": "Deve se manter firme na palavra digna de confiança, tal como foi ensinada, para poder tanto encorajar outros com o ensino sadio como repreender os que falam contra ele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 10,
-   "texto": "Porque há muitos rebeldes, que falam coisas inúteis e enganam, principalmente os da circuncisão.",
+   "texto": "Pois há muitos rebeldes que falam coisas inúteis e enganam os outros, principalmente entre os da circuncisão.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 11,
-   "texto": "É preciso fazê-los calar a boca, porque transtornam casas inteiras, ensinando o que não devem, por lucro desonesto.",
+   "texto": "É preciso fazê-los calar, porque transtornam casas inteiras, ensinando, por lucro desonesto, o que não devem.",
    "notas": [],
    "referencias": []
   },
@@ -103,35 +103,35 @@
   {
    "capitulo": 1,
    "versiculo": 13,
-   "texto": "Esse testemunho é verdadeiro. Por essa razão, repreenda-os com severidade, para que sejam sadios na fé,",
+   "texto": "Esse testemunho é verdadeiro. Por isso, repreenda-os com severidade, para que sejam sadios na fé",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 14,
-   "texto": "sem se ocupar com mitos judaicos nem com mandamentos de homens que dão as costas à verdade.",
+   "texto": "e não se ocupem com mitos judaicos nem com mandamentos de homens que dão as costas à verdade.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 15,
-   "texto": "Para os puros, todas as coisas são puras; mas, para os contaminados e os que não creem, nada é puro. Pelo contrário, até a mente e a consciência deles estão contaminadas.",
+   "texto": "Para os puros, tudo é puro, mas, para os contaminados e os que não creem, nada é puro. Pelo contrário, até a mente e a consciência deles estão contaminadas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 16,
-   "texto": "Afirmam conhecer Deus, mas o negam com as obras: são detestáveis, desobedientes e reprovados para toda boa obra.",
+   "texto": "Afirmam conhecer Deus, mas o negam com as obras. São detestáveis, desobedientes e reprovados para toda boa obra.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 1,
-   "texto": "Mas você, fale o que está de acordo com o ensino sadio.",
+   "texto": "Você, porém, fale o que está de acordo com o ensino sadio.",
    "notas": [],
    "referencias": []
   },
@@ -145,14 +145,14 @@
   {
    "capitulo": 2,
    "versiculo": 3,
-   "texto": "Do mesmo modo, que as mulheres mais velhas tenham uma conduta santa, não sejam difamadoras nem escravas de muito vinho, e ensinem o que é bom.",
+   "texto": "Do mesmo modo, que as mulheres mais velhas tenham uma conduta santa, sem ser difamadoras nem escravas de muito vinho. Que ensinem o que é bom,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 4,
-   "texto": "Isso é para que ensinem as mais jovens a ter bom senso, a amar o marido e os filhos,",
+   "texto": "para que levem as mais jovens a ter bom senso, a amar o marido e os filhos,",
    "notas": [],
    "referencias": []
   },
@@ -166,7 +166,7 @@
   {
    "capitulo": 2,
    "versiculo": 6,
-   "texto": "Do mesmo modo, encoraje os mais jovens a serem sensatos.",
+   "texto": "Encoraje também os mais jovens a serem sensatos.",
    "notas": [],
    "referencias": []
   },
@@ -187,35 +187,35 @@
   {
    "capitulo": 2,
    "versiculo": 9,
-   "texto": "Que os escravos se sujeitem em tudo aos seus senhores, sejam agradáveis, não respondam",
+   "texto": "Que os escravos se sujeitem em tudo aos seus senhores e procurem agradá-los, sem lhes responder",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 10,
-   "texto": "nem furtem, mas mostrem uma fidelidade completa e boa, para que em tudo enfeitem o ensino de Deus, nosso Salvador.",
+   "texto": "nem furtar, mas mostrando uma fidelidade completa e boa, para que em tudo embelezem o ensino de Deus, nosso Salvador.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 11,
-   "texto": "Porque a graça de Deus se manifestou, trazendo salvação a todas as pessoas.",
+   "texto": "Porque a graça de Deus se manifestou, trazendo salvação a todas as pessoas",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 12,
-   "texto": "Ela nos educa para que, negando a impiedade e os desejos deste mundo, vivamos neste tempo de agora com bom senso, justiça e piedade,",
+   "texto": "e nos educando para que, renunciando à impiedade e aos desejos deste mundo, vivamos no tempo de agora com bom senso, justiça e piedade,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 13,
-   "texto": "aguardando a bendita esperança e a manifestação da glória do nosso grande Deus e Salvador, Jesus Cristo.",
+   "texto": "enquanto aguardamos a bendita esperança e a manifestação da glória do nosso grande Deus e Salvador, Jesus Cristo.",
    "notas": [
     "Ou: do grande Deus e do nosso Salvador, Jesus Cristo"
    ],
@@ -240,21 +240,21 @@
   {
    "capitulo": 3,
    "versiculo": 1,
-   "texto": "Lembre-lhes que se sujeitem aos governos e às autoridades, que obedeçam e estejam prontos para toda boa obra.",
+   "texto": "Lembre-lhes que se sujeitem aos governos e às autoridades, sejam obedientes e estejam prontos para toda boa obra.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 2,
-   "texto": "Que não difamem ninguém, sejam avessos a brigas e bondosos e mostrem toda mansidão com todas as pessoas.",
+   "texto": "Que não difamem ninguém nem sejam dados a brigas, mas sejam bondosos e mostrem toda a mansidão com todas as pessoas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 3,
-   "texto": "Porque antes nós também éramos insensatos, desobedientes, enganados, escravos de desejos e prazeres de todo tipo, vivendo na maldade e na inveja, odiados e odiando uns aos outros.",
+   "texto": "Pois nós também já fomos insensatos, desobedientes, enganados, escravos de desejos e prazeres de todo tipo. Vivíamos na maldade e na inveja, éramos odiados e odiávamos uns aos outros.",
    "notas": [],
    "referencias": []
   },
@@ -268,14 +268,14 @@
   {
    "capitulo": 3,
    "versiculo": 5,
-   "texto": "ele nos salvou, não por obras de justiça que nós tivéssemos feito, mas segundo a sua misericórdia, por meio do banho do novo nascimento e da renovação do Espírito Santo.",
+   "texto": "ele nos salvou, não por obras de justiça que tivéssemos feito, mas segundo a sua misericórdia, por meio do banho do novo nascimento e da renovação do Espírito Santo,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 6,
-   "texto": "Deus derramou o Espírito ricamente sobre nós por meio de Jesus Cristo, nosso Salvador,",
+   "texto": "que ele derramou ricamente sobre nós por meio de Jesus Cristo, nosso Salvador,",
    "notas": [],
    "referencias": []
   },
@@ -289,35 +289,35 @@
   {
    "capitulo": 3,
    "versiculo": 8,
-   "texto": "Esta palavra é digna de confiança. E quero que você afirme essas coisas com certeza, para que os que creem em Deus tenham o cuidado de se dedicar às boas obras. Tudo isso é bom e útil para as pessoas.",
+   "texto": "Esta palavra é digna de confiança. Quero que você insista nessas coisas com firmeza, para que os que creem em Deus tenham o cuidado de se dedicar às boas obras. Tudo isso é bom e útil para as pessoas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 9,
-   "texto": "Mas evite discussões tolas, genealogias, rivalidades e brigas sobre a lei, porque são sem utilidade e vazias.",
+   "texto": "Evite, porém, discussões tolas, genealogias, rivalidades e brigas sobre a lei, porque são inúteis e vazias.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 10,
-   "texto": "Depois de aconselhar uma e duas vezes quem provoca divisões, afaste-se dele,",
+   "texto": "Quem provoca divisões, aconselhe uma vez e mais outra. Depois disso, afaste-se dele,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 11,
-   "texto": "sabendo que essa pessoa está pervertida e vive pecando, condenada por si mesma.",
+   "texto": "pois você sabe que uma pessoa assim está pervertida e vive pecando, condenada por si mesma.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 12,
-   "texto": "Quando eu lhe enviar Ártemas ou Tíquico, esforce-se para vir me encontrar em Nicópolis, porque decidi passar o inverno lá.",
+   "texto": "Faça o possível para me encontrar em Nicópolis quando eu lhe enviar Ártemas ou Tíquico, porque é lá que decidi passar o inverno.",
    "notas": [],
    "referencias": []
   },
@@ -331,7 +331,7 @@
   {
    "capitulo": 3,
    "versiculo": 14,
-   "texto": "E que também os nossos aprendam a se dedicar às boas obras, para atender às necessidades urgentes, a fim de não ficarem sem fruto.",
+   "texto": "E que os nossos também aprendam a se dedicar às boas obras, atendendo às necessidades urgentes, para não ficarem sem fruto.",
    "notas": [],
    "referencias": []
   },

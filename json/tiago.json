@@ -1,6 +1,6 @@
 {
  "traducao": "Tradução Pública",
- "versao": "0.1",
+ "versao": "0.2",
  "licenca": "CC0 1.0",
  "idioma": "pt-BR",
  "livro": "Tiago",
@@ -9,7 +9,7 @@
   {
    "capitulo": 1,
    "versiculo": 1,
-   "texto": "Tiago, escravo de Deus e do Senhor Jesus Cristo, às doze tribos espalhadas pelo mundo: saudações.",
+   "texto": "Tiago, escravo de Deus e do Senhor Jesus Cristo, às doze tribos espalhadas pelo mundo, saudações.",
    "notas": [
     "Gr.: na Diáspora"
    ],
@@ -41,7 +41,7 @@
   {
    "capitulo": 1,
    "versiculo": 5,
-   "texto": "Mas, se falta sabedoria a algum de vocês, peça a Deus, que dá a todos com generosidade e sem censurar, e ela lhe será dada.",
+   "texto": "Se falta sabedoria a algum de vocês, peça a Deus, que dá a todos com generosidade e sem censurar, e ela lhe será dada.",
    "notas": [
     "Ou: com simplicidade"
    ],
@@ -50,21 +50,21 @@
   {
    "capitulo": 1,
    "versiculo": 6,
-   "texto": "Peça, porém, com fé, sem duvidar. Pois quem duvida é como a onda do mar, levada e agitada pelo vento.",
+   "texto": "Mas peça com fé, sem duvidar, porque quem duvida é como a onda do mar, levada e agitada pelo vento.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 7,
-   "texto": "De fato, não pense essa pessoa que vai receber alguma coisa do Senhor:",
+   "texto": "Que essa pessoa não pense que vai receber alguma coisa do Senhor,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 8,
-   "texto": "é alguém de mente dividida, instável em todos os seus caminhos.",
+   "texto": "sendo alguém de mente dividida, instável em todos os seus caminhos.",
    "notas": [],
    "referencias": []
   },
@@ -85,7 +85,7 @@
   {
    "capitulo": 1,
    "versiculo": 11,
-   "texto": "Pois o sol se levanta com o seu calor e seca a erva. A flor cai, e a beleza da sua aparência se perde. Assim também o rico murchará no meio dos seus negócios.",
+   "texto": "Pois o sol se levanta com o seu calor e seca a erva, a flor cai, e a beleza da sua aparência se perde. Assim também o rico murchará no meio dos seus negócios.",
    "notas": [],
    "referencias": [
     "Isaías 40:6-7"
@@ -94,7 +94,7 @@
   {
    "capitulo": 1,
    "versiculo": 12,
-   "texto": "Feliz é a pessoa que persevera na provação, pois, quando for aprovada, receberá a coroa da vida, que Deus prometeu aos que o amam.",
+   "texto": "Feliz é quem persevera na provação, porque receberá, depois de aprovado, a coroa da vida, que Deus prometeu aos que o amam.",
    "notas": [
     "Gr.: que ele"
    ],
@@ -103,7 +103,7 @@
   {
    "capitulo": 1,
    "versiculo": 13,
-   "texto": "Ninguém, quando for tentado, diga: “A minha tentação vem de Deus”. Pois Deus não pode ser tentado pelo mal, e ele mesmo não tenta ninguém.",
+   "texto": "Ninguém, ao ser tentado, diga: “A minha tentação vem de Deus”, porque Deus não pode ser tentado pelo mal, e ele mesmo não tenta ninguém.",
    "notas": [],
    "referencias": []
   },
@@ -175,7 +175,7 @@
   {
    "capitulo": 1,
    "versiculo": 23,
-   "texto": "Porque, se alguém é ouvinte da palavra e não praticante, é como quem observa o próprio rosto num espelho:",
+   "texto": "Porque quem é ouvinte da palavra, e não praticante, é como alguém que observa o próprio rosto num espelho,",
    "notas": [
     "Gr.: o rosto do seu nascimento"
    ],
@@ -191,14 +191,14 @@
   {
    "capitulo": 1,
    "versiculo": 25,
-   "texto": "Mas quem olha com atenção para a lei perfeita, a lei da liberdade, e nela permanece, não como ouvinte que esquece, mas como praticante que age, esse será feliz no que fizer.",
+   "texto": "Mas quem olha com atenção para a lei perfeita, a lei da liberdade, e nela permanece, não como ouvinte que esquece, mas como praticante que age, será feliz no que fizer.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 26,
-   "texto": "Se alguém pensa que é religioso sem pôr freio na sua língua, mas enganando o próprio coração, a religião dele é inútil.",
+   "texto": "Se alguém pensa que é religioso, mas não põe freio na língua e engana o próprio coração, a sua religião é inútil.",
    "notas": [],
    "referencias": []
   },
@@ -221,7 +221,7 @@
   {
    "capitulo": 2,
    "versiculo": 2,
-   "texto": "Pois suponham que entre na sua reunião um homem com anel de ouro e roupa luxuosa, e entre também um pobre com roupa suja.",
+   "texto": "Suponham que entre na sua reunião um homem com anel de ouro e roupa luxuosa, e entre também um pobre com roupa suja.",
    "notas": [
     "Gr.: sinagoga"
    ],
@@ -230,14 +230,14 @@
   {
    "capitulo": 2,
    "versiculo": 3,
-   "texto": "Suponham também que vocês deem atenção ao que está com a roupa luxuosa e digam: “Sente-se aqui, neste bom lugar”, mas digam ao pobre: “Você, fique em pé”, ou: “Sente-se ali, abaixo do apoio dos meus pés”.",
+   "texto": "Se vocês dão atenção ao que está bem vestido e lhe dizem: “Sente-se aqui, neste bom lugar”, mas dizem ao pobre: “Você, fique em pé”, ou: “Sente-se ali, abaixo do apoio dos meus pés”,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 4,
-   "texto": "Nesse caso, vocês não fizeram diferença entre vocês mesmos e não se tornaram juízes com maus pensamentos?",
+   "texto": "não estão fazendo diferença entre vocês mesmos e se tornando juízes com maus pensamentos?",
    "notas": [],
    "referencias": []
   },
@@ -301,14 +301,14 @@
   {
    "capitulo": 2,
    "versiculo": 12,
-   "texto": "Falem e ajam assim: como quem será julgado pela lei da liberdade.",
+   "texto": "Falem e ajam como quem será julgado pela lei da liberdade,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 13,
-   "texto": "Pois o julgamento será sem misericórdia para quem não teve misericórdia. A misericórdia triunfa sobre o julgamento.",
+   "texto": "porque o julgamento será sem misericórdia para quem não teve misericórdia. A misericórdia triunfa sobre o julgamento.",
    "notas": [],
    "referencias": []
   },
@@ -329,14 +329,14 @@
   {
    "capitulo": 2,
    "versiculo": 16,
-   "texto": "e alguém de vocês lhes diz: “Vão em paz, aqueçam-se e comam bem”, mas não lhes dá o que é necessário para o corpo, de que adianta?",
+   "texto": "e um de vocês lhes diz: “Vão em paz, aqueçam-se e comam bem”, mas não lhes dá aquilo de que o corpo precisa, de que adianta?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 17,
-   "texto": "Assim também a fé, se não tem obras, por si só está morta.",
+   "texto": "Assim também a fé, por si só, se não tem obras, está morta.",
    "notas": [],
    "referencias": []
   },
@@ -377,7 +377,7 @@
   {
    "capitulo": 2,
    "versiculo": 22,
-   "texto": "Você vê que a fé agia junto com as obras dele e que, pelas obras, a fé foi completada.",
+   "texto": "Você vê que a fé agia junto com as obras dele e que foi por elas que a fé se completou.",
    "notas": [],
    "referencias": []
   },
@@ -401,7 +401,7 @@
   {
    "capitulo": 2,
    "versiculo": 25,
-   "texto": "Do mesmo modo também a prostituta Raabe: não foi pelas obras que ela foi justificada, quando recebeu os mensageiros e os fez sair por outro caminho?",
+   "texto": "Do mesmo modo, não foi pelas obras que a prostituta Raabe foi justificada, ao receber os mensageiros e fazê-los sair por outro caminho?",
    "notas": [],
    "referencias": [
     "Josué 2:1-21"
@@ -417,7 +417,7 @@
   {
    "capitulo": 3,
    "versiculo": 1,
-   "texto": "Meus irmãos, que não sejam muitos entre vocês os que se tornam mestres, pois vocês sabem que nós receberemos um julgamento mais severo.",
+   "texto": "Meus irmãos, que não sejam muitos entre vocês os que se tornam mestres, pois sabem que nós seremos julgados com mais rigor.",
    "notas": [],
    "referencias": []
   },
@@ -431,14 +431,14 @@
   {
    "capitulo": 3,
    "versiculo": 3,
-   "texto": "Se pomos freios na boca dos cavalos para que nos obedeçam, dirigimos também o corpo inteiro deles.",
+   "texto": "Quando pomos freio na boca dos cavalos para que nos obedeçam, dirigimos também o corpo inteiro deles.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 4,
-   "texto": "Vejam também os navios: são tão grandes e levados por ventos fortes, mas são dirigidos por um leme muito pequeno para onde o piloto quer.",
+   "texto": "Vejam também os navios, que são tão grandes e levados por ventos fortes, mas um leme muito pequeno os dirige para onde o piloto quer.",
    "notas": [],
    "referencias": []
   },
@@ -452,7 +452,7 @@
   {
    "capitulo": 3,
    "versiculo": 6,
-   "texto": "Também a língua é um fogo. É o mundo da injustiça no meio dos membros do nosso corpo. Ela mancha o corpo inteiro, incendeia o curso da vida e é incendiada pelo inferno.",
+   "texto": "Também a língua é um fogo, o mundo da injustiça no meio dos membros do nosso corpo. Ela mancha o corpo inteiro, incendeia o curso da vida e é ela mesma incendiada pelo inferno.",
    "notas": [
     "Gr.: a roda do nascimento",
     "Gr.: Geena"
@@ -462,7 +462,7 @@
   {
    "capitulo": 3,
    "versiculo": 7,
-   "texto": "Pois toda espécie de feras, aves, répteis e animais do mar se doma e foi domada pela espécie humana,",
+   "texto": "Pois toda espécie de feras, aves, répteis e animais do mar é domada e já foi domada pela espécie humana,",
    "notas": [],
    "referencias": []
   },
@@ -506,7 +506,7 @@
   {
    "capitulo": 3,
    "versiculo": 13,
-   "texto": "Quem é sábio e tem entendimento entre vocês? Que mostre, pela sua boa conduta, as suas obras, com a mansidão da sabedoria.",
+   "texto": "Quem entre vocês é sábio e tem entendimento? Que mostre as suas obras pela boa conduta, com a mansidão que vem da sabedoria.",
    "notas": [],
    "referencias": []
   },
@@ -520,21 +520,21 @@
   {
    "capitulo": 3,
    "versiculo": 15,
-   "texto": "Essa sabedoria não é a que desce do alto. Ela é terrena, natural, demoníaca.",
+   "texto": "Essa sabedoria não desce do alto, mas é terrena, natural, demoníaca.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 16,
-   "texto": "Pois, onde há inveja e egoísmo, aí há desordem e todo tipo de coisa má.",
+   "texto": "Pois, onde há inveja e egoísmo, há também desordem e todo tipo de coisa má.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 17,
-   "texto": "Mas a sabedoria que vem do alto é, em primeiro lugar, pura; depois é pacífica, gentil, aberta a ouvir, cheia de misericórdia e de bons frutos, sem favoritismo e sem hipocrisia.",
+   "texto": "Já a sabedoria que vem do alto é, antes de tudo, pura, e depois pacífica, gentil, aberta a ouvir, cheia de misericórdia e de bons frutos, sem favoritismo e sem hipocrisia.",
    "notas": [],
    "referencias": []
   },
@@ -557,14 +557,14 @@
   {
    "capitulo": 4,
    "versiculo": 2,
-   "texto": "Vocês desejam e não têm. Matam e invejam, e não conseguem obter. Brigam e fazem guerra. Não têm, porque não pedem.",
+   "texto": "Vocês desejam e não têm. Matam e invejam, mas não conseguem obter. Brigam e fazem guerra. Não têm porque não pedem",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 3,
-   "texto": "Pedem e não recebem, porque pedem mal, para gastar nos seus prazeres.",
+   "texto": "e, quando pedem, não recebem, porque pedem mal, para gastar nos seus prazeres.",
    "notas": [],
    "referencias": []
   },
@@ -598,14 +598,14 @@
   {
    "capitulo": 4,
    "versiculo": 7,
-   "texto": "Portanto, sujeitem-se a Deus. Mas resistam ao Diabo, e ele fugirá de vocês.",
+   "texto": "Portanto, sujeitem-se a Deus. Resistam ao Diabo, e ele fugirá de vocês.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 8,
-   "texto": "Aproximem-se de Deus, e ele se aproximará de vocês. Limpem as mãos, pecadores! Purifiquem o coração, vocês de mente dividida!",
+   "texto": "Aproximem-se de Deus, e ele se aproximará de vocês. Limpem as mãos, pecadores, e purifiquem o coração, vocês de mente dividida!",
    "notas": [],
    "referencias": []
   },
@@ -626,14 +626,14 @@
   {
    "capitulo": 4,
    "versiculo": 11,
-   "texto": "Irmãos, não falem mal uns dos outros. Quem fala mal do irmão ou julga o seu irmão fala mal da lei e julga a lei. Mas, se você julga a lei, não é praticante da lei, mas juiz.",
+   "texto": "Irmãos, não falem mal uns dos outros. Quem fala mal do irmão ou o julga fala mal da lei e julga a lei. E, se você julga a lei, já não é praticante dela, mas juiz.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 12,
-   "texto": "O legislador e juiz é um só, aquele que pode salvar e destruir. Mas quem é você, que julga o próximo?",
+   "texto": "Há um só legislador e juiz, aquele que pode salvar e destruir. E você, quem é para julgar o próximo?",
    "notas": [],
    "referencias": []
   },
@@ -661,35 +661,35 @@
   {
    "capitulo": 4,
    "versiculo": 16,
-   "texto": "Mas agora vocês se orgulham da sua arrogância. Todo orgulho desse tipo é mau.",
+   "texto": "Mas o que vocês fazem é se orgulhar da sua arrogância, e todo orgulho desse tipo é mau.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 17,
-   "texto": "Portanto, para quem sabe fazer o bem e não faz, isso é pecado.",
+   "texto": "Portanto, quem sabe fazer o bem e não o faz comete pecado.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 1,
-   "texto": "Escutem agora, ricos: chorem e gritem por causa das desgraças que vêm sobre vocês.",
+   "texto": "Escutem agora, ricos! Chorem e gritem por causa das desgraças que vêm sobre vocês.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 2,
-   "texto": "A riqueza de vocês apodreceu, e as suas roupas foram comidas por traças.",
+   "texto": "A sua riqueza apodreceu, e as suas roupas foram comidas pelas traças.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 3,
-   "texto": "O ouro e a prata de vocês enferrujaram. A ferrugem deles será testemunha contra vocês e comerá a carne de vocês como fogo. Vocês juntaram tesouros nos últimos dias.",
+   "texto": "O seu ouro e a sua prata enferrujaram, e essa ferrugem será testemunha contra vocês e comerá a sua carne como fogo. Vocês juntaram tesouros nos últimos dias.",
    "notas": [
     "Ou: e comerá a carne de vocês. Foi como fogo que vocês juntaram tesouros nos últimos dias."
    ],
@@ -698,7 +698,7 @@
   {
    "capitulo": 5,
    "versiculo": 4,
-   "texto": "Vejam! O salário que vocês deixaram de pagar aos trabalhadores que ceifaram os seus campos está gritando. E os clamores dos que fizeram a colheita chegaram aos ouvidos do Senhor dos Exércitos.",
+   "texto": "O salário que vocês deixaram de pagar aos trabalhadores que ceifaram os seus campos está gritando, e os clamores dos que fizeram a colheita chegaram aos ouvidos do Senhor dos Exércitos.",
    "notas": [],
    "referencias": [
     "Isaías 5:9"
@@ -707,7 +707,7 @@
   {
    "capitulo": 5,
    "versiculo": 5,
-   "texto": "Vocês viveram na terra com luxo e prazeres. Engordaram o coração no dia da matança.",
+   "texto": "Vocês viveram na terra com luxo e prazeres e engordaram o coração no dia da matança.",
    "notas": [],
    "referencias": [
     "Jeremias 12:3"
@@ -725,7 +725,7 @@
   {
    "capitulo": 5,
    "versiculo": 7,
-   "texto": "Portanto, irmãos, tenham paciência até a vinda do Senhor. Vejam como o agricultor espera o precioso fruto da terra, com paciência, até receber as primeiras e as últimas chuvas.",
+   "texto": "Portanto, irmãos, tenham paciência até a vinda do Senhor. Vejam como o agricultor espera o precioso fruto da terra, com paciência, até que venham as primeiras e as últimas chuvas.",
    "notas": [],
    "referencias": [
     "Deuteronômio 11:14"
@@ -755,7 +755,7 @@
   {
    "capitulo": 5,
    "versiculo": 11,
-   "texto": "Vejam: nós chamamos de felizes os que perseveraram. Vocês ouviram falar da perseverança de Jó e viram o que o Senhor lhe deu no fim. Pois o Senhor é cheio de compaixão e misericórdia.",
+   "texto": "Nós chamamos de felizes os que perseveraram. Vocês ouviram falar da perseverança de Jó e viram o que o Senhor lhe deu no fim, porque o Senhor é cheio de compaixão e misericórdia.",
    "notas": [],
    "referencias": [
     "Jó 42:10-17",
@@ -765,7 +765,7 @@
   {
    "capitulo": 5,
    "versiculo": 12,
-   "texto": "Mas, acima de tudo, meus irmãos, não jurem, nem pelo céu, nem pela terra, nem com qualquer outro juramento. Que o “sim” de vocês seja sim, e o “não” seja não, para que não caiam em julgamento.",
+   "texto": "Acima de tudo, meus irmãos, não jurem nem pelo céu, nem pela terra, nem com qualquer outro juramento. Que o “sim” de vocês seja sim, e o “não” seja não, para que não caiam em julgamento.",
    "notas": [],
    "referencias": [
     "Mateus 5:34-37"
@@ -774,35 +774,35 @@
   {
    "capitulo": 5,
    "versiculo": 13,
-   "texto": "Alguém entre vocês está sofrendo? Ore. Alguém está alegre? Cante louvores.",
+   "texto": "Alguém entre vocês está sofrendo? Ore. Está alegre? Cante louvores.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 14,
-   "texto": "Alguém entre vocês está doente? Chame os presbíteros da igreja, para que orem sobre ele, ungindo-o com óleo em nome do Senhor.",
+   "texto": "Está doente? Chame os presbíteros da igreja, para que orem sobre ele, ungindo-o com óleo em nome do Senhor.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 15,
-   "texto": "E a oração feita com fé salvará o doente, e o Senhor o levantará. E, se tiver cometido pecados, será perdoado.",
+   "texto": "A oração feita com fé salvará o doente, e o Senhor o levantará. E, se ele tiver cometido pecados, será perdoado.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 16,
-   "texto": "Portanto, confessem os pecados uns aos outros e orem uns pelos outros, para serem curados. A súplica de uma pessoa justa tem muita força e produz efeito.",
+   "texto": "Portanto, confessem os pecados uns aos outros e orem uns pelos outros, para serem curados. A súplica de quem é justo tem muita força e produz efeito.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 17,
-   "texto": "Elias era um ser humano como nós. Ele orou com insistência para que não chovesse, e não choveu sobre a terra durante três anos e seis meses.",
+   "texto": "Elias era um ser humano como nós. Orou com insistência para que não chovesse, e não choveu sobre a terra durante três anos e seis meses.",
    "notas": [],
    "referencias": []
   },

@@ -1,4 +1,4 @@
-\id HEB Tradução Pública, português do Brasil, versão 0.1, CC0 1.0
+\id HEB Tradução Pública, português do Brasil, versão 0.2, CC0 1.0
 \usfm 3.0
 \ide UTF-8
 \h Hebreus
@@ -10,9 +10,9 @@
 \s1 Deus falou pelo seu Filho
 \p
 \v 1 No passado, Deus falou muitas vezes e de muitas maneiras aos nossos antepassados, por meio dos profetas.
-\v 2 Nestes últimos dias, ele nos falou pelo Filho, a quem constituiu herdeiro de todas as coisas e por meio de quem também fez o universo.
-\v 3 O Filho é o brilho da glória de Deus e a marca exata do seu ser, e sustenta todas as coisas pela sua palavra poderosa. Depois de fazer por si mesmo\f + \fr 1.3 \ft Muitos manuscritos não trazem \fqa por si mesmo\ft .\f* a purificação dos pecados, ele se sentou à direita da Majestade, nas alturas.\x - \xo 1.3 \xt Salmo 110:1\x*
-\v 4 Assim, tornou-se tão superior aos anjos quanto o nome que herdou é mais excelente do que o deles.
+\v 2 Nestes últimos dias, porém, ele nos falou pelo Filho, a quem constituiu herdeiro de tudo e por meio de quem também fez o universo.
+\v 3 O Filho é o brilho da glória de Deus e a marca exata do seu ser, e sustenta todas as coisas com a sua palavra poderosa. Depois de fazer por si mesmo\f + \fr 1.3 \ft Muitos manuscritos não trazem \fqa por si mesmo\ft .\f* a purificação dos pecados, sentou-se à direita da Majestade, nas alturas,\x - \xo 1.3 \xt Salmo 110:1\x*
+\v 4 e assim se tornou tão superior aos anjos quanto o nome que herdou é mais excelente do que o deles.
 \s1 O Filho é superior aos anjos
 \p
 \v 5 Pois a qual dos anjos Deus disse alguma vez:
@@ -60,8 +60,8 @@
 \p
 \v 1 Por isso devemos prestar ainda mais atenção ao que ouvimos, para não sermos levados pela corrente.
 \v 2 Pois, se a palavra falada por meio de anjos\f + \fr 2.2 \ft A lei dada no Sinai. Ver Atos 7:53 e Gálatas 3:19.\f* foi firme, e toda transgressão e desobediência recebeu o castigo justo,
-\v 3 como escaparemos nós, se não dermos importância a uma salvação tão grande? Ela começou a ser falada por meio do Senhor e nos foi confirmada pelos que a ouviram.
-\v 4 Também Deus deu testemunho com eles, por meio de sinais, prodígios e vários milagres, e distribuindo o Espírito Santo conforme a sua vontade.
+\v 3 como escaparemos nós, se não dermos importância a uma salvação tão grande? Ela foi anunciada primeiro pelo Senhor e depois nos foi confirmada pelos que o ouviram.
+\v 4 Deus também deu testemunho junto com eles, por meio de sinais, prodígios e vários milagres e pelos dons do Espírito Santo, distribuídos conforme a sua vontade.
 \s1 Jesus se tornou igual aos seus irmãos
 \p
 \v 5 Pois não foi a anjos que Deus sujeitou o mundo que virá, do qual estamos falando.
@@ -73,11 +73,11 @@
 \q2 de glória e de honra o coroaste\f + \fr 2.7 \ft Alguns manuscritos acrescentam: \fqa e o puseste sobre as obras das tuas mãos\f*
 \q2
 \v 8 e sujeitaste tudo debaixo dos seus pés”.\x - \xo 2.8 \xt Salmo 8:4-6\x*
-\m Pois, ao sujeitar tudo, Deus não deixou nada que não lhe fosse sujeito. Mas agora ainda não vemos tudo sujeito a ele.
+\m Ora, ao sujeitar tudo, Deus não deixou nada que não lhe fosse sujeito. Mas agora ainda não vemos tudo sujeito a ele.
 \v 9 Vemos, porém, aquele que foi feito, por um pouco, menor do que os anjos: Jesus, coroado de glória e de honra por causa do sofrimento da morte, para que, pela graça de Deus,\f + \fr 2.9 \ft Alguns poucos manuscritos: \fqa sem Deus\f* ele provasse a morte por todos.
 \p
-\v 10 Pois era próprio que Deus, para quem e por meio de quem tudo existe, ao levar muitos filhos à glória, tornasse perfeito, por meio de sofrimentos, o Líder\f + \fr 2.10 \ft Ou: \fqa Autor\ft , isto é, aquele que vai à frente e abre o caminho\f* da salvação deles.
-\v 11 De fato, tanto aquele que santifica como os que são santificados têm todos uma só origem.\f + \fr 2.11 \ft Gr.: \fqa são todos de um só\f* Por isso ele não se envergonha de chamá-los de irmãos,
+\v 10 Pois convinha que Deus, para quem e por meio de quem tudo existe, ao levar muitos filhos à glória, tornasse perfeito, por meio de sofrimentos, o Líder\f + \fr 2.10 \ft Ou: \fqa Autor\ft , isto é, aquele que vai à frente e abre o caminho\f* da salvação deles.
+\v 11 De fato, aquele que santifica e os que são santificados têm todos a mesma origem.\f + \fr 2.11 \ft Gr.: \fqa são todos de um só\f* É por isso que ele não se envergonha de chamá-los de irmãos,
 \v 12 dizendo:
 \q1 “Anunciarei o teu nome aos meus irmãos;
 \q2 no meio da igreja\f + \fr 2.12 \ft Ou: \fqa da assembleia\f* cantarei louvores a ti”.\x - \xo 2.12 \xt Salmo 22:22\x*
@@ -87,20 +87,20 @@
 \m E ainda:
 \q1 “Aqui estou eu, com os filhos que Deus me deu”.\x - \xo 2.13 \xt Isaías 8:18\x*
 \p
-\v 14 Portanto, como os filhos têm em comum a carne e o sangue, ele também participou igualmente das mesmas coisas, para que, por meio da morte, tirasse o poder daquele que tem o domínio da morte, isto é, o Diabo,
-\v 15 e libertasse os que, por medo da morte, estavam sujeitos à escravidão durante toda a vida.
+\v 14 Portanto, como os filhos têm em comum a carne e o sangue, ele também participou dessa mesma condição, para que, por meio da morte, tirasse o poder daquele que tem o domínio da morte, isto é, o Diabo,
+\v 15 e libertasse os que, por medo de morrer, passavam a vida inteira sujeitos à escravidão.
 \v 16 Pois é claro que não é a anjos que ele socorre,\f + \fr 2.16 \ft Gr.: \fqa segura\ft , como quem pega alguém pela mão\f* mas à descendência de Abraão.
-\v 17 Por isso era preciso que ele se tornasse em tudo semelhante aos irmãos, para ser um sumo sacerdote misericordioso e fiel nas coisas que se referem a Deus, a fim de fazer expiação pelos pecados do povo.
-\v 18 Pois, como ele mesmo sofreu quando foi tentado, pode ajudar os que são tentados.
+\v 17 Por isso era preciso que se tornasse em tudo semelhante aos irmãos, para ser um sumo sacerdote misericordioso e fiel no serviço de Deus e fazer expiação pelos pecados do povo.
+\v 18 De fato, tendo ele mesmo sofrido ao ser tentado, pode ajudar os que são tentados.
 \c 3
 \s1 Jesus é superior a Moisés
 \p
 \v 1 Por isso, santos irmãos, que participam do chamado celestial, pensem em Jesus, o apóstolo e sumo sacerdote que confessamos.\f + \fr 3.1 \ft Gr.: \fqa da nossa confissão\f*
-\v 2 Ele foi fiel àquele que o constituiu, assim como também Moisés foi fiel na\f + \fr 3.2 \ft Muitos manuscritos: \fqa em toda a\f* casa de Deus.\x - \xo 3.2 \xt Números 12:7\x*
+\v 2 Ele foi fiel àquele que o constituiu, como também Moisés foi fiel na\f + \fr 3.2 \ft Muitos manuscritos: \fqa em toda a\f* casa de Deus.\x - \xo 3.2 \xt Números 12:7\x*
 \v 3 Pois Jesus foi considerado digno de maior glória do que Moisés, assim como quem constrói uma casa tem mais honra do que a própria casa.
 \v 4 Porque toda casa é construída por alguém, mas quem construiu todas as coisas é Deus.
-\v 5 Moisés foi fiel como servo em toda a casa de Deus, para dar testemunho das coisas que seriam ditas.
-\v 6 Mas Cristo é fiel como Filho, à frente da casa de Deus. E nós somos essa casa, se mantivermos firmes a confiança e o orgulho da esperança.\f + \fr 3.6 \ft Muitos manuscritos acrescentam: \fqa até o fim\f*
+\v 5 Moisés foi fiel como servo em toda a casa de Deus, para dar testemunho do que ainda seria dito.
+\v 6 Cristo, porém, é fiel como Filho, à frente da casa de Deus. E essa casa somos nós, se mantivermos firmes a confiança e o orgulho da esperança.\f + \fr 3.6 \ft Muitos manuscritos acrescentam: \fqa até o fim\f*
 \s1 O descanso para o povo de Deus
 \p
 \v 7 Por isso, como diz o Espírito Santo:
@@ -121,52 +121,52 @@
 \q2 ‘Eles não entrarão no meu descanso’”.\x - \xo 3.11 \xt Salmo 95:7-11\x*
 \p
 \v 12 Cuidado, irmãos, para que ninguém entre vocês tenha um coração mau e sem fé, que se afaste do Deus vivo.
-\v 13 Pelo contrário, encorajem uns aos outros todos os dias, enquanto se diz “hoje”, para que nenhum de vocês fique endurecido pelo engano do pecado.
-\v 14 Pois nos tornamos participantes de Cristo,\f + \fr 3.14 \ft Ou: \fqa companheiros de Cristo\f* se mantivermos firme até o fim a certeza que tivemos no começo.
+\v 13 Pelo contrário, encorajem uns aos outros todos os dias, enquanto ainda se diz “hoje”, para que ninguém entre vocês fique endurecido pelo engano do pecado,
+\v 14 pois nos tornamos participantes de Cristo,\f + \fr 3.14 \ft Ou: \fqa companheiros de Cristo\f* desde que mantenhamos firme até o fim a certeza que tivemos no começo.
 \v 15 É o que se diz:
 \q1 “Hoje, se vocês ouvirem a voz dele,
 \q2 não endureçam o coração, como na rebelião”.
 \p
 \v 16 Pois quem foram os que ouviram e se rebelaram? Não foram todos os que saíram do Egito por meio de Moisés?
 \v 17 E com quem Deus ficou indignado durante quarenta anos? Não foi com os que pecaram, cujos corpos caíram no deserto?\x - \xo 3.17 \xt Números 14:29\x*
-\v 18 E a quem ele jurou que não entrariam no seu descanso, a não ser aos que desobedeceram?
+\v 18 E a quem jurou que não entrariam no seu descanso, a não ser aos que desobedeceram?
 \v 19 Vemos, assim, que eles não puderam entrar por causa da falta de fé.
 \c 4
 \p
-\v 1 Portanto, como ainda está de pé a promessa de entrar no descanso de Deus, tenhamos temor, para que não pareça que algum de vocês ficou para trás.
-\v 2 Pois a nós também foi anunciada a boa notícia, assim como a eles. Mas a palavra que ouviram de nada lhes adiantou, porque eles não se uniram pela fé aos que lhe deram ouvidos.\f + \fr 4.2 \ft Alguns manuscritos: \fqa porque ela não se uniu à fé naqueles que a ouviram\f*
+\v 1 Portanto, já que a promessa de entrar no descanso de Deus ainda está de pé, tenhamos temor, para que não pareça que algum de vocês ficou para trás.
+\v 2 Pois a boa notícia foi anunciada a nós, assim como a eles. Mas a palavra que ouviram de nada lhes adiantou, porque não se uniram pela fé aos que lhe deram ouvidos.\f + \fr 4.2 \ft Alguns manuscritos: \fqa porque ela não se uniu à fé naqueles que a ouviram\f*
 \v 3 Pois nós, os que cremos, entramos no descanso, como ele disse:
 \q1 “Então, na minha ira, jurei:
 \q2 ‘Eles não entrarão no meu descanso’”.
-\m No entanto, as obras de Deus estavam prontas desde a criação do mundo.
-\v 4 Pois, em certo lugar, ele falou assim sobre o sétimo dia: “E, no sétimo dia, Deus descansou de todas as suas obras”.\x - \xo 4.4 \xt Gênesis 2:2\x*
-\v 5 E aqui, de novo: “Eles não entrarão no meu descanso”.
+\m No entanto, as obras de Deus já estavam prontas desde a criação do mundo,
+\v 4 porque, em certo lugar, ele falou assim sobre o sétimo dia: “E, no sétimo dia, Deus descansou de todas as suas obras”.\x - \xo 4.4 \xt Gênesis 2:2\x*
+\v 5 E, neste outro trecho, diz: “Eles não entrarão no meu descanso”.
 \p
-\v 6 Assim, ainda falta que alguns entrem nele, e os que primeiro receberam a boa notícia não entraram, por causa da desobediência.
-\v 7 Por isso Deus marca de novo um dia, “hoje”, falando por meio de Davi, tanto tempo depois, como já foi dito:
+\v 6 Ainda resta, então, que alguns entrem nesse descanso, e os que primeiro receberam a boa notícia não entraram, por causa da desobediência.
+\v 7 Por isso Deus marca de novo um dia, “hoje”, ao dizer por meio de Davi, tanto tempo depois, o que já foi citado:
 \q1 “Hoje, se vocês ouvirem a voz dele,
 \q2 não endureçam o coração”.
 \p
 \v 8 Pois, se Josué\f + \fr 4.8 \ft Em grego, “Josué” e “Jesus” são o mesmo nome.\f* lhes tivesse dado descanso, Deus não falaria depois disso de um outro dia.
-\v 9 Portanto, ainda resta um descanso de sábado para o povo de Deus.
-\v 10 Pois quem entrou no descanso de Deus também descansou das suas obras, assim como Deus descansou das dele.
-\v 11 Então vamos nos esforçar para entrar naquele descanso, para que ninguém caia, seguindo o mesmo exemplo de desobediência.
+\v 9 Portanto, ainda resta para o povo de Deus um descanso de sábado,
+\v 10 porque quem entrou no descanso de Deus também descansou das suas obras, assim como Deus descansou das dele.
+\v 11 Vamos nos esforçar, então, para entrar naquele descanso, a fim de que ninguém caia, seguindo o mesmo exemplo de desobediência.
 \p
-\v 12 Pois a palavra de Deus é viva e eficaz, mais cortante do que qualquer espada de dois gumes. Ela penetra até dividir alma e espírito, juntas e medulas, e julga os pensamentos e as intenções do coração.
-\v 13 Nenhuma criatura está escondida diante de Deus. Pelo contrário, tudo está nu e descoberto aos olhos daquele a quem temos de prestar contas.\f + \fr 4.13 \ft Ou: \fqa de quem estamos falando\f*
+\v 12 Pois a palavra de Deus é viva e eficaz, mais cortante do que qualquer espada de dois gumes. Penetra até dividir alma e espírito, juntas e medulas, e julga os pensamentos e as intenções do coração.
+\v 13 Nenhuma criatura fica escondida diante de Deus. Tudo está nu e descoberto aos olhos daquele a quem temos de prestar contas.\f + \fr 4.13 \ft Ou: \fqa de quem estamos falando\f*
 \s1 Jesus, o grande sumo sacerdote
 \p
-\v 14 Portanto, como temos um grande sumo sacerdote que atravessou os céus, Jesus, o Filho de Deus, vamos nos manter firmes naquilo que confessamos.
-\v 15 Pois não temos um sumo sacerdote que não possa se compadecer das nossas fraquezas, mas um que foi tentado\f + \fr 4.15 \ft Ou: \fqa posto à prova\f* em tudo, como nós, sem pecado.
-\v 16 Então vamos nos aproximar do trono da graça com confiança, para recebermos misericórdia e encontrarmos graça que nos ajude no momento certo.
+\v 14 Portanto, já que temos um grande sumo sacerdote que atravessou os céus, Jesus, o Filho de Deus, vamos nos manter firmes naquilo que confessamos.
+\v 15 Pois o nosso sumo sacerdote não é alguém incapaz de se compadecer das nossas fraquezas. Pelo contrário, ele foi tentado\f + \fr 4.15 \ft Ou: \fqa posto à prova\f* em tudo, como nós, mas sem pecado.
+\v 16 Vamos, então, nos aproximar do trono da graça com confiança, para recebermos misericórdia e encontrarmos graça que nos ajude no momento certo.
 \c 5
 \p
-\v 1 Pois todo sumo sacerdote, escolhido entre os homens, é constituído a favor deles nas coisas que se referem a Deus, para oferecer dons e sacrifícios pelos pecados.
-\v 2 Ele pode ser paciente com os que não sabem e se desviam, porque também ele está cercado de fraqueza.
-\v 3 E, por causa dela, deve oferecer sacrifícios pelos pecados, tanto pelos do povo como pelos seus.\x - \xo 5.3 \xt Levítico 9:7\x*
-\v 4 Ninguém toma para si mesmo essa honra, mas a recebe quando é chamado por Deus, como também aconteceu com Arão.
+\v 1 Pois todo sumo sacerdote é escolhido entre os homens e constituído a favor deles no serviço de Deus, para oferecer dons e sacrifícios pelos pecados.
+\v 2 Ele pode ter paciência com os que não sabem e se desviam, porque também está cercado de fraqueza.
+\v 3 É por causa dela que deve oferecer sacrifícios pelos pecados, tanto os do povo como os seus.\x - \xo 5.3 \xt Levítico 9:7\x*
+\v 4 E ninguém toma para si mesmo essa honra, mas a recebe quando é chamado por Deus, como aconteceu com Arão.
 \p
-\v 5 Assim também Cristo não deu a si mesmo a glória de se tornar sumo sacerdote. Quem a deu foi aquele que lhe disse:
+\v 5 Assim também Cristo não deu a si mesmo a glória de se tornar sumo sacerdote. Quem lhe deu essa glória foi aquele que lhe disse:
 \q1 “Você é meu Filho;
 \q2 hoje eu gerei você”.\x - \xo 5.5 \xt Salmo 2:7\x*
 \m
@@ -175,112 +175,112 @@
 \q2 segundo a ordem de Melquisedeque”.\x - \xo 5.6 \xt Salmo 110:4\x*
 \p
 \v 7 Nos dias da sua vida na terra,\f + \fr 5.7 \ft Gr.: \fqa Nos dias da sua carne\f* Jesus ofereceu, com forte clamor e lágrimas, orações e súplicas àquele que podia salvá-lo da morte, e foi ouvido por causa da sua reverência.\f + \fr 5.7 \ft Ou: \fqa do seu temor a Deus\f*
-\v 8 Embora fosse Filho, aprendeu a obediência pelas coisas que sofreu.
-\v 9 E, depois de tornado perfeito, tornou-se a causa da salvação eterna para todos os que lhe obedecem,
-\v 10 e foi nomeado por Deus sumo sacerdote, segundo a ordem de Melquisedeque.
+\v 8 Embora fosse Filho, aprendeu a obediência por meio do que sofreu
+\v 9 e, tornado perfeito, passou a ser a causa da salvação eterna para todos os que lhe obedecem,
+\v 10 nomeado por Deus sumo sacerdote, segundo a ordem de Melquisedeque.
 \s1 Um aviso aos que não crescem
 \p
-\v 11 Sobre isso temos muito a dizer, e é difícil de explicar, porque vocês se tornaram lentos para ouvir.
-\v 12 De fato, depois de tanto tempo, vocês já deviam ser mestres, mas precisam de novo que alguém lhes ensine os primeiros elementos das palavras de Deus. Vocês se tornaram pessoas que precisam de leite, e não de alimento sólido.
-\v 13 Pois todo aquele que se alimenta de leite não tem experiência na palavra da justiça, porque é criança pequena.
-\v 14 Mas o alimento sólido é para os adultos, que, pela prática, têm os sentidos treinados para distinguir o bem e o mal.
+\v 11 Temos muito a dizer sobre isso, mas é difícil de explicar, porque vocês se tornaram lentos para ouvir.
+\v 12 De fato, depois de tanto tempo, já deviam ser mestres, mas precisam de novo de alguém que lhes ensine os primeiros elementos das palavras de Deus. Voltaram a precisar de leite, e não de alimento sólido.
+\v 13 Pois quem se alimenta de leite não tem experiência na palavra da justiça, porque é criança pequena.
+\v 14 O alimento sólido, porém, é para os adultos, que, pela prática, têm os sentidos treinados para distinguir o bem do mal.
 \c 6
 \p
-\v 1 Por isso vamos deixar o ensino inicial sobre Cristo e seguir para a maturidade,\f + \fr 6.1 \ft Ou: \fqa a perfeição\f* sem lançar de novo o alicerce do arrependimento das obras mortas e da fé em Deus,
+\v 1 Por isso, vamos deixar o ensino inicial sobre Cristo e avançar para a maturidade,\f + \fr 6.1 \ft Ou: \fqa a perfeição\f* sem lançar de novo o alicerce do arrependimento das obras mortas e da fé em Deus,
 \v 2 isto é, o ensino sobre batismos,\f + \fr 6.2 \ft Ou: \fqa lavagens\f* imposição das mãos, ressurreição dos mortos e julgamento eterno.
 \v 3 E é isso que faremos, se Deus permitir.
 \p
 \v 4 Pois é impossível que os que uma vez foram iluminados, provaram o dom celestial, participaram do Espírito Santo,
 \v 5 provaram a boa palavra de Deus e os poderes do tempo que virá
 \v 6 e depois caíram sejam levados de novo ao arrependimento, porque estão,\f + \fr 6.6 \ft Ou: \fqa enquanto estão\f* para o seu próprio mal,\f + \fr 6.6 \ft Gr.: \fqa para si mesmos\f* crucificando de novo o Filho de Deus e expondo-o à vergonha pública.
-\v 7 Pois a terra que bebe a chuva que cai muitas vezes sobre ela e produz plantas úteis para os que a cultivam recebe a bênção de Deus.
-\v 8 Mas, se dá espinhos e cardos, é reprovada e está perto de ser amaldiçoada. O fim dela é ser queimada.\x - \xo 6.8 \xt Gênesis 3:17-18\x*
+\v 7 Pois a terra que bebe a chuva que cai muitas vezes sobre ela e produz plantas úteis para quem a cultiva recebe a bênção de Deus.
+\v 8 Mas, se dá espinhos e cardos, é reprovada e está perto de ser amaldiçoada, e o seu fim é ser queimada.\x - \xo 6.8 \xt Gênesis 3:17-18\x*
 \p
-\v 9 Mas, amados, embora falemos assim, estamos convencidos de coisas melhores a respeito de vocês, coisas que acompanham a salvação.
-\v 10 Pois Deus não é injusto para se esquecer do trabalho de vocês e do amor que mostraram pelo nome dele, quando serviram aos santos, como ainda servem.
-\v 11 Mas desejamos que cada um de vocês mostre o mesmo empenho, até o fim, para a plena certeza da esperança.
-\v 12 Assim não se tornem lentos, mas imitem aqueles que, pela fé e pela paciência, herdam as promessas.
+\v 9 Quanto a vocês, amados, embora falemos assim, estamos convencidos de coisas melhores, coisas que acompanham a salvação.
+\v 10 Pois Deus não é injusto para se esquecer do trabalho de vocês e do amor que mostraram pelo nome dele quando serviram aos santos, como ainda servem.
+\v 11 Mas desejamos que cada um de vocês mostre até o fim o mesmo empenho, para ter a plena certeza da esperança,
+\v 12 e assim não se tornem lentos, mas imitem aqueles que, pela fé e pela paciência, herdam as promessas.
 \s1 A promessa firme de Deus
 \p
-\v 13 Pois, quando Deus fez a promessa a Abraão, jurou por si mesmo, porque não tinha ninguém maior por quem jurar,
-\v 14 e disse: “Certamente eu abençoarei você e multiplicarei a sua descendência”.\f + \fr 6.14 \ft Gr.: \fqa multiplicarei você\f*\x - \xo 6.14 \xt Gênesis 22:16-17\x*
-\v 15 E assim, depois de esperar com paciência, Abraão alcançou a promessa.
+\v 13 De fato, quando Deus fez a promessa a Abraão, jurou por si mesmo, já que não tinha ninguém maior por quem jurar.
+\v 14 Ele disse: “Certamente eu abençoarei você e multiplicarei a sua descendência”.\f + \fr 6.14 \ft Gr.: \fqa multiplicarei você\f*\x - \xo 6.14 \xt Gênesis 22:16-17\x*
+\v 15 E foi assim que Abraão, depois de esperar com paciência, alcançou a promessa.
 \p
-\v 16 De fato, as pessoas juram por alguém maior do que elas, e o juramento é a garantia que põe fim a toda discussão.
-\v 17 Por isso Deus, querendo mostrar mais claramente aos herdeiros da promessa que o seu plano não muda, interveio com um juramento.
-\v 18 Ele fez isso para que, por meio de duas coisas que não mudam, nas quais é impossível que Deus minta, tenhamos forte encorajamento, nós que buscamos refúgio para agarrar a esperança posta diante de nós.
-\v 19 Temos essa esperança como âncora da alma, segura e firme. Ela entra no santuário, atrás da cortina,\f + \fr 6.19 \ft A cortina que separava o Lugar Santíssimo. Ver Levítico 16:2.\f*
+\v 16 Ora, as pessoas juram por alguém maior do que elas, e o juramento serve de garantia e põe fim a toda discussão.
+\v 17 Por isso Deus, querendo mostrar mais claramente aos herdeiros da promessa que o seu plano não muda, interveio com um juramento,
+\v 18 para que, por meio de duas coisas que não mudam, nas quais é impossível que Deus minta, tenhamos forte encorajamento, nós que buscamos refúgio para agarrar a esperança posta diante de nós.
+\v 19 Temos essa esperança como âncora da alma, segura e firme, que entra no santuário, atrás da cortina,\f + \fr 6.19 \ft A cortina que separava o Lugar Santíssimo. Ver Levítico 16:2.\f*
 \v 20 onde Jesus entrou por nós, à nossa frente, quando se tornou sumo sacerdote para sempre, segundo a ordem de Melquisedeque.
 \c 7
 \s1 O sacerdote Melquisedeque
 \p
-\v 1 Pois esse Melquisedeque era rei de Salém e sacerdote do Deus Altíssimo. Ele foi ao encontro de Abraão, quando este voltava da matança dos reis, e o abençoou.
-\v 2 E Abraão lhe deu a décima parte de tudo.\x - \xo 7.2 \xt Gênesis 14:17-20\x* O nome Melquisedeque quer dizer, primeiro, “rei de justiça”; depois, ele é também rei de Salém, que quer dizer “rei de paz”.
-\v 3 Sem pai, sem mãe, sem genealogia, sem começo de dias nem fim de vida, mas feito semelhante ao Filho de Deus, ele permanece sacerdote para sempre.
+\v 1 Pois esse Melquisedeque era rei de Salém e sacerdote do Deus Altíssimo. Quando Abraão voltava da matança dos reis, ele foi ao seu encontro e o abençoou,
+\v 2 e Abraão lhe deu a décima parte de tudo.\x - \xo 7.2 \xt Gênesis 14:17-20\x* O nome Melquisedeque quer dizer, em primeiro lugar, “rei de justiça”. Além disso, ele é rei de Salém, que quer dizer “rei de paz”.
+\v 3 Sem pai, sem mãe, sem genealogia, sem começo de dias nem fim de vida, mas feito semelhante ao Filho de Deus, permanece sacerdote para sempre.
 \p
-\v 4 Vejam como era grande aquele a quem Abraão, o patriarca, deu a décima parte do melhor que tomou na guerra.
-\v 5 Os descendentes de Levi que recebem o sacerdócio têm, conforme a lei, ordem de receber o dízimo do povo,\x - \xo 7.5 \xt Números 18:21\x* isto é, dos seus irmãos, embora estes também tenham saído do corpo\f + \fr 7.5 \ft Gr.: \fqa dos lombos\f* de Abraão.
+\v 4 Vejam como era grande esse homem, a quem o próprio patriarca Abraão deu a décima parte do melhor que tomou na guerra.
+\v 5 Os descendentes de Levi que recebem o sacerdócio têm, segundo a lei, ordem de cobrar o dízimo do povo,\x - \xo 7.5 \xt Números 18:21\x* isto é, dos seus irmãos, embora estes também tenham saído do corpo\f + \fr 7.5 \ft Gr.: \fqa dos lombos\f* de Abraão.
 \v 6 Mas esse homem, que não tem a genealogia deles, recebeu o dízimo de Abraão e abençoou aquele que tinha as promessas.
 \v 7 E não há dúvida nenhuma de que o inferior é abençoado pelo superior.
 \v 8 Num caso, quem recebe o dízimo são homens que morrem; no outro, alguém de quem se dá testemunho de que vive.
-\v 9 E, por assim dizer, até Levi, que recebe o dízimo, pagou o dízimo por meio de Abraão,
+\v 9 Pode-se até dizer que Levi, que recebe o dízimo, também o pagou por meio de Abraão,
 \v 10 pois ainda estava no corpo do seu antepassado quando Melquisedeque foi ao encontro dele.
 \s1 Jesus, sacerdote para sempre
 \p
-\v 11 Se, então, a perfeição viesse pelo sacerdócio levítico (pois a lei que o povo recebeu se apoiava nele), que necessidade haveria ainda de que surgisse outro sacerdote, segundo a ordem de Melquisedeque, e não segundo a ordem de Arão?
-\v 12 Pois, quando se muda o sacerdócio, é necessário que se mude também a lei.
-\v 13 De fato, aquele de quem se diz isso pertence a outra tribo, da qual ninguém serviu no altar.
-\v 14 Pois é bem sabido que o nosso Senhor surgiu de Judá, tribo sobre a qual Moisés não disse nada a respeito de sacerdotes.
-\v 15 E isso fica ainda mais claro se surge outro sacerdote, semelhante a Melquisedeque,
+\v 11 Se, então, a perfeição viesse pelo sacerdócio levítico (pois é nele que se apoia a lei dada ao povo), por que ainda seria necessário que surgisse outro sacerdote, segundo a ordem de Melquisedeque, e não segundo a ordem de Arão?
+\v 12 Porque, quando muda o sacerdócio, é necessário que mude também a lei.
+\v 13 Aquele de quem se dizem essas coisas pertence, de fato, a outra tribo, da qual ninguém jamais serviu no altar,
+\v 14 pois é bem sabido que o nosso Senhor surgiu de Judá, tribo da qual Moisés nada disse a respeito de sacerdotes.
+\v 15 Isso fica ainda mais claro quando surge outro sacerdote, semelhante a Melquisedeque,
 \v 16 que se tornou sacerdote não pela lei de um mandamento de carne,\f + \fr 7.16 \ft Isto é, um mandamento sobre a descendência.\f* mas pelo poder de uma vida que não se destrói.
 \v 17 De fato, dele se dá este testemunho:
 \q1 “Você é sacerdote para sempre,
 \q2 segundo a ordem de Melquisedeque”.\x - \xo 7.17 \xt Salmo 110:4\x*
 \p
-\v 18 Pois, de um lado, o mandamento anterior é revogado, por ser fraco e inútil
-\v 19 (pois a lei não tornou nada perfeito); de outro, se introduz uma esperança superior, pela qual nos aproximamos de Deus.
+\v 18 Pois, por um lado, o mandamento anterior é revogado, por ser fraco e inútil
+\v 19 (pois a lei não tornou nada perfeito), e, por outro, é introduzida uma esperança superior, pela qual nos aproximamos de Deus.
 \p
-\v 20 E isso não aconteceu sem juramento. Pois os outros se tornaram sacerdotes sem juramento,
-\v 21 mas ele, com juramento, por meio daquele que lhe disse:
+\v 20 E isso não se deu sem juramento. Os outros se tornaram sacerdotes sem juramento,
+\v 21 mas ele, com juramento, feito por aquele que lhe disse:
 \q1 “O Senhor jurou
 \q2 e não voltará atrás:
 \q1 ‘Você é sacerdote para sempre’”.\x - \xo 7.21 \xt Salmo 110:4\x*
 \m
-\v 22 Na mesma medida, Jesus se tornou a garantia de uma aliança superior.
+\v 22 Nessa mesma medida, Jesus se tornou a garantia de uma aliança superior.
 \p
-\v 23 Além disso, os outros foram feitos sacerdotes em grande número, porque eram impedidos pela morte de permanecer.
-\v 24 Mas ele, porque permanece para sempre, tem um sacerdócio que não passa para outro.\f + \fr 7.24 \ft Ou: \fqa permanente\f*
-\v 25 Por isso também pode salvar completamente\f + \fr 7.25 \ft Ou: \fqa para sempre\f* os que por meio dele se aproximam de Deus, pois vive sempre para interceder por eles.
+\v 23 Além disso, houve muitos daqueles sacerdotes, porque a morte os impedia de permanecer.
+\v 24 Jesus, porém, como permanece para sempre, tem um sacerdócio que não passa para outro.\f + \fr 7.24 \ft Ou: \fqa permanente\f*
+\v 25 Por isso também pode salvar completamente\f + \fr 7.25 \ft Ou: \fqa para sempre\f* os que por meio dele se aproximam de Deus, já que vive sempre para interceder por eles.
 \p
-\v 26 Pois era próprio que tivéssemos um sumo sacerdote assim: santo, sem maldade, sem mancha, separado dos pecadores e elevado acima dos céus.
-\v 27 Ele não precisa, como os sumos sacerdotes, oferecer sacrifícios todos os dias, primeiro pelos seus próprios pecados e depois pelos do povo, porque fez isso de uma vez por todas, quando ofereceu a si mesmo.
+\v 26 Pois convinha que tivéssemos um sumo sacerdote assim, santo, sem maldade, sem mancha, separado dos pecadores e elevado acima dos céus.
+\v 27 Ele não precisa, como os outros sumos sacerdotes, oferecer sacrifícios todos os dias, primeiro pelos próprios pecados e depois pelos do povo, porque fez isso de uma vez por todas, quando ofereceu a si mesmo.
 \v 28 Pois a lei constitui como sumos sacerdotes homens que têm fraquezas, mas a palavra do juramento, que veio depois da lei, constitui o Filho, tornado perfeito para sempre.
 \c 8
 \s1 O sacerdote da nova aliança
 \p
-\v 1 O mais importante do que estamos dizendo é isto: temos um sumo sacerdote assim, que se sentou à direita do trono da Majestade nos céus.\x - \xo 8.1 \xt Salmo 110:1\x*
-\v 2 Ele serve no santuário, na verdadeira tenda, que o Senhor armou, e não um ser humano.
-\v 3 Pois todo sumo sacerdote é constituído para oferecer dons e sacrifícios. Por isso era necessário que ele também tivesse o que oferecer.
-\v 4 Se ele, então, estivesse na terra, nem seria sacerdote, porque já há os que oferecem os dons conforme a lei.
-\v 5 Eles servem numa cópia e sombra das coisas celestiais. Assim Moisés foi avisado por Deus, quando ia construir a tenda: “Tome cuidado e faça tudo conforme o modelo que lhe foi mostrado no monte”.\x - \xo 8.5 \xt Êxodo 25:40\x*
-\v 6 Mas agora Jesus recebeu um serviço mais excelente, na mesma medida em que é mediador de uma aliança superior, que foi estabelecida sobre promessas superiores.
+\v 1 O mais importante do que estamos dizendo é que temos um sumo sacerdote assim, que se sentou à direita do trono da Majestade nos céus\x - \xo 8.1 \xt Salmo 110:1\x*
+\v 2 e serve no santuário, na verdadeira tenda, armada pelo Senhor, e não por um ser humano.
+\v 3 Ora, todo sumo sacerdote é constituído para oferecer dons e sacrifícios, e por isso era necessário que ele também tivesse o que oferecer.
+\v 4 Se estivesse na terra, então, ele nem seria sacerdote, porque já há quem ofereça os dons conforme a lei.
+\v 5 Esses servem numa cópia e sombra das coisas celestiais, conforme o aviso que Moisés recebeu de Deus quando ia construir a tenda: “Tome cuidado e faça tudo conforme o modelo que lhe foi mostrado no monte”.\x - \xo 8.5 \xt Êxodo 25:40\x*
+\v 6 Agora, porém, o serviço que Jesus recebeu é tanto mais excelente quanto é superior a aliança de que ele é mediador, estabelecida sobre promessas superiores.
 \p
 \v 7 Pois, se aquela primeira aliança fosse sem defeito, não se buscaria lugar para uma segunda.
 \v 8 É que Deus encontra defeito no povo\f + \fr 8.8 \ft Gr.: \fqa neles\f* e diz:
-\q1 “Vejam: virão dias, diz o Senhor,
+\q1 “Vejam, virão dias, diz o Senhor,
 \q2 em que farei uma nova aliança
 \q2 com a casa de Israel e com a casa de Judá.
 \q1
 \v 9 Não será como a aliança que fiz com os antepassados deles
 \q2 no dia em que os tomei pela mão
-\q2 para tirá-los da terra do Egito.
-\q1 Porque eles não permaneceram na minha aliança,
+\q2 para tirá-los da terra do Egito,
+\q1 porque eles não permaneceram na minha aliança,
 \q2 e eu não cuidei deles, diz o Senhor.
 \q1
 \v 10 Pois esta é a aliança que farei com a casa de Israel
 \q2 depois daqueles dias, diz o Senhor:
 \q1 porei as minhas leis na mente deles
-\q2 e as escreverei no coração deles.
+\q2 e as escreverei no seu coração.
 \q1 Eu serei o Deus deles,
 \q2 e eles serão o meu povo.
 \q1
@@ -289,7 +289,7 @@
 \q1 porque todos me conhecerão,
 \q2 do menor ao maior deles.
 \q1
-\v 12 Pois terei misericórdia das injustiças deles
+\v 12 Pois terei misericórdia das suas injustiças
 \q2 e nunca mais me lembrarei dos seus pecados”.\x - \xo 8.12 \xt Jeremias 31:31-34\x*
 \p
 \v 13 Ao falar de uma “nova” aliança, ele tornou velha a primeira. E o que fica velho e envelhece está perto de desaparecer.
@@ -297,44 +297,44 @@
 \s1 O santuário da terra
 \p
 \v 1 Ora, a primeira aliança tinha regras para o culto e um santuário na terra.
-\v 2 Pois foi armada uma tenda. Na primeira parte, chamada Lugar Santo, estavam o candelabro, a mesa e os pães da presença.
+\v 2 Foi armada uma tenda. Na primeira parte, chamada Lugar Santo, estavam o candelabro, a mesa e os pães da presença.
 \v 3 Atrás da segunda cortina ficava a parte chamada Lugar Santíssimo,
-\v 4 que tinha o altar\f + \fr 9.4 \ft Ou: \fqa incensário\f* de ouro para o incenso e a arca da aliança, toda coberta de ouro. Na arca estavam o vaso de ouro com o maná, a vara de Arão que floresceu e as tábuas da aliança.\x - \xo 9.4 \xt Êxodo 16:33; 25:10-22; Números 17:10\x*
-\v 5 Em cima dela estavam os querubins da glória, que cobriam com a sua sombra a tampa da arca.\f + \fr 9.5 \ft Gr.: \fqa o lugar de expiação\ft . Ver Levítico 16:14-15.\f* Mas não é possível falar agora dessas coisas em detalhes.
+\v 4 onde estavam o altar\f + \fr 9.4 \ft Ou: \fqa incensário\f* de ouro para o incenso e a arca da aliança, toda coberta de ouro. Dentro da arca ficavam o vaso de ouro com o maná, a vara de Arão que floresceu e as tábuas da aliança.\x - \xo 9.4 \xt Êxodo 16:33; 25:10-22; Números 17:10\x*
+\v 5 Em cima dela estavam os querubins da glória, que cobriam com a sua sombra a tampa da arca.\f + \fr 9.5 \ft Gr.: \fqa o lugar de expiação\ft . Ver Levítico 16:14-15.\f* Mas não é o momento de falar dessas coisas em detalhes.
 \p
-\v 6 Com tudo arrumado assim, os sacerdotes entram sempre na primeira parte da tenda para fazer o culto.
-\v 7 Mas, na segunda, só entra o sumo sacerdote, uma vez por ano, e nunca sem sangue, que ele oferece por si mesmo e pelos pecados que o povo cometeu sem saber.\x - \xo 9.7 \xt Levítico 16\x*
-\v 8 Com isso o Espírito Santo mostra que o caminho para o santuário ainda não tinha sido revelado, enquanto continuava de pé a primeira parte da tenda.
+\v 6 Com tudo preparado assim, os sacerdotes entram continuamente na primeira parte da tenda para fazer o culto,
+\v 7 mas, na segunda, só entra o sumo sacerdote, uma vez por ano, e nunca sem sangue, que ele oferece por si mesmo e pelos pecados que o povo cometeu sem saber.\x - \xo 9.7 \xt Levítico 16\x*
+\v 8 Com isso o Espírito Santo mostra que o caminho para o santuário ainda não tinha sido revelado enquanto a primeira parte da tenda continuava de pé.
 \v 9 Isso é um símbolo para o tempo presente. Conforme esse símbolo, são oferecidos dons e sacrifícios que não podem tornar perfeita a consciência de quem presta o culto.
-\v 10 São apenas regras para o corpo,\f + \fr 9.10 \ft Gr.: \fqa da carne\f* sobre comidas, bebidas e várias lavagens, impostas até o tempo da renovação.
+\v 10 São apenas regras para o corpo,\f + \fr 9.10 \ft Gr.: \fqa da carne\f* sobre comidas, bebidas e várias lavagens, impostas até chegar o tempo da renovação.
 \s1 O sangue de Cristo
 \p
-\v 11 Mas Cristo veio como sumo sacerdote das coisas boas que já chegaram.\f + \fr 9.11 \ft Muitos manuscritos: \fqa das coisas boas que virão\f* Ele passou pela tenda maior e mais perfeita, que não foi feita por mãos humanas, isto é, que não é desta criação.
-\v 12 Não foi pelo sangue de bodes e de bezerros, mas pelo seu próprio sangue, que ele entrou de uma vez por todas no santuário e conseguiu um resgate eterno.
+\v 11 Mas Cristo veio como sumo sacerdote das coisas boas que já chegaram.\f + \fr 9.11 \ft Muitos manuscritos: \fqa das coisas boas que virão\f* Ele passou pela tenda maior e mais perfeita, que não foi feita por mãos humanas, isto é, não pertence a esta criação,
+\v 12 e entrou de uma vez por todas no santuário, não com sangue de bodes e de bezerros, mas com o seu próprio sangue, conseguindo um resgate eterno.
 \v 13 Pois, se o sangue de bodes e de touros e as cinzas de uma novilha, aspergidos sobre os que estão impuros, os santificam, purificando o corpo,\f + \fr 9.13 \ft Gr.: \fqa a carne\f*\x - \xo 9.13 \xt Números 19\x*
 \v 14 quanto mais o sangue de Cristo, que, pelo Espírito eterno,\f + \fr 9.14 \ft Ou: \fqa por um espírito eterno\f* ofereceu a si mesmo sem mancha a Deus, purificará a nossa consciência\f + \fr 9.14 \ft Muitos manuscritos: \fqa a consciência de vocês\f* das obras mortas, para prestarmos culto ao Deus vivo!
 \p
 \v 15 Por isso ele é o mediador de uma nova aliança, para que, tendo havido uma morte para o resgate das transgressões cometidas durante a primeira aliança, os que foram chamados recebam a promessa da herança eterna.
-\v 16 Pois, onde há um testamento,\f + \fr 9.16 \ft A mesma palavra grega quer dizer “aliança” e “testamento”.\f* é necessário que se comprove a morte de quem o fez.
-\v 17 De fato, um testamento só vale\f + \fr 9.17 \ft Gr.: \fqa é firme\f* com a morte, já que nunca tem força enquanto vive quem o fez.
+\v 16 Pois, onde há um testamento,\f + \fr 9.16 \ft A mesma palavra grega quer dizer “aliança” e “testamento”.\f* é necessário que se comprove a morte de quem o fez,
+\v 17 porque um testamento só vale\f + \fr 9.17 \ft Gr.: \fqa é firme\f* depois da morte e não tem força enquanto quem o fez ainda vive.
 \v 18 Por isso nem a primeira aliança foi inaugurada sem sangue.
-\v 19 Pois Moisés, depois de proclamar a todo o povo todos os mandamentos, conforme a lei, tomou o sangue dos bezerros,\f + \fr 9.19 \ft Muitos manuscritos: \fqa dos bezerros e dos bodes\f* com água, lã vermelha e hissopo, e aspergiu o próprio livro e todo o povo,
+\v 19 De fato, depois de proclamar a todo o povo todos os mandamentos, conforme a lei, Moisés tomou o sangue dos bezerros,\f + \fr 9.19 \ft Muitos manuscritos: \fqa dos bezerros e dos bodes\f* com água, lã vermelha e hissopo, e aspergiu o próprio livro e todo o povo,
 \v 20 dizendo: “Este é o sangue da aliança que Deus ordenou para vocês”.\x - \xo 9.20 \xt Êxodo 24:8\x*
-\v 21 Do mesmo modo, aspergiu com o sangue a tenda e todos os objetos do culto.
-\v 22 De fato, conforme a lei, quase tudo é purificado com sangue, e sem derramamento de sangue não há perdão.\x - \xo 9.22 \xt Levítico 17:11\x*
+\v 21 Do mesmo modo, aspergiu com sangue a tenda e todos os objetos do culto.
+\v 22 Aliás, segundo a lei, quase tudo é purificado com sangue, e sem derramamento de sangue não há perdão.\x - \xo 9.22 \xt Levítico 17:11\x*
 \p
-\v 23 Portanto, as cópias das coisas que estão nos céus tinham de ser purificadas com esses sacrifícios, mas as próprias coisas celestiais precisam de sacrifícios superiores a esses.
+\v 23 Era, portanto, necessário purificar com esses sacrifícios as cópias do que está nos céus, mas as próprias coisas celestiais precisam de sacrifícios superiores a esses.
 \v 24 Pois Cristo não entrou num santuário feito por mãos humanas, cópia do verdadeiro, mas no próprio céu, para agora se apresentar por nós diante de Deus.
-\v 25 Nem entrou para oferecer a si mesmo muitas vezes, como o sumo sacerdote, que entra no santuário todos os anos com sangue que não é seu.
+\v 25 E não foi para oferecer a si mesmo muitas vezes, como o sumo sacerdote, que entra no santuário todos os anos com sangue que não é seu.
 \v 26 Se fosse assim, ele precisaria ter sofrido muitas vezes desde a criação do mundo. Mas agora, no fim dos tempos, ele se manifestou uma vez, para eliminar o pecado pelo sacrifício de si mesmo.
-\v 27 E, assim como está determinado que os seres humanos morram uma vez, e depois disso vem o julgamento,
-\v 28 assim também Cristo foi oferecido uma vez para levar os pecados de muitos\x - \xo 9.28 \xt Isaías 53:12\x* e aparecerá pela segunda vez, não mais por causa do pecado,\f + \fr 9.28 \ft Gr.: \fqa sem pecado\f* mas para a salvação, aos que esperam por ele.
+\v 27 E, assim como os seres humanos estão destinados a morrer uma vez, e depois disso vem o julgamento,
+\v 28 também Cristo foi oferecido uma vez para levar os pecados de muitos\x - \xo 9.28 \xt Isaías 53:12\x* e aparecerá pela segunda vez, não mais por causa do pecado,\f + \fr 9.28 \ft Gr.: \fqa sem pecado\f* mas para trazer salvação aos que esperam por ele.
 \c 10
 \s1 Um só sacrifício para sempre
 \p
-\v 1 Pois a lei, que tem a sombra das coisas boas que virão, e não a própria realidade\f + \fr 10.1 \ft Gr.: \fqa imagem\f* das coisas, nunca pode, com os mesmos sacrifícios que se oferecem sem parar, todos os anos, tornar perfeitos os que se aproximam de Deus.
-\v 2 Se pudesse, não teriam deixado de oferecê-los? Pois os que prestam o culto, purificados uma vez, não teriam mais nenhuma consciência de pecados.
-\v 3 Mas, nesses sacrifícios, os pecados são lembrados todos os anos,
+\v 1 Pois a lei tem a sombra das coisas boas que virão, e não a própria realidade\f + \fr 10.1 \ft Gr.: \fqa imagem\f* delas. Por isso, com os mesmos sacrifícios que se oferecem sem parar, ano após ano, nunca pode tornar perfeitos os que se aproximam de Deus.
+\v 2 Se pudesse, não teriam deixado de oferecê-los? Afinal, os que prestam o culto, purificados uma vez, já não teriam nenhuma consciência de pecados.
+\v 3 Mas esses sacrifícios fazem lembrar os pecados todos os anos,
 \v 4 pois é impossível que o sangue de touros e de bodes tire pecados.
 \p
 \v 5 Por isso, ao entrar no mundo, Cristo diz:
@@ -350,45 +350,45 @@
 \p
 \v 8 Primeiro ele diz: “Sacrifícios e ofertas, holocaustos e ofertas pelo pecado não quiseste, nem te agradaram”. (São oferecidos conforme a lei.)
 \v 9 Depois diz: “Aqui estou; vim para fazer a tua vontade”. Assim ele elimina o primeiro para estabelecer o segundo.
-\v 10 E, por essa vontade, fomos santificados pela oferta do corpo de Jesus Cristo, feita de uma vez por todas.
+\v 10 E é por essa vontade que fomos santificados, pela oferta do corpo de Jesus Cristo, feita de uma vez por todas.
 \p
-\v 11 Todo sacerdote se apresenta de pé, dia após dia, para fazer o seu serviço, oferecendo muitas vezes os mesmos sacrifícios, que nunca podem tirar pecados.
-\v 12 Mas Cristo ofereceu um só sacrifício pelos pecados, para sempre,\f + \fr 10.12 \ft Ou: \fqa pelos pecados e, para sempre,\f* e se sentou à direita de Deus.
-\v 13 Daí em diante, ele espera até que os seus inimigos sejam postos como apoio para os seus pés.\x - \xo 10.13 \xt Salmo 110:1\x*
+\v 11 Todo sacerdote se apresenta de pé, dia após dia, para fazer o seu serviço e oferecer muitas vezes os mesmos sacrifícios, que nunca podem tirar pecados.
+\v 12 Cristo, porém, ofereceu um só sacrifício pelos pecados, para sempre,\f + \fr 10.12 \ft Ou: \fqa pelos pecados e, para sempre,\f* e se sentou à direita de Deus,
+\v 13 e desde então espera até que os seus inimigos sejam postos como apoio para os seus pés.\x - \xo 10.13 \xt Salmo 110:1\x*
 \v 14 Pois, com uma só oferta, ele tornou perfeitos para sempre os que são santificados.
 \p
-\v 15 O Espírito Santo também nos dá testemunho disso. Pois, depois de dizer:
+\v 15 O Espírito Santo também nos dá testemunho disso. Depois de dizer:
 \q1
 \v 16 “Esta é a aliança que farei com eles
 \q2 depois daqueles dias, diz o Senhor:
 \q1 porei as minhas leis no coração deles
-\q2 e as escreverei na mente deles”,
+\q2 e as escreverei na sua mente”,
 \m
 \v 17 acrescenta:
 \q1 “E nunca mais me lembrarei
 \q2 dos seus pecados e das suas maldades”.\x - \xo 10.17 \xt Jeremias 31:33-34\x*
 \m
-\v 18 Ora, onde há perdão dessas coisas, não há mais oferta pelo pecado.
+\v 18 Ora, onde essas coisas foram perdoadas, já não há oferta pelo pecado.
 \s1 Vamos nos aproximar de Deus
 \p
 \v 19 Portanto, irmãos, temos confiança para entrar no santuário pelo sangue de Jesus,
-\v 20 pelo caminho novo e vivo que ele inaugurou para nós através da cortina, isto é, do seu corpo.\f + \fr 10.20 \ft Gr.: \fqa da sua carne\f*
-\v 21 E temos um grande sacerdote sobre a casa de Deus.
-\v 22 Vamos, então, nos aproximar com coração sincero, com plena certeza de fé, com o coração aspergido e limpo da má consciência e com o corpo lavado com água pura.
-\v 23 Vamos manter firme, sem vacilar, a esperança que confessamos, pois quem prometeu é fiel.
-\v 24 E vamos dar atenção uns aos outros, para nos estimularmos ao amor e às boas obras,
-\v 25 sem deixar de nos reunir, como alguns têm o costume de fazer, mas encorajando uns aos outros, e ainda mais quando vocês veem que o Dia se aproxima.
+\v 20 pelo caminho novo e vivo que ele inaugurou para nós através da cortina, isto é, do seu corpo,\f + \fr 10.20 \ft Gr.: \fqa da sua carne\f*
+\v 21 e temos um grande sacerdote à frente da casa de Deus.
+\v 22 Vamos, então, nos aproximar com coração sincero e plena certeza de fé, com o coração aspergido e limpo da má consciência e o corpo lavado com água pura.
+\v 23 Vamos nos manter firmes, sem vacilar, na esperança que confessamos, pois quem prometeu é fiel.
+\v 24 Vamos também dar atenção uns aos outros, para nos estimularmos ao amor e às boas obras,
+\v 25 sem abandonar as nossas reuniões, como alguns costumam fazer, mas encorajando-nos, tanto mais quanto vocês veem o Dia se aproximar.
 \p
-\v 26 Pois, se continuamos a pecar de propósito, depois de recebermos o conhecimento da verdade, já não resta sacrifício pelos pecados.
-\v 27 O que resta é uma terrível expectativa de julgamento e o ardor de um fogo que vai devorar os adversários.\x - \xo 10.27 \xt Isaías 26:11\x*
+\v 26 Pois, se continuamos a pecar de propósito depois de receber o conhecimento da verdade, já não resta sacrifício pelos pecados,
+\v 27 mas só uma terrível expectativa de julgamento e o ardor de um fogo que vai devorar os adversários.\x - \xo 10.27 \xt Isaías 26:11\x*
 \v 28 Quem rejeita a lei de Moisés morre sem compaixão, pela palavra de duas ou três testemunhas.\x - \xo 10.28 \xt Deuteronômio 17:6\x*
 \v 29 Que castigo ainda pior vocês acham que merece quem pisou o Filho de Deus, tratou como coisa comum o sangue da aliança com que foi santificado e insultou o Espírito da graça?
 \v 30 Pois conhecemos aquele que disse: “Vingar cabe a mim; eu retribuirei”. E ainda: “O Senhor julgará o seu povo”.\x - \xo 10.30 \xt Deuteronômio 32:35-36\x*
 \v 31 É terrível cair nas mãos do Deus vivo.
 \p
-\v 32 Lembrem-se dos primeiros dias, quando, depois de iluminados, vocês suportaram uma grande luta, com sofrimentos.
-\v 33 Às vezes, eram expostos em público a insultos e aflições; outras vezes, tornavam-se companheiros dos que eram tratados assim.
-\v 34 De fato, vocês se compadeceram dos presos\f + \fr 10.34 \ft Muitos manuscritos: \fqa das minhas prisões\f* e aceitaram com alegria que os seus bens fossem tomados, porque sabiam que tinham um bem superior, que permanece.
+\v 32 Lembrem-se dos primeiros dias, quando, depois de iluminados, vocês suportaram uma luta grande e cheia de sofrimentos.
+\v 33 Ora eram expostos em público a insultos e aflições, ora se tornavam companheiros dos que eram tratados assim.
+\v 34 De fato, vocês se compadeceram dos presos\f + \fr 10.34 \ft Muitos manuscritos: \fqa das minhas prisões\f* e aceitaram com alegria que lhes tomassem os bens, porque sabiam que tinham um bem superior, que permanece.
 \v 35 Portanto, não joguem fora a sua confiança, que tem grande recompensa.
 \v 36 Pois vocês precisam de perseverança, para que, depois de fazerem a vontade de Deus, recebam o que ele prometeu.
 \v 37 Porque:
@@ -403,145 +403,145 @@
 \s1 A fé dos antigos
 \p
 \v 1 A fé é a certeza\f + \fr 11.1 \ft Ou: \fqa a realidade\f* daquilo que se espera, a prova de coisas que não se veem.
-\v 2 Pois foi por ela que os antigos receberam bom testemunho.
+\v 2 Foi por ela que os antigos receberam bom testemunho.
 \p
 \v 3 Pela fé entendemos que o universo foi formado pela palavra de Deus, de modo que o que se vê não veio do que é visível.\x - \xo 11.3 \xt Gênesis 1\x*
 \p
-\v 4 Pela fé Abel ofereceu a Deus um sacrifício superior ao de Caim. Por ela recebeu o testemunho de que era justo, quando Deus deu testemunho das suas ofertas. E por ela, mesmo morto, ainda fala.\x - \xo 11.4 \xt Gênesis 4:3-10\x*
+\v 4 Pela fé Abel ofereceu a Deus um sacrifício superior ao de Caim. Foi por ela que recebeu o testemunho de que era justo, quando Deus deu testemunho das suas ofertas, e por ela, mesmo morto, ainda fala.\x - \xo 11.4 \xt Gênesis 4:3-10\x*
 \p
-\v 5 Pela fé Enoque foi levado, para não ver a morte, e não era encontrado, porque Deus o levou. Pois, antes de ser levado, recebeu o testemunho de que tinha agradado a Deus.\x - \xo 11.5 \xt Gênesis 5:24\x*
-\v 6 E sem fé é impossível agradar a Deus. Pois quem se aproxima dele precisa crer que ele existe e que recompensa os que o buscam.
+\v 5 Pela fé Enoque foi levado, para não ver a morte, e já não o encontravam, porque Deus o tinha levado. Pois, antes disso, recebeu o testemunho de que tinha agradado a Deus.\x - \xo 11.5 \xt Gênesis 5:24\x*
+\v 6 E sem fé é impossível agradar a Deus, porque quem se aproxima dele precisa crer que ele existe e que recompensa os que o buscam.
 \p
-\v 7 Pela fé Noé foi avisado por Deus sobre coisas que ainda não se viam e, com reverência, construiu uma arca para salvar a sua família. Por essa fé condenou o mundo e se tornou herdeiro da justiça que vem pela fé.\x - \xo 11.7 \xt Gênesis 6:13-22\x*
+\v 7 Pela fé Noé, avisado por Deus sobre coisas que ainda não se viam, construiu com reverência uma arca para salvar a sua família. Por essa fé condenou o mundo e se tornou herdeiro da justiça que vem pela fé.\x - \xo 11.7 \xt Gênesis 6:13-22\x*
 \p
-\v 8 Pela fé Abraão, quando foi chamado, obedeceu e partiu para um lugar que receberia como herança. E partiu sem saber para onde ia.\x - \xo 11.8 \xt Gênesis 12:1-5\x*
-\v 9 Pela fé viveu como estrangeiro na terra da promessa, como em terra alheia, morando em tendas com Isaque e Jacó, herdeiros com ele da mesma promessa.
-\v 10 Pois ele esperava a cidade que tem alicerces, que Deus planejou e construiu.
+\v 8 Pela fé Abraão, ao ser chamado, obedeceu e saiu para um lugar que receberia como herança, e saiu sem saber para onde ia.\x - \xo 11.8 \xt Gênesis 12:1-5\x*
+\v 9 Pela fé viveu como estrangeiro na terra da promessa, como se fosse terra alheia, morando em tendas com Isaque e Jacó, herdeiros com ele da mesma promessa,
+\v 10 porque esperava a cidade que tem alicerces, planejada e construída por Deus.
 \v 11 Pela fé, com a própria Sara,\f + \fr 11.11 \ft Ou: \fqa Pela fé, a própria Sara recebeu força para conceber\ft . Alguns manuscritos dizem também que ela era estéril.\f* ele recebeu força para gerar um filho, mesmo fora da idade, porque considerou fiel aquele que fez a promessa.\x - \xo 11.11 \xt Gênesis 17:15-19; 21:1-3\x*
-\v 12 Por isso também de um só homem, que já estava como morto, nasceram descendentes tão numerosos como as estrelas do céu e incontáveis como a areia da praia do mar.\x - \xo 11.12 \xt Gênesis 22:17\x*
+\v 12 Por isso, de um só homem, que já estava como morto, nasceram descendentes tão numerosos como as estrelas do céu e incontáveis como a areia da praia do mar.\x - \xo 11.12 \xt Gênesis 22:17\x*
 \p
-\v 13 Todos esses morreram na fé, sem receber o que foi prometido. Mas viram e saudaram isso de longe e confessaram que eram estrangeiros e estavam de passagem sobre a terra.\x - \xo 11.13 \xt Gênesis 23:4\x*
-\v 14 Pois os que dizem isso mostram que estão buscando uma pátria.
-\v 15 Se pensassem naquela de onde saíram, teriam tido tempo de voltar.
-\v 16 Mas eles desejam uma pátria superior, isto é, a celestial. Por isso Deus não se envergonha deles, de ser chamado o seu Deus, pois preparou para eles uma cidade.
+\v 13 Todos esses morreram na fé, sem receber o que foi prometido. Só o viram e saudaram de longe, e confessaram que eram estrangeiros e estavam de passagem sobre a terra.\x - \xo 11.13 \xt Gênesis 23:4\x*
+\v 14 Pois quem diz isso mostra que está em busca de uma pátria.
+\v 15 Se eles pensassem naquela de onde tinham saído, teriam tido oportunidade de voltar.
+\v 16 Mas o que desejam é uma pátria superior, isto é, a celestial. Por isso Deus não se envergonha deles nem de ser chamado o seu Deus, pois lhes preparou uma cidade.
 \p
-\v 17 Pela fé Abraão, quando foi posto à prova, ofereceu Isaque. Aquele que tinha recebido as promessas estava oferecendo o seu único filho,
+\v 17 Pela fé Abraão, quando foi posto à prova, ofereceu Isaque. Ele, que tinha recebido as promessas, estava oferecendo o seu único filho,
 \v 18 embora lhe tivesse sido dito: “É por meio de Isaque que a sua descendência será chamada”.\x - \xo 11.18 \xt Gênesis 21:12; 22:1-14\x*
-\v 19 Ele considerou que Deus tem poder até para ressuscitar os mortos. Por isso também, de modo figurado, recebeu Isaque de volta.
+\v 19 Abraão considerou que Deus tem poder até para ressuscitar os mortos e, por isso também, de modo figurado, recebeu Isaque de volta.
 \p
 \v 20 Pela fé Isaque abençoou Jacó e Esaú a respeito de coisas que viriam.\x - \xo 11.20 \xt Gênesis 27:27-40\x*
 \p
 \v 21 Pela fé Jacó, quando estava morrendo, abençoou cada um dos filhos de José e adorou, apoiado na ponta do seu cajado.\x - \xo 11.21 \xt Gênesis 47:31; 48:8-20\x*
 \p
-\v 22 Pela fé José, no fim da vida, falou da saída dos israelitas do Egito e deu ordens sobre os seus próprios ossos.\x - \xo 11.22 \xt Gênesis 50:24-25\x*
+\v 22 Pela fé José, no fim da vida, falou da saída dos israelitas do Egito e deu ordens sobre os seus ossos.\x - \xo 11.22 \xt Gênesis 50:24-25\x*
 \p
-\v 23 Pela fé Moisés, quando nasceu, foi escondido durante três meses pelos seus pais, porque viram que o menino era belo e não tiveram medo da ordem do rei.\x - \xo 11.23 \xt Êxodo 2:2\x*
-\v 24 Pela fé Moisés, depois de crescer, se recusou a ser chamado filho da filha do faraó.\x - \xo 11.24 \xt Êxodo 2:10-15\x*
-\v 25 Preferiu ser maltratado com o povo de Deus a ter por algum tempo o prazer do pecado.
-\v 26 Considerou os insultos sofridos por causa de Cristo\f + \fr 11.26 \ft Gr.: \fqa o insulto do Cristo\f* uma riqueza maior do que os tesouros do Egito, pois tinha os olhos na recompensa.
-\v 27 Pela fé deixou o Egito, sem medo da fúria do rei. Pois ficou firme, como quem vê aquele que é invisível.
+\v 23 Pela fé Moisés, ao nascer, foi escondido pelos pais durante três meses, porque viram que o menino era belo e não tiveram medo da ordem do rei.\x - \xo 11.23 \xt Êxodo 2:2\x*
+\v 24 Pela fé Moisés, já adulto, recusou-se a ser chamado filho da filha do faraó.\x - \xo 11.24 \xt Êxodo 2:10-15\x*
+\v 25 Preferiu ser maltratado com o povo de Deus a desfrutar por algum tempo o prazer do pecado
+\v 26 e considerou os insultos sofridos por causa de Cristo\f + \fr 11.26 \ft Gr.: \fqa o insulto do Cristo\f* uma riqueza maior do que os tesouros do Egito, porque tinha os olhos na recompensa.
+\v 27 Pela fé deixou o Egito, sem medo da fúria do rei, pois ficou firme, como quem vê aquele que é invisível.
 \v 28 Pela fé celebrou a Páscoa e aspergiu o sangue, para que o destruidor não tocasse nos primogênitos dos israelitas.\x - \xo 11.28 \xt Êxodo 12:21-30\x*
 \p
-\v 29 Pela fé eles passaram pelo mar Vermelho como por terra seca. Os egípcios tentaram passar também e foram engolidos.\x - \xo 11.29 \xt Êxodo 14:21-31\x*
+\v 29 Pela fé o povo passou pelo mar Vermelho como por terra seca, mas os egípcios, quando tentaram fazer o mesmo, foram engolidos.\x - \xo 11.29 \xt Êxodo 14:21-31\x*
 \p
 \v 30 Pela fé os muros de Jericó caíram, depois de rodeados por sete dias.\x - \xo 11.30 \xt Josué 6\x*
 \p
 \v 31 Pela fé a prostituta Raabe não morreu com os desobedientes, porque tinha recebido os espiões em paz.\x - \xo 11.31 \xt Josué 2:1-21; 6:22-25\x*
 \p
-\v 32 E o que mais direi? Pois me faltaria tempo para falar de Gideão, Baraque, Sansão, Jefté, Davi, Samuel e dos profetas.
+\v 32 E o que mais direi? Não teria tempo para falar de Gideão, Baraque, Sansão, Jefté, Davi, Samuel e dos profetas.
 \v 33 Por meio da fé eles venceram reinos, praticaram a justiça, alcançaram promessas, fecharam a boca de leões,
-\v 34 apagaram a força do fogo, escaparam do fio da espada, foram fortalecidos na sua fraqueza, tornaram-se fortes na guerra e puseram em fuga exércitos estrangeiros.
+\v 34 apagaram a força do fogo, escaparam do fio da espada, da fraqueza tiraram forças, tornaram-se poderosos na guerra e puseram em fuga exércitos estrangeiros.
 \v 35 Mulheres receberam de volta os seus mortos, ressuscitados. Outros foram torturados e não aceitaram ser soltos, para alcançar uma ressurreição superior.
-\v 36 Outros enfrentaram zombarias e açoites, e até correntes e prisão.
-\v 37 Foram apedrejados, serrados ao meio,\f + \fr 11.37 \ft Muitos manuscritos acrescentam: \fqa postos à prova\f* mortos à espada. Andaram vestidos de peles de ovelhas e de cabras, necessitados, afligidos, maltratados.
-\v 38 O mundo não era digno deles. Andaram sem rumo por desertos e montes, por cavernas e buracos da terra.
+\v 36 Outros, ainda, enfrentaram zombarias e açoites, e até correntes e prisão.
+\v 37 Foram apedrejados, serrados ao meio\f + \fr 11.37 \ft Muitos manuscritos acrescentam: \fqa postos à prova\f* e mortos à espada. Andaram vestidos de peles de ovelhas e de cabras, passando necessidade, afligidos e maltratados.
+\v 38 O mundo não era digno deles. Vagaram por desertos e montes, por cavernas e buracos da terra.
 \p
-\v 39 E todos receberam bom testemunho pela fé, mas não receberam o que foi prometido.
-\v 40 Pois Deus tinha previsto algo superior para nós, para que eles, sem nós, não fossem tornados perfeitos.
+\v 39 Todos eles, embora tenham recebido bom testemunho pela fé, não receberam o que foi prometido,
+\v 40 porque Deus tinha previsto algo superior para nós, a fim de que eles, sem nós, não fossem tornados perfeitos.
 \c 12
 \s1 Os olhos em Jesus
 \p
-\v 1 Portanto, também nós, que temos à nossa volta uma nuvem tão grande de testemunhas, vamos nos livrar de todo peso e do pecado que tão facilmente nos envolve e correr com perseverança a corrida que está diante de nós,
+\v 1 Portanto, já que temos à nossa volta uma nuvem tão grande de testemunhas, vamos também nós nos livrar de todo peso e do pecado que tão facilmente nos envolve e correr com perseverança a corrida que está diante de nós,
 \v 2 com os olhos em Jesus, o Líder\f + \fr 12.2 \ft Ou: \fqa Autor\f* e Aperfeiçoador da fé. Pela\f + \fr 12.2 \ft Ou: \fqa Em lugar da\f* alegria que estava diante dele, ele suportou a cruz, desprezando a vergonha, e está sentado à direita do trono de Deus.
 \v 3 Pois pensem naquele que suportou tanta oposição dos pecadores contra ele,\f + \fr 12.3 \ft Alguns manuscritos: \fqa dos que pecavam contra si mesmos\f* para que vocês não se cansem nem percam o ânimo.
 \s1 Deus nos corrige como filhos
 \p
 \v 4 Na luta contra o pecado, vocês ainda não chegaram a resistir até o sangue
-\v 5 e se esqueceram do encorajamento que fala a vocês como a filhos:
+\v 5 e se esqueceram do encorajamento que lhes é dirigido como a filhos:
 \q1 “Meu filho, não despreze a disciplina do Senhor
-\q2 nem perca o ânimo quando for repreendido por ele.
+\q2 nem perca o ânimo quando for repreendido por ele,
 \q1
-\v 6 Pois o Senhor disciplina a quem ama
+\v 6 porque o Senhor disciplina a quem ama
 \q2 e castiga\f + \fr 12.6 \ft Gr.: \fqa açoita\f* todo aquele que recebe como filho”.\x - \xo 12.6 \xt Provérbios 3:11-12\x*
 \p
 \v 7 É como disciplina que vocês suportam tudo isso.\f + \fr 12.7 \ft Ou: \fqa Suportem isso como disciplina.\f* Deus os trata como filhos. Pois que filho há que o pai não discipline?
-\v 8 Mas, se estão sem a disciplina de que todos participam, então vocês são filhos ilegítimos, e não filhos.
-\v 9 Além disso, os nossos pais humanos\f + \fr 12.9 \ft Gr.: \fqa os pais da nossa carne\f* nos disciplinavam, e nós os respeitávamos. Não vamos nos sujeitar muito mais ao Pai dos espíritos, para vivermos?
-\v 10 Pois eles nos disciplinavam por pouco tempo, como lhes parecia bem. Mas Deus nos disciplina para o nosso bem, para participarmos da sua santidade.
-\v 11 Nenhuma disciplina, no momento, parece motivo de alegria, mas de tristeza. Depois, porém, ela dá aos que foram treinados por ela um fruto de paz: a justiça.
+\v 8 Mas, se vocês ficam sem a disciplina de que todos participam, então são ilegítimos, e não filhos.
+\v 9 Além disso, tivemos pais humanos\f + \fr 12.9 \ft Gr.: \fqa os pais da nossa carne\f* que nos disciplinavam, e nós os respeitávamos. Não devemos, com muito mais razão, nos sujeitar ao Pai dos espíritos, para vivermos?
+\v 10 Pois eles nos disciplinavam por pouco tempo, como achavam melhor, mas Deus nos disciplina para o nosso bem, para participarmos da sua santidade.
+\v 11 No momento, nenhuma disciplina parece motivo de alegria, mas de tristeza. Depois, porém, ela dá um fruto de paz, a justiça, aos que foram treinados por ela.
 \p
-\v 12 Por isso levantem as mãos cansadas e firmem os joelhos fracos.\x - \xo 12.12 \xt Isaías 35:3\x*
-\v 13 Façam caminhos retos para os seus pés,\x - \xo 12.13 \xt Provérbios 4:26\x* para que o que está manco não se torça,\f + \fr 12.13 \ft Ou: \fqa não se desvie\f* mas seja curado.
+\v 12 Por isso levantem as mãos cansadas, firmem os joelhos fracos\x - \xo 12.12 \xt Isaías 35:3\x*
+\v 13 e façam caminhos retos para os seus pés,\x - \xo 12.13 \xt Provérbios 4:26\x* para que o que está manco não se torça,\f + \fr 12.13 \ft Ou: \fqa não se desvie\f* mas seja curado.
 \s1 Um aviso para não rejeitar a Deus
 \p
 \v 14 Corram atrás da paz com todos e da santificação, sem a qual ninguém verá o Senhor.
-\v 15 Cuidem para que ninguém fique sem a graça de Deus, para que nenhuma raiz de amargura cresça e cause problemas, e por ela muitos se tornem impuros.\x - \xo 12.15 \xt Deuteronômio 29:18\x*
-\v 16 Que ninguém seja sexualmente imoral ou despreze as coisas santas, como Esaú, que por uma só refeição vendeu o seu direito de filho mais velho.\x - \xo 12.16 \xt Gênesis 25:29-34\x*
+\v 15 Cuidem para que ninguém fique sem a graça de Deus e para que nenhuma raiz de amargura brote e cause problemas, contaminando muitos.\x - \xo 12.15 \xt Deuteronômio 29:18\x*
+\v 16 Que não haja entre vocês ninguém sexualmente imoral nem que despreze as coisas santas, como Esaú, que por uma só refeição vendeu o seu direito de filho mais velho.\x - \xo 12.16 \xt Gênesis 25:29-34\x*
 \v 17 Pois, como vocês sabem, depois, quando quis herdar a bênção, ele foi rejeitado, porque não encontrou lugar para arrependimento,\f + \fr 12.17 \ft Ou: \fqa não achou um modo de mudar o que tinha feito\f* embora a tenha buscado com lágrimas.\x - \xo 12.17 \xt Gênesis 27:30-40\x*
 \p
 \v 18 De fato, vocês não se aproximaram de algo que se pode tocar,\f + \fr 12.18 \ft Muitos manuscritos: \fqa de um monte que se pode tocar\f* de um fogo aceso, de escuridão, trevas e tempestade,
 \v 19 do som de uma trombeta e de uma voz que falava. Os que a ouviram suplicaram que não lhes fosse dita mais nenhuma palavra,
-\v 20 pois não suportavam a ordem: “Se até um animal tocar no monte, será apedrejado”.\x - \xo 12.20 \xt Êxodo 19:12-13\x*
-\v 21 E o que se via era tão terrível que Moisés disse: “Estou apavorado e tremendo”.\x - \xo 12.21 \xt Deuteronômio 9:19\x*
-\v 22 Pelo contrário, vocês se aproximaram do monte Sião e da cidade do Deus vivo, a Jerusalém celestial, de milhares e milhares de anjos em festa.
-\v 23 Aproximaram-se da igreja dos primogênitos, inscritos nos céus, de Deus, juiz de todos, dos espíritos dos justos tornados perfeitos,
+\v 20 porque não suportavam a ordem: “Se até um animal tocar no monte, será apedrejado”.\x - \xo 12.20 \xt Êxodo 19:12-13\x*
+\v 21 O que se via era tão terrível que Moisés disse: “Estou apavorado e tremendo”.\x - \xo 12.21 \xt Deuteronômio 9:19\x*
+\v 22 Vocês, porém, se aproximaram do monte Sião e da cidade do Deus vivo, a Jerusalém celestial, e de milhares e milhares de anjos em festa,
+\v 23 da igreja dos primogênitos, inscritos nos céus, de Deus, juiz de todos, dos espíritos dos justos tornados perfeitos,
 \v 24 de Jesus, mediador de uma nova aliança, e do sangue aspergido, que fala melhor do que o sangue de Abel.\x - \xo 12.24 \xt Gênesis 4:10\x*
 \p
-\v 25 Cuidado! Não rejeitem aquele que fala. Pois, se não escaparam os que rejeitaram quem os avisava na terra, muito menos nós, se dermos as costas àquele que nos avisa dos céus.
-\v 26 Naquele tempo, a voz dele abalou a terra. Mas agora ele prometeu: “Mais uma vez eu farei tremer não só a terra, mas também o céu”.\x - \xo 12.26 \xt Ageu 2:6\x*
-\v 27 Esse “mais uma vez” indica que as coisas abaladas, que foram criadas, serão removidas, para que permaneçam as que não são abaladas.
-\v 28 Por isso, já que estamos recebendo um Reino que não pode ser abalado, sejamos gratos e, com essa gratidão, prestemos a Deus um culto que lhe agrade, com reverência e temor.
-\v 29 Pois o nosso Deus é fogo que consome.\x - \xo 12.29 \xt Deuteronômio 4:24\x*
+\v 25 Cuidado, não rejeitem aquele que fala! Pois, se não escaparam os que rejeitaram quem os avisava na terra, muito menos escaparemos nós, se dermos as costas àquele que nos avisa dos céus.
+\v 26 Naquele tempo a voz dele abalou a terra, mas agora ele fez esta promessa: “Mais uma vez eu farei tremer não só a terra, mas também o céu”.\x - \xo 12.26 \xt Ageu 2:6\x*
+\v 27 As palavras “mais uma vez” indicam que as coisas abaladas, por serem criadas, serão removidas, para que permaneçam as que não são abaladas.
+\v 28 Por isso, já que estamos recebendo um Reino que não pode ser abalado, sejamos gratos e, assim, prestemos a Deus um culto que lhe agrade, com reverência e temor,
+\v 29 porque o nosso Deus é fogo que consome.\x - \xo 12.29 \xt Deuteronômio 4:24\x*
 \c 13
 \s1 Como viver
 \p
 \v 1 Que o amor entre os irmãos permaneça.
-\v 2 Não se esqueçam de receber bem os estrangeiros. Pois, fazendo isso, alguns hospedaram anjos sem saber.\x - \xo 13.2 \xt Gênesis 18–19\x*
-\v 3 Lembrem-se dos presos, como se estivessem presos com eles, e dos maltratados, como quem também tem um corpo.
+\v 2 Não se esqueçam de receber bem os estrangeiros, porque foi assim que alguns hospedaram anjos sem saber.\x - \xo 13.2 \xt Gênesis 18–19\x*
+\v 3 Lembrem-se dos presos, como se estivessem na prisão com eles, e dos maltratados, já que vocês também têm um corpo.
 \p
 \v 4 Que o casamento seja honrado por todos, e o leito conjugal, sem mancha, porque Deus julgará os sexualmente imorais e os adúlteros.
 \p
-\v 5 Vivam sem amor ao dinheiro e contentem-se com o que têm. Pois o próprio Deus disse:
+\v 5 Vivam sem amor ao dinheiro e contentem-se com o que têm, porque o próprio Deus disse:
 \q1 “Nunca o deixarei,
 \q2 nunca o abandonarei”.\x - \xo 13.5 \xt Deuteronômio 31:6\x*
 \m
 \v 6 Por isso dizemos com coragem:
 \q1 “O Senhor é quem me ajuda; não terei medo.
-\q2 O que alguém pode me fazer?”.\x - \xo 13.6 \xt Salmo 118:6\x*
+\q2 O que alguém pode me fazer?”\x - \xo 13.6 \xt Salmo 118:6\x*
 \p
-\v 7 Lembrem-se dos seus líderes, que lhes falaram a palavra de Deus. Observem como terminou a vida que levaram e imitem a sua fé.
+\v 7 Lembrem-se dos seus líderes, que lhes anunciaram a palavra de Deus. Observem como terminou a vida que levaram e imitem a sua fé.
 \v 8 Jesus Cristo é o mesmo ontem, hoje e para sempre.
 \p
-\v 9 Não se deixem levar por ensinos diversos e estranhos. Pois é bom que o coração seja fortalecido pela graça, e não por alimentos, que de nada adiantaram aos que viviam em função deles.
+\v 9 Não se deixem levar por ensinos diversos e estranhos, porque é bom que o coração seja fortalecido pela graça, e não por alimentos, que de nada adiantaram aos que viviam em função deles.
 \v 10 Nós temos um altar do qual os que servem na tenda não têm o direito de comer.
-\v 11 Pois os corpos dos animais, cujo sangue o sumo sacerdote leva ao santuário por causa do pecado, são queimados fora do acampamento.\x - \xo 13.11 \xt Levítico 16:27\x*
+\v 11 Pois o sumo sacerdote leva ao santuário o sangue dos animais, por causa do pecado, mas os corpos deles são queimados fora do acampamento.\x - \xo 13.11 \xt Levítico 16:27\x*
 \v 12 Por isso também Jesus sofreu fora da porta da cidade, para santificar o povo pelo seu próprio sangue.
-\v 13 Então vamos sair até ele, fora do acampamento, carregando os insultos que ele sofreu.\f + \fr 13.13 \ft Gr.: \fqa o insulto dele\f*
-\v 14 Pois não temos aqui uma cidade que permanece, mas buscamos a que virá.
+\v 13 Vamos, então, sair ao encontro dele, fora do acampamento, carregando os insultos que ele sofreu,\f + \fr 13.13 \ft Gr.: \fqa o insulto dele\f*
+\v 14 porque não temos aqui uma cidade que permanece, mas buscamos a que virá.
 \p
-\v 15 Portanto, por meio dele, vamos oferecer sempre a Deus um sacrifício de louvor, isto é, o fruto de lábios que confessam o seu nome.\x - \xo 13.15 \xt Oseias 14:2\x*
-\v 16 E não se esqueçam de fazer o bem e de repartir com os outros, pois é desses sacrifícios que Deus se agrada.
+\v 15 Por meio de Jesus, portanto, vamos oferecer sempre a Deus um sacrifício de louvor, isto é, o fruto de lábios que confessam o seu nome.\x - \xo 13.15 \xt Oseias 14:2\x*
+\v 16 E não se esqueçam de fazer o bem e de repartir com os outros, porque são esses os sacrifícios que agradam a Deus.
 \p
-\v 17 Obedeçam aos seus líderes e sujeitem-se a eles, pois eles cuidam de vocês\f + \fr 13.17 \ft Gr.: \fqa vigiam sobre as almas de vocês\f* como quem vai prestar contas. Obedeçam para que eles façam isso com alegria, e não gemendo, porque isso não seria bom para vocês.
+\v 17 Obedeçam aos seus líderes e sujeitem-se a eles, porque eles cuidam de vocês\f + \fr 13.17 \ft Gr.: \fqa vigiam sobre as almas de vocês\f* como quem vai prestar contas. Que possam fazer isso com alegria, e não gemendo, pois isso não seria bom para vocês.
 \p
 \v 18 Orem por nós, pois estamos certos de que temos a consciência limpa e queremos viver bem em tudo.
-\v 19 Peço com ainda mais insistência que façam isso, para que eu possa voltar a vocês mais depressa.
+\v 19 Peço isso com ainda mais insistência para que eu possa voltar a vocês mais depressa.
 \s1 Bênção e saudações finais
 \p
 \v 20 Que o Deus da paz, que trouxe dos mortos o nosso Senhor Jesus, o grande Pastor das ovelhas, pelo sangue da aliança eterna,
 \v 21 prepare vocês com tudo o que é bom para fazerem a vontade dele, realizando em nós\f + \fr 13.21 \ft Muitos manuscritos: \fqa em vocês\f* o que lhe agrada, por meio de Jesus Cristo. A ele seja a glória para sempre. Amém.
 \p
-\v 22 Peço, irmãos, que recebam com paciência esta palavra de encorajamento, pois lhes escrevi em poucas palavras.
+\v 22 Peço a vocês, irmãos, que recebam com paciência esta palavra de encorajamento, pois lhes escrevi com brevidade.
 \p
 \v 23 Saibam que o nosso irmão Timóteo já foi solto. Se ele chegar logo, irei vê-los com ele.
 \p
