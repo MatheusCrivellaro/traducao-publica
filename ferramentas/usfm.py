@@ -101,7 +101,7 @@ jonas 32-JON Jonas Jonah 0.3
 miqueias 33-MIC Miqueias Mic -
 naum 34-NAM Naum Nah -
 habacuque 35-HAB Habacuque Hab -
-sofonias 36-ZEP Sofonias Zeph -
+sofonias 36-ZEP Sofonias Zeph 0.1
 ageu 37-HAG Ageu Hag -
 zacarias 38-ZEC Zacarias Zech -
 malaquias 39-MAL Malaquias Mal -
