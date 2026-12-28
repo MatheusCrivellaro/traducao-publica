@@ -11,7 +11,7 @@ Este documento explica, do começo ao fim, como a Tradução Pública (TP) saiu 
 | Livros | 39 | 27 |
 | Capítulos | 929 | 260 |
 | Versículos | 23.145, mais 116 títulos de Salmos | 7.941 |
-| Notas | 3.793 | 1.198 |
+| Notas | 3.794 | 1.198 |
 | Referências cruzadas | 1.018 | 671 |
 | Língua original | Hebraico, com partes em aramaico | Grego |
 | Texto-base | Códice de Leningrado (WLC) | SBL Greek New Testament |
@@ -135,7 +135,7 @@ A língua também muda com o tempo: poesia arcaica, hebraico clássico, transiç
 
 | Antes | Depois |
 |---|---|
-| Pois, se foi pela ofensa de um só, e por meio dele, que a morte reinou, com muito mais razão reinarão em vida, por meio de um só, Jesus Cristo, os que recebem com fartura a graça e o presente da justiça. | Pois, se pela ofensa de um só a morte reinou por meio desse um só, com muito mais razão os que recebem com fartura a graça e o presente da justiça reinarão em vida por meio de um só: Jesus Cristo. |
+| Pois, se foi pela ofensa de um só, e por meio dele, que a morte reinou, com muito mais razão reinarão em vida, por meio de um só, Jesus Cristo, os que recebem com fartura a graça e o presente da justiça. | Pois, se pela ofensa de um só a morte reinou por meio desse um só, com muito mais razão os que recebem com fartura a graça e o presente da justiça reinarão em vida por meio de um só, Jesus Cristo. |
 
 **Recusar uma melhora (Romanos 14:10).** Trocar "Pois" por "Porque" parecia inofensivo. Mas a frase anterior é uma pergunta com "por que", e o ouvinte entenderia que vinha a resposta. O texto anterior voltou.
 

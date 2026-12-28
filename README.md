@@ -21,7 +21,7 @@ Uma tradução nova da Bíblia, com os 66 livros, que **é de todos e não tem d
 
 O texto busca duas coisas ao mesmo tempo: dizer o que o original diz e soar como português de hoje.
 
-| 66 livros | 1.189 capítulos | 31.086 versículos | 4.991 notas | 1.689 referências cruzadas |
+| 66 livros | 1.189 capítulos | 31.086 versículos | 4.992 notas | 1.689 referências cruzadas |
 |:---:|:---:|:---:|:---:|:---:|
 | completa | Antigo e Novo Testamento | numeração das Bíblias em português | outras leituras e contexto | entre passagens ligadas |
 
