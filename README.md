@@ -10,7 +10,7 @@ O nome diz o principal: o texto é público. É de todos e não tem dono.
 
 ### Antigo Testamento
 
-Em andamento: 27 de 39 livros.
+Em andamento: 28 de 39 livros.
 
 | Livro | Versão | Capítulos | Decisões |
 |---|---|---|---|
@@ -39,6 +39,7 @@ Em andamento: 27 de 39 livros.
 | **Lamentações** | 0.1 | [1](texto/lamentacoes/01.md) · [2](texto/lamentacoes/02.md) · [3](texto/lamentacoes/03.md) · [4](texto/lamentacoes/04.md) · [5](texto/lamentacoes/05.md) | [decisões](docs/lamentacoes/decisoes.md) |
 | **Daniel** | 0.1 | [1](texto/daniel/01.md) · [2](texto/daniel/02.md) · [3](texto/daniel/03.md) · [4](texto/daniel/04.md) · [5](texto/daniel/05.md) · [6](texto/daniel/06.md) · [7](texto/daniel/07.md) · [8](texto/daniel/08.md) · [9](texto/daniel/09.md) · [10](texto/daniel/10.md) · [11](texto/daniel/11.md) · [12](texto/daniel/12.md) | [decisões](docs/daniel/decisoes.md) |
 | **Oseias** | 0.1 | [1](texto/oseias/01.md) · [2](texto/oseias/02.md) · [3](texto/oseias/03.md) · [4](texto/oseias/04.md) · [5](texto/oseias/05.md) · [6](texto/oseias/06.md) · [7](texto/oseias/07.md) · [8](texto/oseias/08.md) · [9](texto/oseias/09.md) · [10](texto/oseias/10.md) · [11](texto/oseias/11.md) · [12](texto/oseias/12.md) · [13](texto/oseias/13.md) · [14](texto/oseias/14.md) | [decisões](docs/oseias/decisoes.md) |
+| **Joel** | 0.1 | [1](texto/joel/01.md) · [2](texto/joel/02.md) · [3](texto/joel/03.md) | [decisões](docs/joel/decisoes.md) |
 | **Amós** | 0.1 | [1](texto/amos/01.md) · [2](texto/amos/02.md) · [3](texto/amos/03.md) · [4](texto/amos/04.md) · [5](texto/amos/05.md) · [6](texto/amos/06.md) · [7](texto/amos/07.md) · [8](texto/amos/08.md) · [9](texto/amos/09.md) | [decisões](docs/amos/decisoes.md) |
 | **Jonas** | 0.3 | [1](texto/jonas/01.md) · [2](texto/jonas/02.md) · [3](texto/jonas/03.md) · [4](texto/jonas/04.md) | [decisões](docs/jonas/decisoes.md) |
 
