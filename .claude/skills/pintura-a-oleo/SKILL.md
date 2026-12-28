@@ -70,7 +70,9 @@ Um terceiro número muda o tamanho: `capa.py dia teste.png .6` serve de estudo r
 
 - **Cores:** azul-cobalto `#17328a`, `#2f5cc4`, `#8fb0ec`; esmalte `#f3f7ff`; luz creme `#fff1d6`. O âmbar `#ffc774` aparece só nas janelas à noite e nos sinais de nota.
 - **Ornamento:** azulejo pintado, em faixa ou como moldura do número do capítulo.
-- **Letra:** Hanken Grotesk, moderna e sem serifa. A pintura é artística; a letra é limpa.
+- **Forma da casa:** a pétala do azulejo, com dois cantos redondos (cima à esquerda, baixo à direita) e dois quase retos. Está na letra, nos botões e na logo.
+- **Letra:** [TP Sans](../../../identidade/letra/), moderna e sem serifa. A pintura é artística; a letra é limpa.
+- **Logo:** livro aberto feito de duas pétalas e o sol em cima, em duas cores, em [`identidade/logo/`](../../../identidade/logo/). Os arquivos com "clara" são para fundo escuro.
 
 ## Origem
 

@@ -1,5 +1,7 @@
 <p align="center"><a href="https://claude.ai/artifact/1buCtwp8snwUML93HfFqKq"><img src="docs/imagens/capa.jpg" alt="Tradução Pública: pintura a óleo em tons de azul, com uma cidade branca no alto do monte, um rio e oliveiras" width="100%"></a></p>
 
+<p align="center"><img src="identidade/logo/simbolo.svg" alt="Logo: um livro aberto e o sol, dentro de um azulejo azul" width="96"></p>
+
 <h1 align="center">Tradução Pública (TP)</h1>
 
 <p align="center"><b>A Bíblia inteira em português do Brasil, traduzida do hebraico, do aramaico e do grego.<br>De graça, para qualquer uso.</b></p>

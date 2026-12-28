@@ -2,13 +2,15 @@
 
 **Tradução Pública**: tradução, notas, documentos e scripts sob [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.pt-br). Quem fez renuncia aos direitos que tiver. Use para qualquer fim, sem pedir licença.
 
-**Exceção:** os arquivos de `fontes/sblgnt/` não são nossos e continuam sob CC BY 4.0. Quem os redistribuir precisa manter o crédito abaixo.
+**Exceções:** os arquivos de `fontes/sblgnt/` não são nossos e continuam sob CC BY 4.0. Os arquivos da letra TP Sans, em `identidade/letra/`, seguem a SIL Open Font License 1.1. Quem os redistribuir precisa manter os créditos abaixo.
 
 ## Conteúdo incluído neste repositório
 
 **SBL Greek New Testament** (`fontes/sblgnt/`, sem alterações). Copyright 2010 Society of Biblical Literature e Logos Bible Software. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). <https://github.com/LogosBible/SBLGNT>
 
 **Westminster Leningrad Codex** (`fontes/wlc/`). Domínio público. Obtido do Open Scriptures Hebrew Bible, <https://github.com/openscriptures/morphhb>. Mudamos só a apresentação: um versículo por linha, com a numeração em português.
+
+**TP Sans** (`identidade/letra/`). Letra do projeto, desenhada a partir da Hanken Grotesk, copyright 2021 The Hanken Grotesk Project Authors, <https://github.com/marcologous/hanken-grotesk>. [SIL Open Font License 1.1](identidade/letra/OFL.txt).
 
 O Novo Testamento foi traduzido a partir do SBLGNT, e o Antigo a partir do WLC, com as exceções descritas nas decisões de cada livro, em `docs/<livro>/`. As instituições citadas não endossam este trabalho.
 
