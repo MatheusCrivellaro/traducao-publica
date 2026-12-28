@@ -10,7 +10,7 @@ O nome diz o principal: o texto é público. É de todos e não tem dono.
 
 ### Antigo Testamento
 
-Em andamento: 32 de 39 livros.
+Em andamento: 33 de 39 livros.
 
 | Livro | Versão | Capítulos | Decisões |
 |---|---|---|---|
@@ -45,6 +45,7 @@ Em andamento: 32 de 39 livros.
 | **Jonas** | 0.3 | [1](texto/jonas/01.md) · [2](texto/jonas/02.md) · [3](texto/jonas/03.md) · [4](texto/jonas/04.md) | [decisões](docs/jonas/decisoes.md) |
 | **Miqueias** | 0.1 | [1](texto/miqueias/01.md) · [2](texto/miqueias/02.md) · [3](texto/miqueias/03.md) · [4](texto/miqueias/04.md) · [5](texto/miqueias/05.md) · [6](texto/miqueias/06.md) · [7](texto/miqueias/07.md) | [decisões](docs/miqueias/decisoes.md) |
 | **Naum** | 0.1 | [1](texto/naum/01.md) · [2](texto/naum/02.md) · [3](texto/naum/03.md) | [decisões](docs/naum/decisoes.md) |
+| **Habacuque** | 0.1 | [1](texto/habacuque/01.md) · [2](texto/habacuque/02.md) · [3](texto/habacuque/03.md) | [decisões](docs/habacuque/decisoes.md) |
 | **Sofonias** | 0.1 | [1](texto/sofonias/01.md) · [2](texto/sofonias/02.md) · [3](texto/sofonias/03.md) | [decisões](docs/sofonias/decisoes.md) |
 
 ### Novo Testamento

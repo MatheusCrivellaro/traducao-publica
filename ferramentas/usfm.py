@@ -100,7 +100,7 @@ obadias 31-OBA Obadias Obad 0.1
 jonas 32-JON Jonas Jonah 0.3
 miqueias 33-MIC Miqueias Mic 0.1
 naum 34-NAM Naum Nah 0.1
-habacuque 35-HAB Habacuque Hab -
+habacuque 35-HAB Habacuque Hab 0.1
 sofonias 36-ZEP Sofonias Zeph 0.1
 ageu 37-HAG Ageu Hag -
 zacarias 38-ZEC Zacarias Zech -
