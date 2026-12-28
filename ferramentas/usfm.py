@@ -74,7 +74,7 @@ deuteronomio 05-DEU Deuteronômio Deut -
 josue 06-JOS Josué Josh 0.1
 juizes 07-JDG Juízes Judg 0.1
 rute 08-RUT Rute Ruth 0.1
-1samuel 09-1SA 1_Samuel 1Sam -
+1samuel 09-1SA 1_Samuel 1Sam 0.1
 2samuel 10-2SA 2_Samuel 2Sam -
 1reis 11-1KI 1_Reis 1Kgs -
 2reis 12-2KI 2_Reis 2Kgs -

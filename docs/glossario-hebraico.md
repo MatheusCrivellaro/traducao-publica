@@ -119,7 +119,7 @@ Cada **sentido** tem uma tradução preferida. "Também" mostra onde o contexto 
 | כה אמר יהוה | Assim diz o SENHOR |
 | נאם יהוה | declara o SENHOR |
 | ויהי דבר־יהוה אל | a palavra do SENHOR veio a |
-| חי־יהוה | Tão certo como vive o SENHOR |
+| חי־יהוה | Tão certo como o SENHOR vive |
 | חי־אני | Tão certo como eu vivo |
 | רחום וחנון ארך אפים ורב־חסד ואמת (Êx 34:6 e ecos) | compassivo e misericordioso, lento para a ira e cheio de amor leal e fidelidade |
 | ונחם על־הרעה | que se arrepende do mal |
