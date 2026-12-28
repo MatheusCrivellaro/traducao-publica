@@ -72,7 +72,7 @@ levitico 03-LEV Levítico Lev 0.1
 numeros 04-NUM Números Num -
 deuteronomio 05-DEU Deuteronômio Deut -
 josue 06-JOS Josué Josh -
-juizes 07-JDG Juízes Judg -
+juizes 07-JDG Juízes Judg 0.1
 rute 08-RUT Rute Ruth 0.1
 1samuel 09-1SA 1_Samuel 1Sam -
 2samuel 10-2SA 2_Samuel 2Sam -
