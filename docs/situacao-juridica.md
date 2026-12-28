@@ -48,6 +48,7 @@ A lei não fixa uma porcentagem proibida. O que decide é se uma tradução foi 
 | 2 João | 20,5% | 20,5% | 18,7% | 14,6% | 16,0% | 11,9% | 6,4% | 6,8% | 5,9% | 7,3% |
 | 3 João | 16,7% | 10,6% | 15,4% | 11,9% | 9,7% | 7,5% | 5,3% | 6,2% | 8,4% | 5,3% |
 | Judas | 9,7% | 12,5% | 8,7% | 7,1% | 5,7% | 7,1% | 4,2% | 3,4% | 7,1% | 6,7% |
+| Apocalipse | 26,9% | 21,6% | 21,3% | 21,9% | 18,6% | 14,5% | 13,1% | 12,0% | 20,3% | 17,5% |
 
 Duas traduções do mesmo grego sempre coincidem em alguma medida. Pela mesma conta, as Bíblias publicadas também se parecem entre si em 1 Coríntios:
 
@@ -62,6 +63,7 @@ Duas traduções do mesmo grego sempre coincidem em alguma medida. Pela mesma co
 - **Trechos longos em comum** foram refeitos a partir do grego: vinte versículos em 1 Coríntios. O que sobrou é, na maior parte, grego literal ou texto muito conhecido, como 1 Coríntios 11:25 e 15:3.
 - **Alguns versículos curtos são idênticos** aos de outras versões, como Romanos 3:10 e 10:13 e 1 Coríntios 3:23 e 8:3. São frases quase literais.
 - **João e 1 João têm números mais altos**, porque as frases são curtas, simples e muito repetidas. As Bíblias publicadas também se parecem mais entre si nesses livros: em João, a NVI tem 18% em comum com a NAA, e a ARA, 39% com a NAA.
+- **No Apocalipse acontece o mesmo**, por causa das fórmulas e listas repetidas. Ali a NVI tem 22% em comum com a NAA, a Almeida Século 21, 25% com a NAA, e a ARA, 52% com a NAA.
 - **O índice é um alarme, não uma prova.** Ele ajuda a achar o que rever.
 
 ## Por que CC0

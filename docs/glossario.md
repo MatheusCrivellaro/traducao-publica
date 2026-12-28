@@ -230,6 +230,29 @@ Até aqui cobre os termos desses livros. As propostas para os próximos estão n
 | δόξαι | seres gloriosos | | 2Pe 2:10; Jd 8. Nota |
 | παρεπίδημος, πάροικος | de passagem, estrangeiro | | 1Pe 1:1; 2:11 |
 
+## Apocalipse
+
+| Grego | Tradução | Também | Motivo |
+|---|---|---|---|
+| ὁ ὢν καὶ ὁ ἦν καὶ ὁ ἐρχόμενος | aquele que é, que era e que vem | | Sempre igual |
+| παντοκράτωρ | o Todo-Poderoso | | Também em 2Co 6:18 |
+| ἀρνίον | Cordeiro | cordeiro (Ap 13:11) | |
+| θηρίον | besta | animal selvagem (Ap 6:8) | Nota em 13:1 |
+| δράκων | dragão | | |
+| ζῷα | seres viventes | | |
+| πρεσβύτεροι (no céu) | anciãos | | Nas igrejas, "presbíteros" |
+| νικάω | vencer | | "Quem vencer" |
+| σφραγίς, σφραγίζω | selo, selar | marcar com o selo (Ap 7) | Distinto de "marca" |
+| χάραγμα | marca | | Só da besta |
+| φιάλη | taça | | |
+| ποτήριον | cálice | | |
+| θυμός | fúria | | Distinto de ὀργή, "ira" |
+| ναός | santuário | templo (outros livros) | Distinto do pátio (11:1-2) |
+| οἱ κατοικοῦντες ἐπὶ τῆς γῆς | os moradores da terra | | Sempre igual |
+| μαρτυρία Ἰησοῦ | o testemunho de Jesus | | Nota em 19:10 |
+| χόρτος | erva | | |
+| νοῦς | entendimento (13:18) | mente (17:9) | |
+
 ## Expressões
 
 | Grego | Tradução | Motivo |

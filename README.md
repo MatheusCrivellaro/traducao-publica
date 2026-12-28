@@ -34,8 +34,9 @@ O texto busca duas coisas ao mesmo tempo: dizer o que o grego diz e soar como po
 | **2 João** | 0.1 | [1](texto/2joao/01.md) | [decisões](docs/2joao/decisoes.md) |
 | **3 João** | 0.1 | [1](texto/3joao/01.md) | [decisões](docs/3joao/decisoes.md) |
 | **Judas** | 0.1 | [1](texto/judas/01.md) | [decisões](docs/judas/decisoes.md) |
+| **Apocalipse** | 0.1 | [1](texto/apocalipse/01.md) · [2](texto/apocalipse/02.md) · [3](texto/apocalipse/03.md) · [4](texto/apocalipse/04.md) · [5](texto/apocalipse/05.md) · [6](texto/apocalipse/06.md) · [7](texto/apocalipse/07.md) · [8](texto/apocalipse/08.md) · [9](texto/apocalipse/09.md) · [10](texto/apocalipse/10.md) · [11](texto/apocalipse/11.md) · [12](texto/apocalipse/12.md) · [13](texto/apocalipse/13.md) · [14](texto/apocalipse/14.md) · [15](texto/apocalipse/15.md) · [16](texto/apocalipse/16.md) · [17](texto/apocalipse/17.md) · [18](texto/apocalipse/18.md) · [19](texto/apocalipse/19.md) · [20](texto/apocalipse/20.md) · [21](texto/apocalipse/21.md) · [22](texto/apocalipse/22.md) | [decisões](docs/apocalipse/decisoes.md) |
 
-Os outros livros do Novo Testamento virão aos poucos.
+O Novo Testamento está completo: 27 livros.
 
 ## Usar em ferramentas
 

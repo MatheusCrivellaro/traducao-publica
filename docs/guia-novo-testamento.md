@@ -1,8 +1,8 @@
 # Guia para traduzir o Novo Testamento
 
-Este guia leva para os outros livros o que aprendemos nas treze cartas de Paulo. Quem o seguir deve conseguir começar um livro novo sem conhecer a história do projeto.
+Este guia reuniu o que aprendemos em cada livro e serviu para traduzir o Novo Testamento inteiro. Continua valendo para revisar um livro ou refazer um trecho.
 
-**Para começar um livro**, basta pedir:
+**Para começar ou refazer um livro**, basta pedir:
 
 > Traduza **[livro]** seguindo `docs/guia-novo-testamento.md`. Traduza, confira e passe para o próximo.
 
@@ -75,7 +75,7 @@ Cada linha é um problema que apareceu e a regra que ficou.
 | Cartas irmãs repetem frases inteiras (Efésios e Colossenses; 1 e 2 Tessalonicenses; 1 e 2 Timóteo e Tito) | Traduzir com a carta irmã aberta e conferir as fórmulas no fim |
 | Em diálogo, a mesma pergunta ou resposta curta soa estranha se for literal demais (Jo 4:17; 14:22) | Ler as falas em voz alta e conferir quem fala |
 
-**Um limite importante.** Já trabalhamos cartas e a narrativa de João. Falta testar as parábolas dos Sinóticos e as visões do Apocalipse. Os primeiros capítulos de cada gênero novo devem ser tratados como piloto.
+**Um limite importante.** O método foi usado em cartas, narrativa, parábolas e visões. Para outro gênero, como a poesia hebraica, os primeiros capítulos devem ser tratados como piloto.
 
 ---
 
@@ -142,7 +142,7 @@ A técnica se decide **no versículo**, pelo que está no grego. A tabela só av
 ### Apocalipse e trechos apocalípticos
 
 - Não decodificar símbolos. "Cordeiro", "besta", "mulher" ficam; explicação, só em nota curta.
-- Números ficam como estão. Nada de converter para medidas modernas no texto.
+- Números ficam como estão. O valor em medidas de hoje vai em nota.
 - "Como" e "semelhante a" ficam: o autor descreve o que viu por comparação.
 
 ---
@@ -430,17 +430,13 @@ As técnicas são as da seção 3. Ao começar um livro, confirme e complete a f
 **Apocalipse**
 - *Como o autor escreve:* "E" abre quase toda frase (114 vezes por mil palavras). Muitas expressões semíticas e gramática fora do comum (1:4). Fórmulas e números repetidos: "sete", 55 vezes.
 - *Técnica de tradução:* "E" conforme a função; não repetir todos. Português correto, com nota só se a gramática afetar o sentido. Fórmulas repetidas iguais. Cânticos como poesia.
-- *Passagens difíceis:* 1:4; 1:10; 5:10; 13:18; 15:3; 20:4-6.
+- *Passagens difíceis:* Já traduzido. Ver [decisões](apocalipse/decisoes.md).
 
 ---
 
 ## 8. Ordem sugerida
 
-Todos os livros estão traduzidos, menos o Apocalipse. O que falta, começando pelo que está mais perto do que já sabemos:
-
-| Etapa | Livros | Por quê |
-|---|---|---|
-| 1. Final | Apocalipse | Retoma imagens de quase todos os outros |
+Os 27 livros estão traduzidos. A ordem que funcionou: cartas de Paulo; João e as suas cartas; Marcos, Mateus, Lucas e Atos; Hebreus e as cartas gerais; Apocalipse, que retoma imagens de quase todos os outros.
 
 ---
 
