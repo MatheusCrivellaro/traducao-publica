@@ -1,0 +1,849 @@
+{
+ "traducao": "Tradução Livre",
+ "versao": "0.1",
+ "licenca": "CC0 1.0",
+ "idioma": "pt-BR",
+ "livro": "1 Timóteo",
+ "titulo": "Primeira Carta a Timóteo",
+ "versiculos": [
+  {
+   "capitulo": 1,
+   "versiculo": 1,
+   "texto": "Paulo, apóstolo de Cristo Jesus por ordem de Deus, nosso Salvador, e de Cristo Jesus, nossa esperança,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 2,
+   "texto": "a Timóteo, verdadeiro filho na fé. Graça, misericórdia e paz, da parte de Deus Pai e de Cristo Jesus, nosso Senhor.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 3,
+   "texto": "Como lhe pedi quando eu partia para a Macedônia, fique em Éfeso, para ordenar a alguns que não ensinem outra doutrina",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 4,
+   "texto": "nem se ocupem com mitos e genealogias sem fim. Essas coisas produzem discussões, em vez de servir à administração de Deus, que se dá na fé.",
+   "notas": [
+    "Isto é, ao plano que Deus administra."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 5,
+   "texto": "Mas o objetivo desta ordem é o amor, que vem de um coração puro, de uma boa consciência e de uma fé sem hipocrisia.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 6,
+   "texto": "Alguns se desviaram disso e se perderam em conversa inútil.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 7,
+   "texto": "Querem ser mestres da lei, mas não entendem nem o que dizem nem aquilo que afirmam com tanta certeza.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 8,
+   "texto": "Mas sabemos que a lei é boa, se alguém a usa de modo legítimo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 9,
+   "texto": "Quem a usa assim sabe que a lei não é feita para o justo, mas para os que vivem sem lei e os rebeldes, para os ímpios e pecadores, para os profanos e os que não respeitam o que é santo, para os que matam o pai ou a mãe, para os homicidas,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 10,
+   "texto": "para os que vivem na imoralidade sexual, para os homens que se deitam com homens, para os traficantes de pessoas, para os mentirosos, para os que juram falso e para tudo o mais que é contrário ao ensino sadio.",
+   "notas": [
+    "A mesma palavra de 1 Coríntios 6:9."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 11,
+   "texto": "Esse ensino segue o evangelho da glória do Deus bendito, que me foi confiado.",
+   "notas": [
+    "Gr.: feliz. Também em 6:15."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 12,
+   "texto": "Sou grato a Cristo Jesus, nosso Senhor, que me fortaleceu, porque me considerou fiel e me pôs no ministério,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 13,
+   "texto": "a mim, que antes era blasfemo, perseguidor e insolente. Mas recebi misericórdia, porque agi por ignorância, na incredulidade.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 14,
+   "texto": "E a graça do nosso Senhor transbordou muito mais, com a fé e o amor que há em Cristo Jesus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 15,
+   "texto": "Esta palavra é digna de confiança e de toda aceitação: Cristo Jesus veio ao mundo para salvar os pecadores, dos quais eu sou o primeiro.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 16,
+   "texto": "Mas foi por isto que recebi misericórdia: para que em mim, o primeiro, Cristo Jesus mostrasse toda a sua paciência, como exemplo para os que haviam de crer nele para a vida eterna.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 17,
+   "texto": "Ao Rei dos séculos, ao Deus único, imperecível e invisível, sejam a honra e a glória para todo o sempre! Amém.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 18,
+   "texto": "Timóteo, meu filho, esta é a ordem que lhe confio, segundo as profecias feitas antes a seu respeito, para que, apoiado nelas, você trave a boa guerra,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 19,
+   "texto": "mantendo a fé e a boa consciência. Alguns rejeitaram a boa consciência e naufragaram na fé.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 20,
+   "texto": "Entre eles estão Himeneu e Alexandre, que entreguei a Satanás para que sejam corrigidos e não blasfemem.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 1,
+   "texto": "Então peço, antes de tudo, que se façam súplicas, orações, intercessões e ações de graças por todos os seres humanos,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 2,
+   "texto": "pelos reis e por todos os que estão em posição de autoridade, para que levemos uma vida tranquila e sossegada, com toda piedade e dignidade.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 3,
+   "texto": "Isso é bom e aceitável diante de Deus, nosso Salvador,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 4,
+   "texto": "que quer que todos os seres humanos sejam salvos e cheguem ao conhecimento da verdade.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 5,
+   "texto": "Pois há um só Deus, e um só mediador entre Deus e os seres humanos: Cristo Jesus, ser humano,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 6,
+   "texto": "que se entregou como resgate por todos. Esse é o testemunho dado no tempo próprio.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 7,
+   "texto": "Para isso fui posto como proclamador e apóstolo (digo a verdade, não minto), mestre dos gentios na fé e na verdade.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 8,
+   "texto": "Quero, então, que os homens orem em todo lugar, levantando mãos santas, sem ira nem discussão.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 9,
+   "texto": "Do mesmo modo, que as mulheres se enfeitem com roupa decente, com recato e bom senso, não com penteados elaborados, ouro, pérolas ou roupa cara,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 10,
+   "texto": "mas com boas obras, como convém a mulheres que afirmam honrar a Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 11,
+   "texto": "A mulher deve aprender em silêncio, com toda sujeição.",
+   "notas": [
+    "Ou: com sossego, também no versículo 12. A palavra é da família de “sossegada”, no versículo 2."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 12,
+   "texto": "Mas à mulher não permito ensinar nem ter autoridade sobre o homem; ela deve ficar em silêncio.",
+   "notas": [
+    "O verbo grego é raro. Outros entendem: dominar.",
+    "Em grego, as palavras para “mulher” e “homem” podem ser também “esposa” e “marido”."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 13,
+   "texto": "Porque Adão foi formado primeiro, e depois Eva.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 14,
+   "texto": "E não foi Adão que foi enganado, mas a mulher, que, sendo enganada, caiu em transgressão.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 15,
+   "texto": "Mas ela será salva por meio da maternidade, se as mulheres permanecerem na fé, no amor e na santificação, com bom senso.",
+   "notas": [
+    "Gr.: da geração de filhos. O sentido é muito discutido. Alguns entendem “será preservada ao dar à luz”; outros, que se fala do nascimento de Cristo.",
+    "Gr.: se permanecerem, no plural."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 1,
+   "texto": "Esta palavra é digna de confiança: se alguém aspira a ser supervisor, deseja uma boa obra.",
+   "notas": [
+    "Gr.: episkopos, palavra de onde vem “bispo”. É quem cuida da igreja."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 2,
+   "texto": "É preciso, então, que o supervisor seja irrepreensível, homem de uma só mulher, sóbrio, sensato, respeitável, hospitaleiro, capaz de ensinar;",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 3,
+   "texto": "não dado ao vinho nem violento, mas bondoso, avesso a brigas, sem amor ao dinheiro.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 4,
+   "texto": "Deve governar bem a própria casa e ter os filhos em sujeição, com toda dignidade",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 5,
+   "texto": "(mas, se alguém não sabe governar a própria casa, como vai cuidar da igreja de Deus?).",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 6,
+   "texto": "Que não seja recém-convertido, para que não se encha de orgulho e caia na condenação do Diabo.",
+   "notas": [
+    "Provavelmente, a mesma condenação que o Diabo recebeu."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 7,
+   "texto": "É preciso também que os de fora deem bom testemunho dele, para que não caia em desonra e na armadilha do Diabo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 8,
+   "texto": "Do mesmo modo, os servidores devem ser dignos de respeito, de palavra firme, não dados a muito vinho nem ao lucro desonesto,",
+   "notas": [
+    "Gr.: diakonos, palavra de onde vem “diácono”.",
+    "Gr.: não de duas palavras"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 9,
+   "texto": "guardando o mistério da fé com a consciência pura.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 10,
+   "texto": "Também eles devem primeiro ser postos à prova; depois, se forem sem culpa, sirvam.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 11,
+   "texto": "As mulheres, do mesmo modo, devem ser dignas de respeito, não difamadoras, sóbrias, fiéis em tudo.",
+   "notas": [
+    "Podem ser as mulheres que servem na igreja ou as esposas dos servidores."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 12,
+   "texto": "Que os servidores sejam homens de uma só mulher e governem bem os filhos e a própria casa.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 13,
+   "texto": "Porque os que servem bem conquistam uma boa posição e muita franqueza na fé que há em Cristo Jesus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 14,
+   "texto": "Escrevo-lhe essas coisas esperando ir até você em breve.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 15,
+   "texto": "Mas, se eu demorar, escrevo para que você saiba como é preciso se conduzir na casa de Deus, que é a igreja do Deus vivo, coluna e apoio da verdade.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 16,
+   "texto": "E, como todos confessamos, é grande o mistério da piedade: ele foi manifestado na carne, justificado no Espírito, visto pelos anjos, proclamado entre os gentios, crido no mundo, elevado em glória.",
+   "notas": [
+    "Muitos manuscritos: Deus foi manifestado na carne",
+    "Ou: no espírito"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 1,
+   "texto": "Mas o Espírito diz claramente que, em tempos que virão, alguns abandonarão a fé e darão atenção a espíritos enganadores e a ensinos de demônios,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 2,
+   "texto": "levados pela hipocrisia de mentirosos, que têm a própria consciência marcada a ferro quente.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 3,
+   "texto": "Eles proíbem o casamento e mandam evitar certos alimentos. Mas Deus os criou para que os que creem e conhecem a verdade os recebam com ação de graças.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 4,
+   "texto": "Porque tudo o que Deus criou é bom, e nada deve ser rejeitado, se é recebido com ação de graças,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 5,
+   "texto": "pois é santificado por meio da palavra de Deus e da oração.",
+   "notas": [
+    "A mesma palavra grega está em “intercessões”, em 2:1."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 6,
+   "texto": "Se você apresentar essas coisas aos irmãos, será um bom servidor de Cristo Jesus, alimentado com as palavras da fé e do bom ensino que você tem seguido de perto.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 7,
+   "texto": "Mas rejeite os mitos profanos, que são conversa de velhas. Em vez disso, exercite-se na piedade.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 8,
+   "texto": "Porque o exercício do corpo é útil para pouca coisa, mas a piedade é útil para tudo, pois tem a promessa da vida de agora e da que há de vir.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 9,
+   "texto": "Esta palavra é digna de confiança e de toda aceitação.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 10,
+   "texto": "Pois é para isso que trabalhamos duro e somos insultados, porque temos posto a esperança no Deus vivo, que é o Salvador de todas as pessoas, principalmente dos que creem.",
+   "notas": [
+    "Muitos manuscritos: e lutamos"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 11,
+   "texto": "Ordene e ensine essas coisas.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 12,
+   "texto": "Que ninguém o despreze por você ser jovem. Em vez disso, seja para os que creem um exemplo na palavra, na conduta, no amor, na fé, na pureza.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 13,
+   "texto": "Até eu chegar, dedique-se à leitura, ao encorajamento, ao ensino.",
+   "notas": [
+    "Isto é, à leitura das Escrituras em público."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 14,
+   "texto": "Não descuide do dom que há em você, que lhe foi dado por meio de profecia, com a imposição das mãos do conselho de presbíteros.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 15,
+   "texto": "Ocupe-se com essas coisas, viva nelas, para que o seu avanço seja visto por todos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 16,
+   "texto": "Tenha cuidado consigo mesmo e com o ensino, e persevere nisso. Porque, fazendo isso, você salvará tanto a si mesmo como aos que o ouvem.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 1,
+   "texto": "Não repreenda com dureza um homem mais velho, mas encoraje-o como a um pai; aos mais jovens, como a irmãos;",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 2,
+   "texto": "às mulheres mais velhas, como a mães; às mais jovens, como a irmãs, com toda pureza.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 3,
+   "texto": "Honre as viúvas que são viúvas de verdade.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 4,
+   "texto": "Mas, se uma viúva tem filhos ou netos, que eles aprendam primeiro a mostrar piedade para com a própria família e a retribuir aos pais e avós, porque isso é aceitável diante de Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 5,
+   "texto": "Já a que é viúva de verdade e ficou sozinha põe a esperança em Deus e persevera nas súplicas e nas orações, noite e dia.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 6,
+   "texto": "Mas a que vive para os prazeres, embora viva, está morta.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 7,
+   "texto": "Ordene também essas coisas, para que sejam irrepreensíveis.",
+   "notas": [
+    "As viúvas ou os parentes delas. O grego não diz."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 8,
+   "texto": "Mas, se alguém não cuida dos seus, e principalmente dos da sua casa, negou a fé e é pior do que quem não crê.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 9,
+   "texto": "Para ser incluída na lista, a viúva deve ter pelo menos sessenta anos, ter sido mulher de um só homem",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 10,
+   "texto": "e ser conhecida por suas boas obras: se criou filhos, se foi hospitaleira, se lavou os pés dos santos, se socorreu os aflitos, se foi dedicada a toda boa obra.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 11,
+   "texto": "Mas não aceite viúvas mais jovens, porque, quando se entregam aos desejos, contra Cristo, querem se casar",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 12,
+   "texto": "e ficam sob condenação, por terem rompido o primeiro compromisso.",
+   "notas": [
+    "Gr.: a primeira fé"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 13,
+   "texto": "Ao mesmo tempo, aprendem também a viver ociosas, andando de casa em casa; e se tornam não só ociosas, mas também fofoqueiras e intrometidas, falando o que não devem.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 14,
+   "texto": "Quero, então, que as mais jovens se casem, tenham filhos, governem a casa e não deem ao adversário nenhuma ocasião de insulto.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 15,
+   "texto": "Porque algumas já se desviaram para seguir Satanás.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 16,
+   "texto": "Se alguma mulher que crê tem viúvas a seu cuidado, deve socorrê-las. Que a igreja não fique com esse peso, para que ela socorra as que são viúvas de verdade.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 17,
+   "texto": "Os presbíteros que governam bem devem ser considerados dignos de honra em dobro, principalmente os que trabalham duro na palavra e no ensino.",
+   "notas": [
+    "Gr.: presbyteros, “mais velho”, título dos líderes da igreja.",
+    "“Honra” inclui aqui o sustento, como mostra o versículo 18."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 18,
+   "texto": "Pois a Escritura diz: “Não amordace o boi que debulha” e: “O trabalhador é digno do seu salário”.",
+   "notas": [],
+   "referencias": [
+    "Deuteronômio 25:4",
+    "Lucas 10:7"
+   ]
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 19,
+   "texto": "Não aceite acusação contra um presbítero, a não ser com duas ou três testemunhas.",
+   "notas": [],
+   "referencias": [
+    "Deuteronômio 19:15"
+   ]
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 20,
+   "texto": "Os que pecam, repreenda-os na frente de todos, para que também os outros tenham temor.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 21,
+   "texto": "Diante de Deus, de Cristo Jesus e dos anjos escolhidos, eu o advirto solenemente: guarde essas coisas sem prejulgar e sem fazer nada por favoritismo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 22,
+   "texto": "Não imponha as mãos sobre ninguém com pressa nem participe dos pecados dos outros. Conserve-se puro.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 23,
+   "texto": "Não beba mais só água, mas use um pouco de vinho, por causa do seu estômago e das suas doenças frequentes.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 24,
+   "texto": "Os pecados de algumas pessoas são evidentes e chegam antes delas ao julgamento; os de outras só chegam depois.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 25,
+   "texto": "Do mesmo modo, também as boas obras são evidentes, e mesmo as que não são evidentes não podem ficar escondidas.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 1,
+   "texto": "Todos os que estão debaixo do jugo, como escravos, considerem os seus senhores dignos de toda honra, para que o nome de Deus e o ensino não sejam blasfemados.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 2,
+   "texto": "E os que têm senhores que creem não devem desprezá-los por serem irmãos. Em vez disso, sirvam ainda mais como escravos, porque os que recebem o benefício desse serviço creem e são amados. Ensine e encoraje essas coisas.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 3,
+   "texto": "Se alguém ensina outra doutrina e não concorda com as palavras sadias, as do nosso Senhor Jesus Cristo, e com o ensino que está de acordo com a piedade,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 4,
+   "texto": "está cheio de orgulho e não entende nada, mas tem a doença das discussões e das disputas de palavras. Delas nascem inveja, briga, insultos, más suspeitas",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 5,
+   "texto": "e atritos constantes entre pessoas de mente corrompida, que foram privadas da verdade e pensam que a piedade é fonte de lucro.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 6,
+   "texto": "Mas a piedade é, sim, grande fonte de lucro, quando vem com o contentamento.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 7,
+   "texto": "Porque nada trouxemos ao mundo, e é por isso que também nada podemos levar dele.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 8,
+   "texto": "Tendo, porém, alimento e roupa, vamos nos contentar com isso.",
+   "notas": [
+    "Gr.: coberturas. Pode incluir a moradia."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 9,
+   "texto": "Mas os que querem ser ricos caem em tentação, em armadilha e em muitos desejos insensatos e nocivos, que afundam as pessoas na ruína e na perdição.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 10,
+   "texto": "Porque o amor ao dinheiro é raiz de todos os males. Na ânsia por ele, alguns se perderam da fé e traspassaram a si mesmos com muitas dores.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 11,
+   "texto": "Mas você, homem de Deus, fuja dessas coisas e corra atrás da justiça, da piedade, da fé, do amor, da perseverança, da mansidão.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 12,
+   "texto": "Combata o bom combate da fé. Agarre a vida eterna, para a qual você foi chamado e pela qual fez a boa confissão diante de muitas testemunhas.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 13,
+   "texto": "Diante de Deus, que dá vida a todas as coisas, e de Cristo Jesus, que diante de Pôncio Pilatos deu testemunho da boa confissão, eu lhe ordeno:",
+   "notas": [
+    "Ou: no tempo de Pôncio Pilatos"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 14,
+   "texto": "guarde o mandamento de modo puro e irrepreensível, até a manifestação do nosso Senhor Jesus Cristo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 15,
+   "texto": "No tempo próprio, ela será mostrada pelo bendito e único Soberano, o Rei dos reis e Senhor dos senhores,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 16,
+   "texto": "o único que tem a imortalidade, que mora em luz inacessível e a quem nenhum ser humano viu nem pode ver. A ele sejam a honra e o poder eterno! Amém.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 17,
+   "texto": "Aos ricos do tempo de agora, ordene que não sejam arrogantes nem ponham a esperança na incerteza da riqueza, mas em Deus, que nos oferece ricamente todas as coisas para o nosso prazer.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 18,
+   "texto": "Que façam o bem, sejam ricos em boas obras, generosos, prontos a repartir,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 19,
+   "texto": "juntando para si mesmos um tesouro que seja um bom alicerce para o futuro, a fim de agarrar a vida que é vida de verdade.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 20,
+   "texto": "Timóteo, guarde o que lhe foi confiado. Evite as conversas vazias e profanas e as objeções do que falsamente chamam de conhecimento.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 21,
+   "texto": "Alguns, por professá-lo, se desviaram da fé. A graça esteja com vocês.",
+   "notas": [],
+   "referencias": []
+  }
+ ]
+}

@@ -1,15 +1,15 @@
 # Guia para traduzir o Novo Testamento
 
-Este guia leva para os outros livros o que aprendemos em Romanos e 1 Coríntios. Quem o seguir deve conseguir começar um livro novo sem conhecer a história do projeto.
+Este guia leva para os outros livros o que aprendemos nas treze cartas de Paulo. Quem o seguir deve conseguir começar um livro novo sem conhecer a história do projeto.
 
 **Para começar um livro**, basta pedir:
 
-> Traduza **[livro]** seguindo `docs/guia-novo-testamento.md`. Faça primeiro o perfil do livro e me mostre antes de traduzir.
+> Traduza **[livro]** seguindo `docs/guia-novo-testamento.md`. Traduza, confira e passe para o próximo.
 
 ## Índice
 
 1. [O que vale para todos os livros](#1-o-que-vale-para-todos-os-livros)
-2. [O que Romanos ensinou](#2-o-que-romanos-ensinou)
+2. [O que as cartas de Paulo ensinaram](#2-o-que-as-cartas-de-paulo-ensinaram)
 3. [Como cada autor escreve e o que isso exige](#3-como-cada-autor-escreve-e-o-que-isso-exige)
 4. [Regras por gênero](#4-regras-por-gênero)
 5. [Decisões que valem para o NT inteiro](#5-decisões-que-valem-para-o-nt-inteiro)
@@ -17,11 +17,11 @@ Este guia leva para os outros livros o que aprendemos em Romanos e 1 Coríntios.
 7. [Ficha de cada livro](#7-ficha-de-cada-livro)
 8. [Ordem sugerida](#8-ordem-sugerida)
 9. [Passo a passo de um livro](#9-passo-a-passo-de-um-livro)
-10. [10. Ferramentas: como acrescentar um livro](#10-ferramentas-como-acrescentar-um-livro)
+10. [Ferramentas: como acrescentar um livro](#10-ferramentas-como-acrescentar-um-livro)
 11. [Modelos prontos](#11-modelos-prontos)
 12. [Quando um livro está pronto](#12-quando-um-livro-está-pronto)
 
-**De onde vêm as afirmações.** As contagens foram feitas por programa sobre o SBLGNT e o MACULA **[D]**. O que se diz de autoria, contexto e debates é conhecimento geral da área **[G]**, sem consulta às obras nesta etapa: confira ao fazer o perfil de cada livro.
+**De onde vêm as afirmações.** As contagens foram feitas por programa sobre o SBLGNT e o MACULA **[D]**. O que se diz de autoria, contexto e debates é conhecimento geral da área **[G]**, sem consulta às obras nesta etapa: confira ao começar cada livro.
 
 ---
 
@@ -47,7 +47,7 @@ O [método](metodo.md) traz as regras completas. O essencial:
 - **Licença:** CC0 para o nosso texto. O grego continua sob CC BY 4.0, com crédito.
 - **Fonte única:** edita-se só o arquivo em `usfm/`.
 
-## 2. O que Romanos e 1 Coríntios ensinaram
+## 2. O que as cartas de Paulo ensinaram
 
 Cada linha é um problema que apareceu e a regra que ficou.
 
@@ -67,8 +67,14 @@ Cada linha é um problema que apareceu e a regra que ficou.
 | Palavras pequenas entraram sem apoio no grego (7:15 "quer"; 2:14 "só") | Perguntar sempre: que palavra grega sustenta esta? |
 | A mesma palavra grega mudou de tradução sem motivo (15:10, 14, 58) | Rodar `repeticoes.py` no livro inteiro |
 | Três correções pioraram a frase (8:11; 11:17; 15:12) | Reler o livro inteiro depois das correções |
+| "Para que" (ἵνα) virou "assim vocês serão" ao dividir frases longas (Ef 3:10; Fp 1:26; 2Ts 1:12) | Finalidade fica finalidade: "para que", "isso é para que" |
+| "Se de fato" virou "porque" ou certeza (Ef 3:2; 2Ts 1:6) | O "se" do grego fica |
+| "Mas" (ἀλλά) sumiu sem ninguém notar (1Ts 1:8) | O programa de conferência agora procura também ἀλλά |
+| Imagens viraram ideias gerais (Fp 2:25; 4:10) | Se a imagem se entende em português, ela fica |
+| Duas palavras gregas próximas receberam a mesma tradução e criaram ligação falsa (1Ts 4:11 e 5:13; 2Ts 2:8 e 3:2) | Comparar também palavras gregas **diferentes** que ficaram iguais em português |
+| Cartas irmãs repetem frases inteiras (Efésios e Colossenses; 1 e 2 Tessalonicenses; 1 e 2 Timóteo e Tito) | Traduzir com a carta irmã aberta e conferir as fórmulas no fim |
 
-**Um limite importante.** As duas cartas são sobretudo argumento e instrução. Pouco do que fizemos foi testado em narrativa, parábola ou visão. Os primeiros capítulos de cada gênero novo devem ser tratados como piloto.
+**Um limite importante.** As cartas são sobretudo argumento e instrução. Pouco do que fizemos foi testado em narrativa, parábola ou visão. Os primeiros capítulos de cada gênero novo devem ser tratados como piloto.
 
 ---
 
@@ -142,7 +148,7 @@ A técnica se decide **no versículo**, pelo que está no grego. A tabela só av
 
 ## 5. Decisões que valem para o NT inteiro
 
-O [glossário](glossario.md) já cobre os termos de Romanos e 1 Coríntios. Faltam palavras frequentes nos outros livros. **As propostas abaixo ainda não foram testadas em tradução.** Devem ser confirmadas no primeiro livro em que aparecerem e então passar para o glossário.
+O [glossário](glossario.md) já cobre os termos das cartas de Paulo. Faltam palavras frequentes nos outros livros. **As propostas abaixo ainda não foram testadas em tradução.** Devem ser confirmadas no primeiro livro em que aparecerem e então passar para o glossário.
 
 ### Termos
 
@@ -186,7 +192,7 @@ Estas afetam muitos versículos. Devem ser apresentadas ao responsável pelo pro
 
 - **Sinóticos.** Mateus e Lucas têm cerca de 590 sequências de seis palavras gregas em comum; Mateus e Marcos, 530; Marcos e Lucas, 300 **[D]**. Antes de fechar um versículo, comparar com o paralelo já traduzido. Igual em grego, igual em português. **Diferente em grego, diferente em português**: não se harmoniza.
 - **Efésios e Colossenses, 1 e 2 Tessalonicenses, 2 Pedro e Judas:** mesmo cuidado.
-- **O que já está traduzido em Romanos:**
+- **O que já está traduzido em Romanos e pode voltar em outros livros:**
 
 | Texto | Romanos | Também em |
 |---|---|---|
@@ -280,7 +286,7 @@ Em Mc 1:41, Jo 1:34 e Hb 2:9 o SBLGNT segue leituras com pouco apoio de outras e
 | Judas | 25 | 459 | 29 | 63% | 16 |
 | Apocalipse | 405 | 9.833 | 30 | 60% | 90 |
 
-As técnicas são as da seção 3. O perfil de cada livro confirma e completa a ficha.
+As técnicas são as da seção 3. Ao começar um livro, confirme e complete a ficha.
 
 ### Evangelhos e Atos
 
@@ -314,67 +320,67 @@ As técnicas são as da seção 3. O perfil de cada livro confirma e completa a 
 **Romanos**
 - *Como o autor escreve:* Argumento encadeado: γάρ aparece 143 vezes. Termos repetidos, como "lei", 74 vezes.
 - *Técnica de tradução:* Conferir cada conectivo. Mesma palavra para os termos-chave.
-- *Passagens difíceis:* Já traduzido. Ver [decisões de tradução](romanos/decisoes-de-traducao.md).
+- *Passagens difíceis:* Já traduzido. Ver [decisões](romanos/decisoes-de-traducao.md).
 
 **1 Coríntios**
 - *Como o autor escreve:* Responde a perguntas da igreja (7:1) e muda de assunto várias vezes. Pode citar frases dos leitores. "Corpo" aparece 46 vezes.
 - *Técnica de tradução:* Marcar a mudança de assunto. Aspas só onde a citação for quase consenso, com nota. "Corpo" sempre "corpo", se o sentido permitir.
-- *Passagens difíceis:* 6:12; 7:1; 11:3-10 (κεφαλή, "cabeça"); 13:3; 14:34-35.
+- *Passagens difíceis:* Já traduzido. Ver [decisões](1corintios/decisoes-de-traducao.md).
 
 **2 Coríntios**
 - *Como o autor escreve:* Frases interrompidas e muito "nós", nem sempre com o mesmo alcance. "Gloriar-se" aparece 20 vezes; "consolo" e "consolar", 29.
 - *Técnica de tradução:* Completar só o que a gramática portuguesa exige. Traduzir "nós" como "nós", com nota se houver dúvida. Mesma palavra para os termos repetidos.
-- *Passagens difíceis:* 3:17-18; 5:3; 5:21; 8–9 (χάρις com vários sentidos); 11:1–12:13 (ironia, sem explicar no texto).
+- *Passagens difíceis:* Já traduzido. Ver [decisões](2corintios/decisoes.md).
 
 **Gálatas**
 - *Como o autor escreve:* Argumento próximo do de Romanos: "lei" 32 vezes, "fé" 22, "carne" 18.
 - *Técnica de tradução:* Mesmos termos de Romanos. Conferir cada conectivo. Não suavizar o que é duro no grego.
-- *Passagens difíceis:* 2:16 e 3:22 (fé em Cristo ou fidelidade de Cristo, com nota como em Rm 3:22); 3:16 ("descendência" no singular); 3:24 (παιδαγωγός); 4:3 (στοιχεῖα); 5:12.
+- *Passagens difíceis:* Já traduzido. Ver [decisões](galatas/decisoes.md).
 
 **Efésios**
 - *Como o autor escreve:* As frases mais longas do NT, com média de 44 palavras; 1:3-14 é uma só.
 - *Técnica de tradução:* Dividir, repetindo o sujeito e mantendo a ligação. Mesmos termos de Colossenses.
-- *Passagens difíceis:* 1:1 ("em Éfeso"); 1:10; 5:21-22 (o v. 22 não tem verbo e depende do 21).
+- *Passagens difíceis:* Já traduzido. Ver [decisões](efesios/decisoes.md).
 
 **Filipenses**
 - *Como o autor escreve:* Repete "pensar" (φρονέω), 10 vezes, e "alegrar-se" e "alegria", 14.
 - *Técnica de tradução:* Mesma palavra para os termos repetidos, quando o sentido for o mesmo. Dividir frases longas.
-- *Passagens difíceis:* 2:6 (ἁρπαγμός); 2:7 ("esvaziou-se"); 3:2; 3:9 (fé de Cristo).
+- *Passagens difíceis:* Já traduzido. Ver [decisões](filipenses/decisoes.md).
 
 **Colossenses**
 - *Como o autor escreve:* Frase média de 40 palavras. "Todo" (πᾶς) aparece 39 vezes em 95 versículos.
 - *Técnica de tradução:* Dividir, mantendo o sujeito. Conferir se nenhum "todo" se perdeu.
-- *Passagens difíceis:* 1:7; 1:15 ("primogênito"); 1:24; 2:8 e 2:20 (στοιχεῖα, como em Gálatas); 2:18 e 2:23 (obscuros).
+- *Passagens difíceis:* Já traduzido. Ver [decisões](colossenses/decisoes.md).
 
 **1 Tessalonicenses**
 - *Como o autor escreve:* "Irmãos" aparece 19 vezes em 89 versículos. Repete "vocês sabem".
 - *Técnica de tradução:* Manter vocativos e repetições. Dividir frases longas.
-- *Passagens difíceis:* 2:7 (seção 6); 4:4 (σκεῦος: corpo ou esposa); 4:13-18.
+- *Passagens difíceis:* Já traduzido. Ver [decisões](1tessalonicenses/decisoes.md).
 
 **2 Tessalonicenses**
 - *Como o autor escreve:* Frase média de 33 palavras. O capítulo 2 deixa informações sem explicar.
 - *Técnica de tradução:* Dividir frases. Não completar no texto o que o grego deixa em aberto.
-- *Passagens difíceis:* 2:6-7 ("o que detém" e "aquele que detém", sem identificar); 2:13.
+- *Passagens difíceis:* Já traduzido. Ver [decisões](2tessalonicenses/decisoes.md).
 
 **1 Timóteo**
 - *Como o autor escreve:* Muitas instruções e listas. 67 palavras que só aparecem ali. Repete "ensino" e "piedade", 8 vezes cada.
 - *Técnica de tradução:* Palavras raras no dicionário. Mesma tradução para as fórmulas comuns a 2 Timóteo e Tito, como "esta palavra é digna de confiança".
-- *Passagens difíceis:* 2:12 (αὐθεντεῖν); 2:15; 3:2; 3:11 (mulheres ou esposas); 3:16.
+- *Passagens difíceis:* Já traduzido. Ver [decisões](1timoteo/decisoes.md).
 
 **2 Timóteo**
 - *Como o autor escreve:* Muitos imperativos e nomes de pessoas. 60 palavras que só aparecem ali.
 - *Técnica de tradução:* Palavras raras no dicionário. Mesmas fórmulas de 1 Timóteo e Tito.
-- *Passagens difíceis:* 1:12 ("o que me foi confiado" ou "o que confiei"); 2:11-13; 3:16.
+- *Passagens difíceis:* Já traduzido. Ver [decisões](2timoteo/decisoes.md).
 
 **Tito**
 - *Como o autor escreve:* Listas de qualidades. "Salvador" aparece 6 vezes, ora para Deus, ora para Cristo.
 - *Técnica de tradução:* Mesma palavra para os termos repetidos. Conferir os conectivos entre instrução e motivo (2:11; 3:3).
-- *Passagens difíceis:* 1:5-7 (presbítero e supervisor); 1:12; 2:13 (uma ou duas pessoas).
+- *Passagens difíceis:* Já traduzido. Ver [decisões](tito/decisoes.md).
 
 **Filemom**
 - *Como o autor escreve:* Frases longas. Há um jogo entre *inútil* e *útil* no v. 11, ligado ao nome Onésimo.
 - *Técnica de tradução:* Dividir frases, mantendo a ordem do pedido. Nota para o jogo de palavras.
-- *Passagens difíceis:* v. 6 (obscuro); v. 10-11; v. 16 ("escravo").
+- *Passagens difíceis:* Já traduzido. Ver [decisões](filemom/decisoes.md).
 
 ### Hebreus e cartas gerais
 
@@ -429,18 +435,16 @@ As técnicas são as da seção 3. O perfil de cada livro confirma e completa a 
 
 ## 8. Ordem sugerida
 
-Começar pelo que está mais perto do que já sabemos e deixar para depois o que exige decisões novas.
+As treze cartas de Paulo estão traduzidas. O que falta, começando pelo que está mais perto do que já sabemos:
 
 | Etapa | Livros | Por quê |
 |---|---|---|
-| 1. Ensaio | Filemom, Gálatas | Filemom, com 25 versículos, testa o processo e as ferramentas. Gálatas testa a coerência com Romanos |
-| 2. Paulo | 1–2 Tessalonicenses, Filipenses, 1–2 Coríntios, Colossenses, Efésios, 1–2 Timóteo, Tito | O vocabulário já está em boa parte decidido |
-| 3. João | 1–3 João, depois o Evangelho | Grego simples; fixa as palavras-guia antes do livro maior |
-| 4. Narrativa | Marcos, Mateus, Lucas, Atos | Marcos primeiro: boa parte dele reaparece nos outros dois |
-| 5. Gerais | Tiago, 1 Pedro, Judas, 2 Pedro, Hebreus | Vocabulário mais raro |
-| 6. Final | Apocalipse | Retoma imagens de quase todos os outros |
+| 1. João | 1–3 João, depois o Evangelho | Grego simples; fixa as palavras-guia antes do livro maior |
+| 2. Narrativa | Marcos, Mateus, Lucas, Atos | Marcos primeiro: boa parte dele reaparece nos outros dois |
+| 3. Gerais | Tiago, 1 Pedro, Judas, 2 Pedro, Hebreus | Vocabulário mais raro |
+| 4. Final | Apocalipse | Retoma imagens de quase todos os outros |
 
-Se a prioridade for ter logo algo para leitores novos, Marcos pode vir depois do ensaio. Nesse caso, as questões abertas da seção 5 precisam ser decididas antes.
+Se a prioridade for ter logo algo para leitores novos, Marcos pode vir primeiro. As questões abertas da seção 5 precisam ser decididas antes do primeiro Evangelho.
 
 ---
 
@@ -535,4 +539,4 @@ Cada revisor trabalha separado, sem ver as conclusões dos outros, e **não edit
 - [ ] Leitura do livro inteiro, de uma vez
 - [ ] `docs/<livro>/decisoes.md`, glossário e créditos atualizados
 
-**O que este guia não resolve.** Fora de Romanos e [1 Coríntios](1corintios/avaliacao-do-metodo.md), as fichas e as propostas de vocabulário ainda não foram testadas em tradução. A cada livro terminado, volte aqui: corrija o que não funcionou e acrescente à seção 2 o que se aprendeu.
+**O que este guia não resolve.** Fora das cartas de Paulo, as fichas e as propostas de vocabulário ainda não foram testadas em tradução. A cada livro terminado, volte aqui: corrija o que não funcionou e acrescente à seção 2 o que se aprendeu.

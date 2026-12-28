@@ -17,6 +17,10 @@ O texto busca duas coisas ao mesmo tempo: dizer o que o grego diz e soar como po
 | **Colossenses** | 0.1 | [1](texto/colossenses/01.md) · [2](texto/colossenses/02.md) · [3](texto/colossenses/03.md) · [4](texto/colossenses/04.md) | [decisões](docs/colossenses/decisoes.md) |
 | **1 Tessalonicenses** | 0.1 | [1](texto/1tessalonicenses/01.md) · [2](texto/1tessalonicenses/02.md) · [3](texto/1tessalonicenses/03.md) · [4](texto/1tessalonicenses/04.md) · [5](texto/1tessalonicenses/05.md) | [decisões](docs/1tessalonicenses/decisoes.md) |
 | **2 Tessalonicenses** | 0.1 | [1](texto/2tessalonicenses/01.md) · [2](texto/2tessalonicenses/02.md) · [3](texto/2tessalonicenses/03.md) | [decisões](docs/2tessalonicenses/decisoes.md) |
+| **1 Timóteo** | 0.1 | [1](texto/1timoteo/01.md) · [2](texto/1timoteo/02.md) · [3](texto/1timoteo/03.md) · [4](texto/1timoteo/04.md) · [5](texto/1timoteo/05.md) · [6](texto/1timoteo/06.md) | [decisões](docs/1timoteo/decisoes.md) |
+| **2 Timóteo** | 0.1 | [1](texto/2timoteo/01.md) · [2](texto/2timoteo/02.md) · [3](texto/2timoteo/03.md) · [4](texto/2timoteo/04.md) | [decisões](docs/2timoteo/decisoes.md) |
+| **Tito** | 0.1 | [1](texto/tito/01.md) · [2](texto/tito/02.md) · [3](texto/tito/03.md) | [decisões](docs/tito/decisoes.md) |
+| **Filemom** | 0.1 | [1](texto/filemom/01.md) | [decisões](docs/filemom/decisoes.md) |
 
 Os outros livros do Novo Testamento virão aos poucos.
 

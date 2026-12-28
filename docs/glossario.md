@@ -1,6 +1,6 @@
 # Glossário do Novo Testamento
 
-Vale para todos os livros. Cada **sentido** do grego tem uma tradução preferida, definida a partir do grego e dos domínios de Louw-Nida (L&N). "Também" mostra onde o contexto pede outra palavra, com o livro: **Rm** (Romanos), **1Co** e **2Co** (Coríntios), **Gl** (Gálatas), **Ef** (Efésios), **Fp** (Filipenses), **Cl** (Colossenses), **1Ts** e **2Ts** (1 e 2 Tessalonicenses).
+Vale para todos os livros. Cada **sentido** do grego tem uma tradução preferida, definida a partir do grego e dos domínios de Louw-Nida (L&N). "Também" mostra onde o contexto pede outra palavra, com o livro: **Rm** (Romanos), **1Co** e **2Co** (Coríntios), **Gl** (Gálatas), **Ef** (Efésios), **Fp** (Filipenses), **Cl** (Colossenses), **1Ts** e **2Ts** (1 e 2 Tessalonicenses), **1Tm** e **2Tm** (1 e 2 Timóteo), **Tt** (Tito), **Fm** (Filemom).
 
 Até aqui cobre os termos desses livros. As propostas para os próximos estão no [guia](guia-novo-testamento.md) e passam para cá quando forem usadas. Se um livro novo precisar de outra tradução, ela entra em "Também", com o motivo.
 
@@ -108,6 +108,18 @@ Até aqui cobre os termos desses livros. As propostas para os próximos estão n
 | παλαιὸς, καινὸς ἄνθρωπος | velho homem, novo homem | | Rm 6:6; Ef 4:22-24; Cl 3:9-10 |
 | ὀφθαλμοδουλία | serviço para ser visto | | Ef 6:6; Cl 3:22 |
 | ἐπίσκοπος | supervisor | | Nota com o termo grego |
+| πρεσβύτερος | presbítero | homem mais velho (1Tm 5:1) | |
+| εὐσέβεια | piedade | | |
+| σώφρων, σωφροσύνη | sensato, bom senso | | Conduz Tito 2 |
+| σεμνός, σεμνότης | digno de respeito, dignidade | | |
+| διδασκαλία | ensino | doutrina (Ef 4:14) | "Ensino sadio" nas Pastorais |
+| πιστὸς ὁ λόγος | esta palavra é digna de confiança | | Cinco vezes nas Pastorais |
+| ἐπίγνωσις ἀληθείας | conhecimento da verdade | | |
+| παραθήκη | o que foi confiado | | 1Tm 6:20; 2Tm 1:12, 14 |
+| διαμαρτύρομαι | advertir solenemente | advertir seriamente (1Ts 4:6) | |
+| ἐπιφάνεια | manifestação | | |
+| στρατεία, ἀγών | guerra; combate, luta | | Palavras diferentes ficam diferentes |
+| μῦθος | mito | | |
 | κόπος, κοπιάω | trabalho duro, trabalhar duro | | Sempre distinto de ἔργον e ἐργάζομαι |
 | ἡσυχία, ἡσυχάζω | sossego | silêncio (1Tm 2:11-12) | "Paz" fica para εἰρήνη |
 | ἀνομία, ἄνομος | maldade, mau | sem lei (1Tm 1:9) | 2Ts 2:3-8 |

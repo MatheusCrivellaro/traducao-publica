@@ -1,0 +1,616 @@
+{
+ "traducao": "Tradução Livre",
+ "versao": "0.1",
+ "licenca": "CC0 1.0",
+ "idioma": "pt-BR",
+ "livro": "2 Timóteo",
+ "titulo": "Segunda Carta a Timóteo",
+ "versiculos": [
+  {
+   "capitulo": 1,
+   "versiculo": 1,
+   "texto": "Paulo, apóstolo de Cristo Jesus pela vontade de Deus, segundo a promessa da vida que há em Cristo Jesus,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 2,
+   "texto": "a Timóteo, meu filho amado. Graça, misericórdia e paz, da parte de Deus Pai e de Cristo Jesus, nosso Senhor.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 3,
+   "texto": "Sou grato a Deus, a quem presto culto com a consciência pura, como fizeram os meus antepassados, e sem cessar me lembro de você nas minhas súplicas, noite e dia.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 4,
+   "texto": "Lembro-me das suas lágrimas e tenho saudade de vê-lo, para ficar cheio de alegria.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 5,
+   "texto": "Trago à memória a sua fé sem hipocrisia. Ela morou primeiro em sua avó Loide e em sua mãe, Eunice, e estou convencido de que mora também em você.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 6,
+   "texto": "Por essa razão eu lhe lembro: avive a chama do dom de Deus, que há em você por meio da imposição das minhas mãos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 7,
+   "texto": "Porque Deus não nos deu um espírito de covardia, mas de poder, de amor e de bom senso.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 8,
+   "texto": "Então, não se envergonhe do testemunho do nosso Senhor nem de mim, prisioneiro dele. Pelo contrário, sofra comigo pelo evangelho, conforme o poder de Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 9,
+   "texto": "Ele nos salvou e nos chamou com um chamado santo, não por causa das nossas obras, mas por causa do propósito dele e da graça que ele nos deu em Cristo Jesus antes dos tempos eternos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 10,
+   "texto": "E agora essa graça foi revelada pela manifestação do nosso Salvador, Jesus Cristo. Ele anulou a morte e trouxe à luz a vida e o que é imperecível, por meio do evangelho,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 11,
+   "texto": "para o qual fui posto como proclamador, apóstolo e mestre.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 12,
+   "texto": "Por essa razão também sofro essas coisas, mas não me envergonho, porque sei em quem tenho crido e estou convencido de que ele tem poder para guardar até aquele dia o que me foi confiado.",
+   "notas": [
+    "Ou: o que lhe confiei"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 13,
+   "texto": "Conserve como modelo as palavras sadias que ouviu de mim, na fé e no amor que há em Cristo Jesus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 14,
+   "texto": "Por meio do Espírito Santo, que mora em nós, guarde o bem que lhe foi confiado.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 15,
+   "texto": "Você sabe disto: todos os da Ásia me deram as costas, entre eles Fígelo e Hermógenes.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 16,
+   "texto": "Que o Senhor conceda misericórdia à família de Onesíforo, porque muitas vezes ele me reanimou e não se envergonhou das minhas correntes.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 17,
+   "texto": "Pelo contrário, quando chegou a Roma, me procurou com empenho e me encontrou.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 18,
+   "texto": "Que o Senhor lhe conceda encontrar misericórdia junto do Senhor naquele dia! E você sabe muito bem quanto serviço ele prestou em Éfeso.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 1,
+   "texto": "Então você, meu filho, seja fortalecido na graça que há em Cristo Jesus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 2,
+   "texto": "E o que ouviu de mim diante de muitas testemunhas, confie a pessoas fiéis, que serão capazes de ensinar também a outros.",
+   "notas": [
+    "Ou: por meio de muitas testemunhas"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 3,
+   "texto": "Sofra comigo, como bom soldado de Cristo Jesus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 4,
+   "texto": "Para agradar a quem o alistou, nenhum soldado em serviço se envolve com os negócios da vida comum.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 5,
+   "texto": "Também o atleta não recebe a coroa se não competir segundo as regras.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 6,
+   "texto": "O lavrador que trabalha duro deve ser o primeiro a receber dos frutos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 7,
+   "texto": "Pense no que digo, porque o Senhor lhe dará entendimento em tudo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 8,
+   "texto": "Lembre-se de Jesus Cristo, ressuscitado dos mortos, da descendência de Davi, segundo o meu evangelho.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 9,
+   "texto": "Por esse evangelho sofro até correntes, como um criminoso. Mas a palavra de Deus não está acorrentada.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 10,
+   "texto": "Por isso persevero em tudo por causa dos escolhidos, para que também eles alcancem a salvação que há em Cristo Jesus, com glória eterna.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 11,
+   "texto": "Esta palavra é digna de confiança: Se morremos com ele, também com ele viveremos;",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 12,
+   "texto": "se perseveramos, também com ele reinaremos; se o negarmos, ele também nos negará;",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 13,
+   "texto": "se somos infiéis, ele permanece fiel: não pode negar a si mesmo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 14,
+   "texto": "Lembre-lhes essas coisas, advertindo-os solenemente, diante do Senhor, que não disputem por palavras. Isso não serve para nada e leva os ouvintes à ruína.",
+   "notas": [
+    "Muitos manuscritos: diante de Deus"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 15,
+   "texto": "Esforce-se para se apresentar a Deus aprovado, como trabalhador que não tem de que se envergonhar e que maneja corretamente a palavra da verdade.",
+   "notas": [
+    "Gr.: corta reto"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 16,
+   "texto": "Mas evite as conversas vazias e profanas, porque os que se dão a elas avançarão cada vez mais na impiedade,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 17,
+   "texto": "e a palavra deles vai se espalhar como gangrena. Entre eles estão Himeneu e Fileto.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 18,
+   "texto": "Eles se desviaram da verdade, dizendo que a ressurreição já aconteceu, e estão derrubando a fé de alguns.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 19,
+   "texto": "Mas o alicerce firme de Deus continua de pé, com este selo: “O Senhor conhece os que são dele” e: “Afaste-se da injustiça todo aquele que diz o nome do Senhor”.",
+   "notas": [],
+   "referencias": [
+    "Números 16:5",
+    "Isaías 26:13"
+   ]
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 20,
+   "texto": "Em uma casa grande, não há só vasos de ouro e de prata, mas também de madeira e de barro, uns para honra e outros para desonra.",
+   "notas": [
+    "Isto é, uns para uso nobre e outros para uso vil. Ver Romanos 9:21."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 21,
+   "texto": "Então, se alguém se purificar dessas coisas, será um vaso para honra, santificado, útil ao dono, preparado para toda boa obra.",
+   "notas": [
+    "Ou: dessas pessoas"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 22,
+   "texto": "Fuja, porém, dos desejos da juventude e corra atrás da justiça, da fé, do amor e da paz, com os que invocam o Senhor de coração puro.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 23,
+   "texto": "Mas rejeite as discussões tolas e ignorantes, sabendo que elas geram brigas.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 24,
+   "texto": "E o escravo do Senhor não deve brigar, mas ser gentil com todos, capaz de ensinar, paciente com o mal que sofre,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 25,
+   "texto": "corrigindo com mansidão os que se opõem. Talvez Deus lhes conceda o arrependimento que leva ao conhecimento da verdade,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 26,
+   "texto": "e eles voltem à sobriedade e escapem da armadilha do Diabo, que os capturou para fazerem a vontade dele.",
+   "notas": [
+    "O grego diz só “dele”. Outros entendem: a vontade de Deus."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 1,
+   "texto": "Mas saiba disto: nos últimos dias virão tempos difíceis.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 2,
+   "texto": "Porque as pessoas serão amigas de si mesmas, amigas do dinheiro, presunçosas, arrogantes, blasfemas, desobedientes aos pais, ingratas, sem respeito pelo que é santo,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 3,
+   "texto": "sem afeto, implacáveis, difamadoras, sem domínio de si, cruéis, inimigas do bem,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 4,
+   "texto": "traidoras, imprudentes, cheias de orgulho, mais amigas dos prazeres do que amigas de Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 5,
+   "texto": "Terão a aparência da piedade, mas terão negado o poder dela. Afaste-se também dessas pessoas.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 6,
+   "texto": "Porque são desse grupo os que se infiltram nas casas e fazem prisioneiras mulheres tolas, carregadas de pecados e levadas por desejos de todo tipo,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 7,
+   "texto": "que estão sempre aprendendo e nunca conseguem chegar ao conhecimento da verdade.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 8,
+   "texto": "E, assim como Janes e Jambres se opuseram a Moisés, também esses se opõem à verdade. São homens de mente corrompida, reprovados quanto à fé.",
+   "notas": [
+    "Segundo a tradição judaica, eram os magos do Egito que enfrentaram Moisés em Êxodo 7–8."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 9,
+   "texto": "Mas não avançarão muito mais, porque a insensatez deles ficará evidente para todos, como também ficou a daqueles dois.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 10,
+   "texto": "Mas você tem seguido de perto o meu ensino, a conduta, o propósito, a fé, a paciência, o amor, a perseverança,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 11,
+   "texto": "as perseguições, os sofrimentos, como os que passei em Antioquia, em Icônio e em Listra. Que perseguições suportei! E de todas o Senhor me livrou.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 12,
+   "texto": "E também todos os que querem viver com piedade em Cristo Jesus serão perseguidos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 13,
+   "texto": "Mas os perversos e impostores avançarão para o pior, enganando e sendo enganados.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 14,
+   "texto": "Você, porém, permaneça naquilo que aprendeu e de que se convenceu, sabendo de quem o aprendeu",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 15,
+   "texto": "e que desde bebê conhece os escritos sagrados, que podem fazer você sábio para a salvação por meio da fé que há em Cristo Jesus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 16,
+   "texto": "Toda a Escritura é soprada por Deus e útil para ensinar, para repreender, para corrigir, para educar na justiça,",
+   "notas": [
+    "Ou: inspirada por Deus. Também se entende: Toda Escritura soprada por Deus é também útil."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 17,
+   "texto": "a fim de que o homem de Deus esteja completo, plenamente equipado para toda boa obra.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 1,
+   "texto": "Diante de Deus e de Cristo Jesus, que há de julgar vivos e mortos, eu o advirto solenemente, pela manifestação dele e pelo seu Reino:",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 2,
+   "texto": "proclame a palavra, esteja pronto em tempo favorável ou desfavorável, repreenda, advirta, encoraje, com toda paciência e ensino.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 3,
+   "texto": "Porque virá o tempo em que não suportarão o ensino sadio. Em vez disso, com coceira nos ouvidos, juntarão para si montes de mestres segundo os próprios desejos;",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 4,
+   "texto": "desviarão os ouvidos da verdade e se voltarão para os mitos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 5,
+   "texto": "Mas você, seja sóbrio em tudo, suporte o sofrimento, faça o trabalho de evangelista, cumpra por inteiro o seu ministério.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 6,
+   "texto": "Porque eu já estou sendo derramado como oferta de bebida, e chegou o tempo da minha partida.",
+   "notas": [
+    "Na oferta de bebida, o vinho era derramado junto com o sacrifício. Ver Filipenses 2:17."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 7,
+   "texto": "Combati o bom combate, terminei a corrida, guardei a fé.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 8,
+   "texto": "Quanto ao mais, está guardada para mim a coroa da justiça, que o Senhor, o justo juiz, me dará em retribuição naquele dia; e não só a mim, mas também a todos os que têm amado a sua manifestação.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 9,
+   "texto": "Esforce-se para vir me encontrar logo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 10,
+   "texto": "Porque Demas, por ter amado o tempo de agora, me abandonou e foi para Tessalônica. Crescente foi para a Galácia, e Tito, para a Dalmácia.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 11,
+   "texto": "Só Lucas está comigo. Pegue Marcos e traga-o com você, porque ele me é útil para o ministério.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 12,
+   "texto": "Enviei Tíquico a Éfeso.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 13,
+   "texto": "Quando vier, traga a capa que deixei em Trôade, na casa de Carpo, e também os livros, principalmente os pergaminhos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 14,
+   "texto": "Alexandre, o que trabalha com metais, me fez muito mal. O Senhor lhe retribuirá segundo as suas obras.",
+   "notas": [],
+   "referencias": [
+    "Salmo 62:12; Provérbios 24:12"
+   ]
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 15,
+   "texto": "Você também, tome cuidado com ele, porque se opôs fortemente às nossas palavras.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 16,
+   "texto": "Na minha primeira defesa, ninguém ficou ao meu lado; pelo contrário, todos me abandonaram. Que isso não lhes seja levado em conta!",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 17,
+   "texto": "Mas o Senhor ficou ao meu lado e me fortaleceu, para que por meio de mim a proclamação fosse cumprida por inteiro e todos os gentios a ouvissem. E fui livrado da boca do leão.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 18,
+   "texto": "O Senhor me livrará de toda obra má e me salvará, levando-me para o seu Reino celeste. A ele seja a glória para todo o sempre! Amém.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 19,
+   "texto": "Mande lembranças a Prisca e a Áquila e à família de Onesíforo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 20,
+   "texto": "Erasto ficou em Corinto, e deixei Trófimo doente em Mileto.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 21,
+   "texto": "Esforce-se para vir antes do inverno. Êubulo, Pudente, Lino, Cláudia e todos os irmãos mandam lembranças a você.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 22,
+   "texto": "O Senhor esteja com o seu espírito. A graça esteja com vocês.",
+   "notas": [],
+   "referencias": []
+  }
+ ]
+}
