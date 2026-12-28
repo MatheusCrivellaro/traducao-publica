@@ -81,7 +81,7 @@ rute 08-RUT Rute Ruth 0.3
 1cronicas 13-1CH 1_Crônicas 1Chr 0.2
 2cronicas 14-2CH 2_Crônicas 2Chr 0.2
 esdras 15-EZR Esdras Ezra 0.3
-neemias 16-NEH Neemias Neh 0.2
+neemias 16-NEH Neemias Neh 0.3
 ester 17-EST Ester Esth 0.2
 jo 18-JOB Jó Job 0.2
 salmos 19-PSA Salmos Ps 0.2
@@ -92,7 +92,7 @@ isaias 23-ISA Isaías Isa 0.6
 jeremias 24-JER Jeremias Jer 0.1
 lamentacoes 25-LAM Lamentações Lam 0.1
 ezequiel 26-EZK Ezequiel Ezek 0.1
-daniel 27-DAN Daniel Dan 0.2
+daniel 27-DAN Daniel Dan 0.3
 oseias 28-HOS Oseias Hos 0.2
 joel 29-JOL Joel Joel 0.2
 amos 30-AMO Amós Amos 0.3

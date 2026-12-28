@@ -1,6 +1,6 @@
 {
  "traducao": "Tradução Pública",
- "versao": "0.2",
+ "versao": "0.3",
  "licenca": "CC0 1.0",
  "idioma": "pt-BR",
  "livro": "Neemias",
@@ -18,21 +18,21 @@
   {
    "capitulo": 1,
    "versiculo": 2,
-   "texto": "Chegou Hanani, um dos meus irmãos, com alguns homens de Judá, e eu lhes perguntei pelos judeus que tinham escapado, os que restaram do cativeiro, e por Jerusalém.",
+   "texto": "Hanani, um dos meus irmãos, chegou com alguns homens de Judá, e eu lhes perguntei por Jerusalém e pelos judeus que tinham escapado, os que restaram do cativeiro.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 3,
-   "texto": "Eles me disseram: “Os que restaram do cativeiro, lá na província, estão em grande mal e sofrem insultos. A muralha de Jerusalém está cheia de brechas, e as suas portas foram queimadas”.",
+   "texto": "Eles me disseram: “Os que restaram do cativeiro, lá na província, estão em grande miséria e sofrem insultos. A muralha de Jerusalém está cheia de brechas, e as portas da cidade foram queimadas”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 4,
-   "texto": "Quando ouvi essas palavras, eu me sentei e chorei. Fiquei de luto por alguns dias, jejuando e orando diante do Deus do céu.",
+   "texto": "Quando ouvi essas palavras, sentei-me e chorei. Fiquei de luto por alguns dias, jejuando e orando diante do Deus do céu.",
    "notas": [],
    "referencias": []
   },
@@ -46,7 +46,7 @@
   {
    "capitulo": 1,
    "versiculo": 6,
-   "texto": "Que o teu ouvido esteja atento e os teus olhos, abertos, para ouvires a oração que eu, teu servo, faço hoje diante de ti, dia e noite, pelos israelitas, teus servos. Confesso os pecados que nós, os israelitas, cometemos contra ti. Eu e a família do meu pai pecamos.",
+   "texto": "Que os teus ouvidos estejam atentos e os teus olhos, abertos, para ouvires a oração que eu, teu servo, faço hoje diante de ti, dia e noite, pelos israelitas, teus servos. Confesso os pecados que nós, os israelitas, cometemos contra ti. Eu e a família do meu pai também pecamos.",
    "notas": [],
    "referencias": []
   },
@@ -67,7 +67,7 @@
   {
    "capitulo": 1,
    "versiculo": 9,
-   "texto": "Mas, se voltarem para mim, guardarem os meus mandamentos e os praticarem, mesmo que alguns de vocês tenham sido expulsos para os confins do céu, de lá eu os reunirei e os levarei para o lugar que escolhi para ali fazer morar o meu nome’.",
+   "texto": "Mas, se voltarem para mim, guardarem os meus mandamentos e os praticarem, mesmo que alguns de vocês tenham sido expulsos para os confins do céu, eu os reunirei de lá e os levarei para o lugar que escolhi para fazer morar ali o meu nome’.",
    "notas": [],
    "referencias": [
     "Levítico 26:33; Deuteronômio 30:1-5"
@@ -83,14 +83,14 @@
   {
    "capitulo": 1,
    "versiculo": 11,
-   "texto": "Ah, Senhor, que o teu ouvido esteja atento à oração do teu servo e à oração dos teus servos que têm prazer em temer o teu nome. Dá êxito hoje ao teu servo e faze que ele encontre compaixão diante deste homem”. Eu era copeiro do rei.",
+   "texto": "Ah, Senhor, que os teus ouvidos estejam atentos à oração do teu servo e à dos teus servos que têm prazer em temer o teu nome. Dá êxito hoje ao teu servo e faze que ele encontre compaixão diante deste homem”. Eu era copeiro do rei.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 1,
-   "texto": "No mês de nisã do ano vinte do rei Artaxerxes, havia vinho diante dele. Peguei o vinho e o dei ao rei. Eu nunca tinha estado triste na presença dele.",
+   "texto": "No mês de nisã do ano vinte do rei Artaxerxes, quando o vinho estava diante dele, eu o peguei e servi ao rei. Eu nunca tinha estado triste na sua presença.",
    "notas": [
     "Março e abril."
    ],
@@ -99,42 +99,42 @@
   {
    "capitulo": 2,
    "versiculo": 2,
-   "texto": "O rei me disse: “Por que o seu rosto está triste, se você não está doente? Isso não é outra coisa senão tristeza do coração”. Fiquei com muito medo",
+   "texto": "Ele me disse: “Por que o seu rosto está triste, se você não está doente? Isso só pode ser tristeza do coração”. Fiquei com muito medo",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 3,
-   "texto": "e disse ao rei: “Que o rei viva para sempre! Como o meu rosto não estaria triste, se a cidade onde ficam os túmulos dos meus antepassados está em ruínas, e as suas portas foram consumidas pelo fogo?”.",
+   "texto": "e disse ao rei: “Que o rei viva para sempre! Como o meu rosto não estaria triste, se a cidade onde ficam os túmulos dos meus antepassados está em ruínas, e as suas portas foram consumidas pelo fogo?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 4,
-   "texto": "O rei me perguntou: “O que é que você pede?”. Eu orei ao Deus do céu",
+   "texto": "O rei me perguntou: “O que é que você pede?” Orei ao Deus do céu",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 5,
-   "texto": "e disse ao rei: “Se parecer bem ao rei, e se este seu servo lhe agrada, que o rei me envie a Judá, à cidade dos túmulos dos meus antepassados, para que eu a reconstrua”.",
+   "texto": "e respondi: “Se parecer bem ao rei, e se este seu servo lhe agrada, que o rei me envie a Judá, à cidade dos túmulos dos meus antepassados, para que eu a reconstrua”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 6,
-   "texto": "O rei, com a rainha sentada ao seu lado, me perguntou: “Quanto tempo vai durar a sua viagem, e quando você voltará?”. Pareceu bem ao rei me enviar, e eu lhe dei um prazo.",
+   "texto": "O rei, com a rainha sentada ao seu lado, me perguntou: “Quanto tempo vai durar a sua viagem, e quando você voltará?” Ele concordou em me enviar, e eu lhe dei um prazo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 7,
-   "texto": "Eu disse ainda ao rei: “Se parecer bem ao rei, que me deem cartas para os governadores da região a oeste do Eufrates, para que me deixem passar até eu chegar a Judá,",
+   "texto": "Eu disse ainda: “Se parecer bem ao rei, que me deem cartas para os governadores da região a oeste do Eufrates, para que me deixem passar até eu chegar a Judá,",
    "notas": [
     "Hebr.: além do rio."
    ],
@@ -143,21 +143,21 @@
   {
    "capitulo": 2,
    "versiculo": 8,
-   "texto": "e uma carta para Asafe, guarda do parque do rei, para que ele me dê madeira para as vigas das portas da cidadela que fica junto ao templo, para a muralha da cidade e para a casa em que vou morar”. O rei me deu as cartas, porque a boa mão do meu Deus estava sobre mim.",
+   "texto": "e uma carta para Asafe, guarda do parque do rei, para que ele me dê madeira para as vigas das portas da cidadela que fica junto ao templo, para a muralha da cidade e para a casa em que vou morar”. O rei me deu tudo isso, porque a boa mão do meu Deus estava sobre mim.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 9,
-   "texto": "Cheguei aos governadores da região a oeste do Eufrates e lhes dei as cartas do rei. O rei tinha enviado comigo chefes do exército e cavaleiros.",
+   "texto": "Cheguei aos governadores da região a oeste do Eufrates e lhes entreguei as cartas do rei, que tinha enviado comigo chefes do exército e cavaleiros.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 10,
-   "texto": "Quando Sambalate, o horonita, e Tobias, o servo amonita, souberam disso, foi para eles um grande mal que alguém tivesse vindo buscar o bem dos israelitas.",
+   "texto": "Quando Sambalate, o horonita, e Tobias, o servo amonita, souberam disso, ficaram profundamente contrariados por ter vindo alguém que buscava o bem dos israelitas.",
    "notas": [
     "Provavelmente um funcionário a serviço do rei da Pérsia."
    ],
@@ -166,35 +166,35 @@
   {
    "capitulo": 2,
    "versiculo": 11,
-   "texto": "Cheguei a Jerusalém e fiquei ali três dias.",
+   "texto": "Cheguei a Jerusalém e, depois de passar ali três dias,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 12,
-   "texto": "Então me levantei de noite, com uns poucos homens. Eu não tinha contado a ninguém o que o meu Deus punha no meu coração para fazer por Jerusalém. Não havia comigo nenhum animal, a não ser o que eu montava.",
+   "texto": "levantei-me de noite, com uns poucos homens. Eu não tinha contado a ninguém o que o meu Deus punha no meu coração para fazer por Jerusalém. Não havia comigo nenhum animal além daquele que eu montava.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 13,
-   "texto": "Saí de noite pela porta do Vale, em direção à fonte do Dragão e à porta do Lixo. Examinei as muralhas de Jerusalém, que estavam cheias de brechas, e as suas portas, consumidas pelo fogo.",
+   "texto": "Saí de noite pela porta do Vale, em direção à fonte do Dragão e à porta do Lixo, examinando as muralhas de Jerusalém, cheias de brechas, e as suas portas, consumidas pelo fogo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 14,
-   "texto": "Passei para a porta da Fonte e para o tanque do Rei, mas não havia lugar para o animal passar comigo.",
+   "texto": "Segui para a porta da Fonte e para o tanque do Rei, mas não havia espaço para passar com o animal que eu montava.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 15,
-   "texto": "Subi de noite pelo vale do ribeiro e examinei a muralha. Depois voltei, entrei pela porta do Vale e assim regressei.",
+   "texto": "Então subi, ainda de noite, pelo vale do ribeiro, examinando a muralha, e depois fiz a volta e entrei de novo pela porta do Vale.",
    "notas": [],
    "referencias": []
   },
@@ -208,42 +208,42 @@
   {
    "capitulo": 2,
    "versiculo": 17,
-   "texto": "Então eu lhes disse: “Vocês veem o mal em que estamos: Jerusalém está em ruínas, e as suas portas foram queimadas. Venham, vamos reconstruir a muralha de Jerusalém, e não seremos mais alvo de insultos”.",
+   "texto": "Então eu lhes disse: “Vocês veem a miséria em que estamos, com Jerusalém em ruínas e as suas portas queimadas. Venham, vamos reconstruir a muralha de Jerusalém, e não seremos mais alvo de insultos”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 18,
-   "texto": "Contei a eles que a boa mão do meu Deus estava sobre mim e também as palavras que o rei me tinha dito. Eles responderam: “Vamos nos levantar e construir!”. E fortaleceram as mãos para essa boa obra.",
+   "texto": "Contei a eles que a boa mão do meu Deus estava sobre mim e também o que o rei me tinha dito. Eles responderam: “Vamos nos levantar e construir!” E fortaleceram as mãos para essa boa obra.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 19,
-   "texto": "Quando Sambalate, o horonita, Tobias, o servo amonita, e Gesém, o árabe, souberam disso, zombaram de nós, nos desprezaram e disseram: “O que é isso que vocês estão fazendo? Vocês estão se rebelando contra o rei?”.",
+   "texto": "Quando souberam disso, Sambalate, o horonita, Tobias, o servo amonita, e Gesém, o árabe, zombaram de nós com desprezo e disseram: “O que é isso que vocês estão fazendo? Estão se rebelando contra o rei?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 20,
-   "texto": "Eu lhes respondi: “O Deus do céu nos dará êxito. Nós, servos dele, vamos nos levantar e construir. Mas vocês não têm parte, nem direito, nem memória em Jerusalém”.",
+   "texto": "Eu lhes respondi: “O Deus do céu nos dará êxito. Nós, servos dele, vamos nos levantar e construir. Quanto a vocês, não têm parte, nem direito, nem memória em Jerusalém”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 1,
-   "texto": "O sumo sacerdote Eliasibe se levantou com os seus irmãos, os sacerdotes, e eles construíram a porta das Ovelhas. Consagraram a porta e assentaram as folhas. Consagraram a muralha até a torre dos Cem e até a torre de Hananel.",
+   "texto": "O sumo sacerdote Eliasibe e os seus irmãos, os sacerdotes, se levantaram e construíram a porta das Ovelhas. Eles a consagraram e assentaram as folhas. Consagraram também a muralha até a torre dos Cem e até a torre de Hananel.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 2,
-   "texto": "Ao lado dele, construíram os homens de Jericó, e, ao lado deles, construiu Zacur, filho de Inri.",
+   "texto": "Ao lado dele, construíram os homens de Jericó, e, ao lado destes, Zacur, filho de Inri.",
    "notas": [],
    "referencias": []
   },
@@ -257,14 +257,14 @@
   {
    "capitulo": 3,
    "versiculo": 4,
-   "texto": "Ao lado deles, Meremote, filho de Urias, filho de Hacoz, fez os reparos. Ao lado deles, Mesulão, filho de Berequias, filho de Mesezabel, fez os reparos. Ao lado deles, Zadoque, filho de Baaná, fez os reparos.",
+   "texto": "Ao lado deles, fez os reparos Meremote, filho de Urias, filho de Hacoz. Em seguida, Mesulão, filho de Berequias, filho de Mesezabel, e, ao lado deste, Zadoque, filho de Baaná.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 5,
-   "texto": "Ao lado deles, os homens de Tecoa fizeram os reparos, mas os notáveis de Tecoa não curvaram o pescoço ao serviço dos seus senhores.",
+   "texto": "Ao lado deles, trabalharam os homens de Tecoa, mas os seus notáveis não curvaram o pescoço ao serviço dos seus senhores.",
    "notas": [
     "Ou: do seu Senhor"
    ],
@@ -291,7 +291,7 @@
   {
    "capitulo": 3,
    "versiculo": 8,
-   "texto": "Ao lado dele, Uziel, filho de Haraías, um dos ourives, fez os reparos. Ao lado dele, Hananias, um dos perfumistas, fez os reparos. Eles restauraram Jerusalém até a muralha Larga.",
+   "texto": "Ao lado deles, trabalhou Uziel, filho de Haraías, um dos ourives, e, em seguida, Hananias, um dos perfumistas. Eles restauraram Jerusalém até a muralha Larga.",
    "notas": [
     "O verbo hebraico costuma significar deixar. Aqui parece ser um termo de construção."
    ],
@@ -300,14 +300,14 @@
   {
    "capitulo": 3,
    "versiculo": 9,
-   "texto": "Ao lado deles, Refaías, filho de Hur, chefe de metade do distrito de Jerusalém, fez os reparos.",
+   "texto": "Ao lado deles, fez os reparos Refaías, filho de Hur, chefe de metade do distrito de Jerusalém.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 10,
-   "texto": "Ao lado deles, Jedaías, filho de Harumafe, fez os reparos em frente à sua casa. Ao lado dele, Hatus, filho de Hasabneias, fez os reparos.",
+   "texto": "Em seguida, Jedaías, filho de Harumafe, reparou o trecho em frente à sua casa, e, ao lado dele, trabalhou Hatus, filho de Hasabneias.",
    "notas": [],
    "referencias": []
   },
@@ -321,14 +321,14 @@
   {
    "capitulo": 3,
    "versiculo": 12,
-   "texto": "Ao lado dele, Salum, filho de Haloés, chefe de metade do distrito de Jerusalém, fez os reparos, ele e as suas filhas.",
+   "texto": "Ao lado deles, fez os reparos Salum, filho de Haloés, chefe de metade do distrito de Jerusalém, junto com as suas filhas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 13,
-   "texto": "Hanum e os moradores de Zanoa repararam a porta do Vale. Eles a construíram e assentaram as folhas, os ferrolhos e as trancas. Repararam também mil côvados da muralha, até a porta do Lixo.",
+   "texto": "Hanum e os moradores de Zanoa repararam a porta do Vale. Eles a construíram, assentaram as folhas, os ferrolhos e as trancas e repararam também mil côvados da muralha, até a porta do Lixo.",
    "notas": [
     "Uns 450 metros."
    ],
@@ -344,7 +344,7 @@
   {
    "capitulo": 3,
    "versiculo": 15,
-   "texto": "Salum, filho de Col-Hozé, chefe do distrito de Mispa, reparou a porta da Fonte. Ele a construiu, a cobriu e assentou as folhas, os ferrolhos e as trancas. Reparou também a muralha do tanque de Siloé, junto ao jardim do rei, até os degraus que descem da cidade de Davi.",
+   "texto": "Salum, filho de Col-Hozé, chefe do distrito de Mispa, reparou a porta da Fonte. Ele a construiu, pôs a cobertura e assentou as folhas, os ferrolhos e as trancas. Reparou também a muralha do tanque de Siloé, junto ao jardim do rei, até os degraus que descem da cidade de Davi.",
    "notas": [
     "Hebr.: Shelah, outra forma do nome."
    ],
@@ -353,21 +353,21 @@
   {
    "capitulo": 3,
    "versiculo": 16,
-   "texto": "Depois dele, Neemias, filho de Azbuque, chefe de metade do distrito de Bete-Zur, fez os reparos até em frente aos túmulos de Davi, até o tanque artificial e até a casa dos Guerreiros.",
+   "texto": "Depois dele, Neemias, filho de Azbuque, chefe de metade do distrito de Bete-Zur, fez os reparos até um ponto em frente aos túmulos de Davi, até o tanque artificial e até a casa dos Guerreiros.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 17,
-   "texto": "Depois dele, os levitas fizeram os reparos: Reum, filho de Bani; e, ao lado dele, Hasabias, chefe de metade do distrito de Queila, fez os reparos em nome do seu distrito.",
+   "texto": "Depois dele, trabalharam os levitas: Reum, filho de Bani, e, ao lado dele, Hasabias, chefe de metade do distrito de Queila, em nome do seu distrito.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 18,
-   "texto": "Depois dele, os irmãos deles fizeram os reparos: Bavai, filho de Henadade, chefe de metade do distrito de Queila.",
+   "texto": "Em seguida, trabalharam os irmãos deles: Bavai, filho de Henadade, chefe de metade do distrito de Queila.",
    "notas": [],
    "referencias": []
   },
@@ -381,28 +381,28 @@
   {
    "capitulo": 3,
    "versiculo": 20,
-   "texto": "Depois dele, Baruque, filho de Zacai, reparou com ardor outro trecho, do ângulo até a entrada da casa do sumo sacerdote Eliasibe.",
+   "texto": "Depois dele, Baruque, filho de Zacai, reparou com ardor outro trecho, do ângulo até a entrada da casa do sumo sacerdote Eliasibe,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 21,
-   "texto": "Depois dele, Meremote, filho de Urias, filho de Hacoz, reparou outro trecho, da entrada da casa de Eliasibe até o fim da casa de Eliasibe.",
+   "texto": "e, depois dele, Meremote, filho de Urias, filho de Hacoz, reparou outro trecho, da entrada até o fim da casa de Eliasibe.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 22,
-   "texto": "Depois dele, os sacerdotes, homens da região ao redor, fizeram os reparos.",
+   "texto": "Depois dele, fizeram os reparos os sacerdotes que moravam na região ao redor.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 23,
-   "texto": "Depois deles, Benjamim e Hassube fizeram os reparos em frente à casa deles. Depois deles, Azarias, filho de Maaseias, filho de Ananias, fez os reparos ao lado da sua casa.",
+   "texto": "Depois deles, trabalharam Benjamim e Hassube, em frente à casa em que moravam, e, depois deles, Azarias, filho de Maaseias, filho de Ananias, ao lado da sua.",
    "notas": [],
    "referencias": []
   },
@@ -416,7 +416,7 @@
   {
    "capitulo": 3,
    "versiculo": 25,
-   "texto": "Palal, filho de Uzai, fez os reparos em frente ao ângulo e à torre que se projeta da casa superior do rei, junto ao pátio da guarda. Depois dele, Pedaías, filho de Parós, fez os reparos.",
+   "texto": "Palal, filho de Uzai, trabalhou em frente ao ângulo e à torre que se projeta da casa superior do rei, junto ao pátio da guarda. Depois dele, foi a vez de Pedaías, filho de Parós.",
    "notas": [],
    "referencias": []
   },
@@ -447,28 +447,28 @@
   {
    "capitulo": 3,
    "versiculo": 29,
-   "texto": "Depois deles, Zadoque, filho de Imer, fez os reparos em frente à sua casa. Depois dele, Semaías, filho de Secanias, guarda da porta Oriental, fez os reparos.",
+   "texto": "Depois deles, Zadoque, filho de Imer, trabalhou em frente à sua. Em seguida, fez os reparos Semaías, filho de Secanias, guarda da porta Oriental.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 30,
-   "texto": "Depois dele, Hananias, filho de Selemias, e Hanum, o sexto filho de Zalafe, repararam outro trecho. Depois deles, Mesulão, filho de Berequias, fez os reparos em frente à sua sala.",
+   "texto": "Depois dele, Hananias, filho de Selemias, e Hanum, o sexto filho de Zalafe, repararam outro trecho, e, depois deles, Mesulão, filho de Berequias, trabalhou em frente à sua sala.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 31,
-   "texto": "Depois dele, Malquias, um dos ourives, fez os reparos até a casa dos servos do templo e dos negociantes, em frente à porta da Inspeção, e até a sala alta da esquina.",
+   "texto": "Em seguida, Malquias, um dos ourives, fez os reparos até a casa dos servos do templo e dos negociantes, em frente à porta da Inspeção, e até a sala alta da esquina.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 32,
-   "texto": "Entre a sala alta da esquina e a porta das Ovelhas, os ourives e os negociantes fizeram os reparos.",
+   "texto": "Entre essa sala e a porta das Ovelhas, trabalharam os ourives e os negociantes.",
    "notas": [],
    "referencias": []
   },
@@ -484,7 +484,7 @@
   {
    "capitulo": 4,
    "versiculo": 2,
-   "texto": "e disse diante dos seus irmãos e do exército de Samaria: “O que esses judeus fracos estão fazendo? Vão fazer a restauração sozinhos? Vão oferecer sacrifícios? Vão acabar em um dia? Vão dar vida às pedras dos montes de entulho, queimadas como estão?”.",
+   "texto": "e disse diante dos seus irmãos e do exército de Samaria: “O que esses judeus fracos estão fazendo? Vão fazer a restauração sozinhos? Vão oferecer sacrifícios? Vão acabar em um dia? Vão dar vida às pedras dos montes de entulho, queimadas como estão?”",
    "notas": [
     "Hebraico incerto. Outra possibilidade: Vão deixá-los fazer isso?"
    ],
@@ -493,21 +493,21 @@
   {
    "capitulo": 4,
    "versiculo": 3,
-   "texto": "Tobias, o amonita, estava ao lado dele e disse: “E isso que eles estão construindo? Se uma raposa subir ali, abre uma brecha na muralha de pedra deles!”.",
+   "texto": "Tobias, o amonita, que estava ao lado dele, disse: “E isso que eles estão construindo? Se uma raposa subir ali, abre uma brecha nessa muralha de pedra!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 4,
-   "texto": "Ouve, nosso Deus, como somos desprezados! Faze os insultos deles voltarem sobre a cabeça deles e entrega-os ao saque numa terra de cativeiro.",
+   "texto": "Ouve, nosso Deus, como somos desprezados! Faze que os insultos deles voltem sobre a sua própria cabeça e entrega-os ao saque numa terra de cativeiro.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 5,
-   "texto": "Não cubras a culpa deles, e que o pecado deles não seja apagado de diante de ti, porque provocaram a tua ira diante dos construtores.",
+   "texto": "Não cubras a sua culpa, e que o seu pecado não seja apagado de diante de ti, porque provocaram a tua ira diante dos construtores.",
    "notas": [
     "Ou: porque provocaram os construtores"
    ],
@@ -516,49 +516,49 @@
   {
    "capitulo": 4,
    "versiculo": 6,
-   "texto": "Construímos a muralha, e toda ela foi ligada até a metade da altura. E o povo tinha ânimo para trabalhar.",
+   "texto": "Construímos a muralha, que foi toda ligada até a metade da altura, e o povo tinha ânimo para trabalhar.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 7,
-   "texto": "Quando Sambalate, Tobias, os árabes, os amonitas e os asdoditas souberam que o conserto das muralhas de Jerusalém avançava e que as brechas começavam a ser fechadas, ficaram muito irados.",
+   "texto": "Quando Sambalate, Tobias, os árabes, os amonitas e os asdoditas souberam que o conserto das muralhas de Jerusalém avançava e que as brechas começavam a ser fechadas, ficaram furiosos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 8,
-   "texto": "Todos juntos conspiraram para vir lutar contra Jerusalém e causar confusão nela.",
+   "texto": "Conspiraram todos juntos para vir lutar contra Jerusalém e causar confusão nela.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 9,
-   "texto": "Nós oramos ao nosso Deus e, por causa deles, pusemos guarda contra eles de dia e de noite.",
+   "texto": "Nós oramos ao nosso Deus e, por causa deles, pusemos guarda de dia e de noite.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 10,
-   "texto": "Mas Judá dizia: “A força dos carregadores está se acabando, e o entulho é muito. Nós não conseguiremos construir a muralha”.",
+   "texto": "Mas em Judá se dizia: “A força dos carregadores está se acabando, e o entulho é muito. Nós não conseguiremos construir a muralha”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 11,
-   "texto": "E os nossos adversários diziam: “Eles não vão saber nem ver nada, até entrarmos no meio deles. Então os mataremos e faremos parar a obra”.",
+   "texto": "E os nossos adversários diziam: “Eles não vão saber nem ver nada, até entrarmos no meio deles, matá-los e fazer parar a obra”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 12,
-   "texto": "Os judeus que moravam perto deles vinham e nos diziam dez vezes, de todos os lugares: “Voltem para junto de nós!”.",
+   "texto": "Os judeus que moravam perto deles vinham de todos os lugares e nos diziam, dez vezes: “Voltem para junto de nós!”",
    "notas": [
     "Hebraico incerto. Outra possibilidade: De todos os lugares para onde vocês se virarem, eles virão contra nós."
    ],
@@ -567,7 +567,7 @@
   {
    "capitulo": 4,
    "versiculo": 13,
-   "texto": "Então pus gente nas partes mais baixas, atrás da muralha, nos lugares descobertos. Coloquei o povo por clãs, com as suas espadas, as suas lanças e os seus arcos.",
+   "texto": "Então pus gente nas partes mais baixas, atrás da muralha, nos lugares descobertos. Distribuí o povo por clãs, com as suas espadas, lanças e arcos.",
    "notas": [
     "O sentido exato desta descrição é incerto."
    ],
@@ -576,7 +576,7 @@
   {
    "capitulo": 4,
    "versiculo": 14,
-   "texto": "Olhei, me levantei e disse aos nobres, aos oficiais e ao resto do povo: “Não tenham medo deles. Lembrem-se do Senhor, grande e temível, e lutem pelos seus irmãos, pelos seus filhos e filhas, pelas suas mulheres e pelas suas casas”.",
+   "texto": "Examinei tudo, me levantei e disse aos nobres, aos oficiais e ao resto do povo: “Não tenham medo deles. Lembrem-se do Senhor, grande e temível, e lutem pelos seus irmãos, pelos seus filhos e filhas, pelas suas mulheres e pelas suas casas”.",
    "notas": [],
    "referencias": []
   },
@@ -590,21 +590,21 @@
   {
    "capitulo": 4,
    "versiculo": 16,
-   "texto": "Daquele dia em diante, metade dos meus homens fazia o trabalho, e a outra metade segurava as lanças, os escudos, os arcos e as couraças. Os chefes ficavam atrás de toda a casa de Judá,",
+   "texto": "Daquele dia em diante, metade dos meus homens trabalhava, e a outra metade ficava com as lanças, os escudos, os arcos e as couraças. Os chefes ficavam atrás de toda a casa de Judá,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 17,
-   "texto": "que construía a muralha. Os que carregavam os fardos faziam o trabalho com uma das mãos e com a outra seguravam a arma.",
+   "texto": "que construía a muralha. Os que carregavam os fardos trabalhavam com uma das mãos e com a outra seguravam a arma.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 18,
-   "texto": "Cada um dos construtores tinha a espada presa à cintura enquanto construía. E quem tocava a trombeta ficava ao meu lado.",
+   "texto": "Cada um dos construtores trazia a espada presa à cintura enquanto trabalhava. E quem tocava a trombeta ficava ao meu lado.",
    "notas": [],
    "referencias": []
   },
@@ -618,21 +618,21 @@
   {
    "capitulo": 4,
    "versiculo": 20,
-   "texto": "No lugar em que vocês ouvirem o som da trombeta, reúnam-se ali conosco. O nosso Deus lutará por nós”.",
+   "texto": "Onde quer que ouçam o som da trombeta, reúnam-se ali conosco. O nosso Deus lutará por nós”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 21,
-   "texto": "Assim fazíamos o trabalho, e metade dos homens segurava as lanças, do raiar do dia até o surgir das estrelas.",
+   "texto": "Assim trabalhávamos, metade dos homens com as lanças na mão, do raiar do dia até o surgir das estrelas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 22,
-   "texto": "Naquele tempo, eu também disse ao povo: “Cada um passe a noite dentro de Jerusalém com o seu ajudante. De noite eles serão a nossa guarda, e de dia farão o trabalho”.",
+   "texto": "Naquele tempo, eu também disse ao povo: “Cada um passe a noite dentro de Jerusalém com o seu ajudante. Assim teremos guarda de noite e trabalho de dia”.",
    "notas": [],
    "referencias": []
   },
@@ -655,42 +655,42 @@
   {
    "capitulo": 5,
    "versiculo": 2,
-   "texto": "Alguns diziam: “Nós, com os nossos filhos e as nossas filhas, somos muitos. Precisamos conseguir cereal, para comer e viver”.",
+   "texto": "Alguns diziam: “Com os nossos filhos e filhas, somos muitos. Precisamos conseguir cereal, para comer e viver”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 3,
-   "texto": "Outros diziam: “Estamos penhorando os nossos campos, as nossas vinhas e as nossas casas para conseguir cereal nesta fome”.",
+   "texto": "Outros diziam: “Estamos penhorando os nossos campos, vinhas e casas para conseguir cereal nesta fome”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 4,
-   "texto": "E outros diziam: “Tomamos dinheiro emprestado sobre os nossos campos e as nossas vinhas para pagar o imposto do rei.",
+   "texto": "E outros: “Tomamos dinheiro emprestado sobre os nossos campos e vinhas para pagar o imposto do rei.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 5,
-   "texto": "Ora, a nossa carne é como a carne dos nossos irmãos, e os nossos filhos são como os filhos deles. Mas aqui estamos nós, sujeitando os nossos filhos e as nossas filhas à escravidão. Algumas das nossas filhas já foram sujeitas, e não podemos fazer nada: os nossos campos e as nossas vinhas são de outros”.",
+   "texto": "Ora, a nossa carne é como a carne dos nossos irmãos, e os nossos filhos são como os filhos deles. No entanto, aqui estamos, sujeitando os nossos filhos e filhas à escravidão. Algumas das nossas filhas já foram sujeitas, e não podemos fazer nada, porque os nossos campos e vinhas são de outros”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 6,
-   "texto": "Quando ouvi o clamor deles e essas palavras, fiquei muito irado.",
+   "texto": "Quando ouvi esse clamor e essas palavras, fiquei muito irado.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 7,
-   "texto": "Refleti comigo mesmo, repreendi os nobres e os oficiais e lhes disse: “Vocês estão cobrando juros, cada um do seu irmão!”. Convoquei contra eles uma grande assembleia",
+   "texto": "Refleti comigo mesmo, repreendi os nobres e os oficiais e lhes disse: “Vocês estão cobrando juros, cada um do seu irmão!” Convoquei contra eles uma grande assembleia",
    "notas": [],
    "referencias": [
     "Êxodo 22:25; Levítico 25:35-37"
@@ -699,21 +699,21 @@
   {
    "capitulo": 5,
    "versiculo": 8,
-   "texto": "e lhes disse: “Nós, conforme as nossas posses, compramos de volta os nossos irmãos judeus que tinham sido vendidos às nações. E vocês agora vendem os seus irmãos, para que eles sejam vendidos a nós!”. Eles se calaram e não acharam o que dizer.",
+   "texto": "e lhes disse: “Nós, conforme as nossas posses, compramos de volta os nossos irmãos judeus que tinham sido vendidos às nações. E agora vocês vendem os seus irmãos, para que eles sejam vendidos a nós!” Eles se calaram, sem achar o que dizer.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 9,
-   "texto": "Eu disse: “Não é bom o que vocês estão fazendo. Vocês não deveriam andar no temor do nosso Deus, para evitar os insultos das nações, nossas inimigas?",
+   "texto": "Então eu disse: “Não é bom o que vocês estão fazendo. Não deveriam andar no temor do nosso Deus, para evitar os insultos das nações, nossas inimigas?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 10,
-   "texto": "Também eu, os meus irmãos e os meus homens emprestamos a eles dinheiro e cereal. Vamos deixar de cobrar esses juros!",
+   "texto": "Também eu, os meus irmãos e os meus homens emprestamos dinheiro e cereal a essa gente. Vamos deixar de cobrar esses juros!",
    "notas": [
     "Ou: Vamos perdoar essa dívida!"
    ],
@@ -722,7 +722,7 @@
   {
    "capitulo": 5,
    "versiculo": 11,
-   "texto": "Devolvam a eles hoje mesmo os seus campos, as suas vinhas, os seus olivais e as suas casas, e a centésima parte do dinheiro, do cereal, do vinho novo e do azeite que vocês cobram deles”.",
+   "texto": "Devolvam hoje mesmo os campos, as vinhas, os olivais e as casas que são deles, e também a centésima parte do dinheiro, do cereal, do vinho novo e do azeite que vocês lhes cobram”.",
    "notas": [
     "Provavelmente juros de um por cento ao mês."
    ],
@@ -731,7 +731,7 @@
   {
    "capitulo": 5,
    "versiculo": 12,
-   "texto": "Eles responderam: “Vamos devolver, e não exigiremos nada deles. Faremos assim como você diz”. Então chamei os sacerdotes e fiz que jurassem agir conforme essa palavra.",
+   "texto": "Eles responderam: “Vamos devolver, e não exigiremos nada deles. Faremos como você diz”. Então chamei os sacerdotes e fiz que jurassem cumprir essa promessa.",
    "notas": [
     "Os que tinham emprestado é que juraram, diante dos sacerdotes."
    ],
@@ -740,14 +740,14 @@
   {
    "capitulo": 5,
    "versiculo": 13,
-   "texto": "Também sacudi a dobra do meu manto e disse: “Assim Deus sacuda para fora da sua casa e do fruto do seu trabalho todo homem que não mantiver de pé esta palavra! Assim seja ele sacudido e fique sem nada!”. Toda a assembleia disse: “Amém!”, e eles louvaram o SENHOR. E o povo agiu conforme essa palavra.",
+   "texto": "Também sacudi a dobra do meu manto e disse: “Assim Deus sacuda para fora da sua casa e do fruto do seu trabalho todo aquele que não cumprir esta promessa! Assim seja ele sacudido e fique sem nada!” Toda a assembleia disse: “Amém!”, e louvou o SENHOR. E o povo fez o que tinha prometido.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 14,
-   "texto": "Além disso, desde o dia em que fui nomeado governador deles na terra de Judá, do ano vinte até o ano trinta e dois do rei Artaxerxes, doze anos, nem eu nem os meus irmãos comemos o pão do governador.",
+   "texto": "Além disso, desde o dia em que fui nomeado governador da terra de Judá, do ano vinte até o ano trinta e dois do rei Artaxerxes, doze anos, nem eu nem os meus irmãos comemos o pão do governador.",
    "notas": [
     "O sustento que o povo era obrigado a dar ao governador."
    ],
@@ -756,7 +756,7 @@
   {
    "capitulo": 5,
    "versiculo": 15,
-   "texto": "Os primeiros governadores, que vieram antes de mim, tinham pesado sobre o povo e tomavam dele pão e vinho, além de quarenta siclos de prata. Até os ajudantes deles dominavam sobre o povo. Mas eu não agi assim, por temor a Deus.",
+   "texto": "Os governadores que vieram antes de mim tinham sido um peso para o povo e tomavam dele pão e vinho, além de quarenta siclos de prata. Até os ajudantes deles dominavam o povo. Mas eu não agi assim, por temor a Deus.",
    "notas": [
     "Quase meio quilo."
    ],
@@ -765,21 +765,21 @@
   {
    "capitulo": 5,
    "versiculo": 16,
-   "texto": "Também me empenhei na obra desta muralha. Não compramos nenhum campo, e todos os meus homens se reuniam ali para o trabalho.",
+   "texto": "Também me empenhei na obra desta muralha, sem comprarmos nenhum campo, e todos os meus homens se reuniam ali para o trabalho.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 17,
-   "texto": "Comiam à minha mesa os judeus e os oficiais, cento e cinquenta homens, e os que vinham a nós das nações ao nosso redor.",
+   "texto": "Comiam à minha mesa cento e cinquenta homens, judeus e oficiais, além dos que vinham a nós das nações ao nosso redor.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 18,
-   "texto": "O que se preparava para mim em um só dia era um boi, seis ovelhas escolhidas e aves, e, a cada dez dias, muito vinho de todo tipo. Mesmo assim, não exigi o pão do governador, porque o serviço pesava sobre este povo.",
+   "texto": "Para cada dia se preparavam para mim um boi, seis ovelhas escolhidas e aves, e, a cada dez dias, muito vinho de todo tipo. Mesmo assim, não exigi o pão do governador, porque o serviço pesava sobre este povo.",
    "notas": [],
    "referencias": []
   },
@@ -793,7 +793,7 @@
   {
    "capitulo": 6,
    "versiculo": 1,
-   "texto": "Sambalate, Tobias, Gesém, o árabe, e o resto dos nossos inimigos souberam que eu tinha construído a muralha e que não restava nela nenhuma brecha, embora até aquele momento eu não tivesse assentado as folhas nas portas.",
+   "texto": "Sambalate, Tobias, Gesém, o árabe, e o resto dos nossos inimigos souberam que eu tinha construído a muralha, sem deixar nela nenhuma brecha, embora até aquele momento eu não tivesse assentado as folhas nas portas.",
    "notas": [],
    "referencias": []
   },
@@ -809,28 +809,28 @@
   {
    "capitulo": 6,
    "versiculo": 3,
-   "texto": "Enviei a eles mensageiros com esta resposta: “Estou fazendo uma grande obra e não posso descer. Por que a obra pararia, se eu a deixasse para descer até vocês?”.",
+   "texto": "Enviei a eles mensageiros com esta resposta: “Estou fazendo uma grande obra e não posso descer. Por que ela haveria de parar, enquanto eu a deixo e desço até vocês?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 4,
-   "texto": "Quatro vezes eles me mandaram a mesma mensagem, e eu lhes dei a mesma resposta.",
+   "texto": "Quatro vezes me mandaram a mesma mensagem, e quatro vezes dei a mesma resposta.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 5,
-   "texto": "Pela quinta vez, Sambalate me mandou a mesma mensagem, por meio do seu ajudante, que trazia na mão uma carta aberta.",
+   "texto": "Pela quinta vez, Sambalate me mandou dizer o mesmo, por meio do seu ajudante, que trazia na mão uma carta aberta.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 6,
-   "texto": "Nela estava escrito: “Entre as nações se ouve dizer, e Gesém confirma, que você e os judeus planejam se rebelar, e que por isso você está construindo a muralha. Segundo essas palavras, você vai ser o rei deles.",
+   "texto": "Nela estava escrito: “Entre as nações se ouve dizer, e Gesém confirma, que você e os judeus planejam se rebelar, e que por isso você está construindo a muralha. Pelo que dizem, você vai ser o rei deles",
    "notas": [
     "O hebraico traz aqui Gasmu, outra forma do nome."
    ],
@@ -839,21 +839,21 @@
   {
    "capitulo": 6,
    "versiculo": 7,
-   "texto": "E você também pôs profetas para proclamarem a seu respeito em Jerusalém: ‘Há um rei em Judá!’. Agora essas palavras vão chegar aos ouvidos do rei. Venha, pois, e vamos conversar juntos sobre isso”.",
+   "texto": "e até pôs profetas para proclamarem a seu respeito em Jerusalém: ‘Há um rei em Judá!’ Agora essas palavras vão chegar aos ouvidos do rei. Venha, então, e vamos conversar sobre isso”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 8,
-   "texto": "Mandei dizer a ele: “Nada disso que você diz aconteceu. É você que inventa isso do seu próprio coração”.",
+   "texto": "Mandei dizer a ele: “Nada disso que você diz aconteceu. É você que está inventando isso da sua cabeça”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 9,
-   "texto": "Pois todos eles queriam nos meter medo e pensavam: “As mãos deles vão fraquejar na obra, e ela não será feita”. Agora, fortalece as minhas mãos!",
+   "texto": "É que todos eles queriam nos meter medo, pensando: “As mãos deles vão fraquejar, e a obra não será feita”. Agora, fortalece as minhas mãos!",
    "notas": [
     "Pedido a Deus. Algumas traduções antigas: Mas eu fortaleci as minhas mãos."
    ],
@@ -862,14 +862,14 @@
   {
    "capitulo": 6,
    "versiculo": 10,
-   "texto": "Fui à casa de Semaías, filho de Delaías, filho de Meetabel, que estava fechado em casa. Ele disse: “Vamos nos encontrar na casa de Deus, dentro do templo, e fechar as portas do templo, porque vêm matar você. É de noite que vêm matar você”.",
+   "texto": "Fui à casa de Semaías, filho de Delaías, filho de Meetabel, que estava recluso em casa. Ele disse: “Vamos nos encontrar na casa de Deus, dentro do templo, e fechar as portas, porque vêm matar você. É de noite que vêm matar você”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 11,
-   "texto": "Eu respondi: “Um homem como eu fugiria? E quem, sendo como eu, entraria no templo e continuaria vivo? Não entrarei!”.",
+   "texto": "Eu respondi: “Um homem como eu fugiria? E quem, sendo como eu, entraria no templo e continuaria vivo? Não entrarei!”",
    "notas": [
     "Ou: entraria no templo para salvar a vida?"
    ],
@@ -878,21 +878,21 @@
   {
    "capitulo": 6,
    "versiculo": 12,
-   "texto": "Percebi que Deus não o tinha enviado: ele falou aquela profecia contra mim, e Tobias e Sambalate o tinham contratado.",
+   "texto": "Percebi que Deus não o tinha enviado. Ele falou aquela profecia contra mim, contratado por Tobias e Sambalate,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 13,
-   "texto": "Foi contratado para que eu tivesse medo, agisse assim e pecasse. Eles teriam com que me dar má fama, para me insultar.",
+   "texto": "para que eu, com medo, agisse assim e pecasse, e eles tivessem com que me dar má fama e me insultar.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 14,
-   "texto": "Lembra-te, meu Deus, de Tobias e de Sambalate, conforme essas ações deles, e também da profetisa Noadias e dos outros profetas que queriam me meter medo.",
+   "texto": "Lembra-te, meu Deus, de Tobias e de Sambalate, conforme o que eles fizeram, e também da profetisa Noadias e dos outros profetas que queriam me meter medo.",
    "notas": [],
    "referencias": []
   },
@@ -908,49 +908,49 @@
   {
    "capitulo": 6,
    "versiculo": 16,
-   "texto": "Quando todos os nossos inimigos souberam disso, todas as nações ao nosso redor tiveram medo e caíram muito aos próprios olhos. Elas reconheceram que essa obra tinha sido feita pelo nosso Deus.",
+   "texto": "Quando todos os nossos inimigos souberam disso, todas as nações ao nosso redor tiveram medo, sentiram-se muito diminuídas aos próprios olhos e reconheceram que essa obra tinha sido feita pelo nosso Deus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 17,
-   "texto": "Naqueles dias, também, os nobres de Judá mandavam muitas cartas a Tobias, e as de Tobias chegavam a eles.",
+   "texto": "Naqueles dias, os nobres de Judá também mandavam muitas cartas a Tobias, e as dele chegavam a eles.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 18,
-   "texto": "Pois muitos em Judá estavam ligados a ele por juramento, porque ele era genro de Secanias, filho de Ará, e Joanã, filho de Tobias, tinha se casado com a filha de Mesulão, filho de Berequias.",
+   "texto": "É que muitos em Judá estavam ligados a ele por juramento, porque Tobias era genro de Secanias, filho de Ará, e o filho de Tobias, Joanã, tinha se casado com a filha de Mesulão, filho de Berequias.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 19,
-   "texto": "Eles até falavam diante de mim das boas ações de Tobias e levavam a ele as minhas palavras. E Tobias enviava cartas para me meter medo.",
+   "texto": "Eles até elogiavam na minha presença as boas ações dele e lhe contavam o que eu dizia. E Tobias enviava cartas para me meter medo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 1,
-   "texto": "Quando a muralha foi construída e assentei as folhas das portas, foram nomeados os porteiros, os cantores e os levitas.",
+   "texto": "Depois que a muralha foi construída e assentei as folhas das portas, foram nomeados os porteiros, os cantores e os levitas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 2,
-   "texto": "Pus como responsáveis por Jerusalém Hanani, meu irmão, e Hananias, chefe da cidadela, porque Hananias era um homem fiel e temia a Deus mais do que muitos.",
+   "texto": "Pus como responsáveis por Jerusalém o meu irmão Hanani e Hananias, chefe da cidadela, porque este era um homem fiel e temia a Deus mais do que muitos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 3,
-   "texto": "Eu lhes disse: “As portas de Jerusalém não devem ser abertas até que o sol esteja quente. E, enquanto os guardas ainda estiverem de pé, que fechem e tranquem as portas. Ponham de guarda os moradores de Jerusalém, cada um no seu posto e cada um em frente à sua casa”.",
+   "texto": "Eu lhes disse: “As portas de Jerusalém não devem ser abertas até que o sol esteja quente. E, enquanto os guardas ainda estiverem de pé, que elas sejam fechadas e trancadas. Ponham de guarda os moradores de Jerusalém, cada um no seu posto e em frente à sua casa”.",
    "notas": [
     "O sentido exato desta frase é incerto."
    ],
@@ -959,14 +959,14 @@
   {
    "capitulo": 7,
    "versiculo": 4,
-   "texto": "A cidade era espaçosa e grande, mas o povo dentro dela era pouco, e não havia casas construídas.",
+   "texto": "A cidade era espaçosa e grande, mas havia pouca gente dentro dela, e não havia casas construídas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 5,
-   "texto": "O meu Deus pôs no meu coração reunir os nobres, os oficiais e o povo para o registro das genealogias. Achei o livro da genealogia dos que tinham subido primeiro, e nele achei escrito:",
+   "texto": "O meu Deus pôs no meu coração reunir os nobres, os oficiais e o povo para o registro das genealogias. Achei o livro da genealogia dos que tinham subido primeiro, onde estava escrito:",
    "notas": [],
    "referencias": []
   },
@@ -1398,7 +1398,7 @@
   {
    "capitulo": 7,
    "versiculo": 66,
-   "texto": "Toda a assembleia junta era de quarenta e duas mil, trezentas e sessenta pessoas,",
+   "texto": "A assembleia toda somava quarenta e duas mil, trezentas e sessenta pessoas,",
    "notas": [
     "A soma dos números da lista é menor: 31.089."
    ],
@@ -1414,7 +1414,7 @@
   {
    "capitulo": 7,
    "versiculo": 68,
-   "texto": "Os seus cavalos eram setecentos e trinta e seis; as suas mulas, duzentas e quarenta e cinco;",
+   "texto": "Havia ainda setecentos e trinta e seis cavalos, duzentas e quarenta e cinco mulas,",
    "notas": [
     "Este versículo falta no Códice de Leningrado, mas está em outros manuscritos hebraicos e em Esdras 2:66."
    ],
@@ -1423,7 +1423,7 @@
   {
    "capitulo": 7,
    "versiculo": 69,
-   "texto": "os seus camelos, quatrocentos e trinta e cinco; e os jumentos, seis mil, setecentos e vinte.",
+   "texto": "quatrocentos e trinta e cinco camelos e seis mil, setecentos e vinte jumentos.",
    "notas": [],
    "referencias": []
   },
@@ -1448,7 +1448,7 @@
   {
    "capitulo": 7,
    "versiculo": 72,
-   "texto": "O que o resto do povo deu foi vinte mil dáricos de ouro, duas mil minas de prata e sessenta e sete túnicas para os sacerdotes.",
+   "texto": "O resto do povo contribuiu com vinte mil dáricos de ouro, duas mil minas de prata e sessenta e sete túnicas para os sacerdotes.",
    "notas": [],
    "referencias": []
   },
@@ -1462,42 +1462,42 @@
   {
    "capitulo": 8,
    "versiculo": 1,
-   "texto": "Todo o povo se reuniu como um só homem na praça que fica em frente à porta das Águas. Eles pediram a Esdras, o escriba, que trouxesse o livro da lei de Moisés, que o SENHOR tinha ordenado a Israel.",
+   "texto": "Todo o povo se reuniu como um só homem na praça que fica em frente à porta das Águas. Pediram a Esdras, o escriba, que trouxesse o livro da lei de Moisés, que o SENHOR tinha ordenado a Israel.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 2,
-   "texto": "No primeiro dia do sétimo mês, o sacerdote Esdras trouxe a lei diante da assembleia: homens, mulheres e todos os que podiam ouvir e entender.",
+   "texto": "No primeiro dia do sétimo mês, o sacerdote Esdras trouxe a lei diante da assembleia, homens, mulheres e todos os que podiam ouvir e entender.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 3,
-   "texto": "Voltado para a praça que fica em frente à porta das Águas, ele leu no livro desde o amanhecer até o meio-dia, na presença dos homens, das mulheres e dos que podiam entender. Os ouvidos de todo o povo estavam atentos ao livro da lei.",
+   "texto": "Voltado para a praça em frente à porta das Águas, ele fez a leitura desde o amanhecer até o meio-dia, diante dos homens, das mulheres e dos que podiam entender. E todo o povo tinha os ouvidos atentos ao livro da lei.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 4,
-   "texto": "Esdras, o escriba, estava de pé sobre uma plataforma de madeira, feita para isso. Ao lado dele, à direita, estavam Matitias, Sema, Anaías, Urias, Hilquias e Maaseias; à esquerda, Pedaías, Misael, Malquias, Hasum, Hasbadana, Zacarias e Mesulão.",
+   "texto": "Esdras, o escriba, estava de pé sobre uma plataforma de madeira, feita para isso. À sua direita estavam Matitias, Sema, Anaías, Urias, Hilquias e Maaseias, e à esquerda, Pedaías, Misael, Malquias, Hasum, Hasbadana, Zacarias e Mesulão.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 5,
-   "texto": "Esdras abriu o livro diante dos olhos de todo o povo, porque estava acima de todo o povo. E, quando ele o abriu, todo o povo ficou de pé.",
+   "texto": "Esdras abriu o livro à vista de todo o povo, porque estava num lugar mais alto. E, quando o abriu, todos ficaram de pé.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 6,
-   "texto": "Esdras bendisse o SENHOR, o grande Deus, e todo o povo respondeu: “Amém! Amém!”, com as mãos erguidas. Depois se inclinaram e se prostraram diante do SENHOR, com o rosto em terra.",
+   "texto": "Esdras bendisse o SENHOR, o grande Deus, e todo o povo respondeu, com as mãos erguidas: “Amém! Amém!” Depois se inclinaram e se prostraram diante do SENHOR, com o rosto em terra.",
    "notas": [],
    "referencias": []
   },
@@ -1511,7 +1511,7 @@
   {
    "capitulo": 8,
    "versiculo": 8,
-   "texto": "Eles leram no livro, na lei de Deus, com clareza, e explicaram o sentido, de modo que o povo entendeu a leitura.",
+   "texto": "Leram no livro, na lei de Deus, com clareza, e explicaram o sentido, de modo que todos entenderam a leitura.",
    "notas": [
     "Ou: parte por parte, ou traduzindo. O sentido exato da palavra hebraica é incerto."
    ],
@@ -1520,14 +1520,14 @@
   {
    "capitulo": 8,
    "versiculo": 9,
-   "texto": "Então Neemias, o governador, Esdras, o sacerdote e escriba, e os levitas que ensinavam o povo disseram a todo o povo: “Este dia é santo ao SENHOR, o Deus de vocês. Não fiquem de luto nem chorem”. Pois todo o povo chorava ao ouvir as palavras da lei.",
+   "texto": "Então Neemias, o governador, Esdras, o sacerdote e escriba, e os levitas que ensinavam o povo disseram a todos: “Este dia é santo ao SENHOR, o Deus de vocês. Não fiquem de luto nem chorem”. É que todo o povo chorava ao ouvir as palavras da lei.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 10,
-   "texto": "Ele lhes disse: “Vão, comam do melhor, tomem bebidas doces e mandem porções a quem não tem nada preparado, porque este dia é santo ao nosso Senhor. Não fiquem tristes, porque a alegria do SENHOR é a fortaleza de vocês”.",
+   "texto": "Ele acrescentou: “Vão, comam do melhor, tomem bebidas doces e mandem porções a quem não tem nada preparado, porque este dia é santo ao nosso Senhor. Não fiquem tristes, porque a alegria do SENHOR é a fortaleza de vocês”.",
    "notas": [
     "A alegria que vem do SENHOR ou a que se tem nele."
    ],
@@ -1536,14 +1536,14 @@
   {
    "capitulo": 8,
    "versiculo": 11,
-   "texto": "Os levitas acalmavam todo o povo: “Façam silêncio, porque este dia é santo. Não fiquem tristes”.",
+   "texto": "Os levitas acalmavam toda aquela gente, dizendo: “Façam silêncio, porque este dia é santo. Não fiquem tristes”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 12,
-   "texto": "E todo o povo foi comer e beber, mandar porções e celebrar com grande alegria, porque tinham entendido as palavras que lhes haviam explicado.",
+   "texto": "E todo o povo foi comer e beber, mandar porções e celebrar com grande alegria, porque tinha entendido as palavras que lhe foram explicadas.",
    "notas": [],
    "referencias": []
   },
@@ -1566,21 +1566,21 @@
   {
    "capitulo": 8,
    "versiculo": 15,
-   "texto": "e que deviam fazer correr este anúncio por todas as suas cidades e por Jerusalém: “Saiam para os montes e tragam ramos de oliveira, de oliveira-brava, de murta, de palmeira e de árvores cheias de folhas, para fazer tendas, como está escrito”.",
+   "texto": "e que deviam fazer correr este anúncio por todas as suas cidades e por Jerusalém: “Saiam para os montes e tragam ramos de oliveira, de oliveira-brava, de murta, de palmeira e de árvores frondosas, para fazer tendas, como está escrito”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 16,
-   "texto": "O povo saiu e trouxe os ramos. Fizeram tendas para si, cada um no seu terraço, nos seus pátios, nos pátios da casa de Deus, na praça da porta das Águas e na praça da porta de Efraim.",
+   "texto": "O povo saiu e trouxe os ramos. Fizeram tendas, cada um no seu terraço, nos seus pátios, nos pátios da casa de Deus, na praça da porta das Águas e na da porta de Efraim.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 17,
-   "texto": "Toda a assembleia dos que tinham voltado do cativeiro fez tendas e morou nelas. De fato, desde os dias de Josué, filho de Num, até aquele dia, os israelitas não tinham feito assim. E houve uma alegria muito grande.",
+   "texto": "Toda a assembleia dos que tinham voltado do cativeiro fez tendas e morou nelas. Desde os dias de Josué, filho de Num, até aquele dia, os israelitas não tinham feito assim. E houve uma alegria muito grande.",
    "notas": [
     "O hebraico traz aqui Jesua, outra forma do mesmo nome."
    ],
@@ -1589,7 +1589,7 @@
   {
    "capitulo": 8,
    "versiculo": 18,
-   "texto": "Dia após dia, do primeiro ao último, Esdras leu no livro da lei de Deus. Eles celebraram a festa durante sete dias, e no oitavo dia houve uma assembleia solene, conforme a norma.",
+   "texto": "Dia após dia, do primeiro ao último, Esdras leu no livro da lei de Deus. Celebraram a festa durante sete dias, e no oitavo houve uma assembleia solene, conforme a norma.",
    "notas": [],
    "referencias": []
   },
@@ -1605,14 +1605,14 @@
   {
    "capitulo": 9,
    "versiculo": 2,
-   "texto": "A descendência de Israel se separou de todos os estrangeiros. De pé, confessaram os seus pecados e as culpas dos seus antepassados.",
+   "texto": "Os da descendência de Israel se separaram de todos os estrangeiros e, de pé, confessaram os seus pecados e as culpas dos seus antepassados.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 3,
-   "texto": "Levantaram-se no lugar onde estavam e, durante um quarto do dia, leram no livro da lei do SENHOR, seu Deus. Durante outro quarto do dia, confessaram os pecados e se curvaram diante do SENHOR, seu Deus.",
+   "texto": "Ficaram de pé no seu lugar e, durante um quarto do dia, leram no livro da lei do SENHOR, seu Deus. Durante outro quarto, confessaram os pecados e se curvaram diante do SENHOR, seu Deus.",
    "notas": [],
    "referencias": []
   },
@@ -1626,14 +1626,14 @@
   {
    "capitulo": 9,
    "versiculo": 5,
-   "texto": "E os levitas Jesua, Cadmiel, Bani, Hasabneias, Serebias, Hodias, Sebanias e Petaías disseram: “Levantem-se e bendigam o SENHOR, o Deus de vocês, de eternidade a eternidade!”. “Bendito seja o teu nome glorioso, exaltado acima de toda bênção e de todo louvor!",
+   "texto": "E os levitas Jesua, Cadmiel, Bani, Hasabneias, Serebias, Hodias, Sebanias e Petaías disseram: “Levantem-se e bendigam o SENHOR, o Deus de vocês, de eternidade a eternidade!” “Bendito seja o teu nome glorioso, exaltado acima de toda bênção e de todo louvor!",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 6,
-   "texto": "Só tu és o SENHOR. Tu fizeste os céus, os céus dos céus e todo o seu exército, a terra e tudo o que há nela, os mares e tudo o que há neles. Tu dás vida a todos eles, e o exército dos céus se curva diante de ti.",
+   "texto": "Só tu és o SENHOR. Fizeste os céus, os céus dos céus e todo o seu exército, a terra e tudo o que há nela, os mares e tudo o que há neles. Tu dás vida a todos, e o exército dos céus se curva diante de ti.",
    "notas": [],
    "referencias": []
   },
@@ -1656,21 +1656,21 @@
   {
    "capitulo": 9,
    "versiculo": 9,
-   "texto": "Tu viste o sofrimento dos nossos antepassados no Egito e ouviste o clamor deles junto ao mar Vermelho.",
+   "texto": "Viste o sofrimento dos nossos antepassados no Egito e ouviste o seu clamor junto ao mar Vermelho.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 10,
-   "texto": "Fizeste sinais e prodígios contra o faraó, contra todos os servos dele e contra todo o povo da sua terra, porque sabias que eles tinham agido com arrogância contra os nossos antepassados. E fizeste para ti um nome, como hoje se vê.",
+   "texto": "Fizeste sinais e prodígios contra o faraó, todos os seus servos e todo o povo da terra dele, porque sabias com que arrogância tinham tratado os nossos antepassados. E fizeste para ti um nome, como hoje se vê.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 11,
-   "texto": "Dividiste o mar diante deles, e eles passaram pelo meio do mar em terra seca. Mas lançaste os perseguidores deles nas profundezas, como pedra em águas poderosas.",
+   "texto": "Dividiste o mar diante deles, e eles o atravessaram em terra seca, mas lançaste os seus perseguidores nas profundezas, como pedra em águas poderosas.",
    "notas": [],
    "referencias": [
     "Êxodo 14:21-28; 15:5, 10"
@@ -1679,7 +1679,7 @@
   {
    "capitulo": 9,
    "versiculo": 12,
-   "texto": "De dia tu os conduziste com uma coluna de nuvem, e de noite com uma coluna de fogo, para iluminar para eles o caminho por onde deviam andar.",
+   "texto": "De dia os conduziste com uma coluna de nuvem, e de noite com uma coluna de fogo, para iluminar o caminho por onde deviam andar.",
    "notas": [],
    "referencias": []
   },
@@ -1693,21 +1693,21 @@
   {
    "capitulo": 9,
    "versiculo": 14,
-   "texto": "Tu lhes deste a conhecer o teu santo sábado e lhes ordenaste mandamentos, decretos e uma lei, por meio de Moisés, teu servo.",
+   "texto": "Fizeste que conhecessem o teu santo sábado e, por meio de Moisés, teu servo, lhes deste mandamentos, decretos e uma lei.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 15,
-   "texto": "Quando tinham fome, lhes deste pão do céu; quando tinham sede, fizeste sair água da rocha para eles. E lhes disseste que entrassem e tomassem posse da terra que, de mão erguida, juraste dar a eles.",
+   "texto": "Quando tinham fome, lhes deste pão do céu, e, quando tinham sede, fizeste sair água da rocha. E lhes disseste que entrassem e tomassem posse da terra que, de mão erguida, juraste dar a eles.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 16,
-   "texto": "Mas eles, os nossos antepassados, agiram com arrogância, foram de cabeça dura e não obedeceram aos teus mandamentos.",
+   "texto": "Mas os nossos antepassados agiram com arrogância, foram de cabeça dura e não obedeceram aos teus mandamentos.",
    "notas": [],
    "referencias": []
   },
@@ -1726,35 +1726,35 @@
   {
    "capitulo": 9,
    "versiculo": 18,
-   "texto": "Mesmo quando fizeram para si um bezerro de metal fundido e disseram: ‘Este é o seu deus, que fez você subir do Egito’, e cometeram grandes afrontas,",
+   "texto": "Mesmo quando fizeram para si um bezerro de metal fundido e disseram: ‘Este é o seu deus, que fez você subir do Egito’, cometendo grandes afrontas,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 19,
-   "texto": "tu, na tua grande compaixão, não os abandonaste no deserto. De dia, a coluna de nuvem não se afastou deles, para conduzi-los no caminho, nem, de noite, a coluna de fogo, para iluminar para eles o caminho por onde deviam andar.",
+   "texto": "tu, na tua grande compaixão, não os abandonaste no deserto. A coluna de nuvem não se afastou deles de dia, conduzindo-os no caminho, nem a coluna de fogo, de noite, iluminando o caminho por onde deviam andar.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 20,
-   "texto": "Deste o teu bom Espírito para instruí-los. Não negaste o teu maná à boca deles e lhes deste água quando tinham sede.",
+   "texto": "Deste o teu bom Espírito para instruí-los. Não lhes negaste o teu maná e lhes deste água quando tinham sede.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 21,
-   "texto": "Durante quarenta anos os sustentaste no deserto, e nada lhes faltou. A roupa que vestiam não se gastou, e os seus pés não incharam.",
+   "texto": "Durante quarenta anos os sustentaste no deserto, e nada lhes faltou. A sua roupa não se gastou, e os seus pés não incharam.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 22,
-   "texto": "Deste a eles reinos e povos e os repartiste entre eles, região por região. Eles tomaram posse da terra de Seom, terra do rei de Hesbom, e da terra de Ogue, rei de Basã.",
+   "texto": "Deste a eles reinos e povos, repartindo-os região por região. Eles tomaram posse da terra de Seom, terra do rei de Hesbom, e da terra de Ogue, rei de Basã.",
    "notas": [
     "Hebr.: por canto. O sentido é incerto."
    ],
@@ -1763,42 +1763,42 @@
   {
    "capitulo": 9,
    "versiculo": 23,
-   "texto": "Multiplicaste os filhos deles como as estrelas do céu e os levaste para a terra em que tinhas dito aos antepassados deles que entrassem, para tomar posse dela.",
+   "texto": "Multiplicaste os seus filhos como as estrelas do céu e os levaste para a terra em que mandaste os seus antepassados entrar para tomar posse dela.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 24,
-   "texto": "Os filhos entraram e tomaram posse da terra. Diante deles, subjugaste os cananeus, moradores da terra, e os entregaste nas mãos deles, tanto os reis como os povos da terra, para que fizessem com eles o que quisessem.",
+   "texto": "Os filhos entraram e tomaram posse da terra. Diante deles, subjugaste os cananeus, que ali moravam, e os entregaste nas suas mãos, com os reis e os povos da terra, para que fizessem com eles o que quisessem.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 25,
-   "texto": "Tomaram cidades fortificadas e um solo fértil. Tomaram posse de casas cheias de tudo o que é bom, de cisternas cavadas, de vinhas, oliveiras e árvores frutíferas em grande número. Comeram, se fartaram, engordaram e se deliciaram na tua grande bondade.",
+   "texto": "Conquistaram cidades fortificadas e um solo fértil. Tomaram posse de casas cheias de tudo o que é bom, de cisternas já cavadas, de vinhas, oliveiras e árvores frutíferas em grande número. Comeram, se fartaram, engordaram e se deliciaram na tua grande bondade.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 26,
-   "texto": "Mas eles desobedeceram e se rebelaram contra ti. Jogaram a tua lei para trás das costas e mataram os teus profetas, que os advertiam para fazê-los voltar a ti, e cometeram grandes afrontas.",
+   "texto": "Mas foram desobedientes e se rebelaram contra ti. Jogaram a tua lei para trás das costas, mataram os teus profetas, que os advertiam para fazê-los voltar a ti, e cometeram grandes afrontas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 27,
-   "texto": "Tu os entregaste nas mãos dos seus opressores, que os oprimiram. No tempo da sua opressão, eles clamavam a ti, e tu, dos céus, os ouvias. Na tua grande compaixão, lhes davas salvadores, que os salvavam das mãos dos seus opressores.",
+   "texto": "Então os entregaste nas mãos dos seus opressores, que os oprimiram. Quando estavam na opressão, clamavam a ti, e tu, dos céus, os ouvias. Na tua grande compaixão, lhes davas salvadores, que os salvavam das mãos dos opressores.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 28,
-   "texto": "Mas, quando tinham descanso, voltavam a fazer o mal diante de ti. Tu os abandonavas nas mãos dos seus inimigos, que os dominavam. Eles voltavam a clamar a ti, e tu, dos céus, os ouvias e, na tua compaixão, os livravas, muitas e muitas vezes.",
+   "texto": "Mas, quando tinham descanso, voltavam a fazer o mal diante de ti. Tu os abandonavas nas mãos dos seus inimigos, que os dominavam. Eles voltavam a clamar, e tu, dos céus, os ouvias e, na tua compaixão, os livravas, muitas e muitas vezes.",
    "notas": [],
    "referencias": []
   },
@@ -1814,7 +1814,7 @@
   {
    "capitulo": 9,
    "versiculo": 30,
-   "texto": "Tiveste paciência com eles por muitos anos e os advertiste pelo teu Espírito, por meio dos teus profetas, mas eles não deram ouvidos. E tu os entregaste nas mãos dos povos de outras terras.",
+   "texto": "Tiveste paciência com eles por muitos anos e os advertiste pelo teu Espírito, por meio dos teus profetas, mas eles não deram ouvidos. Então os entregaste nas mãos dos povos de outras terras.",
    "notas": [],
    "referencias": []
   },
@@ -1828,49 +1828,49 @@
   {
    "capitulo": 9,
    "versiculo": 32,
-   "texto": "Agora, nosso Deus, Deus grande, forte e temível, que guardas a aliança e o amor leal, não pareçam pequenas diante de ti todas as dificuldades por que passamos: os nossos reis, os nossos chefes, os nossos sacerdotes, os nossos profetas, os nossos antepassados e todo o teu povo, desde os dias dos reis da Assíria até hoje.",
+   "texto": "Agora, nosso Deus, Deus grande, forte e temível, que guardas a aliança e o amor leal, que não pareça pouco diante de ti todo o sofrimento que nos atingiu, a nós, aos nossos reis, chefes, sacerdotes, profetas e antepassados e a todo o teu povo, desde os dias dos reis da Assíria até hoje.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 33,
-   "texto": "Tu és justo em tudo o que nos aconteceu, porque agiste com fidelidade, mas nós agimos com impiedade.",
+   "texto": "Tu és justo em tudo o que nos aconteceu, porque agiste com fidelidade, enquanto nós agimos com impiedade.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 34,
-   "texto": "Os nossos reis, os nossos chefes, os nossos sacerdotes e os nossos antepassados não cumpriram a tua lei nem deram atenção aos teus mandamentos e às advertências que lhes fizeste.",
+   "texto": "Os nossos reis, chefes, sacerdotes e antepassados não cumpriram a tua lei nem deram atenção aos teus mandamentos e às advertências que lhes fizeste.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 35,
-   "texto": "Eles, no próprio reino, na tua grande bondade, que lhes mostraste, na terra ampla e fértil que puseste diante deles, não te serviram nem deixaram as suas más ações.",
+   "texto": "No seu próprio reino, com a grande bondade que lhes mostraste, na terra ampla e fértil que puseste diante deles, eles não te serviram nem deixaram as suas más ações.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 36,
-   "texto": "Hoje, como vês, somos escravos! E a terra que deste aos nossos antepassados, para que comessem os seus frutos e as suas coisas boas, é a terra onde somos escravos!",
+   "texto": "E hoje somos escravos! Na terra que deste aos nossos antepassados, para que comessem os seus frutos e as suas coisas boas, ali mesmo somos escravos!",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 37,
-   "texto": "A grande colheita dela vai para os reis que puseste sobre nós por causa dos nossos pecados. Eles dominam os nossos corpos e o nosso gado como querem, e nós estamos em grande opressão”.",
+   "texto": "A sua grande colheita vai para os reis que puseste sobre nós por causa dos nossos pecados. Eles dominam os nossos corpos e o nosso gado como querem, e nós estamos em grande aflição”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 38,
-   "texto": "Diante de tudo isso, nós fazemos um acordo por escrito. No documento selado estão os nomes dos nossos chefes, dos nossos levitas e dos nossos sacerdotes.",
+   "texto": "Diante de tudo isso, fazemos um acordo por escrito. No documento selado estão os nomes dos nossos chefes, levitas e sacerdotes.",
    "notas": [
     "No hebraico, este versículo é 10:1, e os do capítulo 10 têm um número a mais."
    ],
@@ -2068,14 +2068,14 @@
   {
    "capitulo": 10,
    "versiculo": 28,
-   "texto": "O resto do povo, os sacerdotes, os levitas, os porteiros, os cantores, os servos do templo e todos os que tinham se separado dos povos de outras terras para seguir a lei de Deus, com as suas mulheres, os seus filhos e as suas filhas, todos os que eram capazes de entender,",
+   "texto": "O resto do povo, os sacerdotes, os levitas, os porteiros, os cantores, os servos do templo e todos os que tinham se separado dos povos de outras terras para seguir a lei de Deus, com as suas mulheres, filhos e filhas, todos os que eram capazes de entender,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 29,
-   "texto": "uniram-se aos seus irmãos, os nobres. Eles se obrigaram, sob maldição e juramento, a andar na lei de Deus, dada por meio de Moisés, servo de Deus, e a guardar e cumprir todos os mandamentos do SENHOR, nosso Senhor, as suas normas e os seus decretos:",
+   "texto": "uniram-se aos seus irmãos, os nobres, e se obrigaram, sob maldição e juramento, a andar na lei de Deus, dada por meio de Moisés, servo de Deus, e a guardar e cumprir todos os mandamentos do SENHOR, nosso Senhor, as suas normas e os seus decretos:",
    "notas": [],
    "referencias": []
   },
@@ -2091,7 +2091,7 @@
   {
    "capitulo": 10,
    "versiculo": 31,
-   "texto": "Quando os povos da terra trouxerem mercadorias ou qualquer cereal para vender no dia de sábado, não compraremos nada deles no sábado nem em dia santo. No sétimo ano, abriremos mão da colheita e de toda cobrança de dívida.",
+   "texto": "Quando os povos da terra trouxerem mercadorias ou qualquer cereal para vender no sábado, não compraremos nada deles nesse dia nem em dia santo. No sétimo ano, abriremos mão da colheita e de toda cobrança de dívida.",
    "notas": [],
    "referencias": [
     "Êxodo 23:10-11; Deuteronômio 15:1-2"
@@ -2116,28 +2116,28 @@
   {
    "capitulo": 10,
    "versiculo": 34,
-   "texto": "Nós, os sacerdotes, os levitas e o povo, tiramos a sorte quanto à oferta de lenha, para trazê-la à casa do nosso Deus, família por família, nas datas marcadas, ano após ano, para queimar no altar do SENHOR, nosso Deus, como está escrito na lei.",
+   "texto": "Nós, os sacerdotes, os levitas e o povo, tiramos a sorte quanto à oferta de lenha, que cada família trará à casa do nosso Deus nas datas marcadas, ano após ano, para queimar no altar do SENHOR, nosso Deus, como está escrito na lei.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 35,
-   "texto": "Traremos à casa do SENHOR, ano após ano, os primeiros frutos da nossa terra e os primeiros frutos de todas as árvores.",
+   "texto": "Traremos à casa do SENHOR, ano após ano, os primeiros frutos da nossa terra e de todas as árvores.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 36,
-   "texto": "Traremos à casa do nosso Deus, aos sacerdotes que servem na casa do nosso Deus, os primogênitos dos nossos filhos e dos nossos animais, como está escrito na lei, e as primeiras crias do nosso gado e dos nossos rebanhos.",
+   "texto": "Traremos também à casa do nosso Deus, aos sacerdotes que nela servem, os primogênitos dos nossos filhos e dos nossos animais, como está escrito na lei, e as primeiras crias do nosso gado e dos nossos rebanhos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 37,
-   "texto": "Traremos aos sacerdotes, para as salas da casa do nosso Deus, a primeira parte da nossa massa, as nossas contribuições, o fruto de todas as árvores, o vinho novo e o azeite. E traremos aos levitas o dízimo da nossa terra, pois são eles, os levitas, que recolhem os dízimos em todas as cidades onde lavramos a terra.",
+   "texto": "Traremos aos sacerdotes, para as salas da casa do nosso Deus, a primeira parte da nossa massa, as nossas contribuições, o fruto de todas as árvores, o vinho novo e o azeite. Aos levitas traremos o dízimo da nossa terra, pois são eles que recolhem os dízimos em todas as cidades onde lavramos o solo.",
    "notas": [],
    "referencias": []
   },
@@ -2153,21 +2153,21 @@
   {
    "capitulo": 10,
    "versiculo": 39,
-   "texto": "Pois é a essas salas que os israelitas e os levitas devem trazer a contribuição de cereal, de vinho novo e de azeite. Ali estão os utensílios do santuário, os sacerdotes que servem, os porteiros e os cantores. Não abandonaremos a casa do nosso Deus.",
+   "texto": "É a essas salas que os israelitas e os levitas devem trazer a contribuição de cereal, de vinho novo e de azeite. Ali estão os utensílios do santuário, os sacerdotes que servem, os porteiros e os cantores. Não abandonaremos a casa do nosso Deus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 1,
-   "texto": "Os chefes do povo moravam em Jerusalém. O resto do povo tirou a sorte para trazer um de cada dez para morar em Jerusalém, a cidade santa, enquanto os outros nove ficavam nas outras cidades.",
+   "texto": "Os chefes do povo moravam em Jerusalém. O resto do povo tirou a sorte para que um de cada dez viesse morar em Jerusalém, a cidade santa, enquanto os outros nove ficavam nas suas cidades.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 2,
-   "texto": "E o povo abençoou todos os homens que se ofereceram de livre vontade para morar em Jerusalém.",
+   "texto": "E o povo abençoou todos os que se ofereceram de livre vontade para morar em Jerusalém.",
    "notas": [],
    "referencias": []
   },
@@ -2181,7 +2181,7 @@
   {
    "capitulo": 11,
    "versiculo": 4,
-   "texto": "Em Jerusalém moravam alguns dos descendentes de Judá e dos descendentes de Benjamim. Dos descendentes de Judá: Ataías, filho de Uzias, filho de Zacarias, filho de Amarias, filho de Sefatias, filho de Maalalel, dos descendentes de Perez;",
+   "texto": "Em Jerusalém moravam alguns dos descendentes de Judá e de Benjamim. De Judá: Ataías, filho de Uzias, filho de Zacarias, filho de Amarias, filho de Sefatias, filho de Maalalel, dos descendentes de Perez;",
    "notas": [],
    "referencias": []
   },
@@ -2204,7 +2204,7 @@
   {
    "capitulo": 11,
    "versiculo": 7,
-   "texto": "Estes são os descendentes de Benjamim: Salu, filho de Mesulão, filho de Joede, filho de Pedaías, filho de Colaías, filho de Maaseias, filho de Itiel, filho de Jesaías;",
+   "texto": "De Benjamim: Salu, filho de Mesulão, filho de Joede, filho de Pedaías, filho de Colaías, filho de Maaseias, filho de Itiel, filho de Jesaías;",
    "notas": [],
    "referencias": []
   },
@@ -2218,7 +2218,7 @@
   {
    "capitulo": 11,
    "versiculo": 9,
-   "texto": "Joel, filho de Zicri, era o supervisor deles, e Judá, filho de Hassenuá, era o segundo no comando da cidade.",
+   "texto": "O supervisor deles era Joel, filho de Zicri, e Judá, filho de Hassenuá, era o segundo no comando da cidade.",
    "notas": [],
    "referencias": []
   },
@@ -2299,14 +2299,14 @@
   {
    "capitulo": 11,
    "versiculo": 20,
-   "texto": "O resto de Israel, dos sacerdotes e dos levitas estava em todas as cidades de Judá, cada um na sua herança.",
+   "texto": "O resto de Israel, com os sacerdotes e os levitas, estava em todas as cidades de Judá, cada um na sua herança.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 21,
-   "texto": "Os servos do templo moravam no Ofel, e Zia e Gispa eram os responsáveis por eles.",
+   "texto": "Os servos do templo moravam no Ofel, sob a responsabilidade de Zia e Gispa.",
    "notas": [],
    "referencias": []
   },
@@ -2320,7 +2320,7 @@
   {
    "capitulo": 11,
    "versiculo": 23,
-   "texto": "Pois havia uma ordem do rei a respeito deles, e um acordo que fixava a parte dos cantores em cada dia.",
+   "texto": "Pois havia uma ordem do rei a respeito desses cantores, e um acordo que fixava a parte deles em cada dia.",
    "notas": [],
    "referencias": []
   },
@@ -2334,7 +2334,7 @@
   {
    "capitulo": 11,
    "versiculo": 25,
-   "texto": "Quanto aos povoados com os seus campos, alguns dos descendentes de Judá moravam em Quiriate-Arba e nas suas vilas, em Dibom e nas suas vilas, em Jecabzeel e nos seus povoados,",
+   "texto": "Quanto aos povoados com os seus campos, alguns dos descendentes de Judá moravam em Quiriate-Arba, em Dibom e nas vilas dessas cidades, em Jecabzeel e nos seus povoados,",
    "notas": [],
    "referencias": []
   },
@@ -2348,14 +2348,14 @@
   {
    "capitulo": 11,
    "versiculo": 27,
-   "texto": "em Hazar-Sual, em Berseba e nas suas vilas,",
+   "texto": "em Hazar-Sual, em Berseba com as suas vilas,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 28,
-   "texto": "em Ziclague, em Mecona e nas suas vilas,",
+   "texto": "em Ziclague, em Mecona com as suas vilas,",
    "notas": [],
    "referencias": []
   },
@@ -2369,14 +2369,14 @@
   {
    "capitulo": 11,
    "versiculo": 30,
-   "texto": "em Zanoa, Adulão e nos seus povoados, em Laquis e nos seus campos, em Azeca e nas suas vilas. Acamparam desde Berseba até o vale de Hinom.",
+   "texto": "em Zanoa e Adulão com os seus povoados, em Laquis com os seus campos e em Azeca com as suas vilas. Acamparam desde Berseba até o vale de Hinom.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 31,
-   "texto": "Os descendentes de Benjamim moravam a partir de Geba, em Micmás, Ai, Betel e nas suas vilas,",
+   "texto": "Os de Benjamim moravam a partir de Geba, em Micmás, Ai, Betel e nas suas vilas,",
    "notas": [],
    "referencias": []
   },
@@ -2460,7 +2460,7 @@
   {
    "capitulo": 12,
    "versiculo": 7,
-   "texto": "Salu, Amoque, Hilquias e Jedaías. Esses eram os chefes dos sacerdotes e os irmãos deles nos dias de Jesua.",
+   "texto": "Salu, Amoque, Hilquias e Jedaías. Esses eram os chefes dos sacerdotes e dos seus irmãos nos dias de Jesua.",
    "notas": [],
    "referencias": []
   },
@@ -2602,7 +2602,7 @@
   {
    "capitulo": 12,
    "versiculo": 27,
-   "texto": "Para a dedicação da muralha de Jerusalém, procuraram os levitas em todos os lugares onde moravam e os trouxeram a Jerusalém, para celebrar a dedicação com alegria, com agradecimentos e cânticos, com címbalos, harpas e liras.",
+   "texto": "Para a dedicação da muralha de Jerusalém, procuraram os levitas em todos os lugares onde moravam e os trouxeram à cidade, para celebrar a festa com alegria, com agradecimentos e cânticos, com címbalos, harpas e liras.",
    "notas": [],
    "referencias": []
   },
@@ -2616,14 +2616,14 @@
   {
    "capitulo": 12,
    "versiculo": 29,
-   "texto": "de Bete-Gilgal e dos campos de Geba e de Azmavete, porque os cantores tinham construído povoados para si ao redor de Jerusalém.",
+   "texto": "de Bete-Gilgal e dos campos de Geba e de Azmavete, porque os cantores tinham construído povoados para si nos arredores de Jerusalém.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 30,
-   "texto": "Os sacerdotes e os levitas se purificaram e purificaram o povo, as portas e a muralha.",
+   "texto": "Os sacerdotes e os levitas se purificaram e depois purificaram o povo, as portas e a muralha.",
    "notas": [],
    "referencias": []
   },
@@ -2668,21 +2668,21 @@
   {
    "capitulo": 12,
    "versiculo": 36,
-   "texto": "e os irmãos dele, Semaías, Azarel, Milalai, Gilalai, Maai, Netanel, Judá e Hanani, com os instrumentos musicais de Davi, homem de Deus. Esdras, o escriba, ia à frente deles.",
+   "texto": "e os irmãos dele, Semaías, Azarel, Milalai, Gilalai, Maai, Netanel, Judá e Hanani, com os instrumentos musicais de Davi, homem de Deus. À frente deles ia Esdras, o escriba.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 37,
-   "texto": "Na porta da Fonte, eles subiram em frente pelos degraus da cidade de Davi, na subida da muralha, por cima da casa de Davi, até a porta das Águas, a leste.",
+   "texto": "Na porta da Fonte, seguiram em frente, subindo pelos degraus da cidade de Davi, na subida da muralha, por cima da casa de Davi, até a porta das Águas, a leste.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 38,
-   "texto": "O segundo coro de agradecimento ia no sentido contrário. Eu ia atrás dele, com metade do povo, por cima da muralha, da torre dos Fornos até a muralha Larga,",
+   "texto": "O segundo coro ia no sentido contrário. Eu o seguia com metade do povo, por cima da muralha, da torre dos Fornos até a muralha Larga,",
    "notas": [],
    "referencias": []
   },
@@ -2698,7 +2698,7 @@
   {
    "capitulo": 12,
    "versiculo": 40,
-   "texto": "Os dois coros de agradecimento pararam na casa de Deus, e também eu, com a metade dos oficiais,",
+   "texto": "Os dois coros pararam na casa de Deus, e também eu, com metade dos oficiais,",
    "notas": [],
    "referencias": []
   },
@@ -2712,49 +2712,49 @@
   {
    "capitulo": 12,
    "versiculo": 42,
-   "texto": "e Maaseias, Semaías, Eleazar, Uzi, Joanã, Malquias, Elão e Ezer. Os cantores fizeram ouvir a sua voz, e Izraías era o supervisor deles.",
+   "texto": "e Maaseias, Semaías, Eleazar, Uzi, Joanã, Malquias, Elão e Ezer. Os cantores fizeram ouvir a sua voz, dirigidos por Izraías.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 43,
-   "texto": "Naquele dia, ofereceram grandes sacrifícios e se alegraram, porque Deus lhes tinha dado uma grande alegria. As mulheres e as crianças também se alegraram, e a alegria de Jerusalém foi ouvida de longe.",
+   "texto": "Naquele dia, ofereceram grandes sacrifícios e se alegraram, porque Deus lhes tinha dado uma grande alegria. As mulheres e as crianças também se alegraram, e de longe se ouvia a alegria de Jerusalém.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 44,
-   "texto": "Naquele dia, foram nomeados homens para cuidar das salas que serviam de depósito para as contribuições, os primeiros produtos e os dízimos. Ali recolheriam, dos campos das cidades, as porções que a lei destinava aos sacerdotes e aos levitas. Pois Judá se alegrava com os sacerdotes e os levitas que estavam em serviço.",
+   "texto": "Naquele dia, foram nomeados homens para cuidar das salas que serviam de depósito para as contribuições, os primeiros produtos e os dízimos. Ali recolheriam, dos campos das cidades, as porções que a lei destinava aos sacerdotes e aos levitas, pois Judá se alegrava com os que estavam em serviço.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 45,
-   "texto": "Eles cumpriam o serviço do seu Deus e o serviço da purificação, com os cantores e os porteiros, conforme a ordem de Davi e de Salomão, seu filho.",
+   "texto": "Eles cumpriam o serviço do seu Deus e o da purificação, com os cantores e os porteiros, conforme a ordem de Davi e de Salomão, seu filho.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 46,
-   "texto": "Pois nos dias de Davi e de Asafe, desde os tempos antigos, havia chefes dos cantores e cânticos de louvor e de agradecimento a Deus.",
+   "texto": "Já nos dias de Davi e de Asafe, desde os tempos antigos, havia chefes dos cantores e cânticos de louvor e de agradecimento a Deus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 47,
-   "texto": "Nos dias de Zorobabel e nos dias de Neemias, todo o Israel dava as porções dos cantores e dos porteiros, a de cada dia. Consagravam a parte dos levitas, e os levitas consagravam a parte dos descendentes de Arão.",
+   "texto": "Nos dias de Zorobabel e nos de Neemias, todo o Israel dava as porções diárias dos cantores e dos porteiros. Consagravam também a parte dos levitas, e estes consagravam a dos descendentes de Arão.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 1,
-   "texto": "Naquele dia, foi lido o livro de Moisés aos ouvidos do povo, e nele se achou escrito que nenhum amonita ou moabita entraria na assembleia de Deus, para sempre,",
+   "texto": "Naquele dia, o livro de Moisés foi lido em voz alta ao povo, e nele se achou escrito que nenhum amonita ou moabita entraria jamais na assembleia de Deus,",
    "notas": [],
    "referencias": [
     "Deuteronômio 23:3-5"
@@ -2763,14 +2763,14 @@
   {
    "capitulo": 13,
    "versiculo": 2,
-   "texto": "porque eles não foram ao encontro dos israelitas com pão e água e contrataram Balaão contra Israel, para amaldiçoá-lo. Mas o nosso Deus transformou a maldição em bênção.",
+   "texto": "porque não foram ao encontro dos israelitas com pão e água e contrataram Balaão contra eles, para amaldiçoá-los. Mas o nosso Deus transformou a maldição em bênção.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 3,
-   "texto": "Quando ouviram a lei, separaram de Israel toda a gente misturada.",
+   "texto": "Quando o povo ouviu a lei, separou de Israel toda a gente misturada.",
    "notas": [],
    "referencias": []
   },
@@ -2786,49 +2786,49 @@
   {
    "capitulo": 13,
    "versiculo": 5,
-   "texto": "tinha preparado para Tobias uma sala grande. Ali se guardavam antes a oferta de cereal, o incenso, os utensílios e o dízimo do cereal, do vinho novo e do azeite, ordenado para os levitas, os cantores e os porteiros, e a contribuição para os sacerdotes.",
+   "texto": "tinha preparado para ele uma sala grande. Ali se guardavam antes a oferta de cereal, o incenso, os utensílios e o dízimo do cereal, do vinho novo e do azeite, ordenado para os levitas, os cantores e os porteiros, e a contribuição para os sacerdotes.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 6,
-   "texto": "Durante tudo isso, eu não estava em Jerusalém, porque no ano trinta e dois de Artaxerxes, rei da Babilônia, eu tinha ido para junto do rei. Depois de algum tempo, pedi licença ao rei",
+   "texto": "Enquanto isso acontecia, eu não estava em Jerusalém, porque no ano trinta e dois de Artaxerxes, rei da Babilônia, tinha ido para junto dele. Depois de algum tempo, pedi licença ao rei",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 7,
-   "texto": "e vim a Jerusalém. Então percebi o mal que Eliasibe tinha feito em favor de Tobias, preparando para ele uma sala nos pátios da casa de Deus.",
+   "texto": "e voltei a Jerusalém. Então percebi o mal que Eliasibe tinha feito em favor de Tobias, preparando para ele uma sala nos pátios da casa de Deus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 8,
-   "texto": "Achei aquilo muito mau e joguei para fora da sala todos os móveis da casa de Tobias.",
+   "texto": "Fiquei muito indignado e joguei para fora da sala todos os móveis da casa de Tobias.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 9,
-   "texto": "Dei ordem, e purificaram as salas. E pus de volta ali os utensílios da casa de Deus, a oferta de cereal e o incenso.",
+   "texto": "Por ordem minha, purificaram as salas, e pus de volta ali os utensílios da casa de Deus, a oferta de cereal e o incenso.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 10,
-   "texto": "Eu soube que as porções dos levitas não tinham sido entregues, e que os levitas e os cantores que faziam o trabalho tinham fugido, cada um para o seu campo.",
+   "texto": "Soube também que as porções dos levitas não tinham sido entregues, e que eles e os cantores que faziam o trabalho tinham fugido, cada um para o seu campo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 11,
-   "texto": "Repreendi os oficiais e disse: “Por que a casa de Deus foi abandonada?”. Reuni os levitas e os cantores e os pus nos seus postos.",
+   "texto": "Repreendi os oficiais e perguntei: “Por que a casa de Deus foi abandonada?” Reuni os levitas e os cantores e os pus nos seus postos.",
    "notas": [],
    "referencias": []
   },
@@ -2842,7 +2842,7 @@
   {
    "capitulo": 13,
    "versiculo": 13,
-   "texto": "Pus como responsáveis pelos depósitos o sacerdote Selemias, o escriba Zadoque e Pedaías, um dos levitas; e, como ajudante deles, Hanã, filho de Zacur, filho de Matanias, porque eram considerados fiéis. Cabia a eles fazer a partilha entre os seus irmãos.",
+   "texto": "Pus como responsáveis pelos depósitos o sacerdote Selemias, o escriba Zadoque e Pedaías, um dos levitas, e, como ajudante, Hanã, filho de Zacur, filho de Matanias, porque eram considerados fiéis. Cabia a eles fazer a partilha entre os seus irmãos.",
    "notas": [],
    "referencias": []
   },
@@ -2856,7 +2856,7 @@
   {
    "capitulo": 13,
    "versiculo": 15,
-   "texto": "Naqueles dias, vi em Judá gente que pisava uvas nos lagares no sábado, e gente que trazia montes de cereal e os carregava em jumentos, e também vinho, uvas, figos e todo tipo de carga, e os trazia para Jerusalém no dia de sábado. Eu os adverti no dia em que vendiam mantimentos.",
+   "texto": "Naqueles dias, vi em Judá gente que pisava uvas nos lagares no sábado, e gente que trazia montes de cereal e os carregava em jumentos, junto com vinho, uvas, figos e todo tipo de carga, e levava tudo para Jerusalém no dia de sábado. Eu os adverti no dia em que vendiam esses mantimentos.",
    "notas": [],
    "referencias": []
   },
@@ -2877,14 +2877,14 @@
   {
    "capitulo": 13,
    "versiculo": 18,
-   "texto": "Não foi assim que os antepassados de vocês agiram? E o nosso Deus trouxe todo este mal sobre nós e sobre esta cidade. E vocês aumentam a ira contra Israel, profanando o sábado!”.",
+   "texto": "Não foi assim que os seus antepassados agiram? Então o nosso Deus trouxe toda esta desgraça sobre nós e sobre esta cidade. E vocês aumentam a ira contra Israel, profanando o sábado!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 19,
-   "texto": "Quando a sombra caiu sobre as portas de Jerusalém, antes do sábado, dei ordem, e as portas foram fechadas. Ordenei que não as abrissem até depois do sábado e pus alguns dos meus homens junto às portas, para que nenhuma carga entrasse no dia de sábado.",
+   "texto": "Quando a sombra caiu sobre as portas de Jerusalém, antes do sábado, mandei fechá-las e ordenei que só fossem abertas depois do sábado. Pus ali alguns dos meus homens, para que nenhuma carga entrasse nesse dia.",
    "notas": [],
    "referencias": []
   },
@@ -2919,21 +2919,21 @@
   {
    "capitulo": 13,
    "versiculo": 24,
-   "texto": "Dos filhos deles, metade falava a língua de Asdode ou a língua deste ou daquele povo, e eles não sabiam falar a língua de Judá.",
+   "texto": "Dos filhos deles, metade falava a língua de Asdode ou a de algum outro povo, e não sabia falar a de Judá.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 25,
-   "texto": "Eu os repreendi e os amaldiçoei, bati em alguns deles, arranquei os cabelos deles e os fiz jurar por Deus: “Vocês não darão as suas filhas aos filhos deles nem tomarão as filhas deles para os seus filhos ou para vocês mesmos.",
+   "texto": "Eu os repreendi e os amaldiçoei, bati em alguns, arranquei-lhes os cabelos e os fiz jurar por Deus: “Vocês não darão as suas filhas aos filhos deles nem tomarão as filhas deles para os seus filhos ou para vocês mesmos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 26,
-   "texto": "Não foi por causa de mulheres assim que pecou Salomão, rei de Israel? Entre as muitas nações não havia rei como ele. Ele era amado pelo seu Deus, e Deus o fez rei sobre todo o Israel. Mas até a ele as mulheres estrangeiras fizeram pecar.",
+   "texto": "Não foi por causa de mulheres assim que pecou Salomão, rei de Israel? Entre as muitas nações não havia rei como ele. Era amado pelo seu Deus, que o fez rei sobre todo o Israel. Mas até a ele as mulheres estrangeiras fizeram pecar.",
    "notas": [],
    "referencias": [
     "1 Reis 11:1-8"
@@ -2942,7 +2942,7 @@
   {
    "capitulo": 13,
    "versiculo": 27,
-   "texto": "E vamos ouvir dizer que vocês fazem todo este grande mal, que são infiéis ao nosso Deus e se casam com mulheres estrangeiras?”.",
+   "texto": "Será que vamos ouvir dizer que também vocês fazem todo este grande mal, que são infiéis ao nosso Deus e se casam com mulheres estrangeiras?”",
    "notas": [
     "Ou: E vamos dar ouvidos a vocês e fazer todo este grande mal, ser infiéis ao nosso Deus e nos casar com mulheres estrangeiras?"
    ],
@@ -2965,7 +2965,7 @@
   {
    "capitulo": 13,
    "versiculo": 30,
-   "texto": "Eu os purifiquei de tudo o que era estrangeiro e estabeleci os turnos dos sacerdotes e dos levitas, cada um no seu trabalho,",
+   "texto": "Purifiquei-os, assim, de tudo o que era estrangeiro e estabeleci os turnos dos sacerdotes e dos levitas, cada um no seu trabalho,",
    "notas": [],
    "referencias": []
   },
