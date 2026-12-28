@@ -66,7 +66,7 @@ LIVROS = {
 # Antigo Testamento: pasta, arquivo USFM, nome, nome do arquivo em fontes/wlc e versão ("-": ainda não traduzido).
 # A ordem dá o número do livro: Gênesis 1 ... Malaquias 39.
 _ANTIGO = """
-genesis 01-GEN Gênesis Gen 0.2
+genesis 01-GEN Gênesis Gen 0.3
 exodo 02-EXO Êxodo Exod 0.2
 levitico 03-LEV Levítico Lev 0.2
 numeros 04-NUM Números Num 0.1
