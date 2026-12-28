@@ -49,7 +49,7 @@ def relatorio(nome, traducao, hebraico):
     print("\nTermos sem a tradução esperada:")
     for n, (rotulo, esperado) in TERMOS.items():
         sem = [r for r, ls in lemas.items() if esperado and r in texto
-               and n in _numeros(ls) and not re.search(esperado, texto[r])]
+               and n in _numeros(ls) and not re.search(esperado, texto[r], re.I)]
         if sem:
             print(f"  {rotulo}: {lista(sem)}")
     divino = {r: sum(x in ("3068", "3069", "3050") for x in _numeros(ls)) for r, ls in lemas.items()}

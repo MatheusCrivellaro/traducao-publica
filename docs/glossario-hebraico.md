@@ -18,7 +18,8 @@ Cada **sentido** tem uma tradução preferida. "Também" mostra onde o contexto 
 | אַף, חָרוֹן, חֵמָה | ira, ardor da ira, furor | | |
 | נחם (com Deus) | arrepender-se, voltar atrás | consolar | Não suavizar |
 | גאל, גֹּאֵל | resgatar, resgatador | parente com direito de resgate; "vingador do sangue" | |
-| פדה | resgatar, libertar | | |
+| פדה | libertar | resgatar, na lei dos primogênitos | Diferente de גאל |
+| קנה | adquirir, comprar | | |
 | ישׁע, יְשׁוּעָה | salvar, salvação | vitória, socorro | |
 | מָשִׁיחַ | ungido | | Minúsculo |
 | מַלְאָךְ | anjo; "anjo do SENHOR" | mensageiro | |
@@ -63,6 +64,10 @@ Cada **sentido** tem uma tradução preferida. "Também" mostra onde o contexto 
 | זֶרַע | descendência | semente | |
 | בְּתוּלָה; עַלְמָה | virgem; moça | | Is 7:14: nota |
 | פִּילֶגֶשׁ | concubina | | |
+| אָמָה; שִׁפְחָה | serva; criada | escrava (na lei) | Manter diferentes quando a mesma pessoa usa as duas |
+| מִשְׁפָּחָה | clã | família | |
+| בֵּית אָב | família, casa paterna | | |
+| חַיִל | valor, riqueza, exército | "homem de valor", "mulher de valor"; "guerreiro valente" | |
 
 ## Culto
 

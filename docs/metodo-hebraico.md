@@ -32,7 +32,7 @@ A base é o [método geral](metodo.md): os três níveis, o que não fazemos, o 
 O "e" é a costura normal da narrativa hebraica. Vale a **função**:
 
 - ações em sequência rápida: vírgulas e "e" no fim da série, ou "e" repetido quando a pressa é da cena
-- novo passo: ponto e nada. "Então" só com motivo: não criar causa ou consequência que o hebraico deixa aberta
+- novo passo: ponto e nada. "Então", "por isso", "pois" e "assim" só com motivo: não criar causa ou consequência que o hebraico deixa aberta
 - contraste: "mas"; circunstância: "quando", "enquanto", particípio; finalidade: "para que"
 - ויהי no começo da cena: a indicação de tempo basta. "Aconteceu que" só quando o texto anuncia algo solene
 
@@ -75,7 +75,7 @@ Perder um "e" de sequência não precisa de registro. Perder **contraste, causa 
 - repetir quando a palavra **conduz** a cena, o refrão ou o argumento, inclusive entre verbo e substantivo da mesma raiz
 - repetir fórmulas sempre iguais dentro do livro: "assim diz o SENHOR"; "vocês saberão que eu sou o SENHOR"
 - quando um personagem repete a fala de outro com uma pequena mudança, a mudança tem de aparecer
-- **frase hebraica idêntica** no mesmo livro fica idêntica em português
+- **frase hebraica idêntica** no mesmo livro fica idêntica em português, mesmo na boca de personagens diferentes (Rt 3:9 e 3:16)
 - a palavra-guia tem de **soar no próprio texto**. Nota não substitui a repetição quando o português aceita a palavra. Mas ela não pode trocar o sujeito, criar uma imagem nova nem deixar a frase ambígua: nesse caso, outra palavra da mesma família ("maldade" por "mal") ou a perda naquele versículo
 - **palavras diferentes** em versos vizinhos, ou entre as palavras-guia do livro, não recebem a mesma palavra portuguesa, para não criar ligação falsa
 - repetir a raiz não basta: a combinação tem de existir em português. "Voltar atrás do mau caminho" soa como ir atrás dele; melhor "deixar o mau caminho"
@@ -107,7 +107,8 @@ Perder um "e" de sequência não precisa de registro. Perder **contraste, causa 
 - **Dez Mandamentos:** "Não mate", como no Novo Testamento. Nas outras leis em terceira pessoa, "deve" e "não deve".
 - **Listas** (genealogias, ofertas, fronteiras) mantêm a repetição da fórmula; não se resumem.
 - **Fórmulas dos profetas:** כה אמר יהוה, "assim diz o SENHOR"; נאם יהוה, "declara o SENHOR"; "a palavra do SENHOR veio a".
-- **Quem fala** precisa estar claro pelas aspas. Quando é discutido, nota. Fala dentro de fala: aspas simples.
+- **Aspas na fala de Deus:** só quando o texto a anuncia ("assim diz", "disse", "declara") ou há diálogo. Oráculo em primeira pessoa sem anúncio fica sem aspas.
+- **Quem fala** precisa estar claro. Quando é discutido, nota. Fala dentro de fala: aspas simples.
 
 ## Nome de Deus
 
@@ -137,7 +138,7 @@ Gramática e léxico próprios. O particípio pode narrar o passado. O artigo ve
 
 ## Novo Testamento
 
-- Mesmos nomes de pessoas e lugares, na forma já usada.
+- Mesmos nomes de pessoas e lugares, na forma já usada. Se a forma do Novo Testamento confundir no Antigo, vale a forma hebraica corrente, com nota (Rão, "Arão" em Mt 1:3).
 - Mesma palavra para a mesma ideia, quando o hebraico permite.
 - **O hebraico não se ajusta à citação grega.** Onde os dois diferem e a diferença é conhecida, nota curta.
 - Não se lê o Novo Testamento para dentro do Antigo: o texto diz o que um leitor antigo entenderia. "Messias" é "ungido"; "espírito" só leva maiúscula quando é claramente o Espírito de Deus.
@@ -148,7 +149,7 @@ Além das do [método geral](metodo.md#notas):
 
 - **Hebr.:** forma literal do hebraico (ou **Aram.:**)
 - **Hebraico incerto:** palavra ou frase de sentido duvidoso, quando a dúvida muda o que o leitor entende. Palavra que só aparece uma ou duas vezes pede a pergunta, não a nota automática
-- **Leitura de…:** quando o texto segue outra testemunha (manuscritos do mar Morto, Septuaginta, Samaritano, Siríaca)
+- **Leitura de…:** quando o texto segue outra testemunha (manuscritos do mar Morto, Septuaginta, Samaritano, Siríaca). A nota diz o que o hebraico traz
 - **Numeração:** onde o hebraico conta os versículos de outro modo, uma nota no começo do trecho
 
 Poucas: uma nota só entra se mudar o entendimento de quem lê.

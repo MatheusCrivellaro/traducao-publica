@@ -23,6 +23,7 @@ A lei não fixa uma porcentagem proibida. O que decide é se uma tradução foi 
 
 | Livro | NAA | NVI | Almeida Séc. 21 | JFAA | ARA | KJA | NVT | NTLH | TB (livre) | Bíblia Livre (livre) |
 |---|---|---|---|---|---|---|---|---|---|---|
+| Rute | 14,4% | 9,4% | 9,0% | 4,2% | 3,3% | 3,0% | 6,1% | 4,6% | 4,4% | 3,3% |
 | Jonas | 14,3% | 13,5% | 9,9% | 8,8% | 8,7% | 4,4% | 3,7% | 5,0% | 7,9% | 9,6% |
 | Mateus | 26,1% | 23,4% | 17,2% | 13,2% | 12,5% | 12,4% | 12,1% | 10,7% | 12,4% | 15,1% |
 | Marcos | 21,8% | 18,2% | 15,1% | 11,1% | 10,6% | 7,9% | 9,3% | 9,2% | 10,1% | 12,4% |
