@@ -96,3 +96,4 @@ O método foi testado em livros de estilos e épocas diferentes. Jonas, Isaías 
 |---|---|
 | **Jonas** (3 voltas) | 1ª: listar as palavras-guia antes de traduzir; frase igual no hebraico, igual em português; testar se a combinação existe em português. 2ª: a palavra-guia soa no texto, não só na nota; fórmulas que voltam em outros livros têm redação fixa. 3ª: limite para a palavra-guia, que não pode trocar o sujeito nem criar imagem |
 | **Rute** | "Pois", "por isso" e "assim" só quando o hebraico tem a ligação; a pergunta repetida por dois personagens fica igual; a nota diz o que o códice traz quando o texto se afasta dele |
+| **Lamentações** | O verbo de antes da pausa principal não se junta ao objeto de depois; na comparação, fica claro se o verbo é da imagem ou da pessoa; SENHOR só onde há o Nome, "Deus" no lugar do pronome confuso |

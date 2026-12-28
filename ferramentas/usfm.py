@@ -90,7 +90,7 @@ eclesiastes 21-ECC Eclesiastes Eccl -
 cantico 22-SNG Cântico_dos_Cânticos Song -
 isaias 23-ISA Isaías Isa -
 jeremias 24-JER Jeremias Jer -
-lamentacoes 25-LAM Lamentações Lam -
+lamentacoes 25-LAM Lamentações Lam 0.1
 ezequiel 26-EZK Ezequiel Ezek -
 daniel 27-DAN Daniel Dan -
 oseias 28-HOS Oseias Hos -

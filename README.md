@@ -10,11 +10,12 @@ O nome diz o principal: o texto é público. É de todos e não tem dono.
 
 ### Antigo Testamento
 
-Em andamento: 2 de 39 livros.
+Em andamento: 3 de 39 livros.
 
 | Livro | Versão | Capítulos | Decisões |
 |---|---|---|---|
 | **Rute** | 0.1 | [1](texto/rute/01.md) · [2](texto/rute/02.md) · [3](texto/rute/03.md) · [4](texto/rute/04.md) | [decisões](docs/rute/decisoes.md) |
+| **Lamentações** | 0.1 | [1](texto/lamentacoes/01.md) · [2](texto/lamentacoes/02.md) · [3](texto/lamentacoes/03.md) · [4](texto/lamentacoes/04.md) · [5](texto/lamentacoes/05.md) | [decisões](docs/lamentacoes/decisoes.md) |
 | **Jonas** | 0.3 | [1](texto/jonas/01.md) · [2](texto/jonas/02.md) · [3](texto/jonas/03.md) · [4](texto/jonas/04.md) | [decisões](docs/jonas/decisoes.md) |
 
 ### Novo Testamento

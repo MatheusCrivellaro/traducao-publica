@@ -2,6 +2,8 @@
 
 Cada **sentido** tem uma tradução preferida. "Também" mostra onde o contexto pede outra. As razões estão no [estudo](estudo-do-hebraico.md). Para manter a unidade, a palavra é a mesma do [Novo Testamento](glossario.md) sempre que o hebraico permite.
 
+**Nomes próprios:** uma forma só para os 39 livros, em [`ferramentas/nomes-hebraicos.tsv`](../ferramentas/nomes-hebraicos.tsv).
+
 ## Deus e a aliança
 
 | Hebraico | Tradução | Também | Cuidado |
@@ -102,7 +104,7 @@ Cada **sentido** tem uma tradução preferida. "Também" mostra onde o contexto 
 | שַׁחַת, בּוֹר | cova | poço, cisterna | |
 | תְּהוֹם | abismo | profundezas | |
 | שָׁלוֹם | paz | bem-estar, segurança, "tudo bem" | |
-| הֶבֶל | ver Eclesiastes; ídolos: "coisas vazias", "ídolos vazios" | sopro, inútil | |
+| הֶבֶל | "sopro" em Eclesiastes, com nota; ídolos: "coisas vazias", "ídolos vazios" | sopro, inútil | |
 | שָׁוְא | falso, inútil | em vão | |
 | עוֹלָם | para sempre, eterno | tempos antigos | |
 | תְּשׁוּבָה, שׁוב | voltar | voltar atrás (Deus, decisão), deixar (o mau caminho), converter-se, "de novo" | "Voltar" é o verbo dos profetas para mudar de vida |

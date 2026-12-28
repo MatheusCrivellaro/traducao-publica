@@ -5,6 +5,7 @@ Nenhum alerta é erro: cada um pede que se olhe o versículo.
 import json
 import re
 from collections import Counter
+from pathlib import Path
 
 from hebraico import LEMAS
 
@@ -37,6 +38,18 @@ def ler_lemas(nome):
     return {tuple(map(int, r.split(":"))): v for r, v in dados.items()}
 
 
+def nomes_proprios():
+    """{número da raiz: forma portuguesa}, de nomes-hebraicos.tsv."""
+    linhas = (Path(__file__).parent / "nomes-hebraicos.tsv").read_text("utf-8").splitlines()[1:]
+    return {n: p for n, _, p, obs in (l.split("\t") for l in linhas) if "não é nome" not in obs}
+
+
+def nomes_do_versiculo(lemas, nomes):
+    for n, l in zip(_numeros(lemas), [l for l in lemas if re.search(r"\d", l[0] or "")]):
+        if n in nomes and re.search(r"(^|/|[HA])Np", l[1] or ""):
+            yield nomes[n]
+
+
 def relatorio(nome, traducao, hebraico):
     if not LEMAS.exists():
         print("Sem lemas: rode obter_fontes.py e hebraico.py")
@@ -67,6 +80,12 @@ def relatorio(nome, traducao, hebraico):
           lista([r for r, x in todo.items() if x and r in texto and not re.search(padrao, texto[r], re.I)]))
     print("\"Todo\" só no português:",
           lista([r for r, x in todo.items() if not x and r in texto and re.search(r"\b(tod[oa]s?|tudo)\b", texto[r], re.I)]))
+    nomes = nomes_proprios()
+    faltam = {r: sorted({x for x in nomes_do_versiculo(ls, nomes)
+                         if not any(re.search(re.escape(f.strip()[:max(4, len(f.strip()) - 2)]), texto[r], re.I) for f in x.split("/"))})
+              for r, ls in lemas.items() if r in texto}
+    print("Nomes que não aparecem na forma da lista:",
+          "; ".join(f"{r[0]}:{r[1]} {', '.join(x)}" for r, x in faltam.items() if x) or "nenhum")
     # Nomes próprios e números ajudam a achar omissões.
     razao = {r: len(texto[r]) / max(len(re.sub(r"[\u0591-\u05C7]", "", hebraico[r])), 1) for r in texto if r in hebraico}
     media = sum(razao.values()) / len(razao)

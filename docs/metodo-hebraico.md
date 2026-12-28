@@ -22,10 +22,12 @@ A base é o [método geral](metodo.md): os três níveis, o que não fazemos, o 
 | **Yiqtol** | Futuro, hábito, possibilidade ou ordem, conforme o contexto. Em passado, hábito: "ia", "costumava" |
 | **Weqatal** | Segue o verbo anterior: futuro ou ordem na fala; hábito na narrativa |
 | **Rotina no passado** | Yiqtol ou weqatal dentro de narrativa passada: perguntar se é costume. Se for, imperfeito: "tiravam", "davam" (Gn 29:2-3; 1Sm 1:3) |
+| **Vav simples + yiqtol** | Finalidade, desejo ou futuro ("para que", "e ele vai"), não passado narrativo. Conferir na poesia |
+| **Voz ativa com Deus como agente** | Continua ativa, mesmo com o sujeito oculto. Se "ele" ficar ambíguo, "Deus" (SENHOR só onde há o Nome) |
 | **Particípio** | Ação em curso ou iminente |
 | **Na poesia** | O contexto decide, não a forma. Um tempo de base por estrofe, que só muda quando o sentido muda: a alternância de formas pode ser só variação. Yiqtol pode ser passado (Êx 15; Sl 18) |
 | **Futuro anunciado no passado** (profetas) | Futuro, quando o contexto é claramente de anúncio; passado, quando o profeta descreve uma visão como já cumprida. Nota se a dúvida pesa |
-| **Infinitivo absoluto** | A ênfase vai para onde cai na frase: "com certeza", "de fato", "pode" + repetição, ou só a força da frase. Não repetir o verbo ("morrendo morrerá") |
+| **Infinitivo absoluto** | A ênfase vai para onde cai na frase: "com certeza", "de fato", "pode" + repetição, ou só a força da frase. Nunca quantidade ("sem medida"). Não repetir o verbo ("morrendo morrerá") |
 
 ## O "e" (ו)
 
@@ -42,9 +44,10 @@ Perder um "e" de sequência não precisa de registro. Perder **contraste, causa 
 
 | Hebraico | Regra |
 |---|---|
-| **כי** | "porque", "pois", "que", "quando", "se", "mas" (depois de negação), "de fato". Sempre considerar. Depois de verbo de fala, decidir entre "que" e "porque" |
+| **כי** | "porque", "pois", "que", "quando", "se", "mas" (depois de negação), "de fato". Sempre considerar. Vários כי seguidos: cada passo do argumento guarda pelo menos um. Não vira "mas" nem "quando" sem apoio no contexto. Depois de verbo de fala, decidir entre "que" e "porque" |
+| **אשר, ש** | "Que", "o que". "Porque" ou "para que" só quando a relativa não serve (hebraico tardio) |
 | **הנה** | Tem função: "veja", "olhe", "aqui está", "e viu que", "de repente". "Eis" só em fala solene em que nada mais caiba. Não apagar por sistema |
-| **לכן, על־כן** | "por isso", "portanto". לכן antes de sentença divina: "por isso" |
+| **לכן, על־כן** | "por isso", "portanto". לכן antes de sentença divina: "por isso". Em oráculo, conferir o par acusação ("porque") e sentença ("por isso") |
 | **למען, פן** | "para que", "para que não" |
 | **אך, רק, גם** | "mas", "só", "também", "até". Conferir o que cada uma destaca |
 | **עתה** | "agora", "agora, pois" quando conclui |
@@ -62,7 +65,7 @@ Perder um "e" de sequência não precisa de registro. Perder **contraste, causa 
 | **Superlativo** | "Cântico dos cânticos" fica; "grande para Deus" vira "muito grande", com nota. Se a palavra é guia, ela fica |
 | **Singular coletivo** | Plural quando o português pede; "Israel" pode seguir no singular ou no plural, sem alternar na mesma frase |
 | **Tópico na frente** (casus pendens) | Fica quando dá destaque natural; senão, entra na frase |
-| **Pronome sem dono claro** | Nome no lugar do pronome quando dois "ele" se confundem. Na poesia, troca de "ele" para "tu" fica; nota se confundir |
+| **Pronome sem dono claro** | Nome no lugar do pronome quando dois "ele" se confundem. Na poesia, troca de pessoa ("ele", "tu", "vocês") fica. Se parecer outro grupo, o nome do destinatário entra uma vez ("Moabe", "Ezequias"), ou uma nota |
 | **"Filho de"** | Parentesco: "filho". Grupo ou idade: "israelitas", "de cem anos". "Filhos de Israel" = "israelitas"; "filhos de Amom" = "amonitas" |
 | **Negação e pergunta** | Pergunta retórica fica pergunta. הלוא: "Não…?" ou "Por acaso não…?" |
 | **Dupla de sinônimos** | "A e B" que dizem uma coisa só podem virar uma expressão, se a segunda palavra não traz nada. Na dúvida, ficam as duas |
@@ -79,6 +82,8 @@ Perder um "e" de sequência não precisa de registro. Perder **contraste, causa 
 - a palavra-guia tem de **soar no próprio texto**. Nota não substitui a repetição quando o português aceita a palavra. Mas ela não pode trocar o sujeito, criar uma imagem nova nem deixar a frase ambígua: nesse caso, outra palavra da mesma família ("maldade" por "mal") ou a perda naquele versículo
 - **palavras diferentes** em versos vizinhos, ou entre as palavras-guia do livro, não recebem a mesma palavra portuguesa, para não criar ligação falsa
 - repetir a raiz não basta: a combinação tem de existir em português. "Voltar atrás do mau caminho" soa como ir atrás dele; melhor "deixar o mau caminho"
+- a ligação falsa também nasce ao contrário: antes de fechar o livro, conferir se a mesma expressão portuguesa de peso não cobre hebraicos diferentes
+- lida sozinha, a frase com a palavra-guia tem de dizer o mesmo que o hebraico: "se perde na sua justiça" não é "morre"
 - palavra comum repetida por acaso segue o português
 
 ## Corpo, imagens e Deus
@@ -86,13 +91,17 @@ Perder um "e" de sequência não precisa de registro. Perder **contraste, causa 
 - **Expressão do corpo** fica quando o brasileiro entende: "mão forte", "coração", "diante dos olhos". "Coração" é sede do pensamento: "mente" ou "pensar" se "coração" enganar. "Nariz ardeu" = "a ira se acendeu". "Rins" = "íntimo", com nota se importar. "Achar graça aos olhos de" = "ter o favor de", "agradar".
 - **Deus tem mão, rosto, braço, ira e arrependimento.** O texto diz assim, e assim fica.
 - **Eufemismo** continua eufemismo: "cobrir os pés", com nota. Palavra dura continua dura.
+- **Comparação** (כ, כאשר … כן): o "como" vem no começo, mesmo que a frase longa precise ser dividida.
 - **Imagem** fica; se diria outra coisa em português, muda e a forma literal vai em nota.
 
 ## Poesia
 
 - **Duas linhas continuam duas.** Não se funde o paralelismo. A segunda linha costuma avançar: perguntar o que ela acrescenta.
 - **Linha curta.** O hebraico diz muito com três palavras. Cortar o que o português permite: artigo, "que", verbo de ligação.
-- **Verbo omitido** na segunda linha pode ficar omitido.
+- **Uma ideia por linha.** Evitar oração dentro de oração e "que" mais de uma vez na linha. Em comparação longa, primeiro o que se compara, depois a imagem.
+- **Verbo omitido** na segunda linha pode ficar omitido só se ela se entende sozinha; senão, repete-se o verbo.
+- **Quem é "ele"?** No começo de cada estrofe ou cena, o nome aparece ("Deus", "Israel", "a Babilônia"); depois, cada pronome tem um só dono. O nome entra no lugar do pronome só quando a confusão é real, e tem de ser um nome que o contexto já deu; nunca um rótulo nosso ("povo infiel"). Se a identidade é discutida, nota.
+- **Entre linhas:** o ו não vira "pois" nem "depois"; o כי de causa não some sem motivo.
 - **Sinônimos** do paralelismo ficam diferentes; não se repete a mesma palavra em português onde o hebraico variou, se houver outra boa.
 - **Linhas** pelo sentido e pelos acentos massoréticos: `\q1` abre, `\q2` continua. Estrofe nova só com mudança clara: `\b`.
 - **Profetas:** poesia onde o paralelismo é claro; na dúvida, prosa.
@@ -107,7 +116,7 @@ Perder um "e" de sequência não precisa de registro. Perder **contraste, causa 
 - **Dez Mandamentos:** "Não mate", como no Novo Testamento. Nas outras leis em terceira pessoa, "deve" e "não deve".
 - **Listas** (genealogias, ofertas, fronteiras) mantêm a repetição da fórmula; não se resumem.
 - **Fórmulas dos profetas:** כה אמר יהוה, "assim diz o SENHOR"; נאם יהוה, "declara o SENHOR"; "a palavra do SENHOR veio a".
-- **Aspas na fala de Deus:** só quando o texto a anuncia ("assim diz", "disse", "declara") ou há diálogo. Oráculo em primeira pessoa sem anúncio fica sem aspas.
+- **Aspas na fala de Deus:** quando o oráculo tem uma fórmula ("assim diz", "declara", "disse"), no começo, no meio ou no fim, a fala inteira vai entre aspas, até a voz mudar. Oráculo em primeira pessoa sem nenhuma fórmula fica sem aspas. Mudança de voz pede aspas, verbo de fala ou estrofe nova; nunca só a troca de "eu" por "ele".
 - **Quem fala** precisa estar claro. Quando é discutido, nota. Fala dentro de fala: aspas simples.
 
 ## Nome de Deus
@@ -129,6 +138,8 @@ Nota no primeiro uso de SENHOR em cada livro só em Gênesis e em Êxodo 3; nos 
 
 - Com Deus, "tu". Deus fala com as pessoas por "você" e "vocês".
 - Fala cerimoniosa com rei ou superior: "o senhor", "o rei", e "este seu servo" quando a humildade pesa. Entre iguais, "você".
+- "O senhor" e "SENHOR" soam iguais. Quando os dois cairiam na mesma frase, a pessoa é chamada pelo título ("o rei", "meu pai") ou por "você".
+- Leis e discursos que alternam "você" e "vocês": seguir o hebraico, sem mudar no meio da frase.
 - Povo, cidade ou nação no singular feminino (Sião, Babilônia): "você", concordando com a imagem.
 - Provérbios e conselhos: "você".
 
@@ -147,8 +158,8 @@ Gramática e léxico próprios. O particípio pode narrar o passado. O artigo ve
 
 Além das do [método geral](metodo.md#notas):
 
-- **Hebr.:** forma literal do hebraico (ou **Aram.:**)
-- **Hebraico incerto:** palavra ou frase de sentido duvidoso, quando a dúvida muda o que o leitor entende. Palavra que só aparece uma ou duas vezes pede a pergunta, não a nota automática
+- **Hebr.:** forma literal do hebraico (ou **Aram.:**). Se a forma literal cabe bem no texto, ela vai no texto, não na nota
+- **Hebraico incerto:** palavra ou frase de sentido duvidoso, quando a dúvida muda o que o leitor entende. A nota diz qual parte é incerta ou dá a outra leitura. Palavra que só aparece uma ou duas vezes pede a pergunta, não a nota automática
 - **Leitura de…:** quando o texto segue outra testemunha (manuscritos do mar Morto, Septuaginta, Samaritano, Siríaca). A nota diz o que o hebraico traz
 - **Numeração:** onde o hebraico conta os versículos de outro modo, uma nota no começo do trecho
 
@@ -163,6 +174,7 @@ Poucas: uma nota só entra se mudar o entendimento de quem lê.
 - [ ] Que palavra do hebraico sustenta cada palavra e cada oração do português? ("talvez", "depois", explicações)
 - [ ] Perdi contraste, causa ou finalidade ao cortar um "e"?
 - [ ] Suavizei algo dito de Deus ou do corpo?
+- [ ] Todo "ele", "ela", "seu" tem um só dono possível para quem ouve?
 - [ ] As duas linhas do paralelismo dizem o que cada uma diz?
 - [ ] Um brasileiro que nunca leu a Bíblia falaria assim?
 - [ ] O que é incerto está marcado?
