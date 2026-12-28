@@ -1,6 +1,6 @@
 {
  "traducao": "Tradução Pública",
- "versao": "0.1",
+ "versao": "0.2",
  "licenca": "CC0 1.0",
  "idioma": "pt-BR",
  "livro": "Gálatas",
@@ -46,14 +46,14 @@
   {
    "capitulo": 1,
    "versiculo": 6,
-   "texto": "Estou admirado de que tão depressa vocês estejam abandonando aquele que os chamou na graça de Cristo, para seguir outro evangelho.",
+   "texto": "Estou admirado de que vocês estejam abandonando tão depressa aquele que os chamou na graça de Cristo, para seguir outro evangelho.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 7,
-   "texto": "Não que haja outro; o que há são alguns que perturbam vocês e querem distorcer o evangelho de Cristo.",
+   "texto": "Não que haja outro, mas há alguns que perturbam vocês e querem distorcer o evangelho de Cristo.",
    "notas": [],
    "referencias": []
   },
@@ -74,21 +74,21 @@
   {
    "capitulo": 1,
    "versiculo": 10,
-   "texto": "Pois será que agora procuro o favor dos homens, ou o de Deus? Ou procuro agradar aos homens? Se eu ainda agradasse aos homens, não seria escravo de Cristo.",
+   "texto": "Afinal, procuro agora o favor dos homens ou o de Deus? Ou será que tento agradar aos homens? Se eu ainda agradasse aos homens, não seria escravo de Cristo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 11,
-   "texto": "Pois quero que saibam, irmãos, que o evangelho que anunciei não é coisa humana.",
+   "texto": "Pois quero que saibam, irmãos, que o evangelho que anunciei não é coisa humana,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 12,
-   "texto": "Porque eu não o recebi de ser humano algum nem ninguém o ensinou a mim, mas ele me veio por uma revelação de Jesus Cristo.",
+   "texto": "porque não o recebi de ser humano algum nem ele me foi ensinado, mas me veio por uma revelação de Jesus Cristo.",
    "notas": [
     "A expressão pode indicar que Jesus Cristo revelou ou que ele foi revelado. Compare com 1:16."
    ],
@@ -97,14 +97,14 @@
   {
    "capitulo": 1,
    "versiculo": 13,
-   "texto": "Pois vocês ouviram falar de como eu vivia antes, no judaísmo: eu perseguia sem medida a igreja de Deus e tentava destruí-la.",
+   "texto": "Vocês ouviram falar de como eu vivia antes, no judaísmo, de como perseguia sem medida a igreja de Deus e tentava destruí-la.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 14,
-   "texto": "No judaísmo, eu ia mais longe do que muitos da minha idade entre o meu povo, muito mais zeloso das tradições dos meus antepassados.",
+   "texto": "No judaísmo, eu ia mais longe do que muitos da minha idade entre o meu povo e era muito mais zeloso das tradições dos meus antepassados.",
    "notas": [],
    "referencias": []
   },
@@ -129,14 +129,14 @@
   {
    "capitulo": 1,
    "versiculo": 17,
-   "texto": "nem subi a Jerusalém para ver os que já eram apóstolos antes de mim. Em vez disso, parti para a Arábia e depois voltei a Damasco.",
+   "texto": "nem subi a Jerusalém para ver os que já eram apóstolos antes de mim, mas parti para a Arábia e depois voltei a Damasco.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 18,
-   "texto": "Depois, passados três anos, subi a Jerusalém para conhecer Cefas, e fiquei com ele quinze dias.",
+   "texto": "Três anos depois, subi a Jerusalém para conhecer Cefas e fiquei com ele quinze dias.",
    "notas": [
     "“Cefas” é o nome aramaico de Pedro. O mesmo vale para o capítulo 2."
    ],
@@ -152,7 +152,7 @@
   {
    "capitulo": 1,
    "versiculo": 20,
-   "texto": "Quanto ao que lhes escrevo, diante de Deus afirmo que não minto.",
+   "texto": "Diante de Deus, afirmo que não minto no que lhes escrevo.",
    "notas": [],
    "referencias": []
   },
@@ -166,14 +166,14 @@
   {
    "capitulo": 1,
    "versiculo": 22,
-   "texto": "As igrejas da Judeia que estão em Cristo não me conheciam de rosto.",
+   "texto": "As igrejas da Judeia que estão em Cristo não me conheciam pessoalmente.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 23,
-   "texto": "Apenas ouviam dizer: “Aquele que antes nos perseguia agora anuncia a fé que antes tentava destruir”.",
+   "texto": "Só ouviam dizer: “Aquele que antes nos perseguia agora anuncia a fé que antes tentava destruir”.",
    "notas": [],
    "referencias": []
   },
@@ -187,14 +187,14 @@
   {
    "capitulo": 2,
    "versiculo": 1,
-   "texto": "Depois, passados catorze anos, subi de novo a Jerusalém com Barnabé e levei comigo também Tito.",
+   "texto": "Catorze anos depois, subi de novo a Jerusalém com Barnabé, levando também Tito.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 2,
-   "texto": "Subi por causa de uma revelação. E lhes expus o evangelho que proclamo entre os gentios, mas em particular, aos que eram tidos como importantes. Fiz isso para não correr nem ter corrido em vão.",
+   "texto": "Subi por causa de uma revelação e lhes expus o evangelho que proclamo entre os gentios, mas em particular, aos que eram tidos como importantes, para não correr nem ter corrido em vão.",
    "notas": [],
    "referencias": []
   },
@@ -224,28 +224,28 @@
   {
    "capitulo": 2,
    "versiculo": 6,
-   "texto": "Quanto aos que eram tidos como importantes (o que eles eram não me interessa; Deus não julga ninguém pela aparência), a mim esses nada acrescentaram.",
+   "texto": "Quanto aos que eram tidos como importantes (o que eles eram não me interessa; Deus não julga ninguém pela aparência), esses não me acrescentaram nada.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 7,
-   "texto": "Pelo contrário, viram que me tinha sido confiado o evangelho para os incircuncisos, assim como a Pedro, para os circuncisos.",
+   "texto": "Pelo contrário, viram que me tinha sido confiado o evangelho para os incircuncisos, assim como a Pedro, para os circuncisos,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 8,
-   "texto": "Porque aquele que agiu em Pedro para o apostolado entre os circuncisos agiu também em mim para os gentios.",
+   "texto": "pois aquele que agiu em Pedro para o apostolado entre os circuncisos agiu também em mim para os gentios.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 9,
-   "texto": "E, quando reconheceram a graça que me foi dada, Tiago, Cefas e João, que eram tidos como colunas, estenderam a mão direita a mim e a Barnabé, em sinal de comunhão: nós iríamos aos gentios, e eles, aos circuncisos.",
+   "texto": "E, quando reconheceram a graça que me foi dada, Tiago, Cefas e João, tidos como colunas, estenderam a mão direita a mim e a Barnabé, em sinal de comunhão, para que nós fôssemos aos gentios, e eles, aos circuncisos.",
    "notas": [],
    "referencias": []
   },
@@ -266,14 +266,14 @@
   {
    "capitulo": 2,
    "versiculo": 12,
-   "texto": "Pois, antes de chegarem alguns da parte de Tiago, ele comia com os gentios; mas, quando eles chegaram, começou a se afastar e a se separar, com medo dos que eram da circuncisão.",
+   "texto": "É que, antes de chegarem alguns da parte de Tiago, ele comia com os gentios. Mas, depois que esses homens chegaram, começou a se afastar e a se separar, com medo dos que eram da circuncisão.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 13,
-   "texto": "Os outros judeus também foram hipócritas com ele, a ponto de até Barnabé se deixar levar pela hipocrisia deles.",
+   "texto": "Os outros judeus o acompanharam nessa hipocrisia, a ponto de até Barnabé se deixar levar por ela.",
    "notas": [],
    "referencias": []
   },
@@ -315,28 +315,28 @@
   {
    "capitulo": 2,
    "versiculo": 18,
-   "texto": "Porque, se volto a construir aquilo que derrubei, mostro que eu mesmo sou transgressor.",
+   "texto": "Se volto a construir aquilo que derrubei, mostro, na verdade, que eu mesmo sou transgressor.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 19,
-   "texto": "Pois, por meio da lei, eu morri para a lei, a fim de viver para Deus. Estou crucificado com Cristo.",
+   "texto": "Pois, por meio da lei, morri para a lei, a fim de viver para Deus. Estou crucificado com Cristo,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 20,
-   "texto": "E já não sou eu que vivo, mas é Cristo que vive em mim. A vida que agora vivo na carne, eu a vivo na fé no Filho de Deus, que me amou e se entregou por mim.",
+   "texto": "e já não sou eu que vivo, mas é Cristo que vive em mim. E a vida que levo agora na carne, eu a vivo na fé no Filho de Deus, que me amou e se entregou por mim.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 21,
-   "texto": "Não anulo a graça de Deus. Pois, se a justiça vem por meio da lei, então Cristo morreu para nada.",
+   "texto": "Não anulo a graça de Deus, porque, se a justiça vem por meio da lei, então Cristo morreu para nada.",
    "notas": [],
    "referencias": []
   },
@@ -350,7 +350,7 @@
   {
    "capitulo": 3,
    "versiculo": 2,
-   "texto": "Só isto quero saber de vocês: foi por obras da lei que receberam o Espírito, ou por ouvir com fé?",
+   "texto": "Só quero saber uma coisa de vocês: foi por obras da lei que receberam o Espírito, ou por ouvir com fé?",
    "notas": [
     "Ou: por ouvir a mensagem da fé"
    ],
@@ -359,7 +359,7 @@
   {
    "capitulo": 3,
    "versiculo": 3,
-   "texto": "São assim tão insensatos? Começaram com o Espírito e agora terminam com a carne?",
+   "texto": "São tão insensatos assim? Começaram com o Espírito e agora terminam com a carne?",
    "notas": [],
    "referencias": []
   },
@@ -382,7 +382,7 @@
   {
    "capitulo": 3,
    "versiculo": 6,
-   "texto": "Foi assim com Abraão: ele “creu em Deus, e isso lhe foi contado como justiça”.",
+   "texto": "Foi assim com Abraão, que “creu em Deus, e isso lhe foi contado como justiça”.",
    "notas": [],
    "referencias": [
     "Gênesis 15:6"
@@ -391,7 +391,7 @@
   {
    "capitulo": 3,
    "versiculo": 7,
-   "texto": "Saibam, então, que os da fé, esses é que são filhos de Abraão.",
+   "texto": "Entendam, então, que filhos de Abraão são os que são da fé.",
    "notas": [],
    "referencias": []
   },
@@ -409,7 +409,7 @@
   {
    "capitulo": 3,
    "versiculo": 9,
-   "texto": "Assim, os da fé são abençoados com Abraão, o homem de fé.",
+   "texto": "Assim, os que são da fé são abençoados com Abraão, o homem de fé.",
    "notas": [],
    "referencias": []
   },
@@ -445,7 +445,7 @@
   {
    "capitulo": 3,
    "versiculo": 13,
-   "texto": "Cristo nos libertou da maldição da lei, pagando o preço, ao se tornar maldição por nós. Porque está escrito: “Maldito todo aquele que é pendurado em um madeiro”.",
+   "texto": "Cristo pagou o preço e nos libertou da maldição da lei ao se tornar maldição por nós, porque está escrito: “Maldito todo aquele que é pendurado em um madeiro”.",
    "notas": [],
    "referencias": [
     "Deuteronômio 21:23"
@@ -454,14 +454,14 @@
   {
    "capitulo": 3,
    "versiculo": 14,
-   "texto": "Isso aconteceu para que em Cristo Jesus a bênção de Abraão chegasse aos gentios e para que, por meio da fé, recebêssemos a promessa do Espírito.",
+   "texto": "Foi para que, em Cristo Jesus, a bênção de Abraão chegasse aos gentios e para que, por meio da fé, recebêssemos a promessa do Espírito.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 15,
-   "texto": "Irmãos, falo em termos humanos: até a aliança de um ser humano, uma vez confirmada, ninguém anula nem aumenta.",
+   "texto": "Irmãos, falo em termos humanos. Até a aliança de um ser humano, depois de confirmada, ninguém anula nem aumenta.",
    "notas": [
     "Em grego, a mesma palavra significa “aliança” e “testamento”."
    ],
@@ -479,7 +479,7 @@
   {
    "capitulo": 3,
    "versiculo": 17,
-   "texto": "O que digo é isto: a lei, que veio quatrocentos e trinta anos depois, não invalida a aliança já confirmada por Deus, de modo a anular a promessa.",
+   "texto": "O que quero dizer é que a lei, vinda quatrocentos e trinta anos depois, não invalida a aliança já confirmada por Deus, de modo a anular a promessa.",
    "notas": [],
    "referencias": [
     "Êxodo 12:40"
@@ -511,7 +511,7 @@
   {
    "capitulo": 3,
    "versiculo": 21,
-   "texto": "A lei, então, é contra as promessas de Deus? Longe disso! Porque, se tivesse sido dada uma lei capaz de dar vida, a justiça viria de fato da lei.",
+   "texto": "A lei, então, é contra as promessas de Deus? Longe disso! Se tivesse sido dada uma lei capaz de dar vida, aí, sim, a justiça viria da lei.",
    "notas": [],
    "referencias": []
   },
@@ -525,7 +525,7 @@
   {
    "capitulo": 3,
    "versiculo": 23,
-   "texto": "Mas, antes que viesse a fé, éramos vigiados debaixo da lei, presos, até que fosse revelada a fé que estava para vir.",
+   "texto": "Antes de vir a fé, porém, estávamos presos debaixo da lei, sob vigilância, até que fosse revelada a fé que estava para vir.",
    "notas": [],
    "referencias": []
   },
@@ -542,14 +542,14 @@
   {
    "capitulo": 3,
    "versiculo": 25,
-   "texto": "Mas, agora que veio a fé, já não estamos debaixo de tutor.",
+   "texto": "Agora que a fé veio, porém, já não estamos debaixo de tutor.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 26,
-   "texto": "Porque todos vocês são filhos de Deus por meio da fé, em Cristo Jesus.",
+   "texto": "De fato, todos vocês são filhos de Deus por meio da fé, em Cristo Jesus,",
    "notas": [
     "Ou: por meio da fé em Cristo Jesus"
    ],
@@ -558,7 +558,7 @@
   {
    "capitulo": 3,
    "versiculo": 27,
-   "texto": "Pois todos vocês que foram batizados em Cristo se vestiram de Cristo.",
+   "texto": "porque todos vocês que foram batizados em Cristo se vestiram de Cristo.",
    "notas": [],
    "referencias": []
   },
@@ -572,28 +572,28 @@
   {
    "capitulo": 3,
    "versiculo": 29,
-   "texto": "E, se vocês são de Cristo, então são descendência de Abraão, herdeiros segundo a promessa.",
+   "texto": "E, se são de Cristo, então vocês são descendência de Abraão, herdeiros segundo a promessa.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 1,
-   "texto": "Digo, porém, que, enquanto o herdeiro é criança, em nada é diferente de um escravo, embora seja dono de tudo.",
+   "texto": "Digo, porém, que o herdeiro, enquanto é criança, em nada é diferente de um escravo, embora seja dono de tudo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 2,
-   "texto": "Pelo contrário, está debaixo de guardiães e administradores até o tempo marcado pelo pai.",
+   "texto": "Pelo contrário, fica sob guardiães e administradores até o tempo marcado pelo pai.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 3,
-   "texto": "Assim também nós, quando éramos crianças, estávamos escravizados debaixo dos elementos do mundo.",
+   "texto": "Assim também nós, quando éramos crianças, vivíamos como escravos debaixo dos elementos do mundo.",
    "notas": [
     "O sentido é discutido: podem ser os rudimentos da religião, os elementos da natureza ou os poderes espirituais ligados a eles. A mesma palavra está em 4:9 e em Colossenses 2:8, 20."
    ],
@@ -625,7 +625,7 @@
   {
    "capitulo": 4,
    "versiculo": 7,
-   "texto": "Assim, você já não é escravo, mas filho; e, se é filho, é também herdeiro por meio de Deus.",
+   "texto": "Assim, você já não é escravo, mas filho. E, se é filho, é também herdeiro por meio de Deus.",
    "notas": [],
    "referencias": []
   },
@@ -639,7 +639,7 @@
   {
    "capitulo": 4,
    "versiculo": 9,
-   "texto": "Agora, porém, que conhecem Deus, ou melhor, que são conhecidos por Deus, como é que voltam outra vez aos elementos fracos e pobres? Querem ser escravos deles de novo?",
+   "texto": "Agora, porém, que conhecem Deus, ou melhor, que são conhecidos por Deus, como é que voltam aos elementos fracos e pobres? Querem ser escravos deles outra vez?",
    "notas": [],
    "referencias": []
   },
@@ -660,7 +660,7 @@
   {
    "capitulo": 4,
    "versiculo": 12,
-   "texto": "Sejam como eu, irmãos, eu lhes suplico, porque eu também me tornei como vocês. Vocês não me fizeram nenhuma injustiça.",
+   "texto": "Eu lhes suplico, irmãos, sejam como eu, porque eu também me tornei como vocês. Vocês não me fizeram nenhuma injustiça.",
    "notas": [],
    "referencias": []
   },
@@ -676,7 +676,7 @@
   {
    "capitulo": 4,
    "versiculo": 14,
-   "texto": "E, embora a minha carne fosse uma provação para vocês, não me desprezaram nem sentiram nojo de mim. Pelo contrário, receberam-me como a um anjo de Deus, como a Cristo Jesus.",
+   "texto": "E, embora a minha carne fosse uma provação para vocês, não me desprezaram nem sentiram nojo de mim, mas me receberam como a um anjo de Deus, como a Cristo Jesus.",
    "notas": [
     "Gr.: nem cuspiram"
    ],
@@ -685,7 +685,7 @@
   {
    "capitulo": 4,
    "versiculo": 15,
-   "texto": "Onde está, então, a felicidade que vocês sentiam? Pois dou testemunho de que, se fosse possível, teriam arrancado os próprios olhos para dá-los a mim.",
+   "texto": "Onde está, então, a felicidade que vocês sentiam? Pois sou testemunha de que, se fosse possível, teriam arrancado os próprios olhos para me dar.",
    "notas": [],
    "referencias": []
   },
@@ -699,14 +699,14 @@
   {
    "capitulo": 4,
    "versiculo": 17,
-   "texto": "Eles mostram zelo por vocês, mas não para o bem. O que querem é isolar vocês, para que o zelo de vocês seja por eles.",
+   "texto": "Eles mostram muito interesse por vocês, mas não para o bem. O que querem é isolá-los, para que todo o interesse de vocês seja por eles.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 18,
-   "texto": "É bom, sim, que mostrem zelo por vocês, mas para o bem, sempre, e não só quando estou com vocês.",
+   "texto": "É bom, sim, que mostrem interesse por vocês, mas para o bem, e sempre, não só quando estou presente.",
    "notas": [],
    "referencias": []
   },
@@ -727,7 +727,7 @@
   {
    "capitulo": 4,
    "versiculo": 21,
-   "texto": "Digam-me, vocês que querem estar debaixo da lei: não ouvem a lei?",
+   "texto": "Digam-me, vocês que querem estar debaixo da lei, será que não ouvem a lei?",
    "notas": [],
    "referencias": []
   },
@@ -750,14 +750,14 @@
   {
    "capitulo": 4,
    "versiculo": 24,
-   "texto": "Essas coisas têm sentido figurado, pois as duas mulheres são duas alianças. Uma é a do monte Sinai, que gera filhos para a escravidão: essa é Agar.",
+   "texto": "Essas coisas têm sentido figurado, pois as duas mulheres são duas alianças. Uma, a do monte Sinai, gera filhos para a escravidão, e essa é Agar.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 25,
-   "texto": "Ora, Agar é o monte Sinai, na Arábia, e corresponde à Jerusalém de agora, porque esta é escrava com os seus filhos.",
+   "texto": "Ora, Agar é o monte Sinai, na Arábia, e corresponde à Jerusalém de agora, que vive na escravidão com os seus filhos.",
    "notas": [
     "Alguns manuscritos: Pois o Sinai é um monte na Arábia"
    ],
@@ -789,7 +789,7 @@
   {
    "capitulo": 4,
    "versiculo": 29,
-   "texto": "Mas, assim como naquele tempo o que nasceu segundo a carne perseguia o que nasceu segundo o Espírito, também agora é assim.",
+   "texto": "Mas, naquele tempo, o que nasceu segundo a carne perseguia o que nasceu segundo o Espírito, e agora acontece o mesmo.",
    "notas": [],
    "referencias": []
   },
@@ -833,14 +833,14 @@
   {
    "capitulo": 5,
    "versiculo": 4,
-   "texto": "Vocês que querem ser justificados pela lei foram desligados de Cristo; caíram da graça.",
+   "texto": "Vocês que querem ser justificados pela lei foram desligados de Cristo e caíram da graça.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 5,
-   "texto": "Pois nós, pelo Espírito e pela fé, aguardamos a esperança da justiça.",
+   "texto": "Pois nós, pelo Espírito e pela fé, aguardamos a esperança da justiça,",
    "notas": [
     "Ou: a justiça que esperamos"
    ],
@@ -849,7 +849,7 @@
   {
    "capitulo": 5,
    "versiculo": 6,
-   "texto": "Porque em Cristo Jesus nem a circuncisão nem a incircuncisão têm valor algum, mas sim a fé que age por meio do amor.",
+   "texto": "porque em Cristo Jesus nem a circuncisão nem a incircuncisão têm valor algum. O que vale é a fé que age por meio do amor.",
    "notas": [],
    "referencias": []
   },
@@ -877,7 +877,7 @@
   {
    "capitulo": 5,
    "versiculo": 10,
-   "texto": "Eu confio, no Senhor, que vocês não vão pensar de outro modo. Mas quem os perturba, seja quem for, levará sobre si a condenação.",
+   "texto": "Eu confio, no Senhor, que vocês não vão pensar de outro modo. Mas quem os perturba levará sobre si a condenação, seja quem for.",
    "notas": [],
    "referencias": []
   },
@@ -898,7 +898,7 @@
   {
    "capitulo": 5,
    "versiculo": 13,
-   "texto": "Porque vocês, irmãos, foram chamados para a liberdade. Só não usem a liberdade como ocasião para a carne; ao contrário, por meio do amor, sejam escravos uns dos outros.",
+   "texto": "Foi para a liberdade que vocês, irmãos, foram chamados. Só não façam dela uma ocasião para a carne, mas, por meio do amor, sejam escravos uns dos outros.",
    "notas": [],
    "referencias": []
   },
@@ -921,14 +921,14 @@
   {
    "capitulo": 5,
    "versiculo": 16,
-   "texto": "O que digo é isto: andem pelo Espírito, e de modo nenhum satisfarão o desejo da carne.",
+   "texto": "Andem pelo Espírito, é o que lhes digo, e de modo nenhum satisfarão o desejo da carne.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 17,
-   "texto": "Porque a carne deseja o que é contra o Espírito, e o Espírito, o que é contra a carne, pois os dois se opõem um ao outro, para que vocês não façam o que querem.",
+   "texto": "Porque a carne deseja o que é contra o Espírito, e o Espírito, o que é contra a carne. Os dois se opõem um ao outro, para que vocês não façam o que querem.",
    "notas": [
     "Ou: de modo que vocês não fazem o que querem"
    ],
@@ -958,7 +958,7 @@
   {
    "capitulo": 5,
    "versiculo": 21,
-   "texto": "invejas, bebedeiras, farras e coisas semelhantes. A respeito delas eu os aviso, como já avisei: os que praticam essas coisas não herdarão o Reino de Deus.",
+   "texto": "invejas, bebedeiras, farras e coisas semelhantes. Eu os aviso, como já avisei antes, que os que praticam essas coisas não herdarão o Reino de Deus.",
    "notas": [],
    "referencias": []
   },
@@ -972,7 +972,7 @@
   {
    "capitulo": 5,
    "versiculo": 23,
-   "texto": "mansidão, domínio próprio. Contra essas coisas não há lei.",
+   "texto": "mansidão e domínio próprio. Contra essas coisas não há lei.",
    "notas": [],
    "referencias": []
   },
@@ -993,7 +993,7 @@
   {
    "capitulo": 5,
    "versiculo": 26,
-   "texto": "Não sejamos vaidosos, provocando uns aos outros, tendo inveja uns dos outros.",
+   "texto": "Não sejamos vaidosos, provocando uns aos outros e tendo inveja uns dos outros.",
    "notas": [],
    "referencias": []
   },
@@ -1014,21 +1014,21 @@
   {
    "capitulo": 6,
    "versiculo": 3,
-   "texto": "Porque, se alguém pensa que é alguma coisa, não sendo nada, engana a si mesmo.",
+   "texto": "Pois quem pensa que é alguma coisa, não sendo nada, engana a si mesmo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 4,
-   "texto": "Mas cada um ponha à prova a sua própria obra, e então terá motivo de orgulho só em relação a si mesmo, e não em relação ao outro.",
+   "texto": "Cada um examine a sua própria obra, e então terá motivo de orgulho só em relação a si mesmo, e não ao outro,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 5,
-   "texto": "Pois cada um levará a sua própria carga.",
+   "texto": "porque cada um levará a sua própria carga.",
    "notas": [],
    "referencias": []
   },
@@ -1042,14 +1042,14 @@
   {
    "capitulo": 6,
    "versiculo": 7,
-   "texto": "Não se enganem: de Deus não se zomba. Pois o que alguém semear, isso também colherá.",
+   "texto": "Não se enganem. De Deus não se zomba, pois o que alguém semear, isso também colherá.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 8,
-   "texto": "Porque quem semeia para a sua própria carne colherá da carne a ruína; mas quem semeia para o Espírito colherá do Espírito a vida eterna.",
+   "texto": "Quem semeia para a sua própria carne colherá da carne a ruína, mas quem semeia para o Espírito colherá do Espírito a vida eterna.",
    "notas": [],
    "referencias": []
   },
@@ -1077,21 +1077,21 @@
   {
    "capitulo": 6,
    "versiculo": 12,
-   "texto": "Todos os que querem fazer boa figura na carne, esses é que obrigam vocês a se circuncidar, só para não serem perseguidos por causa da cruz de Cristo.",
+   "texto": "Os que querem fazer boa figura na carne é que obrigam vocês a se circuncidar, só para não serem perseguidos por causa da cruz de Cristo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 13,
-   "texto": "Porque nem mesmo os que se circuncidam guardam a lei, mas querem que vocês se circuncidem, para se gloriarem na carne de vocês.",
+   "texto": "Pois nem mesmo os que se circuncidam guardam a lei. O que querem é que vocês se circuncidem, para se gloriarem na carne de vocês.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 14,
-   "texto": "Quanto a mim, longe de mim gloriar-me, a não ser na cruz do nosso Senhor Jesus Cristo. Por meio dela o mundo foi crucificado para mim, e eu, para o mundo.",
+   "texto": "Quanto a mim, que eu nunca me glorie, a não ser na cruz do nosso Senhor Jesus Cristo. Por meio dela o mundo foi crucificado para mim, e eu, para o mundo.",
    "notas": [
     "Ou: Por meio dele"
    ],
@@ -1100,7 +1100,7 @@
   {
    "capitulo": 6,
    "versiculo": 15,
-   "texto": "Pois nem a circuncisão nem a incircuncisão é alguma coisa, mas sim a nova criação.",
+   "texto": "Pois a circuncisão não é nada, nem a incircuncisão. O que importa é a nova criação.",
    "notas": [],
    "referencias": []
   },

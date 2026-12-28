@@ -1,6 +1,6 @@
 {
  "traducao": "Tradução Pública",
- "versao": "0.1",
+ "versao": "0.2",
  "licenca": "CC0 1.0",
  "idioma": "pt-BR",
  "livro": "Efésios",
@@ -25,14 +25,14 @@
   {
    "capitulo": 1,
    "versiculo": 3,
-   "texto": "Bendito seja o Deus e Pai do nosso Senhor Jesus Cristo! Em Cristo ele nos abençoou com toda bênção espiritual nas regiões celestes.",
+   "texto": "Bendito seja o Deus e Pai do nosso Senhor Jesus Cristo, que em Cristo nos abençoou com toda bênção espiritual nas regiões celestes,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 4,
-   "texto": "Pois nele Deus nos escolheu antes da criação do mundo, para sermos santos e sem defeito diante dele. Em amor,",
+   "texto": "pois nele Deus nos escolheu antes da criação do mundo, para sermos santos e sem defeito diante dele. Em amor,",
    "notas": [
     "Ou, ligado à frase anterior: sem defeito diante dele, em amor"
    ],
@@ -69,14 +69,14 @@
   {
    "capitulo": 1,
    "versiculo": 9,
-   "texto": "Ele nos deu a conhecer o mistério da sua vontade, segundo o seu bom propósito, que tinha estabelecido em Cristo,",
+   "texto": "Ele nos deu a conhecer o mistério da sua vontade, segundo o bom propósito que tinha estabelecido em Cristo",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 10,
-   "texto": "para realizá-lo na plenitude dos tempos: reunir em Cristo todas as coisas, as que estão nos céus e as que estão na terra.",
+   "texto": "para realizar na plenitude dos tempos, reunindo em Cristo todas as coisas, as que estão nos céus e as que estão na terra.",
    "notas": [
     "O verbo grego é “resumir em um ponto principal”. Alguns entendem: reunir todas as coisas sob Cristo, como cabeça."
    ],
@@ -85,7 +85,7 @@
   {
    "capitulo": 1,
    "versiculo": 11,
-   "texto": "Nele também recebemos a nossa parte na herança. Fomos destinados de antemão segundo o plano daquele que faz todas as coisas conforme a decisão da sua vontade,",
+   "texto": "Nele também recebemos a nossa parte na herança, destinados de antemão segundo o plano daquele que faz todas as coisas conforme a decisão da sua vontade,",
    "notas": [
     "Ou: fomos escolhidos como herança de Deus"
    ],
@@ -101,7 +101,7 @@
   {
    "capitulo": 1,
    "versiculo": 13,
-   "texto": "Nele também vocês ouviram a palavra da verdade, o evangelho da sua salvação. Nele também creram e foram selados com o Espírito Santo prometido,",
+   "texto": "Nele também vocês, depois de ouvirem a palavra da verdade, o evangelho da sua salvação, e de crerem nele, foram selados com o Espírito Santo prometido,",
    "notas": [],
    "referencias": []
   },
@@ -148,14 +148,14 @@
   {
    "capitulo": 1,
    "versiculo": 19,
-   "texto": "e qual é a imensa grandeza do seu poder para nós, os que cremos, conforme a ação da força do seu poder.",
+   "texto": "e qual é a imensa grandeza do seu poder para nós, os que cremos, conforme a ação da força desse poder,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 20,
-   "texto": "Essa ação ele realizou em Cristo, quando o ressuscitou dos mortos e o fez sentar-se à sua direita nas regiões celestes,",
+   "texto": "que ele exerceu em Cristo quando o ressuscitou dos mortos e o fez sentar-se à sua direita nas regiões celestes,",
    "notas": [],
    "referencias": [
     "Salmo 110:1"
@@ -189,21 +189,21 @@
   {
    "capitulo": 2,
    "versiculo": 1,
-   "texto": "Vocês estavam mortos nas suas ofensas e nos seus pecados.",
+   "texto": "Vocês estavam mortos nas suas ofensas e nos seus pecados,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 2,
-   "texto": "Neles andavam antes, segundo o tempo presente deste mundo, segundo o príncipe do poder do ar, do espírito que agora age nos filhos da desobediência.",
+   "texto": "nos quais andavam antes, segundo o tempo presente deste mundo, segundo o príncipe do poder do ar, do espírito que agora age nos filhos da desobediência.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 3,
-   "texto": "Entre eles também todos nós vivíamos antes, nos desejos da nossa carne, fazendo o que a carne e os pensamentos queriam, e éramos por natureza filhos da ira, como os outros.",
+   "texto": "Também todos nós vivíamos antes entre eles, nos desejos da nossa carne, fazendo o que a carne e os pensamentos queriam, e éramos por natureza filhos da ira, como os outros.",
    "notas": [],
    "referencias": []
   },
@@ -238,7 +238,7 @@
   {
    "capitulo": 2,
    "versiculo": 8,
-   "texto": "Porque é pela graça que vocês foram salvos, por meio da fé. E isso não vem de vocês; é presente de Deus.",
+   "texto": "Porque é pela graça que vocês foram salvos, por meio da fé. E isso não vem de vocês, é presente de Deus.",
    "notas": [],
    "referencias": []
   },
@@ -252,7 +252,7 @@
   {
    "capitulo": 2,
    "versiculo": 10,
-   "texto": "Pois foi ele quem nos fez: fomos criados em Cristo Jesus para boas obras, que Deus preparou de antemão para andarmos nelas.",
+   "texto": "Pois fomos feitos por ele, criados em Cristo Jesus para boas obras, que Deus preparou de antemão para andarmos nelas.",
    "notas": [],
    "referencias": []
   },
@@ -280,7 +280,7 @@
   {
    "capitulo": 2,
    "versiculo": 14,
-   "texto": "Porque ele é a nossa paz. De dois povos fez um só e derrubou o muro que os separava como uma cerca: a inimizade. Em sua carne",
+   "texto": "Porque ele é a nossa paz. De dois povos fez um só e derrubou o muro que os separava como uma cerca, a inimizade. Em sua carne",
    "notas": [
     "Ou, ligado à frase anterior: derrubou em sua carne o muro… a inimizade"
    ],
@@ -289,7 +289,7 @@
   {
    "capitulo": 2,
    "versiculo": 15,
-   "texto": "ele anulou a lei dos mandamentos, feita de decretos, para criar em si mesmo, a partir dos dois, um só homem novo, fazendo a paz,",
+   "texto": "ele anulou a lei dos mandamentos, feita de decretos, para criar em si mesmo, dos dois, um só homem novo, fazendo a paz,",
    "notas": [],
    "referencias": []
   },
@@ -305,7 +305,7 @@
   {
    "capitulo": 2,
    "versiculo": 17,
-   "texto": "Ele veio e anunciou o evangelho da paz a vocês que estavam longe, e a paz aos que estavam perto.",
+   "texto": "Ele veio e anunciou o evangelho da paz a vocês que estavam longe, e a paz aos que estavam perto,",
    "notas": [],
    "referencias": [
     "Isaías 57:19"
@@ -314,21 +314,21 @@
   {
    "capitulo": 2,
    "versiculo": 18,
-   "texto": "Porque por meio dele nós, os dois povos, temos acesso ao Pai em um só Espírito.",
+   "texto": "porque por meio dele nós, os dois povos, temos acesso ao Pai em um só Espírito.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 19,
-   "texto": "Portanto, vocês já não são estranhos nem forasteiros, mas concidadãos dos santos e membros da família de Deus.",
+   "texto": "Portanto, vocês já não são estranhos nem forasteiros, mas concidadãos dos santos e membros da família de Deus,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 20,
-   "texto": "Foram construídos sobre o alicerce dos apóstolos e profetas, e a pedra angular é o próprio Cristo Jesus.",
+   "texto": "construídos sobre o alicerce dos apóstolos e profetas, tendo como pedra angular o próprio Cristo Jesus.",
    "notas": [],
    "referencias": []
   },
@@ -386,35 +386,35 @@
   {
    "capitulo": 3,
    "versiculo": 6,
-   "texto": "O mistério é este: em Cristo Jesus, por meio do evangelho, os gentios são herdeiros conosco, membros do mesmo corpo e participantes da mesma promessa.",
+   "texto": "O mistério é que, em Cristo Jesus, por meio do evangelho, os gentios são herdeiros conosco, membros do mesmo corpo e participantes da mesma promessa.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 7,
-   "texto": "Desse evangelho eu me tornei servidor, segundo o presente da graça de Deus que me foi dada, conforme a ação do seu poder.",
+   "texto": "Desse evangelho eu me tornei servidor, segundo o presente da graça de Deus, que me foi dada conforme a ação do seu poder.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 8,
-   "texto": "A mim, menor que o menor de todos os santos, foi dada esta graça: anunciar aos gentios o evangelho da riqueza insondável de Cristo",
+   "texto": "A mim, menor que o menor de todos os santos, foi dada esta graça, a de anunciar aos gentios o evangelho da riqueza insondável de Cristo",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 9,
-   "texto": "e trazer à luz para todos como se realiza o mistério que desde os tempos antigos estava escondido em Deus, que criou todas as coisas.",
+   "texto": "e de trazer à luz para todos como se realiza o mistério que desde os tempos antigos estava escondido em Deus, que criou todas as coisas,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 10,
-   "texto": "Isso é para que agora, por meio da igreja, a sabedoria de Deus, em toda a sua variedade, seja dada a conhecer aos governos e às autoridades nas regiões celestes,",
+   "texto": "para que agora, por meio da igreja, a sabedoria de Deus, em toda a sua variedade, seja dada a conhecer aos governos e às autoridades nas regiões celestes,",
    "notas": [],
    "referencias": []
   },
@@ -437,7 +437,7 @@
   {
    "capitulo": 3,
    "versiculo": 13,
-   "texto": "Por isso peço que vocês não desanimem com as minhas aflições em seu favor, pois elas são a glória de vocês.",
+   "texto": "Por isso peço que vocês não desanimem com as aflições que sofro em seu favor, pois elas são a glória de vocês.",
    "notas": [],
    "referencias": []
   },
@@ -460,16 +460,16 @@
   {
    "capitulo": 3,
    "versiculo": 16,
-   "texto": "Peço que, segundo a riqueza da sua glória, ele lhes conceda serem fortalecidos com poder, por meio do seu Espírito, no ser interior,",
+   "texto": "Peço que, segundo a riqueza da sua glória, ele lhes conceda que sejam fortalecidos com poder, por meio do seu Espírito, no ser interior,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 17,
-   "texto": "e que Cristo more no coração de vocês por meio da fé. Peço que, enraizados e alicerçados no amor,",
+   "texto": "e que Cristo more no coração de vocês por meio da fé, para que, enraizados e alicerçados no amor,",
    "notas": [
-    "Ou, com outra pontuação: more em amor no coração de vocês, por meio da fé. Peço que, enraizados e alicerçados"
+    "Ou, com outra pontuação: more em amor no coração de vocês, por meio da fé, para que, enraizados e alicerçados"
    ],
    "referencias": []
   },
@@ -504,7 +504,7 @@
   {
    "capitulo": 4,
    "versiculo": 1,
-   "texto": "Então eu, o prisioneiro no Senhor, peço que vocês andem de modo digno do chamado com que foram chamados,",
+   "texto": "Então eu, o prisioneiro no Senhor, peço que andem de modo digno do chamado que receberam,",
    "notas": [],
    "referencias": []
   },
@@ -525,14 +525,14 @@
   {
    "capitulo": 4,
    "versiculo": 4,
-   "texto": "Há um só corpo e um só Espírito, assim como vocês foram chamados em uma só esperança, a do seu chamado;",
+   "texto": "Há um só corpo e um só Espírito, assim como uma só é a esperança do chamado que vocês receberam.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 5,
-   "texto": "há um só Senhor, uma só fé, um só batismo,",
+   "texto": "Há um só Senhor, uma só fé, um só batismo,",
    "notas": [],
    "referencias": []
   },
@@ -548,7 +548,7 @@
   {
    "capitulo": 4,
    "versiculo": 7,
-   "texto": "Mas a cada um de nós foi dada a graça, conforme a medida do presente de Cristo.",
+   "texto": "Mas a cada um de nós a graça foi dada conforme a medida do presente de Cristo.",
    "notas": [],
    "referencias": []
   },
@@ -601,7 +601,7 @@
   {
    "capitulo": 4,
    "versiculo": 14,
-   "texto": "Isso é para que já não sejamos crianças, jogadas de um lado para outro pelas ondas e levadas por qualquer vento de doutrina, pela trapaça das pessoas, pela astúcia com que tramam o erro.",
+   "texto": "É para que já não sejamos crianças, jogadas de um lado para outro pelas ondas e levadas por qualquer vento de doutrina, pela trapaça das pessoas e pela astúcia com que tramam o erro.",
    "notas": [],
    "referencias": []
   },
@@ -622,14 +622,14 @@
   {
    "capitulo": 4,
    "versiculo": 17,
-   "texto": "Então, digo isto e insisto no Senhor: não andem mais como andam os gentios, na inutilidade da sua mente.",
+   "texto": "Digo, então, e insisto no Senhor, que não andem mais como andam os gentios, na inutilidade da sua mente.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 18,
-   "texto": "Eles têm o entendimento às escuras e estão separados da vida de Deus, por causa da ignorância que há neles, por causa do endurecimento do seu coração.",
+   "texto": "Eles têm o entendimento às escuras e estão separados da vida de Deus, por causa da ignorância que há neles e do endurecimento do seu coração.",
    "notas": [],
    "referencias": []
   },
@@ -710,7 +710,7 @@
   {
    "capitulo": 4,
    "versiculo": 29,
-   "texto": "Não saia da boca de vocês nenhuma palavra podre, mas sim a que for boa para edificar conforme a necessidade, para que leve graça aos que ouvem.",
+   "texto": "Não saia da boca de vocês nenhuma palavra podre, mas só a que for boa para edificar, conforme a necessidade, para que leve graça aos que ouvem.",
    "notas": [],
    "referencias": []
   },
@@ -724,7 +724,7 @@
   {
    "capitulo": 4,
    "versiculo": 31,
-   "texto": "Que seja tirada de vocês toda amargura, fúria, ira, gritaria e insulto, com toda maldade.",
+   "texto": "Que desapareça do meio de vocês toda amargura, fúria, ira, gritaria e insulto, junto com toda maldade.",
    "notas": [],
    "referencias": []
   },
@@ -738,7 +738,7 @@
   {
    "capitulo": 5,
    "versiculo": 1,
-   "texto": "Então, sejam imitadores de Deus, como filhos amados,",
+   "texto": "Sejam, então, imitadores de Deus, como filhos amados,",
    "notas": [],
    "referencias": []
   },
@@ -752,21 +752,21 @@
   {
    "capitulo": 5,
    "versiculo": 3,
-   "texto": "Mas imoralidade sexual e qualquer impureza ou ganância nem sejam mencionadas entre vocês, como convém a santos.",
+   "texto": "Mas que a imoralidade sexual e qualquer impureza ou ganância nem sejam mencionadas entre vocês, como convém a santos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 4,
-   "texto": "Também não haja obscenidade, conversa tola nem piada suja, que não convêm. Em vez disso, haja ação de graças.",
+   "texto": "Também não haja obscenidade, conversa tola nem piada suja, coisas que não convêm. Em vez disso, haja ação de graças.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 5,
-   "texto": "Pois saibam bem disto: nenhum imoral, impuro ou ganancioso, que é um idólatra, tem herança no Reino de Cristo e de Deus.",
+   "texto": "Pois saibam bem que nenhum imoral, impuro ou ganancioso, que é um idólatra, tem herança no Reino de Cristo e de Deus.",
    "notas": [],
    "referencias": []
   },
@@ -780,7 +780,7 @@
   {
    "capitulo": 5,
    "versiculo": 7,
-   "texto": "Então, não se tornem participantes com eles.",
+   "texto": "Então, não se associem a eles.",
    "notas": [],
    "referencias": []
   },
@@ -808,14 +808,14 @@
   {
    "capitulo": 5,
    "versiculo": 11,
-   "texto": "Não tomem parte nas obras sem fruto das trevas; ao contrário, até as denunciem.",
+   "texto": "Não tomem parte nas obras sem fruto das trevas. Ao contrário, até as denunciem,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 12,
-   "texto": "Porque o que eles fazem em segredo é vergonhoso até de se dizer.",
+   "texto": "porque o que eles fazem em segredo é vergonhoso até de se dizer.",
    "notas": [],
    "referencias": []
   },
@@ -839,14 +839,14 @@
   {
    "capitulo": 5,
    "versiculo": 15,
-   "texto": "Então, prestem muita atenção em como andam: não como quem não tem sabedoria, mas como sábios.",
+   "texto": "Então, prestem muita atenção em como andam, não como quem não tem sabedoria, mas como sábios,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 16,
-   "texto": "Aproveitem bem o tempo, porque os dias são maus.",
+   "texto": "aproveitando bem o tempo, porque os dias são maus.",
    "notas": [
     "Gr.: comprando o tempo"
    ],
@@ -901,7 +901,7 @@
   {
    "capitulo": 5,
    "versiculo": 23,
-   "texto": "porque o marido é a cabeça da mulher, como também Cristo é a cabeça da igreja, ele mesmo o Salvador do corpo.",
+   "texto": "porque o marido é a cabeça da mulher, como também Cristo é a cabeça da igreja, sendo ele mesmo o Salvador do corpo.",
    "notas": [],
    "referencias": []
   },
@@ -929,7 +929,7 @@
   {
    "capitulo": 5,
    "versiculo": 27,
-   "texto": "e apresentar a si mesmo a igreja gloriosa, sem mancha nem ruga nem nada parecido, mas santa e sem defeito.",
+   "texto": "e apresentá-la a si mesmo gloriosa, sem mancha nem ruga nem nada parecido, mas santa e sem defeito.",
    "notas": [],
    "referencias": []
   },
@@ -943,7 +943,7 @@
   {
    "capitulo": 5,
    "versiculo": 29,
-   "texto": "Pois ninguém jamais odiou a própria carne; ao contrário, cada um a alimenta e a aconchega, como também Cristo faz com a igreja,",
+   "texto": "Afinal, ninguém jamais odiou a própria carne, mas a alimenta e a aconchega, como também Cristo faz com a igreja,",
    "notas": [],
    "referencias": []
   },
@@ -1021,7 +1021,7 @@
   {
    "capitulo": 6,
    "versiculo": 6,
-   "texto": "não com serviço para ser visto, como quem agrada aos homens, mas como escravos de Cristo, que fazem com a alma a vontade de Deus.",
+   "texto": "não servindo para serem vistos, como quem quer agradar aos homens, mas como escravos de Cristo, que fazem com a alma a vontade de Deus.",
    "notas": [],
    "referencias": []
   },
@@ -1049,21 +1049,21 @@
   {
    "capitulo": 6,
    "versiculo": 10,
-   "texto": "Quanto ao mais, sejam fortalecidos no Senhor e na força do seu poder.",
+   "texto": "Quanto ao mais, fortaleçam-se no Senhor e na força do seu poder.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 11,
-   "texto": "Vistam a armadura completa de Deus, para poderem ficar firmes contra as ciladas do Diabo.",
+   "texto": "Vistam a armadura completa de Deus, para poderem ficar firmes contra as ciladas do Diabo,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 12,
-   "texto": "Porque a nossa luta não é contra sangue e carne, mas contra os governos, contra as autoridades, contra os que dominam o mundo nestas trevas, contra os espíritos da maldade nas regiões celestes.",
+   "texto": "porque a nossa luta não é contra sangue e carne, mas contra os governos, contra as autoridades, contra os que dominam o mundo nestas trevas, contra os espíritos da maldade nas regiões celestes.",
    "notas": [],
    "referencias": []
   },
@@ -1120,14 +1120,14 @@
   {
    "capitulo": 6,
    "versiculo": 19,
-   "texto": "Peçam também por mim, para que, quando eu abrir a boca, me seja dada a palavra, e eu dê a conhecer com franqueza o mistério do evangelho.",
+   "texto": "Peçam também por mim, para que, quando eu abrir a boca, me seja dada a palavra, e eu dê a conhecer com franqueza o mistério do evangelho,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 20,
-   "texto": "Por ele sou embaixador, preso em corrente. Peçam que, ao falar dele, eu tenha franqueza, como devo falar.",
+   "texto": "pelo qual sou embaixador, preso em corrente. Peçam que eu fale dele com franqueza, como devo.",
    "notas": [],
    "referencias": []
   },
@@ -1141,7 +1141,7 @@
   {
    "capitulo": 6,
    "versiculo": 22,
-   "texto": "Eu o enviei a vocês justamente para isto: para que saibam como estamos e para que ele encoraje o coração de vocês.",
+   "texto": "Eu o enviei a vocês justamente para que saibam como estamos e para que ele encoraje o coração de vocês.",
    "notas": [],
    "referencias": []
   },

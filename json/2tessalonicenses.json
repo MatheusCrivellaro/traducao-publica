@@ -1,6 +1,6 @@
 {
  "traducao": "Tradução Pública",
- "versao": "0.1",
+ "versao": "0.2",
  "licenca": "CC0 1.0",
  "idioma": "pt-BR",
  "livro": "2 Tessalonicenses",
@@ -25,7 +25,7 @@
   {
    "capitulo": 1,
    "versiculo": 3,
-   "texto": "Devemos dar sempre graças a Deus por vocês, irmãos, como convém, porque a fé de vocês cresce muito e, em todos e em cada um de vocês, aumenta o amor de uns pelos outros.",
+   "texto": "Devemos dar sempre graças a Deus por vocês, irmãos, como convém, porque a fé de vocês cresce muito, e o amor de uns pelos outros aumenta em todos e em cada um.",
    "notas": [],
    "referencias": []
   },
@@ -78,7 +78,7 @@
   {
    "capitulo": 1,
    "versiculo": 10,
-   "texto": "naquele dia, quando ele vier para ser glorificado em seus santos e admirado em todos os que creram, porque o testemunho que demos a vocês foi crido.",
+   "texto": "naquele dia, quando ele vier para ser glorificado em seus santos e admirado em todos os que creram, porque vocês creram no testemunho que lhes demos.",
    "notas": [],
    "referencias": []
   },
@@ -108,7 +108,7 @@
   {
    "capitulo": 2,
    "versiculo": 2,
-   "texto": "que não se deixem abalar tão depressa no modo de pensar nem se alarmem, seja por algum espírito, seja por palavra, seja por carta, como se viessem de nós, dizendo que o dia do Senhor já chegou.",
+   "texto": "que não se deixem abalar tão depressa no modo de pensar nem se alarmem, seja por algum espírito, por palavra ou por carta, como se viessem de nós, dizendo que o dia do Senhor já chegou.",
    "notas": [
     "Isto é, por alguém que diga falar pelo Espírito."
    ],
@@ -117,7 +117,7 @@
   {
    "capitulo": 2,
    "versiculo": 3,
-   "texto": "Que ninguém os engane de modo nenhum. Porque antes é preciso que venha a rebelião e seja revelado o homem da maldade, o filho da perdição.",
+   "texto": "Que ninguém os engane de modo nenhum, porque antes é preciso que venha a rebelião e seja revelado o homem da maldade, o filho da perdição,",
    "notas": [
     "Gr.: apostasia",
     "Gr.: o homem da falta de lei. Muitos manuscritos: o homem do pecado"
@@ -127,7 +127,7 @@
   {
    "capitulo": 2,
    "versiculo": 4,
-   "texto": "Ele se opõe e se levanta acima de tudo o que se chama deus ou recebe culto, a ponto de se sentar no templo de Deus, declarando que ele mesmo é Deus.",
+   "texto": "que se opõe e se levanta acima de tudo o que se chama deus ou recebe culto, a ponto de se sentar no templo de Deus, declarando que ele mesmo é Deus.",
    "notas": [],
    "referencias": []
   },
@@ -148,7 +148,7 @@
   {
    "capitulo": 2,
    "versiculo": 7,
-   "texto": "Porque o mistério da maldade já está agindo; só falta que seja tirado do caminho aquele que agora o detém.",
+   "texto": "Porque o mistério da maldade já está agindo. Só falta que seja tirado do caminho aquele que agora o detém.",
    "notas": [],
    "referencias": []
   },
@@ -203,7 +203,7 @@
   {
    "capitulo": 2,
    "versiculo": 14,
-   "texto": "Foi para isso que ele os chamou por meio do nosso evangelho: para obterem a glória do nosso Senhor Jesus Cristo.",
+   "texto": "Foi para isso que ele os chamou por meio do nosso evangelho, para obterem a glória do nosso Senhor Jesus Cristo.",
    "notas": [],
    "referencias": []
   },
@@ -254,7 +254,7 @@
   {
    "capitulo": 3,
    "versiculo": 4,
-   "texto": "E confiamos no Senhor, a respeito de vocês, que fazem e farão o que ordenamos.",
+   "texto": "E, quanto a vocês, confiamos no Senhor que fazem e farão o que ordenamos.",
    "notas": [],
    "referencias": []
   },
@@ -284,7 +284,7 @@
   {
    "capitulo": 3,
    "versiculo": 8,
-   "texto": "nem comemos de graça o pão de ninguém. Pelo contrário, com trabalho duro e cansaço, trabalhamos noite e dia, para não sermos um peso para nenhum de vocês.",
+   "texto": "nem comemos de graça o pão de ninguém. Pelo contrário, trabalhamos duro, com cansaço, noite e dia, para não sermos um peso para nenhum de vocês.",
    "notas": [],
    "referencias": []
   },
@@ -305,7 +305,7 @@
   {
    "capitulo": 3,
    "versiculo": 11,
-   "texto": "Pois ouvimos que alguns de vocês andam de modo desordenado: não trabalham em nada, mas se metem em tudo.",
+   "texto": "É que ouvimos dizer que alguns de vocês andam de modo desordenado, sem trabalhar em nada, mas se metendo em tudo.",
    "notas": [
     "O grego faz um jogo de palavras entre “trabalhar” e “intrometer-se”."
    ],
@@ -349,7 +349,7 @@
   {
    "capitulo": 3,
    "versiculo": 17,
-   "texto": "Esta saudação é de próprio punho: Paulo. Este é o sinal em todas as cartas. É assim que escrevo.",
+   "texto": "Esta saudação é de próprio punho: Paulo. Este é o sinal em todas as cartas, e é assim que escrevo.",
    "notas": [],
    "referencias": []
   },

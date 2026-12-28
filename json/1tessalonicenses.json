@@ -1,6 +1,6 @@
 {
  "traducao": "Tradução Pública",
- "versao": "0.1",
+ "versao": "0.2",
  "licenca": "CC0 1.0",
  "idioma": "pt-BR",
  "livro": "1 Tessalonicenses",
@@ -39,7 +39,7 @@
   {
    "capitulo": 1,
    "versiculo": 5,
-   "texto": "porque o nosso evangelho não chegou a vocês somente em palavra, mas também em poder, no Espírito Santo e com plena convicção, assim como vocês sabem de que modo nos comportamos entre vocês, por causa de vocês.",
+   "texto": "porque o nosso evangelho não chegou a vocês somente em palavra, mas também em poder, no Espírito Santo e com plena convicção. Vocês sabem como nos comportamos aí, por causa de vocês.",
    "notas": [],
    "referencias": []
   },
@@ -60,56 +60,56 @@
   {
    "capitulo": 1,
    "versiculo": 8,
-   "texto": "Porque a partir de vocês a palavra do Senhor ressoou não só na Macedônia e na Acaia, mas em todo lugar: a fé que vocês têm em Deus se espalhou, a ponto de não precisarmos dizer nada.",
+   "texto": "Porque a partir de vocês a palavra do Senhor ressoou, e não só na Macedônia e na Acaia. A fé que vocês têm em Deus se espalhou por todo lugar, a ponto de não precisarmos dizer nada,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 9,
-   "texto": "Pois as próprias pessoas contam a nosso respeito como foi a nossa chegada entre vocês e como vocês se voltaram dos ídolos para Deus, para servir como escravos ao Deus vivo e verdadeiro",
+   "texto": "pois as próprias pessoas contam a nosso respeito como foi a nossa chegada entre vocês e como vocês deixaram os ídolos e se voltaram para Deus, para servir como escravos ao Deus vivo e verdadeiro",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 10,
-   "texto": "e para esperar dos céus o seu Filho, que ele ressuscitou dos mortos: Jesus, que nos livra da ira que vem.",
+   "texto": "e para esperar dos céus o seu Filho, que ele ressuscitou dos mortos, Jesus, que nos livra da ira que vem.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 1,
-   "texto": "Pois vocês mesmos sabem, irmãos, que a nossa chegada entre vocês não foi em vão.",
+   "texto": "De fato, vocês mesmos sabem, irmãos, que a nossa chegada entre vocês não foi em vão.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 2,
-   "texto": "Pelo contrário, como sabem, já tínhamos sofrido e sido insultados em Filipos, mas, no nosso Deus, tivemos coragem para lhes falar o evangelho de Deus, no meio de muita luta.",
+   "texto": "Pelo contrário, como sabem, já tínhamos sofrido e sido insultados em Filipos, mas, no nosso Deus, tivemos coragem para lhes anunciar o evangelho de Deus, em meio a muita luta.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 3,
-   "texto": "Porque o nosso apelo não vem de engano nem de impureza, nem é feito com astúcia.",
+   "texto": "Pois o nosso apelo não vem de engano nem de impureza, nem é feito com astúcia.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 4,
-   "texto": "Ao contrário, falamos como quem foi aprovado por Deus para que o evangelho nos fosse confiado: não como quem agrada a homens, mas a Deus, que põe à prova o nosso coração.",
+   "texto": "Ao contrário, falamos como quem foi aprovado por Deus para que o evangelho nos fosse confiado, não como quem agrada a homens, mas a Deus, que põe à prova o nosso coração.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 5,
-   "texto": "Pois, como sabem, nunca viemos com palavras de bajulação nem usamos pretextos por ganância. Deus é testemunha.",
+   "texto": "Como sabem, nunca viemos com palavras de bajulação nem usamos pretextos por ganância, e Deus é testemunha.",
    "notas": [],
    "referencias": []
   },
@@ -133,14 +133,14 @@
   {
    "capitulo": 2,
    "versiculo": 8,
-   "texto": "Tínhamos tanto afeto por vocês que nos dava prazer repartir com vocês não só o evangelho de Deus, mas também a nossa própria vida, porque vocês se tornaram muito amados para nós.",
+   "texto": "Tínhamos tanto afeto por vocês que com prazer repartíamos com vocês não só o evangelho de Deus, mas também a nossa própria vida, porque vocês se tornaram muito amados para nós.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 9,
-   "texto": "Pois vocês se lembram, irmãos, do nosso trabalho duro e cansaço: trabalhando noite e dia, para não sermos um peso para nenhum de vocês, proclamamos a vocês o evangelho de Deus.",
+   "texto": "Vocês se lembram, irmãos, do nosso trabalho duro e cansaço. Trabalhando noite e dia, para não sermos um peso para nenhum de vocês, nós lhes proclamamos o evangelho de Deus.",
    "notas": [],
    "referencias": []
   },
@@ -154,28 +154,28 @@
   {
    "capitulo": 2,
    "versiculo": 11,
-   "texto": "Como sabem, tratamos cada um de vocês como um pai trata os seus filhos:",
+   "texto": "Como sabem, tratamos cada um de vocês como um pai trata os seus filhos,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 12,
-   "texto": "encorajando, animando e insistindo com vocês para que andem de modo digno de Deus, que os chama para o seu Reino e a sua glória.",
+   "texto": "encorajando, animando e insistindo para que andem de modo digno de Deus, que os chama para o seu Reino e a sua glória.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 13,
-   "texto": "E por isso também nós damos graças a Deus sem cessar, porque, ao receberem a palavra de Deus que ouviram de nós, vocês a aceitaram não como palavra de homens, mas como aquilo que ela é de verdade: palavra de Deus, que também age em vocês, os que creem.",
+   "texto": "E por isso também nós damos graças a Deus sem cessar, porque, ao receberem a palavra de Deus que ouviram de nós, vocês a aceitaram não como palavra de homens, mas como aquilo que ela é de verdade, palavra de Deus, que também age em vocês, os que creem.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 14,
-   "texto": "Porque vocês, irmãos, se tornaram imitadores das igrejas de Deus que estão na Judeia, em Cristo Jesus. Pois também vocês sofreram do seu próprio povo as mesmas coisas que elas sofreram dos judeus,",
+   "texto": "De fato, irmãos, vocês se tornaram imitadores das igrejas de Deus que estão na Judeia, em Cristo Jesus, porque também sofreram do seu próprio povo as mesmas coisas que elas sofreram dos judeus,",
    "notas": [],
    "referencias": []
   },
@@ -205,7 +205,7 @@
   {
    "capitulo": 2,
    "versiculo": 18,
-   "texto": "Porque quisemos ir até vocês, eu mesmo, Paulo, mais de uma vez, mas Satanás nos impediu.",
+   "texto": "Quisemos ir até vocês, eu mesmo, Paulo, mais de uma vez, mas Satanás nos impediu.",
    "notas": [],
    "referencias": []
   },
@@ -219,7 +219,7 @@
   {
    "capitulo": 2,
    "versiculo": 20,
-   "texto": "Porque vocês é que são a nossa glória e a nossa alegria.",
+   "texto": "Sim, vocês é que são a nossa glória e a nossa alegria.",
    "notas": [],
    "referencias": []
   },
@@ -242,7 +242,7 @@
   {
    "capitulo": 3,
    "versiculo": 3,
-   "texto": "para que ninguém se abale com essas aflições. Porque vocês mesmos sabem que é para isso que estamos destinados.",
+   "texto": "para que ninguém se abale com essas aflições, pois vocês mesmos sabem que é para isso que estamos destinados.",
    "notas": [],
    "referencias": []
   },
@@ -270,21 +270,21 @@
   {
    "capitulo": 3,
    "versiculo": 7,
-   "texto": "Por isso, irmãos, em toda a nossa angústia e aflição, fomos encorajados a respeito de vocês, por meio da fé que vocês têm.",
+   "texto": "Por isso, irmãos, em toda a nossa angústia e aflição, fomos encorajados a respeito de vocês, por meio da sua fé,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 8,
-   "texto": "Porque agora vivemos, se vocês estão firmes no Senhor.",
+   "texto": "porque agora vivemos, se vocês estão firmes no Senhor.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 9,
-   "texto": "Pois que ação de graças podemos dar a Deus em troca, por vocês e por toda a alegria que sentimos por causa de vocês diante do nosso Deus,",
+   "texto": "Que ação de graças podemos dar a Deus em troca, por vocês e por toda a alegria que sentimos por sua causa diante do nosso Deus,",
    "notas": [],
    "referencias": []
   },
@@ -298,7 +298,7 @@
   {
    "capitulo": 3,
    "versiculo": 11,
-   "texto": "Que o nosso Deus e Pai, ele mesmo, e o nosso Senhor Jesus dirijam o nosso caminho até vocês.",
+   "texto": "Que o próprio Deus, nosso Pai, e o nosso Senhor Jesus dirijam o nosso caminho até vocês.",
    "notas": [],
    "referencias": []
   },
@@ -312,7 +312,7 @@
   {
    "capitulo": 3,
    "versiculo": 13,
-   "texto": "para que ele fortaleça o coração de vocês, para serem irrepreensíveis em santidade diante do nosso Deus e Pai, na vinda do nosso Senhor Jesus com todos os seus santos.",
+   "texto": "a fim de fortalecer o coração de vocês, para serem irrepreensíveis em santidade diante do nosso Deus e Pai, na vinda do nosso Senhor Jesus com todos os seus santos.",
    "notas": [
     "Alguns manuscritos acrescentam: Amém"
    ],
@@ -321,21 +321,21 @@
   {
    "capitulo": 4,
    "versiculo": 1,
-   "texto": "Quanto ao mais, então, irmãos, nós lhes pedimos e os encorajamos no Senhor Jesus: assim como receberam de nós o modo como devem andar e agradar a Deus, e é assim que já andam, transbordem nisso ainda mais.",
+   "texto": "Quanto ao mais, então, irmãos, vocês aprenderam de nós como devem andar e agradar a Deus, e é assim que já andam. No Senhor Jesus, nós lhes pedimos e os encorajamos a transbordar nisso ainda mais.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 2,
-   "texto": "Pois vocês sabem quais ordens lhes demos por meio do Senhor Jesus.",
+   "texto": "Vocês sabem quais ordens lhes demos por meio do Senhor Jesus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 3,
-   "texto": "Porque esta é a vontade de Deus, a santificação de vocês: que vocês fiquem longe da imoralidade sexual;",
+   "texto": "Pois a vontade de Deus é a santificação de vocês, isto é, que fiquem longe da imoralidade sexual,",
    "notas": [],
    "referencias": []
   },
@@ -351,7 +351,7 @@
   {
    "capitulo": 4,
    "versiculo": 5,
-   "texto": "não na paixão do desejo, como também os gentios, que não conhecem Deus;",
+   "texto": "não na paixão do desejo, como também os gentios, que não conhecem Deus,",
    "notas": [],
    "referencias": []
   },
@@ -395,21 +395,21 @@
   {
    "capitulo": 4,
    "versiculo": 11,
-   "texto": "a ter como ambição viver com sossego, a cuidar cada um do que é seu e a trabalhar com as próprias mãos, como lhes ordenamos.",
+   "texto": "a ter a ambição de viver com sossego, a cuidar cada um do que é seu e a trabalhar com as próprias mãos, como lhes ordenamos,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 12,
-   "texto": "Assim vocês vão andar de modo decente diante dos de fora e não vão precisar de ninguém.",
+   "texto": "para que andem de modo decente diante dos de fora e não precisem de ninguém.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 13,
-   "texto": "Não queremos, irmãos, que vocês fiquem sem saber sobre os que dormem, para que não se entristeçam como os outros, que não têm esperança.",
+   "texto": "Não queremos, irmãos, que vocês fiquem sem saber a respeito dos que dormem, para que não se entristeçam como os outros, que não têm esperança.",
    "notas": [
     "Isto é, os que morreram. Também nos v. 14 e 15."
    ],
@@ -427,14 +427,14 @@
   {
    "capitulo": 4,
    "versiculo": 15,
-   "texto": "Pois isto lhes dizemos pela palavra do Senhor: nós, os que estivermos vivos e ficarmos até a vinda do Senhor, de modo nenhum passaremos à frente dos que adormeceram.",
+   "texto": "Pela palavra do Senhor, dizemos a vocês que nós, os que estivermos vivos e ficarmos até a vinda do Senhor, de modo nenhum passaremos à frente dos que adormeceram,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 16,
-   "texto": "Porque o próprio Senhor descerá do céu com um grito de comando, com voz de arcanjo e com a trombeta de Deus, e os mortos em Cristo ressuscitarão primeiro.",
+   "texto": "porque o próprio Senhor descerá do céu com um grito de comando, com voz de arcanjo e com a trombeta de Deus, e os mortos em Cristo ressuscitarão primeiro.",
    "notas": [],
    "referencias": []
   },
@@ -476,14 +476,14 @@
   {
    "capitulo": 5,
    "versiculo": 4,
-   "texto": "Mas vocês, irmãos, não estão na escuridão, a ponto de esse dia os surpreender como ladrão.",
+   "texto": "Mas vocês, irmãos, não estão na escuridão, a ponto de esse dia os surpreender como ladrão,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 5,
-   "texto": "Porque todos vocês são filhos da luz e filhos do dia. Não somos da noite nem da escuridão.",
+   "texto": "porque todos vocês são filhos da luz e filhos do dia. Não somos da noite nem da escuridão.",
    "notas": [],
    "referencias": []
   },
@@ -497,14 +497,14 @@
   {
    "capitulo": 5,
    "versiculo": 7,
-   "texto": "Porque os que dormem dormem à noite, e os que se embriagam se embriagam à noite.",
+   "texto": "Pois quem dorme dorme à noite, e quem se embriaga se embriaga à noite.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 8,
-   "texto": "Nós, porém, que somos do dia, sejamos sóbrios, vestidos com a couraça da fé e do amor e com o capacete da esperança da salvação.",
+   "texto": "Nós, porém, que somos do dia, sejamos sóbrios, vestidos com a couraça da fé e do amor e com o capacete da esperança da salvação,",
    "notas": [],
    "referencias": [
     "Isaías 59:17"
@@ -513,7 +513,7 @@
   {
    "capitulo": 5,
    "versiculo": 9,
-   "texto": "Porque Deus não nos destinou para a ira, mas para obter a salvação por meio do nosso Senhor Jesus Cristo,",
+   "texto": "porque Deus não nos destinou para a ira, mas para obter a salvação por meio do nosso Senhor Jesus Cristo,",
    "notas": [],
    "referencias": []
   },
@@ -550,7 +550,7 @@
   {
    "capitulo": 5,
    "versiculo": 14,
-   "texto": "E nós os encorajamos, irmãos: aconselhem os que vivem de modo desordenado, animem os desanimados, apoiem os fracos, tenham paciência com todos.",
+   "texto": "E nós os encorajamos, irmãos, a aconselhar os que vivem de modo desordenado, a animar os desanimados, a apoiar os fracos e a ter paciência com todos.",
    "notas": [
     "A palavra grega pode indicar também quem não quer trabalhar."
    ],
@@ -622,7 +622,7 @@
   {
    "capitulo": 5,
    "versiculo": 24,
-   "texto": "Aquele que os chama é fiel, e é ele quem fará isso.",
+   "texto": "Aquele que os chama é fiel e fará isso.",
    "notas": [],
    "referencias": []
   },

@@ -1,6 +1,6 @@
 {
  "traducao": "Tradução Pública",
- "versao": "0.1",
+ "versao": "0.2",
  "licenca": "CC0 1.0",
  "idioma": "pt-BR",
  "livro": "1 Timóteo",
@@ -67,14 +67,14 @@
   {
    "capitulo": 1,
    "versiculo": 9,
-   "texto": "Quem a usa assim sabe que a lei não é feita para o justo, mas para os que vivem sem lei e os rebeldes, para os ímpios e pecadores, para os profanos e os que não respeitam o que é santo, para os que matam o pai ou a mãe, para os homicidas,",
+   "texto": "Quem a usa assim sabe que ela não é feita para o justo, mas para os que vivem sem lei e os rebeldes, para os ímpios e pecadores, para os profanos e os que não respeitam o que é santo, para os que matam o pai ou a mãe, para os homicidas,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 10,
-   "texto": "para os que vivem na imoralidade sexual, para os homens que se deitam com homens, para os traficantes de pessoas, para os mentirosos, para os que juram falso e para tudo o mais que é contrário ao ensino sadio.",
+   "texto": "para os que vivem na imoralidade sexual, para os homens que se deitam com homens, para os traficantes de pessoas, para os mentirosos, para os que juram falso e para tudo o mais que é contrário ao ensino sadio,",
    "notas": [
     "A mesma palavra de 1 Coríntios 6:9."
    ],
@@ -83,7 +83,7 @@
   {
    "capitulo": 1,
    "versiculo": 11,
-   "texto": "Esse ensino segue o evangelho da glória do Deus bendito, que me foi confiado.",
+   "texto": "segundo o evangelho da glória do Deus bendito, que me foi confiado.",
    "notas": [
     "Gr.: feliz. Também em 6:15."
    ],
@@ -120,7 +120,7 @@
   {
    "capitulo": 1,
    "versiculo": 16,
-   "texto": "Mas foi por isto que recebi misericórdia: para que em mim, o primeiro, Cristo Jesus mostrasse toda a sua paciência, como exemplo para os que haviam de crer nele para a vida eterna.",
+   "texto": "Mas foi por isso que recebi misericórdia, para que em mim, o primeiro, Cristo Jesus mostrasse toda a sua paciência, como exemplo para os que haviam de crer nele para a vida eterna.",
    "notas": [],
    "referencias": []
   },
@@ -141,7 +141,7 @@
   {
    "capitulo": 1,
    "versiculo": 19,
-   "texto": "mantendo a fé e a boa consciência. Alguns rejeitaram a boa consciência e naufragaram na fé.",
+   "texto": "mantendo a fé e a boa consciência. Alguns rejeitaram essa consciência e naufragaram na fé.",
    "notas": [],
    "referencias": []
   },
@@ -183,7 +183,7 @@
   {
    "capitulo": 2,
    "versiculo": 5,
-   "texto": "Pois há um só Deus, e um só mediador entre Deus e os seres humanos: Cristo Jesus, ser humano,",
+   "texto": "Pois há um só Deus e um só mediador entre Deus e os seres humanos, Cristo Jesus, ser humano,",
    "notas": [],
    "referencias": []
   },
@@ -234,7 +234,7 @@
   {
    "capitulo": 2,
    "versiculo": 12,
-   "texto": "Mas à mulher não permito ensinar nem ter autoridade sobre o homem; ela deve ficar em silêncio.",
+   "texto": "Mas à mulher não permito ensinar nem ter autoridade sobre o homem. Ela deve ficar em silêncio.",
    "notas": [
     "O verbo grego é raro. Outros entendem: dominar.",
     "Em grego, as palavras para “mulher” e “homem” podem ser também “esposa” e “marido”."
@@ -277,14 +277,14 @@
   {
    "capitulo": 3,
    "versiculo": 2,
-   "texto": "É preciso, então, que o supervisor seja irrepreensível, homem de uma só mulher, sóbrio, sensato, respeitável, hospitaleiro, capaz de ensinar;",
+   "texto": "É preciso, então, que o supervisor seja irrepreensível, homem de uma só mulher, sóbrio, sensato, respeitável, hospitaleiro, capaz de ensinar,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 3,
-   "texto": "não dado ao vinho nem violento, mas bondoso, avesso a brigas, sem amor ao dinheiro.",
+   "texto": "não dado ao vinho nem violento, mas bondoso, avesso a brigas e sem amor ao dinheiro.",
    "notas": [],
    "referencias": []
   },
@@ -338,7 +338,7 @@
   {
    "capitulo": 3,
    "versiculo": 10,
-   "texto": "Também eles devem primeiro ser postos à prova; depois, se forem sem culpa, sirvam.",
+   "texto": "Também eles devem primeiro ser postos à prova e depois servir, se forem sem culpa.",
    "notas": [],
    "referencias": []
   },
@@ -368,14 +368,14 @@
   {
    "capitulo": 3,
    "versiculo": 14,
-   "texto": "Escrevo-lhe essas coisas esperando ir até você em breve.",
+   "texto": "Escrevo-lhe essas coisas esperando ir até você em breve,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 15,
-   "texto": "Mas, se eu demorar, escrevo para que você saiba como é preciso se conduzir na casa de Deus, que é a igreja do Deus vivo, coluna e apoio da verdade.",
+   "texto": "mas, caso eu demore, escrevo para que você saiba como é preciso se conduzir na casa de Deus, que é a igreja do Deus vivo, coluna e apoio da verdade.",
    "notas": [],
    "referencias": []
   },
@@ -406,7 +406,7 @@
   {
    "capitulo": 4,
    "versiculo": 3,
-   "texto": "Eles proíbem o casamento e mandam evitar certos alimentos. Mas Deus os criou para que os que creem e conhecem a verdade os recebam com ação de graças.",
+   "texto": "Eles proíbem o casamento e mandam evitar alimentos que Deus criou para quem crê e conhece a verdade receber com ação de graças.",
    "notas": [],
    "referencias": []
   },
@@ -436,7 +436,7 @@
   {
    "capitulo": 4,
    "versiculo": 7,
-   "texto": "Mas rejeite os mitos profanos, que são conversa de velhas. Em vez disso, exercite-se na piedade.",
+   "texto": "Mas rejeite os mitos profanos, que são conversa de velhas, e exercite-se na piedade.",
    "notas": [],
    "referencias": []
   },
@@ -457,7 +457,7 @@
   {
    "capitulo": 4,
    "versiculo": 10,
-   "texto": "Pois é para isso que trabalhamos duro e somos insultados, porque temos posto a esperança no Deus vivo, que é o Salvador de todas as pessoas, principalmente dos que creem.",
+   "texto": "É para isso que trabalhamos duro e somos insultados, porque temos posto a esperança no Deus vivo, que é o Salvador de todas as pessoas, principalmente dos que creem.",
    "notas": [
     "Muitos manuscritos: e lutamos"
    ],
@@ -473,14 +473,14 @@
   {
    "capitulo": 4,
    "versiculo": 12,
-   "texto": "Que ninguém o despreze por você ser jovem. Em vez disso, seja para os que creem um exemplo na palavra, na conduta, no amor, na fé, na pureza.",
+   "texto": "Que ninguém o despreze por você ser jovem, mas seja para os que creem um exemplo na palavra, na conduta, no amor, na fé e na pureza.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 13,
-   "texto": "Até eu chegar, dedique-se à leitura, ao encorajamento, ao ensino.",
+   "texto": "Até eu chegar, dedique-se à leitura, ao encorajamento e ao ensino.",
    "notas": [
     "Isto é, à leitura das Escrituras em público."
    ],
@@ -503,7 +503,7 @@
   {
    "capitulo": 4,
    "versiculo": 16,
-   "texto": "Tenha cuidado consigo mesmo e com o ensino, e persevere nisso. Porque, fazendo isso, você salvará tanto a si mesmo como aos que o ouvem.",
+   "texto": "Tenha cuidado consigo mesmo e com o ensino, e persevere nisso, porque, fazendo isso, você salvará tanto a si mesmo como aos que o ouvem.",
    "notas": [],
    "referencias": []
   },
@@ -545,7 +545,7 @@
   {
    "capitulo": 5,
    "versiculo": 6,
-   "texto": "Mas a que vive para os prazeres, embora viva, está morta.",
+   "texto": "Mas a que vive para os prazeres, mesmo viva, está morta.",
    "notas": [],
    "referencias": []
   },
@@ -598,7 +598,7 @@
   {
    "capitulo": 5,
    "versiculo": 13,
-   "texto": "Ao mesmo tempo, aprendem também a viver ociosas, andando de casa em casa; e se tornam não só ociosas, mas também fofoqueiras e intrometidas, falando o que não devem.",
+   "texto": "Ao mesmo tempo, aprendem também a viver ociosas, andando de casa em casa, e não só ociosas, mas também fofoqueiras e intrometidas, falando o que não devem.",
    "notas": [],
    "referencias": []
   },
@@ -619,7 +619,7 @@
   {
    "capitulo": 5,
    "versiculo": 16,
-   "texto": "Se alguma mulher que crê tem viúvas a seu cuidado, deve socorrê-las. Que a igreja não fique com esse peso, para que ela socorra as que são viúvas de verdade.",
+   "texto": "Se alguma mulher que crê tem viúvas a seu cuidado, deve socorrê-las. Que a igreja não fique com esse peso, para poder socorrer as que são viúvas de verdade.",
    "notas": [],
    "referencias": []
   },
@@ -662,7 +662,7 @@
   {
    "capitulo": 5,
    "versiculo": 21,
-   "texto": "Diante de Deus, de Cristo Jesus e dos anjos escolhidos, eu o advirto solenemente: guarde essas coisas sem prejulgar e sem fazer nada por favoritismo.",
+   "texto": "Diante de Deus, de Cristo Jesus e dos anjos escolhidos, eu o advirto solenemente a guardar essas coisas sem prejulgar e sem fazer nada por favoritismo.",
    "notas": [],
    "referencias": []
   },
@@ -683,14 +683,14 @@
   {
    "capitulo": 5,
    "versiculo": 24,
-   "texto": "Os pecados de algumas pessoas são evidentes e chegam antes delas ao julgamento; os de outras só chegam depois.",
+   "texto": "Os pecados de algumas pessoas são evidentes e chegam antes delas ao julgamento, mas os de outras só chegam depois.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 25,
-   "texto": "Do mesmo modo, também as boas obras são evidentes, e mesmo as que não são evidentes não podem ficar escondidas.",
+   "texto": "Do mesmo modo, também as boas obras são evidentes, e mesmo as que não o são não podem ficar escondidas.",
    "notas": [],
    "referencias": []
   },
@@ -732,14 +732,14 @@
   {
    "capitulo": 6,
    "versiculo": 6,
-   "texto": "Mas a piedade é, sim, grande fonte de lucro, quando vem com o contentamento.",
+   "texto": "Mas a piedade é, sim, grande fonte de lucro, quando acompanhada de contentamento.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 7,
-   "texto": "Porque nada trouxemos ao mundo, e é por isso que também nada podemos levar dele.",
+   "texto": "Porque nada trouxemos ao mundo, e por isso também nada podemos levar dele.",
    "notas": [],
    "referencias": []
   },
@@ -769,7 +769,7 @@
   {
    "capitulo": 6,
    "versiculo": 11,
-   "texto": "Mas você, homem de Deus, fuja dessas coisas e corra atrás da justiça, da piedade, da fé, do amor, da perseverança, da mansidão.",
+   "texto": "Mas você, homem de Deus, fuja dessas coisas e corra atrás da justiça, da piedade, da fé, do amor, da perseverança e da mansidão.",
    "notas": [],
    "referencias": []
   },
@@ -783,7 +783,7 @@
   {
    "capitulo": 6,
    "versiculo": 13,
-   "texto": "Diante de Deus, que dá vida a todas as coisas, e de Cristo Jesus, que diante de Pôncio Pilatos deu testemunho da boa confissão, eu lhe ordeno:",
+   "texto": "Diante de Deus, que dá vida a todas as coisas, e de Cristo Jesus, que diante de Pôncio Pilatos deu testemunho da boa confissão, eu lhe ordeno",
    "notas": [
     "Ou: no tempo de Pôncio Pilatos"
    ],
@@ -792,14 +792,14 @@
   {
    "capitulo": 6,
    "versiculo": 14,
-   "texto": "guarde o mandamento de modo puro e irrepreensível, até a manifestação do nosso Senhor Jesus Cristo.",
+   "texto": "que guarde o mandamento de modo puro e irrepreensível, até a manifestação do nosso Senhor Jesus Cristo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 15,
-   "texto": "No tempo próprio, ela será mostrada pelo bendito e único Soberano, o Rei dos reis e Senhor dos senhores,",
+   "texto": "Quem a mostrará, no tempo próprio, é o bendito e único Soberano, o Rei dos reis e Senhor dos senhores,",
    "notas": [],
    "referencias": []
   },
@@ -813,14 +813,14 @@
   {
    "capitulo": 6,
    "versiculo": 17,
-   "texto": "Aos ricos do tempo de agora, ordene que não sejam arrogantes nem ponham a esperança na incerteza da riqueza, mas em Deus, que nos oferece ricamente todas as coisas para o nosso prazer.",
+   "texto": "Ordene aos ricos do tempo de agora que não sejam arrogantes nem ponham a esperança na incerteza da riqueza, mas em Deus, que nos oferece ricamente todas as coisas para o nosso prazer.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 18,
-   "texto": "Que façam o bem, sejam ricos em boas obras, generosos, prontos a repartir,",
+   "texto": "Que façam o bem e sejam ricos em boas obras, generosos e prontos a repartir,",
    "notas": [],
    "referencias": []
   },
