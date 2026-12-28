@@ -83,7 +83,7 @@ rute 08-RUT Rute Ruth 0.1
 esdras 15-EZR Esdras Ezra 0.1
 neemias 16-NEH Neemias Neh 0.1
 ester 17-EST Ester Esth 0.1
-jo 18-JOB Jó Job -
+jo 18-JOB Jó Job 0.1
 salmos 19-PSA Salmos Ps -
 proverbios 20-PRO Provérbios Prov 0.1
 eclesiastes 21-ECC Eclesiastes Eccl 0.3
