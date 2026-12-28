@@ -54,6 +54,8 @@ LIVROS = {
              "sblgnt": "Heb", "aparato": "Hebrews", "macula": "HEB", "numero": 58},
     "tiago": {"usfm": RAIZ / "usfm/60-JAS.usfm", "nome": "Tiago", "versao": "0.1",
              "sblgnt": "Jas", "aparato": "James", "macula": "JAS", "numero": 59},
+    "1pedro": {"usfm": RAIZ / "usfm/61-1PE.usfm", "nome": "1 Pedro", "versao": "0.1",
+             "sblgnt": "1Pet", "aparato": "1 Peter", "macula": "1PE", "numero": 60},
 }
 BLOCOS = {"p", "m", "q1", "q2"}
 CABECALHO = {"id", "usfm", "ide", "h", "toc1", "toc2", "toc3", "mt1", "mt2"}
