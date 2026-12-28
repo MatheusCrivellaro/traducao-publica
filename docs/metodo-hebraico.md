@@ -42,12 +42,13 @@ Perder um "e" de sequência não precisa de registro. Perder **contraste, causa 
 
 | Hebraico | Regra |
 |---|---|
-| **כי** | "porque", "pois", "que", "quando", "se", "mas" (depois de negação), "de fato". Sempre considerar |
+| **כי** | "porque", "pois", "que", "quando", "se", "mas" (depois de negação), "de fato". Sempre considerar. Depois de verbo de fala, decidir entre "que" e "porque" |
 | **הנה** | Tem função: "veja", "olhe", "aqui está", "e viu que", "de repente". "Eis" só em fala solene em que nada mais caiba. Não apagar por sistema |
 | **לכן, על־כן** | "por isso", "portanto". לכן antes de sentença divina: "por isso" |
 | **למען, פן** | "para que", "para que não" |
 | **אך, רק, גם** | "mas", "só", "também", "até". Conferir o que cada uma destaca |
 | **עתה** | "agora", "agora, pois" quando conclui |
+| **מעל, על** com pessoas | "De sobre", alívio; "contra", ameaça. Não reduzir a "para" nem criar um verbo novo |
 | **נא** | Tom de pedido: "por favor", ou a própria forma do pedido |
 | **לאמר** | Dois-pontos. Não se traduz "dizendo" |
 | **Juramento** (חי־יהוה; אם) | "Tão certo como o SENHOR vive". Depois de juramento, אם nega e אם־לא afirma: o português diz o sentido, sem a forma cortada |
@@ -75,7 +76,8 @@ Perder um "e" de sequência não precisa de registro. Perder **contraste, causa 
 - repetir fórmulas sempre iguais dentro do livro: "assim diz o SENHOR"; "vocês saberão que eu sou o SENHOR"
 - quando um personagem repete a fala de outro com uma pequena mudança, a mudança tem de aparecer
 - **frase hebraica idêntica** no mesmo livro fica idêntica em português
-- **palavras diferentes em versos vizinhos** não recebem a mesma palavra portuguesa, para não criar ligação falsa
+- a palavra-guia tem de **soar no próprio texto**. Nota não substitui a repetição quando o português aceita a palavra. Mas ela não pode trocar o sujeito, criar uma imagem nova nem deixar a frase ambígua: nesse caso, outra palavra da mesma família ("maldade" por "mal") ou a perda naquele versículo
+- **palavras diferentes** em versos vizinhos, ou entre as palavras-guia do livro, não recebem a mesma palavra portuguesa, para não criar ligação falsa
 - repetir a raiz não basta: a combinação tem de existir em português. "Voltar atrás do mau caminho" soa como ir atrás dele; melhor "deixar o mau caminho"
 - palavra comum repetida por acaso segue o português
 
@@ -157,6 +159,7 @@ Poucas: uma nota só entra se mudar o entendimento de quem lê.
 
 - [ ] As palavras-guia continuam aparecendo?
 - [ ] Todo SENHOR tem o Nome no hebraico, e todo Nome aparece?
+- [ ] Que palavra do hebraico sustenta cada palavra e cada oração do português? ("talvez", "depois", explicações)
 - [ ] Perdi contraste, causa ou finalidade ao cortar um "e"?
 - [ ] Suavizei algo dito de Deus ou do corpo?
 - [ ] As duas linhas do paralelismo dizem o que cada uma diz?

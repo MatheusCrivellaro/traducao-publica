@@ -11,7 +11,7 @@ Cada **sentido** tem uma tradução preferida. "Também" mostra onde o contexto 
 | אֱמוּנָה | fidelidade | firmeza | Hc 2:4: nota com "fé" |
 | בְּרִית | aliança | tratado, acordo (entre reis ou vizinhos) | |
 | רַחֲמִים, רחם | compaixão, ter compaixão | | |
-| חֵן, חנן | favor, ter misericórdia de | graça (Zc 12:10) | "Achar graça aos olhos" = "ter o favor de" |
+| חֵן, חנן, חַנּוּן | favor, ter misericórdia de, misericordioso | graça (Zc 12:10) | "Achar graça aos olhos" = "ter o favor de" |
 | כָּבוֹד | glória | honra, riqueza | |
 | קָדוֹשׁ, קֹדֶשׁ, קדשׁ | santo, santuário, consagrar | santificar | Não "separado" |
 | יִרְאָה, ירא | temor, temer | medo, ter medo (perigo) | Não trocar por "respeito" |
@@ -114,6 +114,8 @@ Cada **sentido** tem uma tradução preferida. "Também" mostra onde o contexto 
 | ויהי דבר־יהוה אל | a palavra do SENHOR veio a |
 | חי־יהוה | Tão certo como vive o SENHOR |
 | חי־אני | Tão certo como eu vivo |
+| רחום וחנון ארך אפים ורב־חסד ואמת (Êx 34:6 e ecos) | compassivo e misericordioso, lento para a ira e cheio de amor leal e fidelidade |
+| ונחם על־הרעה | que se arrepende do mal |
 | הנני (resposta) | Aqui estou |
 | וידעתם כי־אני יהוה | e vocês saberão que eu sou o SENHOR |
 | ביום ההוא | naquele dia |

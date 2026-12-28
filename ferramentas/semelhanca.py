@@ -11,7 +11,7 @@ Nenhum texto alheio é mostrado nem gravado, e nenhum deve ser copiado para cá.
             também tem no mesmo versículo
   revisar   versículos com 9 ou mais palavras seguidas em comum, quando as
             traduções livres coincidem em pelo menos 3 palavras a menos.
-            Voltam ao esboço literal do grego.
+            Voltam ao esboço literal do original.
 
 O índice é um alarme, não um parecer: não prova cópia nem afasta plágio.
 """
