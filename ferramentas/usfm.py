@@ -10,9 +10,9 @@ RAIZ = Path(__file__).resolve().parent.parent
 LIVROS = {
     "romanos": {"usfm": RAIZ / "usfm/46-ROM.usfm", "nome": "Romanos", "versao": "0.6",
                 "sblgnt": "Rom", "aparato": "Romans", "macula": "ROM", "numero": 45},
-    "1corintios": {"usfm": RAIZ / "usfm/47-1CO.usfm", "nome": "1 Coríntios", "versao": "0.2",
+    "1corintios": {"usfm": RAIZ / "usfm/47-1CO.usfm", "nome": "1 Coríntios", "versao": "0.3",
                    "sblgnt": "1Cor", "aparato": "1 Corinthians", "macula": "1CO", "numero": 46},
-    "2corintios": {"usfm": RAIZ / "usfm/48-2CO.usfm", "nome": "2 Coríntios", "versao": "0.1",
+    "2corintios": {"usfm": RAIZ / "usfm/48-2CO.usfm", "nome": "2 Coríntios", "versao": "0.2",
                    "sblgnt": "2Cor", "aparato": "2 Corinthians", "macula": "2CO", "numero": 47},
     "galatas": {"usfm": RAIZ / "usfm/49-GAL.usfm", "nome": "Gálatas", "versao": "0.1",
                 "sblgnt": "Gal", "aparato": "Galatians", "macula": "GAL", "numero": 48},
@@ -76,7 +76,7 @@ juizes 07-JDG Juízes Judg 0.2
 rute 08-RUT Rute Ruth 0.3
 1samuel 09-1SA 1_Samuel 1Sam 0.3
 2samuel 10-2SA 2_Samuel 2Sam 0.3
-1reis 11-1KI 1_Reis 1Kgs 0.1
+1reis 11-1KI 1_Reis 1Kgs 0.2
 2reis 12-2KI 2_Reis 2Kgs 0.3
 1cronicas 13-1CH 1_Crônicas 1Chr 0.1
 2cronicas 14-2CH 2_Crônicas 2Chr 0.1

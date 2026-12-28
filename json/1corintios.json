@@ -1,6 +1,6 @@
 {
  "traducao": "Tradução Pública",
- "versao": "0.2",
+ "versao": "0.3",
  "licenca": "CC0 1.0",
  "idioma": "pt-BR",
  "livro": "1 Coríntios",
@@ -32,14 +32,14 @@
   {
    "capitulo": 1,
    "versiculo": 4,
-   "texto": "Sempre dou graças ao meu Deus por vocês, pela graça de Deus que lhes foi dada em Cristo Jesus.",
+   "texto": "Sempre dou graças ao meu Deus por vocês, pela graça de Deus que lhes foi dada em Cristo Jesus,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 5,
-   "texto": "Porque nele vocês foram enriquecidos em tudo, em toda palavra e em todo conhecimento,",
+   "texto": "porque nele vocês foram enriquecidos em tudo, em toda palavra e em todo conhecimento,",
    "notas": [],
    "referencias": []
   },
@@ -74,7 +74,7 @@
   {
    "capitulo": 1,
    "versiculo": 10,
-   "texto": "Eu lhes peço, irmãos, em nome do nosso Senhor Jesus Cristo: falem todos a mesma coisa, e que não haja divisões entre vocês. Estejam bem unidos, com a mesma mente e o mesmo parecer.",
+   "texto": "Irmãos, em nome do nosso Senhor Jesus Cristo eu lhes peço que falem todos a mesma coisa e que não haja divisões entre vocês, mas que estejam bem unidos, com a mesma mente e o mesmo parecer.",
    "notas": [],
    "referencias": []
   },
@@ -104,7 +104,7 @@
   {
    "capitulo": 1,
    "versiculo": 14,
-   "texto": "Dou graças porque não batizei ninguém de vocês, fora Crispo e Gaio;",
+   "texto": "Dou graças porque não batizei ninguém de vocês, fora Crispo e Gaio,",
    "notas": [
     "Muitos manuscritos: Dou graças a Deus"
    ],
@@ -113,21 +113,21 @@
   {
    "capitulo": 1,
    "versiculo": 15,
-   "texto": "assim ninguém pode dizer que vocês foram batizados em meu nome.",
+   "texto": "e assim ninguém pode dizer que vocês foram batizados em meu nome.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 16,
-   "texto": "Batizei também os da casa de Estéfanas; fora esses, não sei se batizei mais alguém.",
+   "texto": "Batizei também os da casa de Estéfanas. Fora esses, não sei se batizei mais alguém.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 17,
-   "texto": "Porque Cristo não me enviou para batizar, mas para anunciar o evangelho, e não com sabedoria de palavras, para que a cruz de Cristo não perca o seu valor.",
+   "texto": "Pois Cristo não me enviou para batizar, mas para anunciar o evangelho, e não com sabedoria de palavras, para que a cruz de Cristo não perca o seu valor.",
    "notas": [
     "Gr.: não seja esvaziada"
    ],
@@ -136,7 +136,7 @@
   {
    "capitulo": 1,
    "versiculo": 18,
-   "texto": "Porque a palavra da cruz é tolice para os que estão se perdendo; mas para nós, que estamos sendo salvos, é poder de Deus.",
+   "texto": "De fato, a palavra da cruz é tolice para os que estão se perdendo, mas para nós, que estamos sendo salvos, é poder de Deus.",
    "notas": [],
    "referencias": []
   },
@@ -161,56 +161,56 @@
   {
    "capitulo": 1,
    "versiculo": 21,
-   "texto": "Porque, na sabedoria de Deus, o mundo não conheceu a Deus por meio da sabedoria. Então Deus achou bom salvar os que creem por meio da tolice da proclamação.",
+   "texto": "Pois, já que o mundo, na sabedoria de Deus, não o conheceu por meio da sabedoria, Deus achou bom salvar, por meio da tolice da proclamação, os que creem.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 22,
-   "texto": "De fato, os judeus pedem sinais e os gregos buscam sabedoria;",
+   "texto": "De fato, os judeus pedem sinais e os gregos buscam sabedoria,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 23,
-   "texto": "nós, porém, proclamamos Cristo crucificado, tropeço para os judeus e tolice para os gentios;",
+   "texto": "mas nós proclamamos Cristo crucificado, tropeço para os judeus e tolice para os gentios.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 24,
-   "texto": "mas, para os que foram chamados, tanto judeus como gregos, proclamamos Cristo, poder de Deus e sabedoria de Deus.",
+   "texto": "Para os que foram chamados, porém, tanto judeus como gregos, proclamamos Cristo, poder de Deus e sabedoria de Deus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 25,
-   "texto": "Porque a tolice de Deus é mais sábia do que os homens, e a fraqueza de Deus é mais forte do que os homens.",
+   "texto": "Porque a tolice de Deus é mais sábia do que os homens, e a fraqueza de Deus é mais forte do que eles.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 26,
-   "texto": "Pois olhem, irmãos, para vocês mesmos quando foram chamados: não havia muitos sábios segundo a carne, nem muitos poderosos, nem muitos de família importante.",
+   "texto": "Pois olhem, irmãos, para o chamado que vocês receberam. Não havia muitos sábios segundo a carne, nem muitos poderosos, nem muitos de família importante.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 27,
-   "texto": "Mas Deus escolheu o que é tolo no mundo para envergonhar os sábios; Deus escolheu o que é fraco no mundo para envergonhar o que é forte;",
+   "texto": "Mas Deus escolheu o que é tolo no mundo para envergonhar os sábios. Deus escolheu o que é fraco no mundo para envergonhar o que é forte.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 28,
-   "texto": "e Deus escolheu o que no mundo é de origem humilde e desprezado, o que não é nada, para anular o que é alguma coisa,",
+   "texto": "E Deus escolheu o que no mundo é de origem humilde e desprezado, o que não é nada, para anular o que é alguma coisa,",
    "notas": [],
    "referencias": []
   },
@@ -242,7 +242,7 @@
   {
    "capitulo": 2,
    "versiculo": 1,
-   "texto": "Eu mesmo, irmãos, quando estive com vocês, não cheguei anunciando o testemunho de Deus com superioridade de palavras ou de sabedoria.",
+   "texto": "Também eu, irmãos, quando fui até vocês, não anunciei o testemunho de Deus com superioridade de palavras ou de sabedoria,",
    "notas": [
     "Alguns manuscritos: o mistério de Deus"
    ],
@@ -251,7 +251,7 @@
   {
    "capitulo": 2,
    "versiculo": 2,
-   "texto": "Porque decidi não saber nada entre vocês, a não ser Jesus Cristo, e Jesus Cristo crucificado.",
+   "texto": "porque decidi não saber nada entre vocês, a não ser Jesus Cristo, e Jesus Cristo crucificado.",
    "notas": [],
    "referencias": []
   },
@@ -279,7 +279,7 @@
   {
    "capitulo": 2,
    "versiculo": 6,
-   "texto": "Entre os maduros, porém, falamos de sabedoria, mas não da sabedoria deste tempo, nem dos que governam este tempo, que estão sendo anulados.",
+   "texto": "Entre os maduros, porém, falamos de sabedoria, mas não a deste tempo nem a dos seus governantes, que estão sendo anulados.",
    "notas": [
     "Podem ser autoridades humanas, poderes espirituais ou ambos."
    ],
@@ -288,7 +288,7 @@
   {
    "capitulo": 2,
    "versiculo": 7,
-   "texto": "Pelo contrário, falamos da sabedoria de Deus em mistério, a sabedoria que estava escondida e que Deus, antes dos tempos, destinou para a nossa glória.",
+   "texto": "Pelo contrário, falamos da sabedoria de Deus em mistério, que estava escondida e que ele, antes dos tempos, destinou para a nossa glória.",
    "notas": [],
    "referencias": []
   },
@@ -302,7 +302,7 @@
   {
    "capitulo": 2,
    "versiculo": 9,
-   "texto": "Mas é como está escrito: “O que olho nenhum viu, o que ouvido nenhum ouviu, o que não subiu ao coração de ninguém, tudo isso Deus preparou para os que o amam”.",
+   "texto": "Mas é como está escrito: “O que olho nenhum viu nem ouvido nenhum ouviu, o que não subiu ao coração de ninguém, tudo isso Deus preparou para os que o amam”.",
    "notas": [],
    "referencias": [
     "Isaías 64:4"
@@ -311,14 +311,14 @@
   {
    "capitulo": 2,
    "versiculo": 10,
-   "texto": "Porque foi a nós que Deus o revelou, por meio do Espírito. É que o Espírito sonda tudo, até as profundezas de Deus.",
+   "texto": "Pois foi a nós que Deus o revelou, por meio do Espírito, porque o Espírito sonda tudo, até as profundezas de Deus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 11,
-   "texto": "Pois quem, entre os homens, conhece o que há no homem, a não ser o espírito do homem que está nele? Do mesmo modo, ninguém conhece o que há em Deus, a não ser o Espírito de Deus.",
+   "texto": "Afinal, quem, entre os homens, conhece o que há num homem, a não ser o espírito desse homem, que está nele? Do mesmo modo, ninguém conhece o que há em Deus, a não ser o Espírito de Deus.",
    "notas": [],
    "referencias": []
   },
@@ -341,7 +341,7 @@
   {
    "capitulo": 2,
    "versiculo": 14,
-   "texto": "A pessoa natural não aceita o que vem do Espírito de Deus, porque para ela é tolice. Nem pode entender, porque isso se avalia espiritualmente.",
+   "texto": "A pessoa natural não aceita o que vem do Espírito de Deus, porque para ela é tolice, e nem pode entender, já que isso se avalia espiritualmente.",
    "notas": [
     "Isto é, quem só tem a vida natural, sem o Espírito. A mesma palavra volta em 15:44."
    ],
@@ -366,14 +366,14 @@
   {
    "capitulo": 3,
    "versiculo": 1,
-   "texto": "Quanto a mim, irmãos, não pude falar com vocês como a pessoas espirituais, mas como a pessoas de carne, como a crianças em Cristo.",
+   "texto": "Quanto a mim, irmãos, não pude lhes falar como a pessoas espirituais, mas como a pessoas de carne, como a crianças em Cristo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 2,
-   "texto": "Dei leite a vocês, e não comida sólida, porque ainda não podiam comer. E nem agora podem,",
+   "texto": "Dei-lhes leite, e não comida sólida, porque vocês ainda não podiam com ela. E nem agora podem,",
    "notas": [],
    "referencias": []
   },
@@ -387,7 +387,7 @@
   {
    "capitulo": 3,
    "versiculo": 4,
-   "texto": "Pois, quando um diz: “Eu sou de Paulo”, e outro: “Eu, de Apolo”, vocês não são apenas homens?",
+   "texto": "Pois, quando um diz “Eu sou de Paulo”, e outro, “Eu, de Apolo”, vocês não são apenas homens?",
    "notas": [
     "Gr.: não são homens?"
    ],
@@ -396,7 +396,7 @@
   {
    "capitulo": 3,
    "versiculo": 5,
-   "texto": "Afinal, o que é Apolo? O que é Paulo? Servidores por meio de quem vocês creram, cada um conforme o que o Senhor lhe deu.",
+   "texto": "Afinal, o que é Apolo? O que é Paulo? Servidores por meio dos quais vocês creram, cada um conforme o que o Senhor lhe deu.",
    "notas": [],
    "referencias": []
   },
@@ -410,7 +410,7 @@
   {
    "capitulo": 3,
    "versiculo": 7,
-   "texto": "Assim, nem quem planta é alguma coisa, nem quem rega, mas só quem faz crescer: Deus.",
+   "texto": "Assim, nem quem planta nem quem rega é alguma coisa, mas só Deus, que faz crescer.",
    "notas": [],
    "referencias": []
   },
@@ -424,7 +424,7 @@
   {
    "capitulo": 3,
    "versiculo": 9,
-   "texto": "Porque nós somos companheiros de trabalho de Deus; vocês são lavoura de Deus, edifício de Deus.",
+   "texto": "Pois nós somos companheiros de trabalho de Deus, e vocês são lavoura de Deus, edifício de Deus.",
    "notas": [
     "Ou: companheiros de trabalho a serviço de Deus"
    ],
@@ -433,14 +433,14 @@
   {
    "capitulo": 3,
    "versiculo": 10,
-   "texto": "Segundo a graça de Deus que me foi dada, como sábio construtor pus o alicerce, e outro edifica sobre ele. Mas cada um veja como edifica.",
+   "texto": "Segundo a graça de Deus que me foi dada, pus o alicerce como sábio construtor, e outro edifica sobre ele. Mas cada um veja como edifica,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 11,
-   "texto": "Porque ninguém pode pôr um alicerce diferente do que está posto, que é Jesus Cristo.",
+   "texto": "porque ninguém pode pôr um alicerce diferente do que está posto, que é Jesus Cristo.",
    "notas": [],
    "referencias": []
   },
@@ -454,7 +454,7 @@
   {
    "capitulo": 3,
    "versiculo": 13,
-   "texto": "a obra de cada um ficará à vista, pois o dia a mostrará: ele se revela com fogo, e o fogo provará a qualidade da obra de cada um.",
+   "texto": "a obra de cada um ficará à vista, pois o dia a mostrará, já que ele se revela com fogo, e o fogo provará a qualidade da obra de cada um.",
    "notas": [],
    "referencias": []
   },
@@ -468,7 +468,7 @@
   {
    "capitulo": 3,
    "versiculo": 15,
-   "texto": "Se a obra de alguém for queimada, ele sofrerá a perda. Ele mesmo, porém, será salvo, mas como quem passa pelo fogo.",
+   "texto": "Se for queimada, ele sofrerá a perda. Ele mesmo, porém, será salvo, mas como quem passa pelo fogo.",
    "notas": [],
    "referencias": []
   },
@@ -482,21 +482,21 @@
   {
    "capitulo": 3,
    "versiculo": 17,
-   "texto": "Se alguém destrói o templo de Deus, Deus o destruirá. Porque o templo de Deus é santo, e esse templo são vocês.",
+   "texto": "Quem destrói o templo de Deus será destruído por Deus, porque o templo de Deus é santo, e esse templo são vocês.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 18,
-   "texto": "Que ninguém engane a si mesmo. Se algum de vocês se considera sábio neste tempo, torne-se tolo para se tornar sábio.",
+   "texto": "Que ninguém engane a si mesmo. Se algum de vocês se considera sábio neste tempo, torne-se tolo para se tornar sábio,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 19,
-   "texto": "Porque a sabedoria deste mundo é tolice diante de Deus. Pois está escrito: “Ele apanha os sábios na astúcia deles”.",
+   "texto": "porque a sabedoria deste mundo é tolice diante de Deus, como está escrito: “Ele apanha os sábios na astúcia deles”.",
    "notas": [],
    "referencias": [
     "Jó 5:13"
@@ -514,14 +514,14 @@
   {
    "capitulo": 3,
    "versiculo": 21,
-   "texto": "Portanto, ninguém se glorie em homens. Porque tudo é de vocês:",
+   "texto": "Portanto, ninguém se glorie em homens, porque tudo é de vocês:",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 22,
-   "texto": "Paulo, Apolo, Cefas, o mundo, a vida, a morte, as coisas presentes, as coisas futuras. Tudo é de vocês,",
+   "texto": "seja Paulo, seja Apolo, seja Cefas, seja o mundo, a vida ou a morte, seja o presente ou o futuro. Tudo é de vocês,",
    "notas": [],
    "referencias": []
   },
@@ -535,7 +535,7 @@
   {
    "capitulo": 4,
    "versiculo": 1,
-   "texto": "É assim que devem nos considerar: como ajudantes de Cristo e administradores dos mistérios de Deus.",
+   "texto": "Assim, todos devem nos considerar ajudantes de Cristo e administradores dos mistérios de Deus.",
    "notas": [],
    "referencias": []
   },
@@ -565,7 +565,7 @@
   {
    "capitulo": 4,
    "versiculo": 5,
-   "texto": "Portanto, não julguem nada antes do tempo, até que venha o Senhor. Ele também trará à luz o que está escondido na escuridão e mostrará as intenções dos corações. Então cada um receberá de Deus o seu louvor.",
+   "texto": "Portanto, não julguem nada antes do tempo, até que venha o Senhor, que também trará à luz o que está escondido na escuridão e mostrará as intenções dos corações. Então cada um receberá de Deus o seu louvor.",
    "notas": [],
    "referencias": []
   },
@@ -595,7 +595,7 @@
   {
    "capitulo": 4,
    "versiculo": 9,
-   "texto": "Porque, a meu ver, Deus nos exibiu, a nós, os apóstolos, como os últimos, como condenados à morte: viramos espetáculo para o mundo, tanto para anjos como para homens.",
+   "texto": "Pois, a meu ver, Deus exibiu a nós, os apóstolos, como os últimos, como condenados à morte, porque viramos espetáculo para o mundo, tanto para anjos como para homens.",
    "notas": [],
    "referencias": []
   },
@@ -637,7 +637,7 @@
   {
    "capitulo": 4,
    "versiculo": 15,
-   "texto": "Porque, mesmo que tenham dez mil tutores em Cristo, vocês não têm muitos pais: em Cristo Jesus, fui eu que os gerei, por meio do evangelho.",
+   "texto": "Pois, mesmo que tenham dez mil tutores em Cristo, vocês não têm muitos pais, porque em Cristo Jesus fui eu que os gerei, por meio do evangelho.",
    "notas": [
     "O paidagogos era o escravo que acompanhava e disciplinava a criança."
    ],
@@ -646,14 +646,14 @@
   {
    "capitulo": 4,
    "versiculo": 16,
-   "texto": "Por isso eu lhes peço: sejam meus imitadores.",
+   "texto": "Por isso eu lhes peço que sejam meus imitadores.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 17,
-   "texto": "É por essa razão que lhes enviei Timóteo, meu filho amado e fiel no Senhor. Ele vai lembrar a vocês os meus caminhos em Cristo Jesus, como os ensino por toda parte, em cada igreja.",
+   "texto": "É por essa razão que lhes enviei Timóteo, meu filho amado e fiel no Senhor, que vai lembrar a vocês os meus caminhos em Cristo Jesus, como os ensino por toda parte, em cada igreja.",
    "notas": [],
    "referencias": []
   },
@@ -667,14 +667,14 @@
   {
    "capitulo": 4,
    "versiculo": 19,
-   "texto": "Mas logo irei até vocês, se o Senhor quiser, e então vou conhecer não a palavra dos que incharam de orgulho, mas o poder deles.",
+   "texto": "Mas logo irei até vocês, se o Senhor quiser, e então vou conhecer não a palavra dos que incharam de orgulho, mas o poder deles,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 20,
-   "texto": "Porque o Reino de Deus não está na palavra, mas no poder.",
+   "texto": "porque o Reino de Deus não está na palavra, mas no poder.",
    "notas": [],
    "referencias": []
   },
@@ -688,7 +688,7 @@
   {
    "capitulo": 5,
    "versiculo": 1,
-   "texto": "Ouve-se dizer, de fato, que há imoralidade sexual entre vocês, e de um tipo que não existe nem entre os gentios: um de vocês vive com a mulher do pai!",
+   "texto": "Ouve-se dizer, de fato, que há imoralidade sexual entre vocês, e de um tipo que não existe nem entre os gentios, a ponto de um de vocês viver com a mulher do pai!",
    "notas": [
     "Provavelmente a madrasta."
    ],
@@ -732,14 +732,14 @@
   {
    "capitulo": 5,
    "versiculo": 7,
-   "texto": "Limpem o fermento velho, para serem massa nova, sem fermento, como de fato são. Porque Cristo, nosso cordeiro da Páscoa, foi sacrificado.",
+   "texto": "Limpem o fermento velho, para serem massa nova, sem fermento, como de fato são. Pois Cristo, nosso cordeiro da Páscoa, foi sacrificado.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 8,
-   "texto": "Então, celebremos a festa, não com fermento velho, nem com fermento de maldade e perversidade, mas com os pães sem fermento da sinceridade e da verdade.",
+   "texto": "Celebremos, então, a festa, não com fermento velho, nem com fermento de maldade e perversidade, mas com os pães sem fermento da sinceridade e da verdade.",
    "notas": [],
    "referencias": []
   },
@@ -753,7 +753,7 @@
   {
    "capitulo": 5,
    "versiculo": 10,
-   "texto": "Não me referia, de modo geral, aos imorais deste mundo, nem aos gananciosos, assaltantes ou idólatras; nesse caso, vocês teriam de sair do mundo.",
+   "texto": "Não me referia, de modo geral, aos imorais deste mundo, nem aos gananciosos, assaltantes ou idólatras, porque nesse caso vocês teriam de sair do mundo.",
    "notas": [],
    "referencias": []
   },
@@ -769,7 +769,7 @@
   {
    "capitulo": 5,
    "versiculo": 12,
-   "texto": "Pois por que caberia a mim julgar os de fora? Não são os de dentro que vocês julgam,",
+   "texto": "Afinal, por que caberia a mim julgar os de fora? Não são os de dentro que vocês julgam,",
    "notas": [],
    "referencias": []
   },
@@ -877,7 +877,7 @@
   {
    "capitulo": 6,
    "versiculo": 13,
-   "texto": "A comida é para o estômago, e o estômago para a comida; Deus, porém, vai anular os dois. Já o corpo não é para a imoralidade sexual, mas para o Senhor, e o Senhor para o corpo.",
+   "texto": "A comida é para o estômago, e o estômago para a comida, mas Deus vai anular os dois. Já o corpo não é para a imoralidade sexual, mas para o Senhor, e o Senhor para o corpo.",
    "notas": [],
    "referencias": []
   },
@@ -921,7 +921,7 @@
   {
    "capitulo": 6,
    "versiculo": 19,
-   "texto": "Ou vocês não sabem que o seu corpo é templo do Espírito Santo, que está em vocês e que receberam de Deus? Vocês não são de si mesmos,",
+   "texto": "Ou vocês não sabem que o seu corpo é templo do Espírito Santo, que está em vocês e que receberam de Deus? Vocês não pertencem a si mesmos,",
    "notas": [],
    "referencias": []
   },
@@ -944,7 +944,7 @@
   {
    "capitulo": 7,
    "versiculo": 2,
-   "texto": "Mas, por causa da imoralidade sexual, cada homem tenha a sua mulher, e cada mulher tenha o seu marido.",
+   "texto": "Mas, por causa da imoralidade sexual, cada homem tenha a sua mulher, e cada mulher, o seu marido.",
    "notas": [],
    "referencias": []
   },
@@ -958,14 +958,14 @@
   {
    "capitulo": 7,
    "versiculo": 4,
-   "texto": "Não é a mulher quem tem poder sobre o próprio corpo, é o marido. Do mesmo modo, não é o marido quem tem poder sobre o próprio corpo, é a mulher.",
+   "texto": "A mulher não tem poder sobre o próprio corpo, e sim o marido. Do mesmo modo, o marido não tem poder sobre o próprio corpo, e sim a mulher.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 5,
-   "texto": "Não se privem um do outro, a não ser de comum acordo e por algum tempo, para se dedicarem à oração. Depois, fiquem juntos de novo, para que Satanás não os tente por causa da falta de domínio próprio de vocês.",
+   "texto": "Não se privem um do outro, a não ser de comum acordo e por algum tempo, para se dedicarem à oração. Depois, fiquem juntos de novo, para que Satanás não os tente por lhes faltar domínio próprio.",
    "notas": [],
    "referencias": []
   },
@@ -1002,35 +1002,35 @@
   {
    "capitulo": 7,
    "versiculo": 10,
-   "texto": "Aos casados ordeno, não eu, mas o Senhor: a mulher não se separe do marido.",
+   "texto": "Aos casados dou uma ordem, que não é minha, mas do Senhor: a mulher não se separe do marido.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 11,
-   "texto": "Se, porém, chegar a se separar, fique sem casar ou se reconcilie com o marido. E o marido não deixe a mulher.",
+   "texto": "Se, porém, chegar a se separar, fique sem casar ou se reconcilie com ele. E o marido não deixe a mulher.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 12,
-   "texto": "Aos outros digo eu, não o Senhor: se um irmão tem mulher descrente, e ela concorda em morar com ele, não a deixe.",
+   "texto": "Aos outros digo eu, não o Senhor, que, se um irmão tem mulher descrente e ela concorda em morar com ele, não a deixe.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 13,
-   "texto": "E, se uma mulher tem marido descrente, e ele concorda em morar com ela, não deixe o marido.",
+   "texto": "E, se uma mulher tem marido descrente e ele concorda em morar com ela, não o deixe.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 14,
-   "texto": "Porque o marido descrente está santificado na mulher, e a mulher descrente está santificada no irmão, seu marido. Se não fosse assim, os filhos de vocês seriam impuros, mas eles são santos.",
+   "texto": "Porque o marido descrente está santificado na mulher, e a mulher descrente, no irmão, seu marido. Se não fosse assim, os filhos de vocês seriam impuros, mas eles são santos.",
    "notas": [],
    "referencias": []
   },
@@ -1046,7 +1046,7 @@
   {
    "capitulo": 7,
    "versiculo": 16,
-   "texto": "Pois como você sabe, mulher, se vai salvar o seu marido? Ou como você sabe, marido, se vai salvar a sua mulher?",
+   "texto": "Afinal, mulher, como você sabe se vai salvar o seu marido? Ou como você sabe, marido, se vai salvar a sua mulher?",
    "notas": [],
    "referencias": []
   },
@@ -1067,7 +1067,7 @@
   {
    "capitulo": 7,
    "versiculo": 19,
-   "texto": "A circuncisão não é nada, e a incircuncisão não é nada; o que conta é guardar os mandamentos de Deus.",
+   "texto": "A circuncisão não é nada, e a incircuncisão também não. O que conta é guardar os mandamentos de Deus.",
    "notas": [],
    "referencias": []
   },
@@ -1092,21 +1092,21 @@
   {
    "capitulo": 7,
    "versiculo": 22,
-   "texto": "Porque quem era escravo quando foi chamado no Senhor é um liberto do Senhor. Do mesmo modo, quem era livre quando foi chamado é escravo de Cristo.",
+   "texto": "Pois o escravo que foi chamado no Senhor é um liberto do Senhor. Do mesmo modo, o homem livre que foi chamado é escravo de Cristo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 23,
-   "texto": "Vocês foram comprados por um preço; não se tornem escravos de homens.",
+   "texto": "Vocês foram comprados por um preço. Não se tornem escravos de homens.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 24,
-   "texto": "Irmãos, na condição em que cada um foi chamado, nela permaneça diante de Deus.",
+   "texto": "Permaneça cada um, irmãos, diante de Deus, na condição em que foi chamado.",
    "notas": [],
    "referencias": []
   },
@@ -1136,7 +1136,7 @@
   {
    "capitulo": 7,
    "versiculo": 28,
-   "texto": "Mas, se você se casar, não peca; e, se a virgem se casar, não peca. Só que os casados terão aflições na carne, e eu queria poupar vocês.",
+   "texto": "Mas, se você se casar, não peca, e, se a virgem se casar, também não peca. Só que os casados terão aflições na carne, e eu queria poupar vocês.",
    "notas": [],
    "referencias": []
   },
@@ -1185,14 +1185,14 @@
   {
    "capitulo": 7,
    "versiculo": 35,
-   "texto": "Digo isso para o proveito de vocês mesmos: não para pôr um laço em vocês, mas para que vivam com decência e se dediquem ao Senhor sem distração.",
+   "texto": "Digo isso para o proveito de vocês mesmos, não para lhes pôr um laço, mas para que vivam com decência e se dediquem ao Senhor sem distração.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 36,
-   "texto": "Se alguém acha que está agindo sem decência com a sua noiva, se ela já passou da flor da idade e se é assim que deve ser, faça o que quer: ele não peca. Que se casem.",
+   "texto": "Se alguém acha que está agindo sem decência com a sua noiva, se ela já passou da flor da idade e é assim que deve ser, faça o que quer. Ele não peca; que se casem.",
    "notas": [
     "Gr.: a sua virgem. Alguns entendem que os versículos 36-38 falam de um pai e da filha: Se alguém acha que está agindo sem decência com a sua filha virgem…",
     "Ou: se o desejo dele é forte demais"
@@ -1202,7 +1202,7 @@
   {
    "capitulo": 7,
    "versiculo": 37,
-   "texto": "Mas quem está firme em seu coração, sem se sentir obrigado e com domínio sobre a própria vontade, e nesse coração decidiu manter virgem a sua noiva, fará bem.",
+   "texto": "Mas quem está firme em seu coração, sem se sentir obrigado e com domínio sobre a própria vontade, e no coração decidiu manter virgem a sua noiva, fará bem.",
    "notas": [],
    "referencias": []
   },
@@ -1218,7 +1218,7 @@
   {
    "capitulo": 7,
    "versiculo": 39,
-   "texto": "A mulher está ligada ao marido enquanto ele vive. Mas, se o marido morre, ela está livre para se casar com quem quiser, contanto que seja no Senhor.",
+   "texto": "A mulher está ligada ao marido enquanto ele vive. Mas, se ele morre, ela está livre para se casar com quem quiser, contanto que seja no Senhor.",
    "notas": [
     "Gr.: adormece"
    ],
@@ -1287,7 +1287,7 @@
   {
    "capitulo": 8,
    "versiculo": 8,
-   "texto": "Não é a comida que nos levará para perto de Deus: se comemos, nada ganhamos, e, se não comemos, nada perdemos.",
+   "texto": "Não é a comida que nos levará para perto de Deus. Se comemos, nada ganhamos, e, se não comemos, nada perdemos.",
    "notas": [],
    "referencias": []
   },
@@ -1301,14 +1301,14 @@
   {
    "capitulo": 8,
    "versiculo": 10,
-   "texto": "Porque, se alguém fraco vê você, que tem conhecimento, à mesa no templo de um ídolo, a consciência dele não será edificada para comer o que foi sacrificado aos ídolos?",
+   "texto": "Pois, se alguém fraco vê você, que tem conhecimento, à mesa no templo de um ídolo, a consciência dele não será edificada para comer o que foi sacrificado aos ídolos?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 11,
-   "texto": "É que, por esse conhecimento que você tem, o fraco se perde, o irmão por causa de quem Cristo morreu.",
+   "texto": "De fato, por esse conhecimento que você tem, perde-se o fraco, o irmão por causa de quem Cristo morreu.",
    "notas": [],
    "referencias": []
   },
@@ -1373,7 +1373,7 @@
   {
    "capitulo": 9,
    "versiculo": 7,
-   "texto": "Quem já serviu como soldado pagando o próprio soldo? Quem planta uma vinha e não come do seu fruto? Quem pastoreia um rebanho e não se alimenta do leite do rebanho?",
+   "texto": "Quem já serviu como soldado pagando o próprio soldo? Quem planta uma vinha e não come do seu fruto? Quem pastoreia um rebanho e não se alimenta do seu leite?",
    "notas": [],
    "referencias": []
   },
@@ -1396,7 +1396,7 @@
   {
    "capitulo": 9,
    "versiculo": 10,
-   "texto": "Não é, com certeza, por nossa causa que ele diz isso? Sim, foi escrito por nossa causa. Porque quem lavra deve lavrar com esperança, e quem debulha, com a esperança de ter a sua parte.",
+   "texto": "Não é, com certeza, por nossa causa que ele diz isso? Sim, foi escrito por nossa causa, porque quem lavra deve lavrar com esperança, e quem debulha, com a esperança de ter a sua parte.",
    "notas": [],
    "referencias": []
   },
@@ -1431,7 +1431,7 @@
   {
    "capitulo": 9,
    "versiculo": 15,
-   "texto": "Eu, porém, não usei nenhum desses direitos. E não escrevo estas coisas para que passem a fazer assim comigo. Porque, para mim, seria melhor morrer do que… Ninguém esvaziará esse meu motivo de orgulho!",
+   "texto": "Eu, porém, não usei nenhum desses direitos. E não escrevo estas coisas para que passem a fazer assim comigo, porque, para mim, seria melhor morrer do que… Ninguém esvaziará esse meu motivo de orgulho!",
    "notas": [
     "Em grego, a frase fica interrompida."
    ],
@@ -1440,14 +1440,14 @@
   {
    "capitulo": 9,
    "versiculo": 16,
-   "texto": "Pois anunciar o evangelho não é para mim motivo de orgulho: é uma obrigação que pesa sobre mim, porque ai de mim se não anunciar o evangelho!",
+   "texto": "Pois, se anuncio o evangelho, isso não é para mim motivo de orgulho, porque é uma obrigação que pesa sobre mim, e ai de mim se não o anunciar!",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 17,
-   "texto": "De fato, se faço isso por vontade própria, tenho salário; mas, se não é por vontade própria, cumpro uma administração que me foi confiada.",
+   "texto": "De fato, se faço isso por vontade própria, tenho salário, mas, se não é por vontade própria, cumpro uma administração que me foi confiada.",
    "notas": [],
    "referencias": []
   },
@@ -1461,28 +1461,28 @@
   {
    "capitulo": 9,
    "versiculo": 19,
-   "texto": "Porque, embora livre de todos, eu me fiz escravo de todos, para ganhar o maior número possível.",
+   "texto": "Pois, embora livre de todos, eu me fiz escravo de todos, para ganhar o maior número possível.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 20,
-   "texto": "Para os judeus, fiquei como judeu, para ganhar judeus. Para os que estão debaixo da lei, fiquei como quem está debaixo da lei, embora eu mesmo não esteja, para ganhar os que estão debaixo da lei.",
+   "texto": "Para os judeus, tornei-me como judeu, para ganhar judeus. Para os que estão debaixo da lei, tornei-me como quem está debaixo dela, embora eu mesmo não esteja, para ganhar os que estão debaixo da lei.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 21,
-   "texto": "Para os que não têm lei, fiquei como quem não tem lei, embora eu não esteja sem lei diante de Deus, mas dentro da lei de Cristo, para ganhar os que não têm lei.",
+   "texto": "Para os que não têm lei, tornei-me como quem não tem lei, embora eu não esteja sem lei diante de Deus, mas dentro da lei de Cristo, para ganhar os que não têm lei.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 22,
-   "texto": "Para os fracos, fiquei fraco, para ganhar os fracos. Para todos, tornei-me tudo, para de algum modo salvar alguns.",
+   "texto": "Para os fracos, tornei-me fraco, para ganhar os fracos. Para todos, tornei-me tudo, para de algum modo salvar alguns.",
    "notas": [],
    "referencias": []
   },
@@ -1503,7 +1503,7 @@
   {
    "capitulo": 9,
    "versiculo": 25,
-   "texto": "Todos os atletas se dominam em tudo: eles, para receber uma coroa perecível; nós, uma imperecível.",
+   "texto": "Todos os atletas se dominam em tudo. Eles fazem isso para receber uma coroa perecível; nós, uma imperecível.",
    "notas": [],
    "referencias": []
   },
@@ -1524,21 +1524,21 @@
   {
    "capitulo": 10,
    "versiculo": 1,
-   "texto": "Pois não quero, irmãos, que vocês ignorem isto: os nossos pais estiveram todos debaixo da nuvem, e todos passaram pelo mar.",
+   "texto": "Pois quero que saibam, irmãos, que os nossos pais estiveram todos debaixo da nuvem e todos passaram pelo mar.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 2,
-   "texto": "Todos, na nuvem e no mar, foram batizados em Moisés.",
+   "texto": "Todos, na nuvem e no mar, foram batizados em Moisés,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 3,
-   "texto": "Todos comeram a mesma comida espiritual,",
+   "texto": "todos comeram a mesma comida espiritual",
    "notas": [],
    "referencias": []
   },
@@ -1566,7 +1566,7 @@
   {
    "capitulo": 10,
    "versiculo": 7,
-   "texto": "Não sejam idólatras, como alguns deles foram. É o que está escrito: “O povo se sentou para comer e beber e se levantou para se divertir”.",
+   "texto": "Não sejam idólatras, como foram alguns deles. Está escrito: “O povo se sentou para comer e beber e se levantou para se divertir”.",
    "notas": [],
    "referencias": [
     "Êxodo 32:6"
@@ -1612,7 +1612,7 @@
   {
    "capitulo": 10,
    "versiculo": 13,
-   "texto": "Nenhuma provação alcançou vocês que não fosse humana. Mas fiel é Deus: ele não vai deixar que sejam provados além do que podem. Pelo contrário, junto com a provação dará também a saída, para que possam suportar.",
+   "texto": "Nenhuma provação alcançou vocês que não fosse humana. Mas fiel é Deus, que não vai deixar que sejam provados além do que podem. Pelo contrário, junto com a provação dará também a saída, para que possam suportar.",
    "notas": [
     "Ou: tentação"
    ],
@@ -1628,7 +1628,7 @@
   {
    "capitulo": 10,
    "versiculo": 15,
-   "texto": "Falo como a pessoas sensatas; julguem vocês mesmos o que digo.",
+   "texto": "Falo como a pessoas sensatas. Julguem vocês mesmos o que digo.",
    "notas": [],
    "referencias": []
   },
@@ -1642,14 +1642,14 @@
   {
    "capitulo": 10,
    "versiculo": 17,
-   "texto": "Porque há um só pão, nós, que somos muitos, somos um só corpo, pois todos temos parte no único pão.",
+   "texto": "Como há um só pão, nós, que somos muitos, somos um só corpo, pois todos temos parte nesse único pão.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 18,
-   "texto": "Vejam o povo de Israel segundo a carne: os que comem dos sacrifícios não têm comunhão com o altar?",
+   "texto": "Vejam o povo de Israel segundo a carne. Os que comem dos sacrifícios não têm comunhão com o altar?",
    "notas": [],
    "referencias": []
   },
@@ -1663,7 +1663,7 @@
   {
    "capitulo": 10,
    "versiculo": 20,
-   "texto": "Não! O que digo é que aquilo que eles sacrificam é sacrificado a demônios, e não a Deus, e não quero que vocês tenham comunhão com os demônios.",
+   "texto": "Não! O que digo é que os sacrifícios deles são oferecidos a demônios, e não a Deus, e não quero que vocês tenham comunhão com os demônios.",
    "notas": [],
    "referencias": []
   },
@@ -1730,7 +1730,7 @@
   {
    "capitulo": 10,
    "versiculo": 29,
-   "texto": "Não falo da consciência de vocês, mas da do outro. Pois por que a minha liberdade é julgada pela consciência alheia?",
+   "texto": "Não falo da consciência de vocês, mas da consciência do outro. Afinal, por que a minha liberdade é julgada pela consciência alheia?",
    "notas": [],
    "referencias": []
   },
@@ -1744,7 +1744,7 @@
   {
    "capitulo": 10,
    "versiculo": 31,
-   "texto": "Assim, quando comem, quando bebem ou quando fazem qualquer outra coisa, façam tudo para a glória de Deus.",
+   "texto": "Assim, quando comerem, beberem ou fizerem qualquer outra coisa, façam tudo para a glória de Deus.",
    "notas": [],
    "referencias": []
   },
@@ -1805,28 +1805,28 @@
   {
    "capitulo": 11,
    "versiculo": 6,
-   "texto": "Porque, se a mulher não se cobre, que corte também o cabelo; mas, se é vergonhoso para a mulher cortar ou raspar o cabelo, então se cubra.",
+   "texto": "Pois, se a mulher não se cobre, que corte também o cabelo. Mas, se para ela é vergonhoso cortar ou raspar o cabelo, então se cubra.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 7,
-   "texto": "O homem não deve cobrir a cabeça, porque é imagem e glória de Deus; a mulher, porém, é glória do homem.",
+   "texto": "O homem não deve cobrir a cabeça, porque é imagem e glória de Deus. Já a mulher é glória do homem.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 8,
-   "texto": "Pois não foi o homem que veio da mulher, foi a mulher que veio do homem;",
+   "texto": "Pois não foi o homem que veio da mulher, mas a mulher que veio do homem,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 9,
-   "texto": "e o homem não foi criado por causa da mulher, mas a mulher por causa do homem.",
+   "texto": "nem o homem foi criado por causa da mulher, mas a mulher por causa do homem.",
    "notas": [],
    "referencias": []
   },
@@ -1849,7 +1849,7 @@
   {
    "capitulo": 11,
    "versiculo": 12,
-   "texto": "Porque, assim como a mulher veio do homem, também o homem vem por meio da mulher; e tudo vem de Deus.",
+   "texto": "Pois, assim como a mulher veio do homem, também o homem vem por meio da mulher, e tudo vem de Deus.",
    "notas": [],
    "referencias": []
   },
@@ -1870,7 +1870,7 @@
   {
    "capitulo": 11,
    "versiculo": 15,
-   "texto": "mas, para a mulher, ter cabelo comprido é uma glória? Porque o cabelo foi dado no lugar de um manto.",
+   "texto": "mas, para a mulher, é uma glória? Porque o cabelo foi dado no lugar de um manto.",
    "notas": [
     "Muitos manuscritos: foi dado a ela"
    ],
@@ -1886,7 +1886,7 @@
   {
    "capitulo": 11,
    "versiculo": 17,
-   "texto": "Ao dar esta ordem, porém, não elogio vocês, porque as suas reuniões não fazem bem, fazem mal.",
+   "texto": "Ao dar esta ordem, porém, não elogio vocês, porque as suas reuniões não fazem bem, e sim mal.",
    "notas": [],
    "referencias": []
   },
@@ -1951,7 +1951,7 @@
   {
    "capitulo": 11,
    "versiculo": 26,
-   "texto": "Porque, todas as vezes que comem este pão e bebem o cálice, vocês anunciam a morte do Senhor, até que ele venha.",
+   "texto": "Pois, todas as vezes que comem este pão e bebem o cálice, vocês anunciam a morte do Senhor, até que ele venha.",
    "notas": [],
    "referencias": []
   },
@@ -1965,14 +1965,14 @@
   {
    "capitulo": 11,
    "versiculo": 28,
-   "texto": "Cada pessoa examine a si mesma, e assim coma do pão e beba do cálice.",
+   "texto": "Cada pessoa examine a si mesma, e assim coma do pão e beba do cálice,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 29,
-   "texto": "Porque quem come e bebe sem discernir o corpo traz julgamento contra si ao comer e beber.",
+   "texto": "porque quem come e bebe sem discernir o corpo traz julgamento contra si ao comer e beber.",
    "notas": [],
    "referencias": []
   },
@@ -2067,7 +2067,7 @@
   {
    "capitulo": 12,
    "versiculo": 8,
-   "texto": "Porque a um é dada, por meio do Espírito, uma palavra de sabedoria; a outro, segundo o mesmo Espírito, uma palavra de conhecimento;",
+   "texto": "A um é dada, por meio do Espírito, uma palavra de sabedoria; a outro, segundo o mesmo Espírito, uma palavra de conhecimento;",
    "notas": [],
    "referencias": []
   },
@@ -2095,14 +2095,14 @@
   {
    "capitulo": 12,
    "versiculo": 12,
-   "texto": "Porque, assim como o corpo é um só e tem muitos membros, e todos os membros do corpo, mesmo sendo muitos, são um só corpo, assim também é Cristo.",
+   "texto": "Pois, assim como o corpo é um só e tem muitos membros, e todos eles, mesmo sendo muitos, são um só corpo, assim também é Cristo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 13,
-   "texto": "Pois em um só Espírito todos nós fomos batizados para formar um só corpo, judeus ou gregos, escravos ou livres, e a todos nós foi dado beber de um só Espírito.",
+   "texto": "Porque foi em um só Espírito que todos nós fomos batizados para formar um só corpo, judeus ou gregos, escravos ou livres, e a todos nós foi dado beber de um só Espírito.",
    "notas": [],
    "referencias": []
   },
@@ -2158,7 +2158,7 @@
   {
    "capitulo": 12,
    "versiculo": 21,
-   "texto": "O olho não pode dizer à mão: “Não tenho necessidade de você”; nem, por sua vez, a cabeça aos pés: “Não tenho necessidade de vocês”.",
+   "texto": "O olho não pode dizer à mão: “Você não me faz falta”, nem a cabeça, por sua vez, dizer aos pés: “Vocês não me fazem falta”.",
    "notas": [],
    "referencias": []
   },
@@ -2193,7 +2193,7 @@
   {
    "capitulo": 12,
    "versiculo": 26,
-   "texto": "Se um membro sofre, todos os membros sofrem com ele; se um membro é honrado, todos os membros se alegram com ele.",
+   "texto": "Se um membro sofre, todos sofrem com ele, e, se um é honrado, todos se alegram com ele.",
    "notas": [],
    "referencias": []
   },
@@ -2207,7 +2207,7 @@
   {
    "capitulo": 12,
    "versiculo": 28,
-   "texto": "E os que Deus pôs na igreja são: em primeiro lugar, apóstolos; em segundo, profetas; em terceiro, mestres; depois, milagres; depois, dons de cura, ajudas, funções de direção, línguas de vários tipos.",
+   "texto": "E Deus pôs na igreja, em primeiro lugar, apóstolos; em segundo, profetas; em terceiro, mestres; depois, milagres; depois, dons de cura, ajudas, funções de direção e línguas de vários tipos.",
    "notas": [],
    "referencias": []
   },
@@ -2242,14 +2242,14 @@
   {
    "capitulo": 13,
    "versiculo": 2,
-   "texto": "E se eu tiver o dom da profecia e souber todos os mistérios e todo o conhecimento, e se eu tiver toda a fé, a ponto de mover montanhas, mas não tiver amor, não serei nada.",
+   "texto": "E, se eu tiver o dom da profecia e souber todos os mistérios e todo o conhecimento, e se tiver toda a fé, a ponto de mover montanhas, mas não tiver amor, não serei nada.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 3,
-   "texto": "E se eu distribuir como alimento tudo o que tenho, e se eu entregar o meu corpo para ser queimado, mas não tiver amor, de nada me adiantará.",
+   "texto": "E, se eu distribuir como alimento tudo o que tenho e entregar o meu corpo para ser queimado, mas não tiver amor, de nada me adiantará.",
    "notas": [
     "Alguns dos manuscritos mais antigos: para me gloriar"
    ],
@@ -2286,14 +2286,14 @@
   {
    "capitulo": 13,
    "versiculo": 8,
-   "texto": "O amor nunca cai. Já as profecias terão fim; as línguas vão cessar; o conhecimento terá fim.",
+   "texto": "O amor nunca cai. Já as profecias terão fim, as línguas vão cessar, e o conhecimento terá fim.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 9,
-   "texto": "Porque conhecemos em parte e profetizamos em parte;",
+   "texto": "Pois conhecemos em parte e profetizamos em parte,",
    "notas": [],
    "referencias": []
   },
@@ -2323,7 +2323,7 @@
   {
    "capitulo": 13,
    "versiculo": 13,
-   "texto": "Agora, porém, permanecem a fé, a esperança e o amor, estes três; e o maior deles é o amor.",
+   "texto": "Agora, porém, permanecem estes três, a fé, a esperança e o amor, e o maior deles é o amor.",
    "notas": [],
    "referencias": []
   },
@@ -2337,7 +2337,7 @@
   {
    "capitulo": 14,
    "versiculo": 2,
-   "texto": "Porque quem fala em língua não fala aos homens, fala a Deus. De fato, ninguém o entende; em espírito, porém, ele fala mistérios.",
+   "texto": "Pois quem fala em língua não fala aos homens, mas a Deus, já que ninguém o entende, e em espírito ele fala mistérios.",
    "notas": [
     "Ou: pelo Espírito"
    ],
@@ -2374,7 +2374,7 @@
   {
    "capitulo": 14,
    "versiculo": 7,
-   "texto": "É como os instrumentos sem vida que produzem som, a flauta ou a lira: se não derem notas distintas, como se saberá o que está sendo tocado?",
+   "texto": "É como os instrumentos sem vida que produzem som, a flauta ou a lira. Se não derem notas distintas, como se saberá o que está sendo tocado?",
    "notas": [],
    "referencias": []
   },
@@ -2388,7 +2388,7 @@
   {
    "capitulo": 14,
    "versiculo": 9,
-   "texto": "Assim também vocês: se com a língua não disserem palavras claras, como se saberá o que está sendo dito? Vocês estarão falando ao vento.",
+   "texto": "O mesmo acontece com vocês. Se com a língua não disserem palavras claras, como se saberá o que está sendo dito? Vocês estarão falando ao vento.",
    "notas": [],
    "referencias": []
   },
@@ -2402,14 +2402,14 @@
   {
    "capitulo": 14,
    "versiculo": 11,
-   "texto": "Se, então, eu não souber o sentido da língua, serei um bárbaro para quem fala, e quem fala será um bárbaro para mim.",
+   "texto": "Se, então, eu não souber o sentido da língua, serei um bárbaro para quem fala, e ele será um bárbaro para mim.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 12,
-   "texto": "Assim também vocês: já que buscam com tanto empenho os dons do Espírito, procurem tê-los em abundância para edificar a igreja.",
+   "texto": "Assim também vocês, já que buscam com tanto empenho os dons do Espírito, procurem tê-los em abundância para edificar a igreja.",
    "notas": [
     "Gr.: espíritos"
    ],
@@ -2425,21 +2425,21 @@
   {
    "capitulo": 14,
    "versiculo": 14,
-   "texto": "Porque, se oro em língua, o meu espírito ora, mas a minha mente fica sem fruto.",
+   "texto": "Pois, se oro em língua, o meu espírito ora, mas a minha mente fica sem fruto.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 15,
-   "texto": "O que fazer, então? Vou orar com o espírito, mas vou orar também com a mente; vou cantar louvores com o espírito, mas vou cantar louvores também com a mente.",
+   "texto": "O que fazer, então? Vou orar com o espírito, mas também com a mente; vou cantar louvores com o espírito, mas também com a mente.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 16,
-   "texto": "Se não for assim, quando você louvar a Deus em espírito, como é que o não iniciado vai dizer o “Amém” à sua ação de graças? Pois ele não sabe o que você está dizendo.",
+   "texto": "Se não for assim, quando você louvar a Deus em espírito, como é que o não iniciado vai dizer o “Amém” à sua ação de graças, já que não sabe o que você está dizendo?",
    "notas": [
     "A palavra grega indica o leigo, quem não tem um preparo especial."
    ],
@@ -2455,7 +2455,7 @@
   {
    "capitulo": 14,
    "versiculo": 18,
-   "texto": "Dou graças a Deus: falo em línguas mais do que todos vocês.",
+   "texto": "Falo em línguas mais do que todos vocês, e dou graças a Deus por isso.",
    "notas": [],
    "referencias": []
   },
@@ -2485,7 +2485,7 @@
   {
    "capitulo": 14,
    "versiculo": 22,
-   "texto": "Assim, as línguas são um sinal, não para os que creem, mas para os descrentes; já a profecia não é para os descrentes, mas para os que creem.",
+   "texto": "Assim, as línguas são um sinal, não para os que creem, mas para os descrentes. Já a profecia não é para os descrentes, mas para os que creem.",
    "notas": [],
    "referencias": []
   },
@@ -2499,7 +2499,7 @@
   {
    "capitulo": 14,
    "versiculo": 24,
-   "texto": "Mas, se todos profetizarem e entrar um descrente ou um não iniciado, ele será convencido do seu erro por todos e avaliado por todos,",
+   "texto": "Mas, se todos profetizarem e entrar um descrente ou um não iniciado, todos o convencerão do seu erro, todos o avaliarão,",
    "notas": [],
    "referencias": []
   },
@@ -2513,7 +2513,7 @@
   {
    "capitulo": 14,
    "versiculo": 26,
-   "texto": "O que fazer, então, irmãos? Quando vocês se reúnem, cada um tem um salmo, tem um ensino, tem uma revelação, tem uma língua, tem uma interpretação. Que tudo sirva para edificação.",
+   "texto": "O que fazer, então, irmãos? Quando vocês se reúnem, cada um tem um salmo, um ensino, uma revelação, uma língua ou uma interpretação. Que tudo sirva para edificação.",
    "notas": [],
    "referencias": []
   },
@@ -2541,14 +2541,14 @@
   {
    "capitulo": 14,
    "versiculo": 30,
-   "texto": "E, se vier uma revelação a outro que está sentado, cale-se o primeiro.",
+   "texto": "E, se vier uma revelação a outro que está sentado, cale-se o primeiro,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 31,
-   "texto": "Porque todos vocês podem profetizar, um por um, para que todos aprendam e todos sejam encorajados.",
+   "texto": "porque todos vocês podem profetizar, um por um, para que todos aprendam e todos sejam encorajados.",
    "notas": [],
    "referencias": []
   },
@@ -2633,35 +2633,35 @@
   {
    "capitulo": 15,
    "versiculo": 2,
-   "texto": "Por meio dele também são salvos, se guardam a palavra com que o anunciei a vocês; a não ser que tenham crido em vão.",
+   "texto": "É por meio dele que também são salvos, se guardam a palavra com que o anunciei a vocês, a não ser que tenham crido em vão.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 3,
-   "texto": "Porque, em primeiro lugar, entreguei a vocês o que também recebi: que Cristo morreu pelos nossos pecados, segundo as Escrituras;",
+   "texto": "Pois, em primeiro lugar, entreguei a vocês o que também recebi: que Cristo morreu pelos nossos pecados, segundo as Escrituras,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 4,
-   "texto": "que foi sepultado; que foi ressuscitado no terceiro dia, segundo as Escrituras;",
+   "texto": "que foi sepultado, que foi ressuscitado no terceiro dia, segundo as Escrituras,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 5,
-   "texto": "que apareceu a Cefas e, depois, aos doze.",
+   "texto": "e que apareceu a Cefas e, depois, aos doze.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 6,
-   "texto": "Em seguida, apareceu a mais de quinhentos irmãos de uma só vez; a maioria deles vive até hoje, mas alguns já dormem.",
+   "texto": "Em seguida, apareceu a mais de quinhentos irmãos de uma só vez. A maioria deles vive até hoje, mas alguns já dormem.",
    "notas": [],
    "referencias": []
   },
@@ -2684,7 +2684,7 @@
   {
    "capitulo": 15,
    "versiculo": 9,
-   "texto": "Porque eu sou o menor dos apóstolos e nem mereço ser chamado apóstolo, pois persegui a igreja de Deus.",
+   "texto": "Pois eu sou o menor dos apóstolos e nem mereço ser chamado apóstolo, porque persegui a igreja de Deus.",
    "notas": [],
    "referencias": []
   },
@@ -2705,7 +2705,7 @@
   {
    "capitulo": 15,
    "versiculo": 12,
-   "texto": "Se o que se proclama é que Cristo foi ressuscitado dos mortos, como é que dizem alguns de vocês que não há ressurreição dos mortos?",
+   "texto": "Se o que se proclama é que Cristo foi ressuscitado dos mortos, como é que há entre vocês quem diga que não existe ressurreição dos mortos?",
    "notas": [],
    "referencias": []
   },
@@ -2733,7 +2733,7 @@
   {
    "capitulo": 15,
    "versiculo": 16,
-   "texto": "Porque, se os mortos não são ressuscitados, nem Cristo foi ressuscitado.",
+   "texto": "Pois, se os mortos não são ressuscitados, nem Cristo foi ressuscitado.",
    "notas": [],
    "referencias": []
   },
@@ -2777,28 +2777,28 @@
   {
    "capitulo": 15,
    "versiculo": 22,
-   "texto": "Porque, assim como em Adão todos morrem, também em Cristo todos receberão vida.",
+   "texto": "De fato, assim como em Adão todos morrem, também em Cristo todos receberão vida,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 23,
-   "texto": "Mas cada um na sua ordem: o primeiro fruto, Cristo; depois, na vinda dele, os que são de Cristo.",
+   "texto": "mas cada um na sua ordem: o primeiro fruto, Cristo; depois, na vinda dele, os que são de Cristo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 24,
-   "texto": "Então virá o fim, quando ele entregar o Reino ao Deus e Pai, depois de anular todo governo, toda autoridade e todo poder.",
+   "texto": "Então virá o fim, quando ele entregar o Reino ao Deus e Pai, depois de anular todo governo, toda autoridade e todo poder,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 25,
-   "texto": "Porque é preciso que ele reine até pôr todos os inimigos debaixo dos seus pés.",
+   "texto": "porque é preciso que ele reine até pôr todos os inimigos debaixo dos seus pés.",
    "notas": [],
    "referencias": [
     "Salmo 110:1"
@@ -2875,7 +2875,7 @@
   {
    "capitulo": 15,
    "versiculo": 34,
-   "texto": "Recuperem a sensatez, como é justo, e não pequem. Porque alguns não têm conhecimento de Deus; digo isso para que vocês tenham vergonha.",
+   "texto": "Recuperem a sensatez, como é justo, e não pequem, porque alguns não têm conhecimento de Deus. Digo isso para que vocês tenham vergonha.",
    "notas": [],
    "referencias": []
   },
@@ -2910,21 +2910,21 @@
   {
    "capitulo": 15,
    "versiculo": 39,
-   "texto": "Nem toda carne é a mesma carne: uma é a dos seres humanos, outra é a carne dos animais, outra é a carne das aves, outra é a dos peixes.",
+   "texto": "Nem toda carne é a mesma: uma é a dos seres humanos, outra é a dos animais, outra é a das aves, outra é a dos peixes.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 40,
-   "texto": "Há corpos celestes e há corpos terrestres; mas uma é a glória dos celestes, e outra é a dos terrestres.",
+   "texto": "Há corpos celestes e há corpos terrestres, mas uma é a glória dos celestes, e outra é a dos terrestres.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 41,
-   "texto": "Uma é a glória do sol, outra é a glória da lua, e outra é a glória das estrelas, porque uma estrela é diferente de outra em glória.",
+   "texto": "Uma é a glória do sol, outra é a da lua, e outra é a das estrelas, porque uma estrela é diferente de outra em glória.",
    "notas": [],
    "referencias": []
   },
@@ -2970,7 +2970,7 @@
   {
    "capitulo": 15,
    "versiculo": 47,
-   "texto": "O primeiro homem, tirado da terra, é de pó; o segundo homem é do céu.",
+   "texto": "O primeiro homem, tirado da terra, é de pó, e o segundo homem é do céu.",
    "notas": [],
    "referencias": []
   },
@@ -2993,7 +2993,7 @@
   {
    "capitulo": 15,
    "versiculo": 50,
-   "texto": "O que digo, irmãos, é isto: carne e sangue não podem herdar o Reino de Deus, nem o perecível herda o imperecível.",
+   "texto": "O que digo, irmãos, é que carne e sangue não podem herdar o Reino de Deus, nem o perecível herda o imperecível.",
    "notas": [],
    "referencias": []
   },
@@ -3014,14 +3014,14 @@
   {
    "capitulo": 15,
    "versiculo": 53,
-   "texto": "Porque é preciso que este corpo perecível se vista do que é imperecível, e que este corpo mortal se vista de imortalidade.",
+   "texto": "É preciso, de fato, que este corpo perecível se vista do que é imperecível, e este corpo mortal, de imortalidade.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 54,
-   "texto": "E, quando este corpo perecível se vestir do que é imperecível, e este corpo mortal se vestir de imortalidade, então se cumprirá a palavra que está escrita: “A morte foi engolida na vitória”.",
+   "texto": "E, quando este corpo perecível se vestir do que é imperecível, e este corpo mortal, de imortalidade, então se cumprirá a palavra que está escrita: “A morte foi engolida na vitória”.",
    "notas": [],
    "referencias": [
     "Isaías 25:8"
@@ -3104,7 +3104,7 @@
   {
    "capitulo": 16,
    "versiculo": 7,
-   "texto": "Pois desta vez não quero vê-los só de passagem; espero ficar algum tempo com vocês, se o Senhor permitir.",
+   "texto": "Pois desta vez não quero vê-los só de passagem, porque espero ficar algum tempo com vocês, se o Senhor permitir.",
    "notas": [],
    "referencias": []
   },
@@ -3155,21 +3155,21 @@
   {
    "capitulo": 16,
    "versiculo": 14,
-   "texto": "Que tudo o que vocês fazem seja feito com amor.",
+   "texto": "Que tudo entre vocês seja feito com amor.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 15,
-   "texto": "Vocês sabem que os da casa de Estéfanas são o primeiro fruto da Acaia e que se dedicaram ao serviço dos santos. Então eu lhes peço, irmãos:",
+   "texto": "Vocês sabem que os da casa de Estéfanas são o primeiro fruto da Acaia e que se dedicaram ao serviço dos santos. Então eu lhes peço, irmãos,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 16,
-   "texto": "sujeitem-se também vocês a pessoas assim e a todos os que trabalham e se cansam com eles.",
+   "texto": "que também vocês se sujeitem a pessoas assim e a todos os que trabalham e se cansam com eles.",
    "notas": [],
    "referencias": []
   },
@@ -3185,7 +3185,7 @@
   {
    "capitulo": 16,
    "versiculo": 18,
-   "texto": "Porque aliviaram o meu espírito e o de vocês. Reconheçam, então, pessoas assim.",
+   "texto": "De fato, aliviaram o meu espírito e o de vocês. Reconheçam, então, pessoas assim.",
    "notas": [],
    "referencias": []
   },

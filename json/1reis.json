@@ -1,6 +1,6 @@
 {
  "traducao": "Tradução Pública",
- "versao": "0.1",
+ "versao": "0.2",
  "licenca": "CC0 1.0",
  "idioma": "pt-BR",
  "livro": "1 Reis",
@@ -16,7 +16,7 @@
   {
    "capitulo": 1,
    "versiculo": 2,
-   "texto": "Então os seus servos lhe disseram: “Que se procure para o rei, meu senhor, uma moça virgem. Ela ficará a serviço do rei e cuidará dele. Que ela se deite nos braços do senhor, para que o rei, meu senhor, fique aquecido”.",
+   "texto": "Então os seus servos lhe disseram: “Que se procure para o rei, meu senhor, uma moça virgem que fique a seu serviço e cuide dele. Ela se deitará nos braços do senhor, para que o rei, meu senhor, fique aquecido”.",
    "notas": [],
    "referencias": []
   },
@@ -30,7 +30,7 @@
   {
    "capitulo": 1,
    "versiculo": 4,
-   "texto": "A moça era muito bonita. Ela cuidava do rei e o servia, mas o rei não teve relações com ela.",
+   "texto": "A moça era muito bonita. Cuidava do rei e o servia, mas ele não teve relações com ela.",
    "notas": [],
    "referencias": []
   },
@@ -44,7 +44,7 @@
   {
    "capitulo": 1,
    "versiculo": 6,
-   "texto": "Em toda a vida dele, seu pai nunca o tinha contrariado, perguntando: “Por que você fez isso?”. Além disso, ele era muito bonito. Tinha nascido depois de Absalão.",
+   "texto": "Em toda a vida, nunca o pai o tinha contrariado, perguntando: “Por que você fez isso?” Além disso, Adonias era muito bonito e tinha nascido depois de Absalão.",
    "notas": [],
    "referencias": []
   },
@@ -79,21 +79,21 @@
   {
    "capitulo": 1,
    "versiculo": 11,
-   "texto": "Natã disse a Bate-Seba, mãe de Salomão: “Você não ouviu que Adonias, filho de Hagite, se tornou rei, e Davi, nosso senhor, não sabe?",
+   "texto": "Natã disse a Bate-Seba, mãe de Salomão: “Você não soube que Adonias, filho de Hagite, se tornou rei, e que Davi, nosso senhor, nada sabe?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 12,
-   "texto": "Agora venha, deixe-me lhe dar um conselho, para que salve a sua vida e a vida de seu filho Salomão.",
+   "texto": "Agora venha, deixe-me lhe dar um conselho, para que salve a sua vida e a de seu filho Salomão.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 13,
-   "texto": "Vá ao rei Davi e diga a ele: ‘Não foi o rei, meu senhor, que jurou a esta sua serva: Salomão, seu filho, será rei depois de mim, e ele se sentará no meu trono? Por que, então, Adonias se tornou rei?’",
+   "texto": "Vá ao rei Davi e diga: ‘Não foi o rei, meu senhor, que jurou a esta sua serva: Salomão, seu filho, será rei depois de mim, e é ele quem se sentará no meu trono? Por que, então, Adonias se tornou rei?’",
    "notas": [],
    "referencias": []
   },
@@ -107,21 +107,21 @@
   {
    "capitulo": 1,
    "versiculo": 15,
-   "texto": "Bate-Seba foi ao quarto do rei. O rei estava muito velho, e Abisague, a sunamita, o servia.",
+   "texto": "Bate-Seba foi ao quarto do rei, que estava muito velho e era servido por Abisague, a sunamita.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 16,
-   "texto": "Bate-Seba se inclinou e se prostrou diante do rei, e o rei perguntou: “O que você deseja?”.",
+   "texto": "Ela se inclinou e se prostrou diante dele, e o rei perguntou: “O que você deseja?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 17,
-   "texto": "Ela lhe respondeu: “Meu senhor, o rei mesmo jurou a esta sua serva pelo SENHOR, seu Deus: ‘Salomão, seu filho, será rei depois de mim, e ele se sentará no meu trono’.",
+   "texto": "Ela respondeu: “Meu senhor, o rei mesmo jurou a esta sua serva pelo SENHOR, seu Deus: ‘Salomão, seu filho, será rei depois de mim, e é ele quem se sentará no meu trono’.",
    "notas": [],
    "referencias": []
   },
@@ -163,21 +163,21 @@
   {
    "capitulo": 1,
    "versiculo": 23,
-   "texto": "Anunciaram ao rei: “O profeta Natã está aqui”. Ele entrou à presença do rei e se prostrou diante dele com o rosto em terra.",
+   "texto": "Anunciaram ao rei: “O profeta Natã está aqui”. Ele entrou à presença do rei e se prostrou com o rosto em terra.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 24,
-   "texto": "Natã disse: “Ó rei, meu senhor, foi o senhor que disse: ‘Adonias será rei depois de mim, e ele se sentará no meu trono’?",
+   "texto": "Então disse: “Ó rei, meu senhor, foi o senhor que disse: ‘Adonias será rei depois de mim, e é ele quem se sentará no meu trono’?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 25,
-   "texto": "Pois hoje ele desceu e sacrificou bois, animais cevados e ovelhas em grande número e convidou todos os filhos do rei, os comandantes do exército e o sacerdote Abiatar. Agora estão comendo e bebendo diante dele e dizem: ‘Viva o rei Adonias!’",
+   "texto": "É que hoje ele desceu, sacrificou bois, animais cevados e ovelhas em grande número e convidou todos os filhos do rei, os comandantes do exército e o sacerdote Abiatar. Agora estão comendo e bebendo diante dele e dizem: ‘Viva o rei Adonias!’",
    "notas": [],
    "referencias": []
   },
@@ -191,7 +191,7 @@
   {
    "capitulo": 1,
    "versiculo": 27,
-   "texto": "Será que isso partiu do rei, meu senhor, sem que o rei informasse a este seu servo quem se sentará depois dele no trono do rei, meu senhor?”.",
+   "texto": "Será que isso partiu do rei, meu senhor, sem que ele informasse a este seu servo quem se sentará depois dele no trono do rei, meu senhor?”",
    "notas": [],
    "referencias": []
   },
@@ -212,14 +212,14 @@
   {
    "capitulo": 1,
    "versiculo": 30,
-   "texto": "como lhe jurei pelo SENHOR, o Deus de Israel: ‘Salomão, seu filho, será rei depois de mim, e ele se sentará no meu trono, em meu lugar’, assim farei hoje mesmo”.",
+   "texto": "hoje mesmo farei como lhe jurei pelo SENHOR, o Deus de Israel: ‘Salomão, seu filho, será rei depois de mim, e é ele quem se sentará no meu trono, em meu lugar’”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 31,
-   "texto": "Bate-Seba se inclinou com o rosto em terra, se prostrou diante do rei e disse: “Viva para sempre o rei Davi, meu senhor!”.",
+   "texto": "Bate-Seba se inclinou com o rosto em terra, se prostrou diante do rei e disse: “Viva para sempre o rei Davi, meu senhor!”",
    "notas": [],
    "referencias": []
   },
@@ -233,7 +233,7 @@
   {
    "capitulo": 1,
    "versiculo": 33,
-   "texto": "e o rei lhes disse: “Levem com vocês os servos do senhor de vocês, façam meu filho Salomão montar na minha própria mula e desçam com ele a Giom.",
+   "texto": "que lhes disse: “Levem com vocês os servos do senhor de vocês, façam meu filho Salomão montar na minha própria mula e desçam com ele a Giom.",
    "notas": [
     "Fonte ao lado de Jerusalém."
    ],
@@ -249,7 +249,7 @@
   {
    "capitulo": 1,
    "versiculo": 35,
-   "texto": "Subam atrás dele, e ele virá, se sentará no meu trono e será rei em meu lugar. Eu ordenei que ele seja líder sobre Israel e sobre Judá”.",
+   "texto": "Subam atrás dele, e ele virá, se sentará no meu trono e será rei em meu lugar. Foi a ele que designei para ser líder sobre Israel e sobre Judá”.",
    "notas": [],
    "referencias": []
   },
@@ -263,7 +263,7 @@
   {
    "capitulo": 1,
    "versiculo": 37,
-   "texto": "Como o SENHOR esteve com o rei, meu senhor, assim esteja com Salomão e faça o trono dele maior que o trono do rei Davi, meu senhor”.",
+   "texto": "Como o SENHOR esteve com o rei, meu senhor, assim esteja com Salomão e faça o trono dele maior que o do rei Davi, meu senhor”.",
    "notas": [],
    "referencias": []
   },
@@ -279,21 +279,21 @@
   {
    "capitulo": 1,
    "versiculo": 39,
-   "texto": "O sacerdote Zadoque pegou na tenda o chifre com o óleo e ungiu Salomão. Tocaram a trombeta, e todo o povo disse: “Viva o rei Salomão!”.",
+   "texto": "O sacerdote Zadoque pegou na tenda o chifre com o óleo e ungiu Salomão. Tocaram a trombeta, e todo o povo disse: “Viva o rei Salomão!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 40,
-   "texto": "Todo o povo subiu atrás dele, tocando flautas e festejando com grande alegria, a ponto de a terra se rachar com o barulho deles.",
+   "texto": "Todo o povo subiu atrás dele, tocando flautas e festejando com tanta alegria que a terra se rachava com o barulho.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 41,
-   "texto": "Adonias e todos os seus convidados ouviram isso quando acabavam de comer. Joabe ouviu o som da trombeta e perguntou: “Por que esse barulho na cidade agitada?”.",
+   "texto": "Adonias e todos os seus convidados ouviram isso quando acabavam de comer. Joabe ouviu o som da trombeta e perguntou: “Por que esse barulho de cidade em alvoroço?”",
    "notas": [],
    "referencias": []
   },
@@ -307,35 +307,35 @@
   {
    "capitulo": 1,
    "versiculo": 43,
-   "texto": "Jônatas respondeu a Adonias: “Pelo contrário! O rei Davi, nosso senhor, fez Salomão rei.",
+   "texto": "Jônatas respondeu: “Pelo contrário! O rei Davi, nosso senhor, fez Salomão rei.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 44,
-   "texto": "Com ele o rei enviou o sacerdote Zadoque, o profeta Natã, Benaia, filho de Joiada, os queretitas e os peletitas, e eles o fizeram montar na mula do rei.",
+   "texto": "Enviou com ele o sacerdote Zadoque, o profeta Natã, Benaia, filho de Joiada, os queretitas e os peletitas, que o fizeram montar na mula do rei.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 45,
-   "texto": "O sacerdote Zadoque e o profeta Natã o ungiram rei em Giom. Subiram de lá alegres, e a cidade está em alvoroço. Esse é o barulho que vocês ouviram.",
+   "texto": "Em Giom, o sacerdote Zadoque e o profeta Natã o ungiram rei. De lá subiram alegres, e a cidade está em alvoroço. É esse o barulho que vocês ouviram.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 46,
-   "texto": "E mais: Salomão já se sentou no trono do reino.",
+   "texto": "Além disso, Salomão já se sentou no trono do reino.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 47,
-   "texto": "E mais: os servos do rei foram abençoar o rei Davi, nosso senhor, e disseram: ‘Que Deus faça o nome de Salomão ainda melhor que o nome do rei e faça o trono dele maior que o trono do rei!’ E o rei se prostrou na cama.",
+   "texto": "Os servos do rei também foram abençoar o rei Davi, nosso senhor, e disseram: ‘Que Deus faça o nome de Salomão ainda melhor que o nome do rei e faça o trono dele maior que o trono do rei!’ O rei se prostrou na cama",
    "notas": [
     "A forma escrita no códice traz o seu Deus."
    ],
@@ -344,21 +344,21 @@
   {
    "capitulo": 1,
    "versiculo": 48,
-   "texto": "E mais: o rei disse assim: ‘Bendito seja o SENHOR, o Deus de Israel, que hoje deu alguém para se sentar no meu trono, e os meus olhos estão vendo isso!’”.",
+   "texto": "e disse assim: ‘Bendito seja o SENHOR, o Deus de Israel, que hoje deu alguém para se sentar no meu trono, e os meus olhos estão vendo isso!’”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 49,
-   "texto": "Todos os convidados de Adonias tremeram, se levantaram e foram embora, cada um pelo seu caminho.",
+   "texto": "Todos os convidados de Adonias se levantaram, tremendo, e foram embora, cada um pelo seu caminho.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 50,
-   "texto": "Adonias ficou com medo de Salomão, se levantou, foi e agarrou os chifres do altar.",
+   "texto": "Adonias, com medo de Salomão, se levantou e foi agarrar os chifres do altar.",
    "notas": [
     "As pontas nos quatro cantos do altar. Quem as agarrava pedia proteção."
    ],
@@ -381,7 +381,7 @@
   {
    "capitulo": 1,
    "versiculo": 53,
-   "texto": "O rei Salomão mandou que o fizessem descer do altar. Ele veio e se prostrou diante do rei Salomão, e Salomão lhe disse: “Vá para casa”.",
+   "texto": "O rei Salomão mandou que o fizessem descer do altar. Ele veio e se prostrou diante do rei, que lhe disse: “Vá para casa”.",
    "notas": [],
    "referencias": []
   },
@@ -404,7 +404,7 @@
   {
    "capitulo": 2,
    "versiculo": 3,
-   "texto": "Guarde o que o SENHOR, seu Deus, lhe confiou: ande nos caminhos dele e guarde os seus decretos, os seus mandamentos, as suas normas e os seus testemunhos, como está escrito na lei de Moisés, para que você tenha êxito em tudo o que fizer e por onde quer que vá,",
+   "texto": "Guarde o que o SENHOR, seu Deus, lhe confiou, andando nos caminhos dele e guardando os seus decretos, mandamentos, normas e testemunhos, como está escrito na lei de Moisés, para que você tenha êxito em tudo o que fizer e por onde quer que vá,",
    "notas": [],
    "referencias": []
   },
@@ -420,7 +420,7 @@
   {
    "capitulo": 2,
    "versiculo": 5,
-   "texto": "Você também sabe o que Joabe, filho de Zeruia, me fez, o que fez aos dois comandantes dos exércitos de Israel, Abner, filho de Ner, e Amasa, filho de Jéter. Ele os matou, derramando em tempo de paz o sangue da guerra, e pôs sangue de guerra no cinto que tinha na cintura e nas sandálias que tinha nos pés.",
+   "texto": "Você também sabe o que Joabe, filho de Zeruia, me fez, o que fez aos dois comandantes dos exércitos de Israel, Abner, filho de Ner, e Amasa, filho de Jéter. Ele os matou, derramando em tempo de paz o sangue da guerra, e com sangue de guerra manchou o cinto que tinha na cintura e as sandálias que tinha nos pés.",
    "notas": [],
    "referencias": [
     "2 Samuel 3:27; 20:9-10"
@@ -445,7 +445,7 @@
   {
    "capitulo": 2,
    "versiculo": 8,
-   "texto": "E com você está Simei, filho de Gera, o benjamita de Baurim. Ele me amaldiçoou com uma maldição terrível no dia em que eu ia para Maanaim. Mas desceu ao meu encontro no Jordão, e eu lhe jurei pelo SENHOR: ‘Não matarei você à espada’.",
+   "texto": "Está também com você Simei, filho de Gera, o benjamita de Baurim. Ele me amaldiçoou com uma maldição terrível no dia em que eu ia para Maanaim. Mas desceu ao meu encontro no Jordão, e eu lhe jurei pelo SENHOR: ‘Não matarei você à espada’.",
    "notas": [],
    "referencias": [
     "2 Samuel 16:5-13; 19:16-23"
@@ -468,7 +468,7 @@
   {
    "capitulo": 2,
    "versiculo": 11,
-   "texto": "O tempo que Davi reinou sobre Israel foi de quarenta anos: em Hebrom reinou sete anos, e em Jerusalém reinou trinta e três anos.",
+   "texto": "O tempo que Davi reinou sobre Israel foi de quarenta anos: sete em Hebrom e trinta e três em Jerusalém.",
    "notas": [],
    "referencias": []
   },
@@ -482,28 +482,28 @@
   {
    "capitulo": 2,
    "versiculo": 13,
-   "texto": "Adonias, filho de Hagite, foi falar com Bate-Seba, mãe de Salomão. Ela perguntou: “Você vem em paz?”. Ele respondeu: “Em paz”.",
+   "texto": "Adonias, filho de Hagite, foi falar com Bate-Seba, mãe de Salomão. Ela perguntou: “Você vem em paz?” “Em paz”, respondeu ele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 14,
-   "texto": "E disse: “Tenho uma palavra a lhe dizer”. Ela respondeu: “Fale”.",
+   "texto": "E disse: “Tenho uma palavra a lhe dizer”. “Fale”, respondeu ela.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 15,
-   "texto": "Ele disse: “A senhora sabe que o reino era meu e que todo o Israel tinha voltado o rosto para mim, para que eu fosse rei. Mas o reino mudou de rumo e passou a meu irmão, porque da parte do SENHOR veio para ele.",
+   "texto": "Ele disse: “A senhora sabe que o reino era meu e que todo o Israel tinha voltado o rosto para mim, para que eu fosse rei. Mas o reino mudou de rumo e passou a meu irmão, porque da parte do SENHOR era dele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 16,
-   "texto": "Agora lhe faço um só pedido. Não me diga não”. Ela respondeu: “Fale”.",
+   "texto": "Agora lhe faço um só pedido. Não me diga não”. “Fale”, respondeu ela.",
    "notas": [],
    "referencias": []
   },
@@ -524,35 +524,35 @@
   {
    "capitulo": 2,
    "versiculo": 19,
-   "texto": "Bate-Seba foi ao rei Salomão para lhe falar por Adonias. O rei se levantou para recebê-la, se prostrou diante dela e se sentou no seu trono. Mandou pôr um trono para a mãe do rei, e ela se sentou à direita dele.",
+   "texto": "Bate-Seba foi ao rei Salomão para lhe falar por Adonias. O rei se levantou para recebê-la, prostrou-se diante dela e se sentou no trono. Mandou pôr um trono para a mãe, e ela se sentou à direita dele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 20,
-   "texto": "Ela disse: “Eu lhe faço um só pedido, um pequeno pedido. Não me diga não”. O rei lhe respondeu: “Peça, minha mãe, porque não lhe direi não”.",
+   "texto": "Ela disse: “Eu lhe faço um só pedido, e pequeno. Não me diga não”. “Peça, minha mãe”, respondeu o rei, “porque não lhe direi não”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 21,
-   "texto": "Ela disse: “Que Abisague, a sunamita, seja dada por mulher a Adonias, seu irmão”.",
+   "texto": "“Que Abisague, a sunamita, seja dada por mulher a Adonias, seu irmão”, disse ela.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 22,
-   "texto": "O rei Salomão respondeu a sua mãe: “Por que a senhora pede Abisague, a sunamita, para Adonias? Peça para ele o reino, porque ele é meu irmão mais velho! Peça para ele, para o sacerdote Abiatar e para Joabe, filho de Zeruia!”.",
+   "texto": "O rei Salomão respondeu a sua mãe: “Por que a senhora pede Abisague, a sunamita, para Adonias? Peça para ele o reino, porque é meu irmão mais velho! Para ele, para o sacerdote Abiatar e para Joabe, filho de Zeruia!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 23,
-   "texto": "E o rei Salomão jurou pelo SENHOR: “Que Deus me castigue, e com todo o rigor, se não foi contra a própria vida que Adonias falou isso!",
+   "texto": "E jurou pelo SENHOR: “Que Deus me castigue, e com todo o rigor, se Adonias não falou isso à custa da própria vida!",
    "notas": [
     "Hebr.: Assim me faça Deus, e assim acrescente."
    ],
@@ -561,7 +561,7 @@
   {
    "capitulo": 2,
    "versiculo": 24,
-   "texto": "Agora, tão certo como vive o SENHOR, que me firmou, me fez sentar no trono de Davi, meu pai, e fez para mim uma casa, como tinha dito, hoje mesmo Adonias será morto!”.",
+   "texto": "Agora, tão certo como vive o SENHOR, que me firmou, me fez sentar no trono de Davi, meu pai, e fez para mim uma casa, como tinha dito, hoje mesmo Adonias será morto!”",
    "notas": [
     "Isto é, uma família de reis."
    ],
@@ -593,7 +593,7 @@
   {
    "capitulo": 2,
    "versiculo": 28,
-   "texto": "A notícia chegou a Joabe, pois Joabe tinha ficado do lado de Adonias, embora não tivesse ficado do lado de Absalão. Então Joabe fugiu para a tenda do SENHOR e agarrou os chifres do altar.",
+   "texto": "A notícia chegou a Joabe, que tinha apoiado Adonias, embora não tivesse apoiado Absalão. Então Joabe fugiu para a tenda do SENHOR e agarrou os chifres do altar.",
    "notas": [],
    "referencias": []
   },
@@ -609,28 +609,28 @@
   {
    "capitulo": 2,
    "versiculo": 30,
-   "texto": "Benaia entrou na tenda do SENHOR e disse a Joabe: “Assim diz o rei: ‘Saia!’”. Ele respondeu: “Não! Vou morrer aqui”. Benaia levou a resposta ao rei: “Assim falou Joabe, e assim ele me respondeu”.",
+   "texto": "Benaia entrou na tenda do SENHOR e disse a Joabe: “Assim diz o rei: ‘Saia!’” “Não!”, respondeu ele. “Vou morrer aqui”. Benaia levou a resposta ao rei: “Assim falou Joabe, e assim me respondeu”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 31,
-   "texto": "O rei lhe disse: “Faça como ele falou: golpeie-o e sepulte-o. Tire de mim e da casa de meu pai o sangue que Joabe derramou sem causa.",
+   "texto": "O rei lhe disse: “Faça como ele falou, golpeie-o e sepulte-o. Tire de mim e da casa de meu pai o sangue que Joabe derramou sem causa.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 32,
-   "texto": "O SENHOR fará o sangue de Joabe voltar sobre a própria cabeça dele, porque ele golpeou dois homens mais justos e melhores do que ele e os matou à espada, sem que Davi, meu pai, soubesse: Abner, filho de Ner, comandante do exército de Israel, e Amasa, filho de Jéter, comandante do exército de Judá.",
+   "texto": "O SENHOR fará o sangue de Joabe voltar sobre a própria cabeça dele, porque, sem que Davi, meu pai, soubesse, golpeou e matou à espada dois homens mais justos e melhores do que ele: Abner, filho de Ner, comandante do exército de Israel, e Amasa, filho de Jéter, comandante do exército de Judá.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 33,
-   "texto": "O sangue deles voltará sobre a cabeça de Joabe e sobre a cabeça da sua descendência para sempre. Mas para Davi, para a sua descendência, para a sua casa e para o seu trono haverá paz para sempre, da parte do SENHOR”.",
+   "texto": "O sangue deles voltará sobre a cabeça de Joabe e da sua descendência para sempre. Mas para Davi, sua descendência, sua casa e seu trono haverá paz para sempre, da parte do SENHOR”.",
    "notas": [],
    "referencias": []
   },
@@ -644,7 +644,7 @@
   {
    "capitulo": 2,
    "versiculo": 35,
-   "texto": "No lugar dele, o rei pôs Benaia, filho de Joiada, no comando do exército; e, no lugar de Abiatar, o rei pôs o sacerdote Zadoque.",
+   "texto": "No lugar dele, o rei pôs Benaia, filho de Joiada, no comando do exército e, no lugar de Abiatar, o sacerdote Zadoque.",
    "notas": [],
    "referencias": []
   },
@@ -665,7 +665,7 @@
   {
    "capitulo": 2,
    "versiculo": 38,
-   "texto": "Simei respondeu ao rei: “É boa essa palavra. Como falou o rei, meu senhor, assim fará este seu servo”. E Simei morou em Jerusalém por muitos dias.",
+   "texto": "Simei respondeu: “Está bem. Este seu servo fará como o rei, meu senhor, falou”. E morou em Jerusalém por muitos dias.",
    "notas": [],
    "referencias": []
   },
@@ -679,35 +679,35 @@
   {
    "capitulo": 2,
    "versiculo": 40,
-   "texto": "Simei se levantou, selou o seu jumento e foi a Gate, a Aquis, para procurar os seus escravos. Foi e trouxe de Gate os seus escravos.",
+   "texto": "Ele se levantou, selou o jumento e foi a Gate, até Aquis, para procurá-los, e de lá os trouxe de volta.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 41,
-   "texto": "Contaram a Salomão que Simei tinha ido de Jerusalém a Gate e tinha voltado.",
+   "texto": "Contaram a Salomão que Simei tinha ido de Jerusalém a Gate e voltado.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 42,
-   "texto": "O rei mandou chamar Simei e lhe disse: “Eu não fiz você jurar pelo SENHOR e não o adverti: ‘No dia em que você sair e for a qualquer lugar, saiba que com certeza morrerá’? E você me disse: ‘É boa essa palavra. Eu ouvi’.",
+   "texto": "O rei mandou chamá-lo e lhe disse: “Eu não fiz você jurar pelo SENHOR e não o adverti: ‘No dia em que você sair e for a qualquer lugar, saiba que com certeza morrerá’? E você me disse: ‘Está bem. Eu ouvi’.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 43,
-   "texto": "Por que, então, não guardou o juramento do SENHOR e a ordem que lhe dei?”.",
+   "texto": "Por que, então, não guardou o juramento do SENHOR e a ordem que lhe dei?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 44,
-   "texto": "E o rei disse a Simei: “Você sabe, e o seu coração sabe, todo o mal que você fez a Davi, meu pai. O SENHOR fará esse seu mal voltar sobre a sua cabeça.",
+   "texto": "E disse mais: “Você sabe, e o seu coração sabe, todo o mal que fez a Davi, meu pai. O SENHOR fará esse mal voltar sobre a sua cabeça.",
    "notas": [],
    "referencias": []
   },
@@ -728,7 +728,7 @@
   {
    "capitulo": 3,
    "versiculo": 1,
-   "texto": "Salomão se aliou por casamento ao faraó, rei do Egito. Casou com a filha do faraó e a levou para a Cidade de Davi, até acabar de construir a sua própria casa, a casa do SENHOR e a muralha em volta de Jerusalém.",
+   "texto": "Salomão se aliou por casamento ao faraó, rei do Egito. Casou com a filha dele e a levou para a Cidade de Davi, até terminar a construção da sua própria casa, da casa do SENHOR e da muralha em volta de Jerusalém.",
    "notas": [],
    "referencias": []
   },
@@ -749,14 +749,14 @@
   {
    "capitulo": 3,
    "versiculo": 4,
-   "texto": "O rei foi a Gibeão para sacrificar ali, porque aquele era o lugar alto mais importante. Mil holocaustos Salomão oferecia sobre aquele altar.",
+   "texto": "O rei foi a Gibeão para sacrificar ali, porque aquele era o lugar alto mais importante. Sobre aquele altar Salomão oferecia mil holocaustos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 5,
-   "texto": "Em Gibeão, o SENHOR apareceu a Salomão num sonho, de noite. Deus disse: “Peça o que você quer que eu lhe dê”.",
+   "texto": "Em Gibeão, num sonho, de noite, o SENHOR apareceu a Salomão. “Peça o que você quer que eu lhe dê”, disse Deus.",
    "notas": [],
    "referencias": []
   },
@@ -786,7 +786,7 @@
   {
    "capitulo": 3,
    "versiculo": 9,
-   "texto": "Dá ao teu servo um coração que saiba ouvir, para julgar o teu povo e discernir entre o bem e o mal. Pois quem poderia julgar este teu povo tão grande?”.",
+   "texto": "Dá ao teu servo um coração que saiba ouvir, para julgar o teu povo e discernir entre o bem e o mal, pois quem poderia julgar este teu povo tão grande?”",
    "notas": [
     "Hebr.: um coração que ouve. Em hebraico, o coração é também o lugar do pensamento."
    ],
@@ -802,21 +802,21 @@
   {
    "capitulo": 3,
    "versiculo": 11,
-   "texto": "E Deus lhe disse: “Porque você pediu isso, e não pediu para si vida longa, nem pediu para si riqueza, nem pediu a vida dos seus inimigos, mas pediu para si discernimento para ouvir e fazer justiça,",
+   "texto": "E Deus lhe disse: “Porque você pediu isso, e não pediu para si vida longa, nem riqueza, nem a vida dos seus inimigos, mas pediu discernimento para ouvir e fazer justiça,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 12,
-   "texto": "eu faço conforme as suas palavras. Dou a você um coração sábio e capaz de discernir, de modo que antes de você não houve ninguém como você, e depois de você não se levantará ninguém como você.",
+   "texto": "eu faço conforme as suas palavras. Dou a você um coração sábio e capaz de discernir, de modo que não houve ninguém como você antes, nem se levantará depois.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 13,
-   "texto": "E também lhe dou o que você não pediu: riqueza e glória, de modo que entre os reis não haverá ninguém como você, em todos os seus dias.",
+   "texto": "E também lhe dou o que você não pediu, riqueza e glória, de modo que entre os reis não haverá ninguém como você, em todos os seus dias.",
    "notas": [],
    "referencias": []
   },
@@ -830,7 +830,7 @@
   {
    "capitulo": 3,
    "versiculo": 15,
-   "texto": "Salomão acordou: era um sonho. Ele foi a Jerusalém e ficou de pé diante da arca da aliança do Senhor. Ofereceu holocaustos e sacrifícios de comunhão e deu um banquete a todos os seus servos.",
+   "texto": "Salomão acordou e viu que era um sonho. Ele foi a Jerusalém, ficou de pé diante da arca da aliança do Senhor, ofereceu holocaustos e sacrifícios de comunhão e deu um banquete a todos os seus servos.",
    "notas": [],
    "referencias": []
   },
@@ -844,14 +844,14 @@
   {
    "capitulo": 3,
    "versiculo": 17,
-   "texto": "Uma das mulheres disse: “Perdão, meu senhor! Eu e esta mulher moramos na mesma casa, e eu dei à luz ali, com ela em casa.",
+   "texto": "Uma delas disse: “Perdão, meu senhor! Eu e esta mulher moramos na mesma casa, e eu dei à luz ali, com ela em casa.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 18,
-   "texto": "No terceiro dia depois do meu parto, esta mulher também deu à luz. Nós estávamos juntas; não havia nenhum estranho conosco na casa, só nós duas.",
+   "texto": "No terceiro dia depois do meu parto, esta mulher também deu à luz. Estávamos juntas, sem nenhum estranho na casa, só nós duas.",
    "notas": [],
    "referencias": []
   },
@@ -865,49 +865,49 @@
   {
    "capitulo": 3,
    "versiculo": 20,
-   "texto": "No meio da noite, enquanto esta sua serva dormia, ela se levantou, tirou o meu filho do meu lado e o deitou nos braços dela; e o filho dela, morto, ela deitou nos meus braços.",
+   "texto": "No meio da noite, enquanto esta sua serva dormia, ela se levantou, tirou o meu filho do meu lado e o deitou nos braços dela; e nos meus deitou o filho dela, morto.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 21,
-   "texto": "De manhã, eu me levantei para amamentar o meu filho e vi que estava morto. Mas, quando clareou, olhei bem para ele e vi que não era o filho que eu tinha dado à luz”.",
+   "texto": "De manhã, eu me levantei para amamentar o meu filho, e ele estava morto. Mas, quando clareou, olhei bem e vi que não era o filho que eu tinha dado à luz”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 22,
-   "texto": "A outra mulher disse: “Não! O meu filho é o vivo, e o seu filho é o morto”. Mas a primeira dizia: “Não! O seu filho é o morto, e o meu filho é o vivo”. E assim falavam diante do rei.",
+   "texto": "A outra mulher disse: “Não! O meu filho é o vivo, e o seu é o morto”. Mas a primeira dizia: “Não! O seu é o morto, e o meu é o vivo”. E assim falavam diante do rei.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 23,
-   "texto": "O rei disse: “Esta diz: ‘Este é o meu filho, o vivo, e o seu filho é o morto’. E aquela diz: ‘Não! O seu filho é o morto, e o meu filho é o vivo’”.",
+   "texto": "O rei disse: “Esta diz: ‘Este é o meu filho, o vivo, e o seu é o morto’. E aquela diz: ‘Não! O seu é o morto, e o meu é o vivo’”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 24,
-   "texto": "E o rei disse: “Tragam-me uma espada”. Levaram a espada à presença do rei,",
+   "texto": "E ordenou: “Tragam-me uma espada”. Levaram a espada à presença do rei,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 25,
-   "texto": "e o rei disse: “Cortem o menino vivo em dois e deem metade a uma e metade à outra”.",
+   "texto": "que disse: “Cortem o menino vivo em dois e deem metade a uma e metade à outra”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 26,
-   "texto": "A mulher que era mãe do menino vivo falou ao rei, porque a compaixão pelo filho ardia dentro dela. Ela disse: “Perdão, meu senhor! Deem a ela a criança viva! Não a matem de modo nenhum!”. Mas a outra dizia: “Não será nem minha nem sua. Cortem!”",
+   "texto": "A mãe do menino vivo falou ao rei, porque a compaixão pelo filho ardia dentro dela: “Perdão, meu senhor! Deem a ela a criança viva! Não a matem de modo nenhum!” Mas a outra dizia: “Não será nem minha nem sua. Cortem!”",
    "notas": [],
    "referencias": []
   },
@@ -930,7 +930,7 @@
   {
    "capitulo": 4,
    "versiculo": 1,
-   "texto": "O rei Salomão era rei sobre todo o Israel.",
+   "texto": "O rei Salomão reinava sobre todo o Israel.",
    "notas": [],
    "referencias": []
   },
@@ -974,7 +974,7 @@
   {
    "capitulo": 4,
    "versiculo": 7,
-   "texto": "Salomão tinha doze intendentes sobre todo o Israel. Eles sustentavam o rei e a sua casa; a cada um cabia esse sustento durante um mês por ano.",
+   "texto": "Salomão tinha doze intendentes sobre todo o Israel, que sustentavam o rei e a sua casa. A cada um cabia esse sustento durante um mês por ano.",
    "notas": [],
    "referencias": []
   },
@@ -1095,7 +1095,7 @@
   {
    "capitulo": 4,
    "versiculo": 23,
-   "texto": "dez bois cevados, vinte bois de pasto e cem ovelhas, além de veados, gazelas, corços e aves cevadas.",
+   "texto": "dez bois cevados, vinte bois de pasto e cem ovelhas, além de veados, gazelas, corços e aves cevadas,",
    "notas": [
     "O tipo de ave é incerto."
    ],
@@ -1104,7 +1104,7 @@
   {
    "capitulo": 4,
    "versiculo": 24,
-   "texto": "Pois ele governava toda a região a oeste do Rio, de Tifsa até Gaza, sobre todos os reis a oeste do Rio, e tinha paz por todos os lados ao redor.",
+   "texto": "porque ele governava toda a região a oeste do Rio, de Tifsa até Gaza, e todos os reis dali, e tinha paz por todos os lados.",
    "notas": [
     "Hebr.: do outro lado do Rio, para quem olha do leste."
    ],
@@ -1113,7 +1113,7 @@
   {
    "capitulo": 4,
    "versiculo": 25,
-   "texto": "Judá e Israel moravam em segurança, cada um debaixo da sua videira e debaixo da sua figueira, de Dã a Berseba, todos os dias de Salomão.",
+   "texto": "Judá e Israel moravam em segurança, de Dã a Berseba, cada um debaixo da sua videira e da sua figueira, todos os dias de Salomão.",
    "notas": [],
    "referencias": []
   },
@@ -1129,14 +1129,14 @@
   {
    "capitulo": 4,
    "versiculo": 27,
-   "texto": "Aqueles intendentes, cada um no seu mês, sustentavam o rei Salomão e todos os que vinham à mesa do rei Salomão. Não deixavam faltar nada.",
+   "texto": "Aqueles intendentes, cada um no seu mês, sustentavam o rei Salomão e todos os que vinham à sua mesa, sem deixar faltar nada.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 28,
-   "texto": "Traziam também a cevada e a palha para os cavalos e para os animais velozes ao lugar onde fosse preciso, cada um conforme a sua obrigação.",
+   "texto": "Cada um conforme a sua obrigação, levavam também a cevada e a palha para os cavalos e os animais velozes ao lugar onde fosse preciso.",
    "notas": [],
    "referencias": []
   },
@@ -1152,7 +1152,7 @@
   {
    "capitulo": 4,
    "versiculo": 30,
-   "texto": "A sabedoria de Salomão era maior que a sabedoria de todos os povos do leste e que toda a sabedoria do Egito.",
+   "texto": "A sabedoria de Salomão era maior que a de todos os povos do leste e que toda a sabedoria do Egito.",
    "notas": [],
    "referencias": []
   },
@@ -1173,21 +1173,21 @@
   {
    "capitulo": 4,
    "versiculo": 33,
-   "texto": "Falou das árvores, desde o cedro que está no Líbano até o hissopo que brota no muro. Falou dos animais, das aves, dos bichos que rastejam e dos peixes.",
+   "texto": "Falou das árvores, desde o cedro que está no Líbano até o hissopo que brota no muro, e também dos animais, das aves, dos bichos que rastejam e dos peixes.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 34,
-   "texto": "De todos os povos vinha gente para ouvir a sabedoria de Salomão, da parte de todos os reis da terra que tinham ouvido falar da sua sabedoria.",
+   "texto": "De todos os povos vinha gente para ouvir a sabedoria de Salomão, da parte de todos os reis da terra que tinham ouvido falar dela.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 1,
-   "texto": "Hirão, rei de Tiro, enviou os seus servos a Salomão, porque ouviu que o tinham ungido rei no lugar de seu pai; pois Hirão sempre tinha sido amigo de Davi.",
+   "texto": "Hirão, rei de Tiro, sempre tinha sido amigo de Davi. Por isso, quando soube que Salomão fora ungido rei no lugar do pai, mandou os seus servos até ele.",
    "notas": [
     "No hebraico, 5:1-18 é 5:15-32."
    ],
@@ -1196,14 +1196,14 @@
   {
    "capitulo": 5,
    "versiculo": 2,
-   "texto": "E Salomão mandou dizer a Hirão:",
+   "texto": "E Salomão lhe enviou esta mensagem:",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 3,
-   "texto": "“Você sabe que Davi, meu pai, não pôde construir uma casa para o nome do SENHOR, seu Deus, por causa da guerra com que os inimigos o cercaram, até que o SENHOR os pôs debaixo da planta dos meus pés.",
+   "texto": "“Você sabe que Davi, meu pai, não pôde construir uma casa para o nome do SENHOR, seu Deus, por causa das guerras que os inimigos lhe moviam de todos os lados, até que o SENHOR os pôs debaixo dos meus pés.",
    "notas": [
     "A forma escrita no códice traz dos pés dele."
    ],
@@ -1212,14 +1212,14 @@
   {
    "capitulo": 5,
    "versiculo": 4,
-   "texto": "Mas agora o SENHOR, meu Deus, me deu descanso por todos os lados: não há adversário nem desgraça.",
+   "texto": "Mas agora o SENHOR, meu Deus, me deu descanso ao redor, e não há adversário nem desgraça.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 5,
-   "texto": "E eu pretendo construir uma casa para o nome do SENHOR, meu Deus, como o SENHOR disse a Davi, meu pai: ‘Seu filho, que porei no seu trono em seu lugar, é ele que construirá a casa para o meu nome’.",
+   "texto": "Pretendo, então, construir uma casa para o nome do SENHOR, meu Deus, como ele disse a Davi, meu pai: ‘O seu filho, que porei no trono em seu lugar, é quem construirá a casa para o meu nome’.",
    "notas": [],
    "referencias": [
     "2 Samuel 7:12-13"
@@ -1228,42 +1228,42 @@
   {
    "capitulo": 5,
    "versiculo": 6,
-   "texto": "Agora, mande cortar para mim cedros do Líbano. Os meus servos estarão com os seus servos, e eu lhe pagarei pelos seus servos o salário que você disser. Pois você sabe que entre nós não há ninguém que saiba cortar madeira como os sidônios”.",
+   "texto": "Agora, mande cortar para mim cedros do Líbano. Os meus servos trabalharão com os seus, e eu pagarei a você, pelo serviço deles, o que você disser, pois sabe que não há entre nós quem saiba cortar madeira como os sidônios”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 7,
-   "texto": "Quando Hirão ouviu as palavras de Salomão, se alegrou muito e disse: “Bendito seja hoje o SENHOR, que deu a Davi um filho sábio sobre este povo numeroso!”.",
+   "texto": "Hirão ficou muito alegre quando ouviu as palavras de Salomão e disse: “Bendito seja hoje o SENHOR, que deu a Davi um filho sábio à frente deste povo numeroso!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 8,
-   "texto": "E Hirão mandou dizer a Salomão: “Ouvi a mensagem que você me mandou. Eu farei tudo o que você deseja quanto à madeira de cedro e à madeira de cipreste.",
+   "texto": "E mandou dizer a Salomão: “Recebi a sua mensagem e farei tudo o que você deseja quanto à madeira de cedro e de cipreste.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 9,
-   "texto": "Os meus servos a levarão do Líbano para o mar, e eu a farei seguir pelo mar em jangadas até o lugar que você me indicar. Ali mandarei desmanchar as jangadas, e você levará a madeira. E você fará o que eu desejo, dando alimento para a minha casa”.",
+   "texto": "Os meus servos vão levá-la do Líbano até o mar, e de lá eu a mandarei em jangadas até o lugar que você indicar. Ali as jangadas serão desmanchadas, e você receberá a madeira. De sua parte, você atenderá ao meu desejo, fornecendo alimento para a minha casa”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 10,
-   "texto": "Hirão dava a Salomão madeira de cedro e madeira de cipreste, tudo o que ele desejava.",
+   "texto": "Assim Hirão fornecia a Salomão toda a madeira de cedro e de cipreste que ele desejava,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 11,
-   "texto": "E Salomão dava a Hirão vinte mil coros de trigo, como alimento para a casa dele, e vinte coros de azeite de olivas batidas. Era isso que Salomão dava a Hirão, ano após ano.",
+   "texto": "e Salomão lhe dava, ano após ano, vinte mil coros de trigo, para o sustento da casa dele, e vinte coros de azeite de olivas batidas.",
    "notas": [],
    "referencias": []
   },
@@ -1277,42 +1277,42 @@
   {
    "capitulo": 5,
    "versiculo": 13,
-   "texto": "O rei Salomão convocou gente de todo o Israel para trabalhos forçados; foram convocados trinta mil homens.",
+   "texto": "O rei Salomão convocou trinta mil homens de todo o Israel para trabalhos forçados.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 14,
-   "texto": "Ele os mandava ao Líbano em turnos, dez mil por mês: ficavam um mês no Líbano e dois meses em casa. Adonirão chefiava os trabalhos forçados.",
+   "texto": "Ele os mandava ao Líbano em turnos de dez mil por mês, e cada turno passava um mês lá e dois em casa. O chefe desses trabalhos era Adonirão.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 15,
-   "texto": "Salomão tinha setenta mil carregadores e oitenta mil cortadores de pedra na montanha,",
+   "texto": "Salomão tinha também setenta mil carregadores e oitenta mil cortadores de pedra na montanha,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 16,
-   "texto": "além dos chefes dos encarregados das obras de Salomão: três mil e trezentos, que comandavam o povo que fazia o trabalho.",
+   "texto": "além dos três mil e trezentos chefes que dirigiam as obras e comandavam os trabalhadores.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 17,
-   "texto": "O rei mandou extrair pedras grandes, pedras valiosas, para pôr os alicerces da casa com pedras lavradas.",
+   "texto": "Por ordem do rei, foram extraídas pedras grandes e valiosas, para fazer os alicerces da casa com pedra lavrada.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 18,
-   "texto": "Os construtores de Salomão, os construtores de Hirão e os homens de Gebal cortaram e prepararam a madeira e as pedras para construir a casa.",
+   "texto": "Os construtores de Salomão e os de Hirão, junto com os homens de Gebal, fizeram o corte e prepararam a madeira e as pedras para construir a casa.",
    "notas": [
     "Cidade fenícia, também chamada Biblos."
    ],
@@ -1330,7 +1330,7 @@
   {
    "capitulo": 6,
    "versiculo": 2,
-   "texto": "A casa que o rei Salomão construiu para o SENHOR tinha sessenta côvados de comprimento, vinte de largura e trinta côvados de altura.",
+   "texto": "A casa que o rei Salomão construiu para o SENHOR tinha sessenta côvados de comprimento, vinte de largura e trinta de altura.",
    "notas": [
     "O côvado media cerca de 45 centímetros."
    ],
@@ -1339,7 +1339,7 @@
   {
    "capitulo": 6,
    "versiculo": 3,
-   "texto": "O pórtico, em frente ao salão principal da casa, tinha vinte côvados de comprimento, acompanhando a largura da casa, e dez côvados de largura, à frente da casa.",
+   "texto": "O pórtico, em frente ao salão principal, tinha vinte côvados de comprimento, acompanhando a largura da casa, e dez de largura, à frente dela.",
    "notas": [],
    "referencias": []
   },
@@ -1355,7 +1355,7 @@
   {
    "capitulo": 6,
    "versiculo": 5,
-   "texto": "Junto à parede da casa, construiu um anexo que rodeava as paredes da casa, em volta do salão principal e do santuário interno, e fez salas laterais em toda a volta.",
+   "texto": "Junto às paredes da casa, construiu um anexo que rodeava o salão principal e o santuário interno, e fez salas laterais em toda a volta.",
    "notas": [
     "A sala mais ao fundo da casa, o Lugar Santíssimo (6:16)."
    ],
@@ -1364,7 +1364,7 @@
   {
    "capitulo": 6,
    "versiculo": 6,
-   "texto": "O andar de baixo do anexo tinha cinco côvados de largura, o do meio tinha seis côvados de largura, e o terceiro tinha sete côvados de largura. Pois, do lado de fora, ele fez recuos nas paredes, em toda a volta da casa, para não prender nada nelas.",
+   "texto": "No anexo, a largura do andar de baixo era de cinco côvados, a do andar do meio, de seis, e a do terceiro, de sete. É que ele fez recuos do lado de fora das paredes, em toda a volta da casa, para não prender nada nelas.",
    "notas": [
     "Provavelmente a parede ficava mais fina a cada andar, e as vigas do anexo se apoiavam nesses degraus."
    ],
@@ -1373,14 +1373,14 @@
   {
    "capitulo": 6,
    "versiculo": 7,
-   "texto": "Na construção da casa, usaram pedras já prontas da pedreira. Nem martelo, nem machado, nem ferramenta alguma de ferro se ouviu na casa enquanto era construída.",
+   "texto": "Na construção, usaram pedras já prontas da pedreira, e enquanto a casa era construída não se ouviu nela martelo, nem machado, nem ferramenta alguma de ferro.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 8,
-   "texto": "A entrada da sala lateral do meio ficava no lado direito da casa. Por escadas em caracol se subia ao andar do meio, e do meio ao terceiro.",
+   "texto": "A entrada da sala lateral do meio ficava no lado direito da casa. Por escadas em caracol se subia ao andar do meio, e dele ao terceiro.",
    "notas": [
     "Algumas traduções antigas trazem de baixo.",
     "O sentido da palavra hebraica é incerto."
@@ -1390,14 +1390,14 @@
   {
    "capitulo": 6,
    "versiculo": 9,
-   "texto": "Ele construiu a casa e a terminou, e a cobriu com vigas e fileiras de tábuas de cedro.",
+   "texto": "Ele terminou de construir a casa e a cobriu com vigas e fileiras de tábuas de cedro.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 10,
-   "texto": "Construiu o anexo ao longo de toda a casa, com cinco côvados de altura, preso à casa com madeira de cedro.",
+   "texto": "O anexo, construído ao longo de toda a casa, tinha cinco côvados de altura e era preso a ela com madeira de cedro.",
    "notas": [],
    "referencias": []
   },
@@ -1411,7 +1411,7 @@
   {
    "capitulo": 6,
    "versiculo": 12,
-   "texto": "“Quanto a esta casa que você está construindo: se você andar nos meus decretos, cumprir as minhas normas e guardar todos os meus mandamentos, andando neles, cumprirei com você a palavra que falei a Davi, seu pai.",
+   "texto": "“Quanto a esta casa que você está construindo, se você andar nos meus decretos, cumprir as minhas normas e guardar todos os meus mandamentos, andando neles, cumprirei com você a palavra que falei a Davi, seu pai.",
    "notas": [],
    "referencias": []
   },
@@ -1425,21 +1425,21 @@
   {
    "capitulo": 6,
    "versiculo": 14,
-   "texto": "Salomão construiu a casa e a terminou.",
+   "texto": "Salomão terminou de construir a casa.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 15,
-   "texto": "Fez as paredes internas da casa com tábuas de cedro; do piso da casa até onde as paredes encontram o teto, revestiu tudo de madeira por dentro. E revestiu o piso da casa com tábuas de cipreste.",
+   "texto": "Fez as paredes internas com tábuas de cedro, revestindo tudo de madeira por dentro, do piso até onde as paredes encontram o teto, e cobriu o piso com tábuas de cipreste.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 16,
-   "texto": "Nos fundos da casa, construiu com tábuas de cedro um espaço de vinte côvados, do piso até o alto das paredes, e o fez, por dentro, para ser o santuário interno, o Lugar Santíssimo.",
+   "texto": "Nos fundos da casa, construiu com tábuas de cedro, do piso até o alto das paredes, um espaço de vinte côvados, e o preparou, por dentro, para ser o santuário interno, o Lugar Santíssimo.",
    "notas": [],
    "referencias": []
   },
@@ -1460,14 +1460,14 @@
   {
    "capitulo": 6,
    "versiculo": 19,
-   "texto": "Preparou o santuário interno dentro da casa, na parte mais interna, para pôr ali a arca da aliança do SENHOR.",
+   "texto": "Preparou o santuário interno na parte mais ao fundo da casa, para pôr ali a arca da aliança do SENHOR.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 20,
-   "texto": "O espaço do santuário interno tinha vinte côvados de comprimento, vinte côvados de largura e vinte côvados de altura. Ele o revestiu de ouro puro, e revestiu também o altar, que era de cedro.",
+   "texto": "O espaço do santuário interno era de vinte côvados no comprimento, vinte na largura e vinte na altura. Ele o revestiu de ouro puro, e também o altar, que era de cedro.",
    "notas": [
     "Ou: e revestiu o altar com cedro."
    ],
@@ -1476,14 +1476,14 @@
   {
    "capitulo": 6,
    "versiculo": 21,
-   "texto": "Salomão revestiu de ouro puro o interior da casa, estendeu correntes de ouro diante do santuário interno e o revestiu de ouro.",
+   "texto": "Salomão cobriu de ouro puro o interior da casa e estendeu correntes de ouro diante do santuário interno, que também revestiu de ouro.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 22,
-   "texto": "Revestiu de ouro a casa toda, até completá-la por inteiro. Também revestiu de ouro todo o altar que pertencia ao santuário interno.",
+   "texto": "Assim, a casa toda foi coberta de ouro, até ficar completa, e também todo o altar que pertencia ao santuário interno.",
    "notas": [],
    "referencias": []
   },
@@ -1499,28 +1499,28 @@
   {
    "capitulo": 6,
    "versiculo": 24,
-   "texto": "Uma asa do querubim tinha cinco côvados, e a outra asa do querubim tinha cinco côvados: dez côvados de uma ponta à outra das asas.",
+   "texto": "Cada asa do primeiro querubim tinha cinco côvados, num total de dez côvados de uma ponta à outra das asas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 25,
-   "texto": "O segundo querubim também tinha dez côvados. Os dois querubins tinham a mesma medida e a mesma forma.",
+   "texto": "O segundo querubim também tinha dez côvados. Os dois tinham a mesma medida e a mesma forma.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 26,
-   "texto": "A altura de um querubim era de dez côvados, e a do outro querubim também.",
+   "texto": "A altura de um era de dez côvados, e a do outro também.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 27,
-   "texto": "Ele pôs os querubins no meio da sala mais interna da casa. As asas dos querubins ficavam estendidas: a asa de um tocava uma parede, a asa do outro querubim tocava a outra parede, e no meio da sala as asas deles se tocavam, asa com asa.",
+   "texto": "Ele pôs os querubins no meio da sala mais interna da casa, com as asas estendidas. A asa de um tocava uma parede, a do outro tocava a outra parede, e no meio da sala as asas deles se tocavam, uma com a outra.",
    "notas": [],
    "referencias": []
   },
@@ -1557,7 +1557,7 @@
   {
    "capitulo": 6,
    "versiculo": 32,
-   "texto": "Nas duas portas de madeira de oliveira, entalhou figuras de querubins, palmeiras e flores abertas. Revestiu as portas de ouro e aplicou o ouro em lâminas finas sobre os querubins e sobre as palmeiras.",
+   "texto": "Nas duas portas de madeira de oliveira, entalhou figuras de querubins, palmeiras e flores abertas. Revestiu-as de ouro, aplicado em lâminas finas sobre os querubins e as palmeiras.",
    "notas": [],
    "referencias": []
   },
@@ -1571,7 +1571,7 @@
   {
    "capitulo": 6,
    "versiculo": 34,
-   "texto": "e duas portas de madeira de cipreste. As duas folhas de uma porta giravam, e as duas folhas da outra porta giravam.",
+   "texto": "e duas portas de madeira de cipreste. As duas folhas de uma porta giravam, e as duas folhas da outra também.",
    "notas": [
     "Leitura de algumas traduções antigas, como no começo da frase. Aqui o códice traz uma palavra parecida, cortinas."
    ],
@@ -1601,7 +1601,7 @@
   {
    "capitulo": 6,
    "versiculo": 38,
-   "texto": "E, no ano onze, no mês de bul, que é o oitavo mês, a casa ficou pronta em todas as suas partes e conforme todo o seu plano. Ele a construiu em sete anos.",
+   "texto": "No ano onze, no mês de bul, que é o oitavo mês, a casa ficou pronta em todas as suas partes e conforme todo o seu plano. Ele a construiu em sete anos.",
    "notas": [
     "Entre outubro e novembro."
    ],
@@ -1610,14 +1610,14 @@
   {
    "capitulo": 7,
    "versiculo": 1,
-   "texto": "A sua própria casa, Salomão a construiu em treze anos, e a terminou por completo.",
+   "texto": "Já a sua própria casa, Salomão levou treze anos para construir e terminar por completo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 2,
-   "texto": "Construiu a Casa da Floresta do Líbano, com cem côvados de comprimento, cinquenta côvados de largura e trinta côvados de altura, sobre quatro fileiras de colunas de cedro, com vigas de cedro por cima das colunas.",
+   "texto": "Construiu a Casa da Floresta do Líbano, com cem côvados de comprimento, cinquenta de largura e trinta de altura, apoiada em quatro fileiras de colunas de cedro, com vigas também de cedro por cima.",
    "notas": [
     "Nome dado, provavelmente, por causa das muitas colunas de cedro.",
     "O côvado media cerca de 45 centímetros."
@@ -1627,7 +1627,7 @@
   {
    "capitulo": 7,
    "versiculo": 3,
-   "texto": "Era coberta de cedro por cima das pranchas que se apoiavam nas colunas. Eram quarenta e cinco pranchas, quinze em cada fileira.",
+   "texto": "Era coberta de cedro por cima das pranchas que se apoiavam nas colunas, quarenta e cinco ao todo, quinze em cada fileira.",
    "notas": [
     "Ou: câmaras"
    ],
@@ -1650,7 +1650,7 @@
   {
    "capitulo": 7,
    "versiculo": 6,
-   "texto": "Fez o Pórtico das Colunas, com cinquenta côvados de comprimento e trinta côvados de largura. Na frente havia outro pórtico, com colunas e uma cobertura.",
+   "texto": "Fez o Pórtico das Colunas, com cinquenta côvados de comprimento e trinta de largura. Na frente havia outro pórtico, com colunas e uma cobertura.",
    "notas": [],
    "referencias": []
   },
@@ -1680,7 +1680,7 @@
   {
    "capitulo": 7,
    "versiculo": 10,
-   "texto": "O alicerce era de pedras valiosas, pedras grandes, umas de dez côvados e outras de oito côvados.",
+   "texto": "O alicerce era de pedras grandes e valiosas, umas de dez côvados e outras de oito.",
    "notas": [],
    "referencias": []
   },
@@ -1710,7 +1710,7 @@
   {
    "capitulo": 7,
    "versiculo": 14,
-   "texto": "Ele era filho de uma viúva da tribo de Naftali. O pai dele era de Tiro e trabalhava em bronze. Hirão era cheio de habilidade, entendimento e conhecimento para fazer todo tipo de trabalho em bronze. Ele se apresentou ao rei Salomão e fez para ele toda a obra.",
+   "texto": "Ele era filho de uma viúva da tribo de Naftali e de um homem de Tiro que trabalhava em bronze. Cheio de habilidade, entendimento e conhecimento para fazer todo tipo de trabalho com esse metal, Hirão se apresentou ao rei Salomão e fez para ele toda a obra.",
    "notas": [],
    "referencias": [
     "Êxodo 31:3"
@@ -1719,7 +1719,7 @@
   {
    "capitulo": 7,
    "versiculo": 15,
-   "texto": "Hirão moldou as duas colunas de bronze. Uma coluna tinha dezoito côvados de altura, e era preciso um fio de doze côvados para dar a volta na outra.",
+   "texto": "Hirão moldou as duas colunas de bronze. Uma tinha dezoito côvados de altura, e era preciso um fio de doze côvados para dar a volta na outra.",
    "notas": [
     "As duas tinham as mesmas medidas. Ver Jeremias 52:21."
    ],
@@ -1728,14 +1728,14 @@
   {
    "capitulo": 7,
    "versiculo": 16,
-   "texto": "Fez dois capitéis de bronze fundido para pôr no alto das colunas. Um capitel tinha cinco côvados de altura, e o outro capitel também tinha cinco côvados de altura.",
+   "texto": "Fez dois capitéis de bronze fundido para pôr no alto das colunas, cada um com cinco côvados de altura.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 17,
-   "texto": "Havia redes entrelaçadas e correntes trançadas para os capitéis que estavam no alto das colunas: sete para um capitel e sete para o outro.",
+   "texto": "Para os capitéis no alto das colunas havia redes entrelaçadas e correntes trançadas, sete para um e sete para o outro.",
    "notas": [
     "Vários detalhes dos versículos 17-20 são incertos em hebraico."
    ],
@@ -1744,7 +1744,7 @@
   {
    "capitulo": 7,
    "versiculo": 18,
-   "texto": "Ele fez as colunas com duas fileiras de romãs em volta, sobre cada rede, para cobrir os capitéis que estavam no alto das colunas. Fez o mesmo para o outro capitel.",
+   "texto": "Ele fez as colunas com duas fileiras de romãs em volta, sobre cada rede, para cobrir os capitéis que estavam no alto das colunas. Com o outro capitel fez o mesmo.",
    "notas": [
     "Leitura de outros manuscritos hebraicos. O Códice de Leningrado traz no alto das romãs."
    ],
@@ -1753,21 +1753,21 @@
   {
    "capitulo": 7,
    "versiculo": 19,
-   "texto": "Os capitéis que estavam no alto das colunas, no pórtico, tinham forma de lírio e mediam quatro côvados.",
+   "texto": "Os capitéis das colunas do pórtico tinham forma de lírio e mediam quatro côvados.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 20,
-   "texto": "Os capitéis sobre as duas colunas também ficavam em cima, junto da parte arredondada que estava ao lado da rede. As romãs eram duzentas, em fileiras, em volta do segundo capitel.",
+   "texto": "Nas duas colunas, os capitéis também ficavam em cima, junto da parte arredondada que estava ao lado da rede. Em volta do segundo havia duzentas romãs, em fileiras.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 21,
-   "texto": "Ele ergueu as colunas junto ao pórtico do salão principal. Ergueu a coluna do lado direito e lhe deu o nome de Jaquim. Ergueu a coluna do lado esquerdo e lhe deu o nome de Boaz.",
+   "texto": "Ele ergueu as colunas junto ao pórtico do salão principal. À do lado direito deu o nome de Jaquim, e à do lado esquerdo, o de Boaz.",
    "notas": [
     "Jaquim quer dizer “ele firma”; Boaz, provavelmente, “nele há força”."
    ],
@@ -1783,7 +1783,7 @@
   {
    "capitulo": 7,
    "versiculo": 23,
-   "texto": "Hirão fez o Mar de metal fundido, redondo, com dez côvados de uma borda à outra e cinco côvados de altura. Era preciso um cordão de trinta côvados para medir a sua volta.",
+   "texto": "Hirão fez o Mar de metal fundido, redondo, com dez côvados de uma borda à outra e cinco de altura. Era preciso um cordão de trinta côvados para medir a sua volta.",
    "notas": [
     "Um grande tanque de água."
    ],
@@ -1792,21 +1792,21 @@
   {
    "capitulo": 7,
    "versiculo": 24,
-   "texto": "Debaixo da borda, em toda a volta, havia enfeites em forma de cabaça, dez por côvado, que rodeavam o Mar. As duas fileiras de enfeites foram fundidas com ele, numa só peça.",
+   "texto": "Debaixo da borda, em toda a volta, o Mar era rodeado de enfeites em forma de cabaça, dez por côvado, em duas fileiras fundidas com ele, numa só peça.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 25,
-   "texto": "O Mar se apoiava sobre doze bois: três voltados para o norte, três voltados para o oeste, três voltados para o sul e três voltados para o leste. O Mar ficava em cima deles, e a parte traseira de todos eles ficava para dentro.",
+   "texto": "Doze bois o sustentavam, três de frente para o norte, três para o oeste, três para o sul e três para o leste. O Mar ficava em cima deles, e todos tinham a parte traseira para dentro.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 26,
-   "texto": "A grossura da parede do Mar era a largura da mão, e a sua borda era como a borda de um copo, como uma flor de lírio. Cabiam nele dois mil batos.",
+   "texto": "A grossura da parede era a largura da mão, e a borda era como a de um copo, como uma flor de lírio. Cabiam no Mar dois mil batos.",
    "notas": [
     "Cerca de 8 centímetros.",
     "Cerca de 44 mil litros. O bato equivalia a mais ou menos 22 litros."
@@ -1816,7 +1816,7 @@
   {
    "capitulo": 7,
    "versiculo": 27,
-   "texto": "Fez também dez suportes de bronze. Cada suporte tinha quatro côvados de comprimento, quatro côvados de largura e três côvados de altura.",
+   "texto": "Fez também dez suportes de bronze, cada um com quatro côvados de comprimento, quatro de largura e três de altura.",
    "notas": [
     "Espécie de carrinho com rodas, para levar as bacias de água (versículo 38)."
    ],
@@ -1825,7 +1825,7 @@
   {
    "capitulo": 7,
    "versiculo": 28,
-   "texto": "Os suportes eram feitos assim: tinham painéis, e os painéis ficavam entre as molduras.",
+   "texto": "Os suportes eram feitos assim: tinham painéis, que ficavam entre as molduras.",
    "notas": [
     "Vários detalhes dos versículos 28-36 são incertos em hebraico."
    ],
@@ -1834,14 +1834,14 @@
   {
    "capitulo": 7,
    "versiculo": 29,
-   "texto": "Nos painéis entre as molduras havia leões, bois e querubins. Nas molduras, na parte de cima, era do mesmo modo. Abaixo dos leões e dos bois havia grinaldas em relevo.",
+   "texto": "Nesses painéis havia leões, bois e querubins, e nas molduras, na parte de cima, também. Abaixo dos leões e dos bois havia grinaldas em relevo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 30,
-   "texto": "Cada suporte tinha quatro rodas de bronze, com eixos de bronze, e os seus quatro pés tinham apoios. Os apoios, fundidos, ficavam debaixo da bacia, com grinaldas ao lado de cada um.",
+   "texto": "Cada suporte tinha quatro rodas e eixos de bronze, e nos seus quatro pés havia apoios fundidos, que ficavam debaixo da bacia, com grinaldas ao lado de cada um.",
    "notas": [],
    "referencias": []
   },
@@ -1855,28 +1855,28 @@
   {
    "capitulo": 7,
    "versiculo": 32,
-   "texto": "As quatro rodas ficavam debaixo dos painéis, e os braços que prendiam as rodas estavam no suporte. Cada roda tinha um côvado e meio de altura.",
+   "texto": "As quatro rodas ficavam debaixo dos painéis, e os braços que as prendiam estavam no suporte. Cada uma tinha um côvado e meio de altura.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 33,
-   "texto": "As rodas eram feitas como as rodas de um carro de guerra. Os seus braços, os seus aros, os seus raios e os seus cubos eram todos de metal fundido.",
+   "texto": "Eram feitas como as rodas de um carro de guerra, e os seus braços, aros, raios e cubos eram todos de metal fundido.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 34,
-   "texto": "Havia quatro apoios nos quatro cantos de cada suporte. Os apoios formavam com o suporte uma só peça.",
+   "texto": "Nos quatro cantos de cada suporte havia quatro apoios, que formavam com ele uma só peça.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 35,
-   "texto": "No alto do suporte havia uma peça redonda, de meio côvado de altura. No alto do suporte, os seus braços e os seus painéis formavam com ele uma só peça.",
+   "texto": "No alto do suporte havia uma parte redonda, de meio côvado de altura. Ali também os braços e os painéis formavam com ele uma só peça.",
    "notas": [],
    "referencias": []
   },
@@ -1890,14 +1890,14 @@
   {
    "capitulo": 7,
    "versiculo": 37,
-   "texto": "Foi assim que ele fez os dez suportes: todos com a mesma fundição, a mesma medida e a mesma forma.",
+   "texto": "Foi assim que ele fez os dez suportes, todos com a mesma fundição, a mesma medida e a mesma forma.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 38,
-   "texto": "Fez dez bacias de bronze. Em cada bacia cabiam quarenta batos, e cada uma media quatro côvados. Havia uma bacia sobre cada um dos dez suportes.",
+   "texto": "Fez dez bacias de bronze, uma para cada um dos dez suportes. Em cada bacia cabiam quarenta batos, e cada uma media quatro côvados.",
    "notas": [
     "Cerca de 900 litros."
    ],
@@ -1906,28 +1906,28 @@
   {
    "capitulo": 7,
    "versiculo": 39,
-   "texto": "Pôs cinco suportes no lado direito da casa e cinco no lado esquerdo. O Mar, ele pôs no lado direito da casa, a sudeste.",
+   "texto": "Pôs cinco suportes no lado direito da casa e cinco no esquerdo. O Mar, ele pôs no lado direito, a sudeste.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 40,
-   "texto": "Hirão fez as bacias, as pás e as tigelas. Assim Hirão terminou todo o trabalho que fez para o rei Salomão na casa do SENHOR:",
+   "texto": "Hirão fez as bacias, as pás e as tigelas. Assim terminou todo o trabalho que fez para o rei Salomão na casa do SENHOR:",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 41,
-   "texto": "as duas colunas; os dois capitéis em forma de taça no alto das colunas; as duas redes para cobrir os dois capitéis em forma de taça no alto das colunas;",
+   "texto": "as duas colunas; os dois capitéis em forma de taça no alto das colunas; as duas redes para cobrir esses capitéis;",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 42,
-   "texto": "as quatrocentas romãs para as duas redes, com duas fileiras de romãs em cada rede, para cobrir os dois capitéis em forma de taça sobre as colunas;",
+   "texto": "as quatrocentas romãs para as duas redes, com duas fileiras em cada uma, para cobrir os dois capitéis em forma de taça sobre as colunas;",
    "notas": [],
    "referencias": []
   },
@@ -1941,7 +1941,7 @@
   {
    "capitulo": 7,
    "versiculo": 44,
-   "texto": "o Mar, um só; os doze bois debaixo do Mar;",
+   "texto": "o Mar, um só; os doze bois debaixo dele;",
    "notas": [],
    "referencias": []
   },
@@ -1964,7 +1964,7 @@
   {
    "capitulo": 7,
    "versiculo": 47,
-   "texto": "Salomão deixou todos os utensílios sem pesar, porque eram muitíssimos. O peso do bronze não foi calculado.",
+   "texto": "Salomão deixou todos os utensílios sem pesar, porque eram muitíssimos, e o peso do bronze não foi calculado.",
    "notas": [],
    "referencias": []
   },
@@ -1992,7 +1992,7 @@
   {
    "capitulo": 7,
    "versiculo": 51,
-   "texto": "Assim ficou completo todo o trabalho que o rei Salomão fez na casa do SENHOR. Então Salomão trouxe as coisas que Davi, seu pai, tinha consagrado: a prata, o ouro e os utensílios. E os pôs nos tesouros da casa do SENHOR.",
+   "texto": "Assim ficou completo todo o trabalho que o rei Salomão fez na casa do SENHOR. Então ele trouxe a prata, o ouro e os utensílios que Davi, seu pai, tinha consagrado e os pôs nos tesouros da casa do SENHOR.",
    "notas": [],
    "referencias": [
     "2 Samuel 8:11"
@@ -2025,35 +2025,35 @@
   {
    "capitulo": 8,
    "versiculo": 4,
-   "texto": "e levaram para cima a arca do SENHOR, a tenda do encontro e todos os utensílios sagrados que estavam na tenda. Foram os sacerdotes e os levitas que os levaram.",
+   "texto": "e, com os levitas, levaram para cima a arca do SENHOR, a tenda do encontro e todos os utensílios sagrados que estavam nela.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 5,
-   "texto": "O rei Salomão e toda a comunidade de Israel, que tinha se juntado a ele, estavam diante da arca, sacrificando ovelhas e bois. Eram tantos que não se podiam contar nem calcular.",
+   "texto": "O rei Salomão e toda a comunidade de Israel, que tinha se juntado a ele, estavam diante da arca, sacrificando tantas ovelhas e bois que não se podiam contar nem calcular.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 6,
-   "texto": "Os sacerdotes levaram a arca da aliança do SENHOR ao seu lugar, ao santuário interno da casa, ao Lugar Santíssimo, para debaixo das asas dos querubins.",
+   "texto": "Os sacerdotes levaram a arca da aliança do SENHOR ao seu lugar, ao santuário interno da casa, ao Lugar Santíssimo, para debaixo das asas dos querubins,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 7,
-   "texto": "Pois os querubins estendiam as asas sobre o lugar da arca e cobriam, por cima, a arca e as suas varas.",
+   "texto": "que as estendiam sobre o lugar da arca, cobrindo, por cima, a arca e as suas varas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 8,
-   "texto": "As varas eram tão compridas que as suas pontas se viam do Lugar Santo, em frente do santuário interno, mas não se viam do lado de fora. Elas estão ali até hoje.",
+   "texto": "As varas eram tão compridas que as pontas se viam do Lugar Santo, em frente do santuário interno, mas não do lado de fora. Elas estão ali até hoje.",
    "notas": [],
    "referencias": []
   },
@@ -2076,7 +2076,7 @@
   {
    "capitulo": 8,
    "versiculo": 11,
-   "texto": "Os sacerdotes não puderam ficar ali para servir, por causa da nuvem, porque a glória do SENHOR enchia a casa do SENHOR.",
+   "texto": "Os sacerdotes não puderam ficar ali para servir, por causa da nuvem, porque a glória do SENHOR enchia a casa.",
    "notas": [],
    "referencias": [
     "Êxodo 40:34-35"
@@ -2099,7 +2099,7 @@
   {
    "capitulo": 8,
    "versiculo": 14,
-   "texto": "O rei se virou e abençoou toda a assembleia de Israel, enquanto toda a assembleia de Israel estava de pé.",
+   "texto": "O rei se virou e abençoou toda a assembleia de Israel, que estava de pé.",
    "notas": [],
    "referencias": []
   },
@@ -2122,21 +2122,21 @@
   {
    "capitulo": 8,
    "versiculo": 17,
-   "texto": "Davi, meu pai, tinha no coração construir uma casa para o nome do SENHOR, o Deus de Israel.",
+   "texto": "Davi, meu pai, tinha no coração o desejo de construir uma casa para o nome do SENHOR, o Deus de Israel.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 18,
-   "texto": "Mas o SENHOR disse a Davi, meu pai: ‘Você teve no coração construir uma casa para o meu nome, e fez bem em ter isso no coração.",
+   "texto": "Mas o SENHOR lhe disse: ‘Você teve no coração o desejo de construir uma casa para o meu nome, e fez bem em ter isso no coração.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 19,
-   "texto": "Só que não é você que construirá a casa. É o seu filho, saído do seu corpo, que construirá a casa para o meu nome’.",
+   "texto": "Só que não é você que a construirá. É o seu filho, saído do seu corpo, que construirá a casa para o meu nome’.",
    "notas": [],
    "referencias": [
     "2 Samuel 7:12-13"
@@ -2145,14 +2145,14 @@
   {
    "capitulo": 8,
    "versiculo": 20,
-   "texto": "O SENHOR cumpriu a palavra que falou. Eu me levantei no lugar de Davi, meu pai, e me sentei no trono de Israel, como o SENHOR tinha falado. Construí a casa para o nome do SENHOR, o Deus de Israel,",
+   "texto": "O SENHOR cumpriu a palavra que falou. Eu me levantei no lugar de Davi, meu pai, me sentei no trono de Israel, como o SENHOR tinha falado, e construí a casa para o nome do SENHOR, o Deus de Israel.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 21,
-   "texto": "e nela preparei um lugar para a arca, onde está a aliança que o SENHOR fez com os nossos antepassados quando os tirou da terra do Egito”.",
+   "texto": "Nela preparei um lugar para a arca, onde está a aliança que ele fez com os nossos antepassados quando os tirou da terra do Egito”.",
    "notas": [
     "As tábuas da aliança (versículo 9)."
    ],
@@ -2175,14 +2175,14 @@
   {
    "capitulo": 8,
    "versiculo": 24,
-   "texto": "Mantiveste o que falaste ao teu servo Davi, meu pai. Com a tua boca falaste e com a tua mão cumpriste, como hoje se vê.",
+   "texto": "Mantiveste a palavra que deste ao teu servo Davi, meu pai. O que falaste com a boca cumpriste com a mão, como hoje se vê.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 25,
-   "texto": "Agora, SENHOR, Deus de Israel, mantém o que falaste ao teu servo Davi, meu pai: ‘Nunca lhe faltará, diante de mim, um homem que se sente no trono de Israel, desde que os seus filhos cuidem do seu caminho e andem diante de mim como você andou’.",
+   "texto": "Agora, SENHOR, Deus de Israel, mantém o que lhe disseste: ‘Nunca lhe faltará, diante de mim, um homem que se sente no trono de Israel, desde que os seus filhos cuidem do seu caminho e andem diante de mim como você andou’.",
    "notas": [],
    "referencias": [
     "1 Reis 2:4"
@@ -2191,14 +2191,14 @@
   {
    "capitulo": 8,
    "versiculo": 26,
-   "texto": "Agora, Deus de Israel, que se confirme a palavra que falaste ao teu servo Davi, meu pai.",
+   "texto": "Que se confirme agora, Deus de Israel, a palavra que falaste ao teu servo Davi, meu pai.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 27,
-   "texto": "Mas será que Deus vai mesmo morar na terra? Os céus, e até os céus dos céus, não podem te conter. Muito menos esta casa que construí!",
+   "texto": "Mas será que Deus vai mesmo morar na terra? Os céus, e até os céus dos céus, não podem te conter, muito menos esta casa que construí!",
    "notas": [
     "Os céus mais altos."
    ],
@@ -2209,14 +2209,14 @@
   {
    "capitulo": 8,
    "versiculo": 28,
-   "texto": "Mas volta-te para a oração do teu servo e para a sua súplica, SENHOR, meu Deus. Ouve o clamor e a oração que o teu servo faz hoje diante de ti.",
+   "texto": "Mas volta-te para a oração e a súplica do teu servo, SENHOR, meu Deus. Ouve o clamor e a oração que ele faz hoje diante de ti.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 29,
-   "texto": "Que os teus olhos estejam abertos noite e dia para esta casa, para o lugar do qual disseste: ‘O meu nome estará ali’. Ouve a oração que o teu servo fizer voltado para este lugar.",
+   "texto": "Que os teus olhos estejam abertos noite e dia para esta casa, o lugar do qual disseste: ‘O meu nome estará ali’. Ouve a oração que o teu servo fizer voltado para este lugar.",
    "notas": [],
    "referencias": [
     "Deuteronômio 12:11"
@@ -2239,7 +2239,7 @@
   {
    "capitulo": 8,
    "versiculo": 32,
-   "texto": "ouve tu, nos céus, e age. Julga os teus servos: condena o culpado, fazendo cair sobre a cabeça dele o que ele fez, e declara justo o justo, dando-lhe conforme a sua justiça.",
+   "texto": "ouve tu, nos céus, e age. Julga os teus servos. Condena o culpado, fazendo cair sobre a cabeça dele o que ele fez, e declara justo o justo, dando-lhe conforme a sua justiça.",
    "notas": [],
    "referencias": []
   },
@@ -2276,7 +2276,7 @@
   {
    "capitulo": 8,
    "versiculo": 37,
-   "texto": "Quando houver fome na terra, quando houver peste, quando houver seca nas plantações, ferrugem, gafanhotos ou lagartas, quando o inimigo cercar o teu povo nas cidades da sua terra, em qualquer praga, em qualquer doença,",
+   "texto": "Quando houver na terra fome ou peste, seca nas plantações, ferrugem, gafanhotos ou lagartas, quando o inimigo cercar o teu povo nas cidades da sua terra, em qualquer praga ou doença,",
    "notas": [],
    "referencias": []
   },
@@ -2297,7 +2297,7 @@
   {
    "capitulo": 8,
    "versiculo": 40,
-   "texto": "Isso é para que eles te temam durante todos os dias em que viverem na terra que deste aos nossos antepassados.",
+   "texto": "E que assim eles te temam durante todos os dias em que viverem na terra que deste aos nossos antepassados.",
    "notas": [],
    "referencias": []
   },
@@ -2318,7 +2318,7 @@
   {
    "capitulo": 8,
    "versiculo": 43,
-   "texto": "ouve tu, nos céus, no lugar onde moras, e faz tudo o que o estrangeiro te pedir. Isso é para que todos os povos da terra conheçam o teu nome, para te temerem como o teu povo Israel te teme, e saibam que esta casa que construí leva o teu nome.",
+   "texto": "ouve tu, nos céus, no lugar onde moras, e faz tudo o que ele te pedir, para que todos os povos da terra conheçam o teu nome, te temam como o teu povo Israel te teme e saibam que esta casa que construí leva o teu nome.",
    "notas": [],
    "referencias": []
   },
@@ -2371,14 +2371,14 @@
   {
    "capitulo": 8,
    "versiculo": 50,
-   "texto": "Perdoa ao teu povo o que pecou contra ti e todas as transgressões que cometeram contra ti. Faz com que encontrem compaixão diante dos que os levaram cativos, para que estes tenham compaixão deles.",
+   "texto": "Perdoa ao teu povo o que pecou contra ti e todas as transgressões que cometeu. Faz com que os que os levaram cativos tenham compaixão deles,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 51,
-   "texto": "Porque eles são o teu povo e a tua herança, que tiraste do Egito, do meio da fornalha de ferro.",
+   "texto": "porque eles são o teu povo e a tua herança, que tiraste do Egito, do meio da fornalha de ferro.",
    "notas": [
     "Fornalha de fundir ferro, imagem do sofrimento no Egito."
    ],
@@ -2389,35 +2389,35 @@
   {
    "capitulo": 8,
    "versiculo": 52,
-   "texto": "Que os teus olhos estejam abertos para a súplica do teu servo e para a súplica do teu povo Israel, para ouvi-los sempre que clamarem a ti.",
+   "texto": "Que os teus olhos estejam abertos para a súplica do teu servo e do teu povo Israel, para ouvi-los sempre que clamarem a ti,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 53,
-   "texto": "Pois tu os separaste para ti, como herança, dentre todos os povos da terra, como falaste por meio de Moisés, teu servo, quando tiraste do Egito os nossos antepassados, ó Soberano SENHOR”.",
+   "texto": "porque tu os separaste para ti, como herança, dentre todos os povos da terra, como falaste por meio de Moisés, teu servo, quando tiraste do Egito os nossos antepassados, ó Soberano SENHOR”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 54,
-   "texto": "Quando Salomão terminou de fazer ao SENHOR toda essa oração e súplica, levantou-se de diante do altar do SENHOR, onde estava de joelhos, com as mãos estendidas para os céus.",
+   "texto": "Quando Salomão terminou de fazer ao SENHOR toda essa oração e súplica, levantou-se de diante do altar, onde estava de joelhos, com as mãos estendidas para os céus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 55,
-   "texto": "Ficou de pé e abençoou em voz alta toda a assembleia de Israel:",
+   "texto": "De pé, abençoou em voz alta toda a assembleia de Israel, dizendo:",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 56,
-   "texto": "“Bendito seja o SENHOR, que deu descanso ao seu povo Israel, conforme tudo o que tinha falado! Não falhou nenhuma de todas as boas promessas que ele fez por meio de Moisés, seu servo.",
+   "texto": "“Bendito seja o SENHOR, que deu descanso ao seu povo Israel, conforme tudo o que tinha falado! De todas as boas promessas que ele fez por meio de Moisés, seu servo, nenhuma falhou.",
    "notas": [],
    "referencias": [
     "Josué 21:45; 23:14"
@@ -2426,28 +2426,28 @@
   {
    "capitulo": 8,
    "versiculo": 57,
-   "texto": "Que o SENHOR, nosso Deus, esteja conosco, como esteve com os nossos antepassados. Que ele não nos deixe nem nos abandone.",
+   "texto": "Que o SENHOR, nosso Deus, esteja conosco, como esteve com os nossos antepassados, e não nos deixe nem nos abandone.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 58,
-   "texto": "Que ele incline para si o nosso coração, para andarmos em todos os seus caminhos e guardarmos os seus mandamentos, os seus decretos e as suas normas, que ele ordenou aos nossos antepassados.",
+   "texto": "Que ele incline para si o nosso coração, para andarmos em todos os seus caminhos e guardarmos os mandamentos, os decretos e as normas que ordenou aos nossos antepassados.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 59,
-   "texto": "Que estas minhas palavras, com que supliquei diante do SENHOR, estejam perto do SENHOR, nosso Deus, de dia e de noite, para que ele faça justiça ao seu servo e ao seu povo Israel, conforme a necessidade de cada dia.",
+   "texto": "Que estas palavras da minha súplica diante do SENHOR, nosso Deus, estejam perto dele de dia e de noite, para que ele faça justiça ao seu servo e ao seu povo Israel, conforme a necessidade de cada dia.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 60,
-   "texto": "Isso é para que todos os povos da terra saibam que o SENHOR é Deus e que não há outro.",
+   "texto": "E que assim todos os povos da terra saibam que o SENHOR é Deus e que não há outro.",
    "notas": [],
    "referencias": []
   },
@@ -2475,7 +2475,7 @@
   {
    "capitulo": 8,
    "versiculo": 64,
-   "texto": "Naquele dia, o rei consagrou o meio do pátio que ficava em frente da casa do SENHOR, porque ali ofereceu os holocaustos, as ofertas de cereal e a gordura dos sacrifícios de comunhão. Pois o altar de bronze que estava diante do SENHOR era pequeno demais para conter os holocaustos, as ofertas de cereal e a gordura dos sacrifícios de comunhão.",
+   "texto": "Naquele dia, o rei consagrou o meio do pátio que ficava em frente da casa do SENHOR e ali ofereceu os holocaustos, as ofertas de cereal e a gordura dos sacrifícios de comunhão, porque o altar de bronze que estava diante do SENHOR era pequeno demais para conter tudo isso.",
    "notas": [
     "Ofertas queimadas por inteiro."
    ],
@@ -2484,7 +2484,7 @@
   {
    "capitulo": 8,
    "versiculo": 65,
-   "texto": "Naquela ocasião, Salomão celebrou a festa, e com ele todo o Israel, uma grande assembleia, vinda desde Lebo-Hamate até o ribeiro do Egito. Celebraram diante do SENHOR, nosso Deus, sete dias e mais sete dias, catorze dias.",
+   "texto": "Naquela ocasião, Salomão celebrou a festa, e com ele todo o Israel, uma grande assembleia, vinda desde Lebo-Hamate até o ribeiro do Egito. Celebraram diante do SENHOR, nosso Deus, sete dias e mais sete, catorze ao todo.",
    "notas": [
     "Os limites norte e sul da terra."
    ],
@@ -2546,7 +2546,7 @@
   {
    "capitulo": 9,
    "versiculo": 7,
-   "texto": "eu eliminarei Israel da terra que lhes dei. A casa que consagrei ao meu nome, eu a lançarei para longe da minha presença. E Israel será motivo de provérbio e de zombaria entre todos os povos.",
+   "texto": "eu eliminarei Israel da terra que lhes dei, e a casa que consagrei ao meu nome, eu a lançarei para longe da minha presença. E Israel será motivo de provérbio e de zombaria entre todos os povos.",
    "notas": [],
    "referencias": [
     "Deuteronômio 28:37"
@@ -2555,7 +2555,7 @@
   {
    "capitulo": 9,
    "versiculo": 8,
-   "texto": "Esta casa é tão alta, mas todo aquele que passar por ela ficará pasmo e assobiará de espanto. E perguntarão: ‘Por que o SENHOR fez assim com esta terra e com esta casa?’.",
+   "texto": "Esta casa é tão alta, mas todo aquele que passar por ela ficará pasmo e assobiará de espanto. E perguntarão: ‘Por que o SENHOR fez assim com esta terra e com esta casa?’",
    "notas": [
     "Hebr.: Esta casa será alta. Algumas traduções antigas trazem será um monte de ruínas."
    ],
@@ -2564,7 +2564,7 @@
   {
    "capitulo": 9,
    "versiculo": 9,
-   "texto": "E responderão: ‘Porque eles abandonaram o SENHOR, seu Deus, que tirou os seus antepassados da terra do Egito, e se agarraram a outros deuses, e se curvaram diante deles, e os serviram. Por isso o SENHOR trouxe sobre eles todo este mal’”.",
+   "texto": "E responderão: ‘Porque eles abandonaram o SENHOR, seu Deus, que tirou os seus antepassados da terra do Egito, se agarraram a outros deuses, se curvaram diante deles e os serviram. Por isso o SENHOR trouxe sobre eles todo este mal’”.",
    "notas": [],
    "referencias": [
     "Deuteronômio 29:24-28"
@@ -2573,28 +2573,28 @@
   {
    "capitulo": 9,
    "versiculo": 10,
-   "texto": "Passaram-se os vinte anos em que Salomão construiu as duas casas, a casa do SENHOR e a casa do rei.",
+   "texto": "Ao fim dos vinte anos em que Salomão construiu as duas casas, a do SENHOR e a do rei,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 11,
-   "texto": "Hirão, rei de Tiro, tinha fornecido a Salomão madeira de cedro, madeira de cipreste e ouro, tudo o que ele desejou. Então o rei Salomão deu a Hirão vinte cidades na terra da Galileia.",
+   "texto": "o rei deu vinte cidades na terra da Galileia a Hirão, rei de Tiro, que tinha fornecido a Salomão toda a madeira de cedro e de cipreste e todo o ouro que ele desejou.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 12,
-   "texto": "Hirão saiu de Tiro para ver as cidades que Salomão lhe tinha dado, e elas não lhe agradaram.",
+   "texto": "Hirão saiu de Tiro para ver as cidades que Salomão lhe tinha dado, mas elas não lhe agradaram.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 13,
-   "texto": "Ele disse: “Que cidades são essas que você me deu, meu irmão?”. E as chamou de terra de Cabul, como se chamam até hoje.",
+   "texto": "“Que cidades são essas que você me deu, meu irmão?”, disse ele. E as chamou de terra de Cabul, como se chamam até hoje.",
    "notas": [
     "O nome lembra a expressão hebraica “como nada”."
    ],
@@ -2621,14 +2621,14 @@
   {
    "capitulo": 9,
    "versiculo": 16,
-   "texto": "O faraó, rei do Egito, tinha atacado e tomado Gezer. Tinha queimado a cidade, matado os cananeus que moravam nela e dado Gezer como dote à sua filha, a mulher de Salomão.",
+   "texto": "O faraó, rei do Egito, tinha atacado, tomado e queimado Gezer e matado os cananeus que moravam nela. Depois tinha dado a cidade como dote à sua filha, a mulher de Salomão.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 17,
-   "texto": "Salomão reconstruiu Gezer. Construiu também Bete-Horom de Baixo,",
+   "texto": "Salomão a reconstruiu. Construiu também Bete-Horom de Baixo,",
    "notas": [],
    "referencias": []
   },
@@ -2644,7 +2644,7 @@
   {
    "capitulo": 9,
    "versiculo": 19,
-   "texto": "todas as cidades de armazéns que lhe pertenciam, as cidades para os carros de guerra, as cidades para os cavaleiros e tudo o que desejou construir em Jerusalém, no Líbano e em toda a terra do seu domínio.",
+   "texto": "todas as cidades de armazéns que lhe pertenciam, as cidades para os carros de guerra e para os cavaleiros e tudo o que desejou construir em Jerusalém, no Líbano e em toda a terra do seu domínio.",
    "notas": [],
    "referencias": []
   },
@@ -2658,7 +2658,7 @@
   {
    "capitulo": 9,
    "versiculo": 21,
-   "texto": "Salomão submeteu a trabalhos forçados, como escravos, os descendentes deles que restaram na terra, aqueles que os israelitas não conseguiram exterminar. E assim é até hoje.",
+   "texto": "Salomão submeteu a trabalhos forçados, como escravos, os descendentes deles que restaram na terra e que os israelitas não conseguiram exterminar. E assim é até hoje.",
    "notas": [
     "Hebr.: condenar à destruição. Ver Deuteronômio 7:1-2."
    ],
@@ -2667,14 +2667,14 @@
   {
    "capitulo": 9,
    "versiculo": 22,
-   "texto": "Mas dos israelitas Salomão não fez escravo nenhum, porque eles eram os seus homens de guerra, os seus servos, os seus chefes, os seus oficiais e os comandantes dos seus carros e dos seus cavaleiros.",
+   "texto": "Mas dos israelitas ele não fez escravo nenhum, porque eram os seus homens de guerra, os seus servos, chefes e oficiais e os comandantes dos seus carros e dos seus cavaleiros.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 23,
-   "texto": "Estes eram os chefes dos encarregados das obras de Salomão: quinhentos e cinquenta, que comandavam o povo que fazia o trabalho.",
+   "texto": "Eram quinhentos e cinquenta os chefes dos encarregados das obras de Salomão, que comandavam os trabalhadores.",
    "notas": [],
    "referencias": []
   },
@@ -2711,7 +2711,7 @@
   {
    "capitulo": 9,
    "versiculo": 28,
-   "texto": "Eles chegaram a Ofir, pegaram ali quatrocentos e vinte talentos de ouro e os levaram ao rei Salomão.",
+   "texto": "Eles chegaram a Ofir e de lá levaram ao rei Salomão quatrocentos e vinte talentos de ouro.",
    "notas": [
     "Cerca de 14 toneladas."
    ],
@@ -2729,28 +2729,28 @@
   {
    "capitulo": 10,
    "versiculo": 2,
-   "texto": "Chegou a Jerusalém com uma comitiva muito grande, com camelos carregados de especiarias, ouro em enorme quantidade e pedras preciosas. Ela se apresentou a Salomão e lhe falou de tudo o que tinha no coração.",
+   "texto": "Chegou a Jerusalém com uma comitiva muito grande, com camelos carregados de especiarias, ouro em enorme quantidade e pedras preciosas. Apresentou-se a Salomão e lhe falou de tudo o que tinha no coração.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 3,
-   "texto": "Salomão respondeu a todas as perguntas dela. Nada ficou oculto ao rei; não houve nada que ele não lhe explicasse.",
+   "texto": "Salomão respondeu a todas as perguntas dela. Nada ficou oculto ao rei, e não houve nada que ele não lhe explicasse.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 4,
-   "texto": "A rainha de Sabá viu toda a sabedoria de Salomão, a casa que ele tinha construído,",
+   "texto": "Quando a rainha de Sabá viu toda a sabedoria de Salomão, a casa que ele tinha construído,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 5,
-   "texto": "a comida da sua mesa, os lugares dos seus servos, o serviço dos que o atendiam e as roupas deles, os seus copeiros e os holocaustos que ele oferecia na casa do SENHOR. E ela ficou sem fôlego.",
+   "texto": "a comida da sua mesa, os lugares dos seus servos, o serviço e as roupas dos que o atendiam, os seus copeiros e os holocaustos que ele oferecia na casa do SENHOR, ficou sem fôlego.",
    "notas": [
     "Ou: a escada pela qual ele subia à casa do SENHOR"
    ],
@@ -2759,14 +2759,14 @@
   {
    "capitulo": 10,
    "versiculo": 6,
-   "texto": "Então disse ao rei: “Era verdade o que ouvi na minha terra sobre as suas palavras e sobre a sua sabedoria.",
+   "texto": "Então disse ao rei: “Era verdade o que ouvi na minha terra sobre as suas palavras e a sua sabedoria.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 7,
-   "texto": "Eu não acreditei no que diziam, até que vim e vi com os meus próprios olhos. E veja: não me contaram nem a metade! Você tem mais sabedoria e mais riqueza do que a fama que ouvi.",
+   "texto": "Eu não acreditei no que diziam, até que vim e vi com os meus próprios olhos. E não me contaram nem a metade! A sua sabedoria e a sua riqueza são maiores do que a fama que ouvi.",
    "notas": [],
    "referencias": []
   },
@@ -2780,7 +2780,7 @@
   {
    "capitulo": 10,
    "versiculo": 9,
-   "texto": "Bendito seja o SENHOR, o seu Deus, que se agradou de você e o pôs no trono de Israel! Porque o SENHOR ama Israel para sempre, ele fez de você rei, para praticar o direito e a justiça”.",
+   "texto": "Bendito seja o SENHOR, o seu Deus, que se agradou de você e o pôs no trono de Israel! É porque o SENHOR ama Israel para sempre que ele fez de você rei, para praticar o direito e a justiça”.",
    "notas": [],
    "referencias": []
   },
@@ -2798,7 +2798,7 @@
   {
    "capitulo": 10,
    "versiculo": 11,
-   "texto": "Também a frota de Hirão, que trazia ouro de Ofir, trouxe de Ofir madeira de almugue em enorme quantidade e pedras preciosas.",
+   "texto": "A frota de Hirão, que trazia ouro de Ofir, trouxe também de lá madeira de almugue em enorme quantidade e pedras preciosas.",
    "notas": [
     "Madeira de tipo desconhecido."
    ],
@@ -2807,7 +2807,7 @@
   {
    "capitulo": 10,
    "versiculo": 12,
-   "texto": "Com a madeira de almugue, o rei fez peças de apoio para a casa do SENHOR e para a casa do rei, e também liras e harpas para os cantores. Nunca mais chegou nem se viu tanta madeira de almugue, até hoje.",
+   "texto": "Com essa madeira, o rei fez peças de apoio para a casa do SENHOR e para a casa do rei, e também liras e harpas para os cantores. Nunca mais chegou nem se viu tanta madeira de almugue, até hoje.",
    "notas": [
     "O sentido exato da palavra é incerto."
    ],
@@ -2816,7 +2816,7 @@
   {
    "capitulo": 10,
    "versiculo": 13,
-   "texto": "O rei Salomão deu à rainha de Sabá tudo o que ela desejou e pediu, além do que lhe tinha dado com mão de rei. Depois ela voltou para a sua terra, com os seus servos.",
+   "texto": "O rei Salomão deu à rainha de Sabá tudo o que ela desejou e pediu, além do que lhe tinha dado com generosidade de rei. Depois ela voltou com os seus servos para a sua terra.",
    "notas": [],
    "referencias": []
   },
@@ -2841,7 +2841,7 @@
   {
    "capitulo": 10,
    "versiculo": 16,
-   "texto": "O rei Salomão fez duzentos escudos grandes de ouro batido. Em cada escudo eram usados seiscentos siclos de ouro.",
+   "texto": "O rei Salomão fez duzentos escudos grandes de ouro batido, com seiscentos siclos de ouro em cada um,",
    "notas": [
     "Cerca de 7 quilos. O hebraico não diz a unidade."
    ],
@@ -2850,7 +2850,7 @@
   {
    "capitulo": 10,
    "versiculo": 17,
-   "texto": "Fez também trezentos escudos pequenos de ouro batido. Em cada escudo eram usadas três minas de ouro. O rei os pôs na Casa da Floresta do Líbano.",
+   "texto": "e trezentos escudos pequenos de ouro batido, com três minas de ouro em cada um, e os pôs na Casa da Floresta do Líbano.",
    "notas": [
     "Pouco menos de 2 quilos."
    ],
@@ -2866,7 +2866,7 @@
   {
    "capitulo": 10,
    "versiculo": 19,
-   "texto": "O trono tinha seis degraus, e a parte de trás dele era redonda no alto. Havia braços dos dois lados do assento e dois leões ao lado dos braços.",
+   "texto": "O trono tinha seis degraus, e o encosto era redondo no alto. Havia braços dos dois lados do assento e dois leões ao lado deles.",
    "notas": [],
    "referencias": []
   },
@@ -2880,14 +2880,14 @@
   {
    "capitulo": 10,
    "versiculo": 21,
-   "texto": "Todas as taças do rei Salomão eram de ouro, e todos os utensílios da Casa da Floresta do Líbano eram de ouro puro. Nada era de prata: nos dias de Salomão, ela não tinha valor nenhum.",
+   "texto": "Todas as taças do rei Salomão eram de ouro, e de ouro puro eram todos os utensílios da Casa da Floresta do Líbano. Nada era de prata, que nos dias de Salomão não tinha valor nenhum,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 22,
-   "texto": "Pois o rei tinha no mar uma frota de navios de Társis, junto com a frota de Hirão. A cada três anos, a frota de Társis chegava carregada de ouro, prata, marfim, macacos e pavões.",
+   "texto": "porque o rei tinha no mar uma frota de navios de Társis, junto com a frota de Hirão. A cada três anos, a frota de Társis chegava carregada de ouro, prata, marfim, macacos e pavões.",
    "notas": [
     "Navios grandes, para viagens longas.",
     "O sentido da última palavra é incerto. Pode ser outro tipo de macaco."
@@ -2904,14 +2904,14 @@
   {
    "capitulo": 10,
    "versiculo": 24,
-   "texto": "Toda a terra procurava a presença de Salomão, para ouvir a sabedoria que Deus lhe tinha posto no coração.",
+   "texto": "Toda a terra procurava a presença dele, para ouvir a sabedoria que Deus lhe tinha posto no coração.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 25,
-   "texto": "Cada um trazia o seu presente: objetos de prata, objetos de ouro, roupas, armas, especiarias, cavalos e mulas. Assim era ano após ano.",
+   "texto": "Ano após ano, cada um trazia o seu presente: objetos de prata e de ouro, roupas, armas, especiarias, cavalos e mulas.",
    "notas": [],
    "referencias": []
   },
@@ -2927,7 +2927,7 @@
   {
    "capitulo": 10,
    "versiculo": 27,
-   "texto": "O rei fez a prata ser em Jerusalém tão comum como as pedras, e o cedro, tão numeroso como as figueiras-bravas da Sefelá.",
+   "texto": "Em Jerusalém, o rei tornou a prata tão comum como as pedras, e o cedro, tão numeroso como as figueiras-bravas da Sefelá.",
    "notas": [
     "As colinas baixas entre os montes e a costa."
    ],
@@ -2936,7 +2936,7 @@
   {
    "capitulo": 10,
    "versiculo": 28,
-   "texto": "Os cavalos de Salomão vinham do Egito e de Cuve. Os negociantes do rei os compravam em Cuve por um preço fixo.",
+   "texto": "Os cavalos de Salomão vinham do Egito e de Cuve, onde os negociantes do rei os compravam por um preço fixo.",
    "notas": [
     "Região da Cilícia, na atual Turquia. Outros entendem a palavra hebraica como “grupo” (de cavalos)."
    ],
@@ -2961,7 +2961,7 @@
   {
    "capitulo": 11,
    "versiculo": 2,
-   "texto": "Eram das nações de que o SENHOR tinha dito aos israelitas: “Vocês não se unirão a elas, nem elas se unirão a vocês. Com certeza elas desviarão o coração de vocês para os deuses delas”. A elas Salomão se apegou por amor.",
+   "texto": "Eram das nações de que o SENHOR tinha dito aos israelitas: “Vocês não se unirão a elas, nem elas se unirão a vocês. Com certeza elas desviarão o coração de vocês para os deuses delas”. Foi a elas que Salomão se apegou por amor.",
    "notas": [],
    "referencias": [
     "Deuteronômio 7:3-4"
@@ -2970,14 +2970,14 @@
   {
    "capitulo": 11,
    "versiculo": 3,
-   "texto": "Ele teve setecentas mulheres princesas e trezentas concubinas, e as suas mulheres desviaram o coração dele.",
+   "texto": "Ele teve setecentas mulheres princesas e trezentas concubinas, e as suas mulheres lhe desviaram o coração.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 4,
-   "texto": "Quando Salomão ficou velho, as suas mulheres desviaram o coração dele para outros deuses, e o coração dele não foi inteiro para com o SENHOR, seu Deus, como tinha sido o coração de Davi, seu pai.",
+   "texto": "Quando Salomão ficou velho, elas lhe desviaram o coração para outros deuses, e esse coração não foi inteiro para com o SENHOR, seu Deus, como tinha sido o de Davi, seu pai.",
    "notas": [],
    "referencias": [
     "Deuteronômio 17:17"
@@ -2986,7 +2986,7 @@
   {
    "capitulo": 11,
    "versiculo": 5,
-   "texto": "Salomão seguiu Astarote, a deusa dos sidônios, e Milcom, a abominação dos amonitas.",
+   "texto": "Ele seguiu Astarote, a deusa dos sidônios, e Milcom, a abominação dos amonitas.",
    "notas": [
     "Modo de o autor chamar o deus de outro povo."
    ],
@@ -2995,14 +2995,14 @@
   {
    "capitulo": 11,
    "versiculo": 6,
-   "texto": "Salomão fez o que era mau aos olhos do SENHOR e não seguiu inteiramente o SENHOR, como Davi, seu pai, tinha seguido.",
+   "texto": "Salomão fez o que era mau aos olhos do SENHOR e não o seguiu inteiramente, como Davi, seu pai, o tinha seguido.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 7,
-   "texto": "Foi então que Salomão construiu, no monte em frente de Jerusalém, um lugar alto para Quemos, a abominação de Moabe, e para Moloque, a abominação dos amonitas.",
+   "texto": "Foi então que construiu, no monte em frente de Jerusalém, um lugar alto para Quemos, a abominação de Moabe, e para Moloque, a abominação dos amonitas.",
    "notas": [],
    "referencias": [
     "2 Reis 23:13"
@@ -3011,7 +3011,7 @@
   {
    "capitulo": 11,
    "versiculo": 8,
-   "texto": "Fez o mesmo para todas as suas mulheres estrangeiras, que queimavam incenso e ofereciam sacrifícios aos deuses delas.",
+   "texto": "Fez o mesmo para todas as suas mulheres estrangeiras, que queimavam incenso e ofereciam sacrifícios aos seus deuses.",
    "notas": [],
    "referencias": []
   },
@@ -3025,7 +3025,7 @@
   {
    "capitulo": 11,
    "versiculo": 10,
-   "texto": "e lhe tinha ordenado justamente isto: que não seguisse outros deuses. Mas ele não guardou o que o SENHOR ordenou.",
+   "texto": "e lhe tinha ordenado justamente que não seguisse outros deuses. Mas ele não guardou o que o SENHOR ordenou.",
    "notas": [],
    "referencias": [
     "1 Reis 9:6-7"
@@ -3034,7 +3034,7 @@
   {
    "capitulo": 11,
    "versiculo": 11,
-   "texto": "Então o SENHOR disse a Salomão: “Já que foi isso que houve com você, e você não guardou a minha aliança e os meus decretos, que lhe ordenei, eu vou rasgar o reino, tirá-lo de você e dá-lo a um servo seu.",
+   "texto": "Então o SENHOR disse a Salomão: “Já que você agiu assim e não guardou a minha aliança e os meus decretos, que lhe ordenei, vou rasgar o reino, tirá-lo de você e dá-lo a um servo seu.",
    "notas": [],
    "referencias": []
   },
@@ -3055,7 +3055,7 @@
   {
    "capitulo": 11,
    "versiculo": 14,
-   "texto": "O SENHOR levantou contra Salomão um adversário: Hadade, o edomita, da família real de Edom.",
+   "texto": "O SENHOR levantou contra Salomão um adversário, Hadade, o edomita, da família real de Edom.",
    "notas": [
     "Hebr.: satan, aqui com o sentido comum da palavra."
    ],
@@ -3073,63 +3073,63 @@
   {
    "capitulo": 11,
    "versiculo": 16,
-   "texto": "Pois Joabe e todo o Israel ficaram ali seis meses, até eliminarem todos os homens de Edom.",
+   "texto": "É que Joabe e todo o Israel ficaram ali seis meses, até eliminarem todos os homens de Edom.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 17,
-   "texto": "Mas Hadade fugiu para o Egito com alguns edomitas, servos do seu pai. Hadade era então um menino pequeno.",
+   "texto": "Mas Hadade, que era então um menino pequeno, fugiu para o Egito com alguns edomitas, servos do seu pai.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 18,
-   "texto": "Partiram de Midiã e foram para Parã. Levaram consigo homens de Parã e chegaram ao Egito, ao faraó, rei do Egito, que deu a Hadade uma casa, mandou que lhe dessem comida e lhe deu terras.",
+   "texto": "Partiram de Midiã e foram para Parã, de onde levaram consigo alguns homens, e chegaram ao Egito. O faraó, rei do Egito, deu a Hadade uma casa e terras e mandou que lhe dessem comida.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 19,
-   "texto": "Hadade teve o favor do faraó, tanto que ele lhe deu por mulher a irmã da sua própria mulher, a irmã da rainha Tapenes.",
+   "texto": "Hadade teve o favor do faraó, tanto que ele lhe deu por mulher a irmã da sua própria mulher, a rainha Tapenes.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 20,
-   "texto": "A irmã de Tapenes deu a Hadade um filho, Genubate. Tapenes o desmamou no palácio do faraó, e Genubate ficou no palácio, entre os filhos do faraó.",
+   "texto": "A irmã da rainha deu a Hadade um filho, Genubate, que Tapenes desmamou no palácio do faraó. E ali Genubate ficou, entre os filhos do faraó.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 21,
-   "texto": "No Egito, Hadade ouviu que Davi tinha descansado com os seus antepassados e que Joabe, o comandante do exército, tinha morrido. Hadade disse ao faraó: “Deixe-me partir, para que eu vá para a minha terra”.",
+   "texto": "No Egito, Hadade ouviu que Davi tinha descansado com os seus antepassados e que Joabe, o comandante do exército, tinha morrido. Então disse ao faraó: “Deixe-me partir para a minha terra”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 22,
-   "texto": "O faraó lhe perguntou: “Mas o que lhe falta aqui comigo, para você querer ir para a sua terra?”. Ele respondeu: “Nada. Mas, por favor, deixe-me partir”.",
+   "texto": "O faraó lhe perguntou: “Mas o que lhe falta aqui comigo, para você querer ir para a sua terra?” “Nada”, respondeu ele, “mas, por favor, deixe-me partir”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 23,
-   "texto": "Deus levantou contra Salomão outro adversário: Rezom, filho de Eliada, que tinha fugido do seu senhor, Hadadezer, rei de Zobá.",
+   "texto": "Deus levantou contra Salomão outro adversário, Rezom, filho de Eliada, que tinha fugido do seu senhor, Hadadezer, rei de Zobá.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 24,
-   "texto": "Ele juntou homens ao seu redor e se tornou chefe de um bando, quando Davi matou os homens de Zobá. Eles foram para Damasco, moraram ali e reinaram em Damasco.",
+   "texto": "Quando Davi matou os homens de Zobá, Rezom juntou homens ao seu redor e se tornou chefe de um bando. Eles foram para Damasco, onde moraram e reinaram.",
    "notas": [
     "Hebr.: quando Davi os matou. Ver 2 Samuel 8:3-5."
    ],
@@ -3145,7 +3145,7 @@
   {
    "capitulo": 11,
    "versiculo": 26,
-   "texto": "Também Jeroboão, filho de Nebate, levantou a mão contra o rei. Era um efraimita de Zereda, servo de Salomão, e a mãe dele se chamava Zerua e era viúva.",
+   "texto": "Também Jeroboão, filho de Nebate, levantou a mão contra o rei. Era um efraimita de Zereda, servo de Salomão, e a mãe dele, uma viúva, se chamava Zerua.",
    "notas": [],
    "referencias": []
   },
@@ -3168,7 +3168,7 @@
   {
    "capitulo": 11,
    "versiculo": 29,
-   "texto": "Naquela ocasião, Jeroboão saiu de Jerusalém, e o profeta Aías, o silonita, o encontrou no caminho. Aías vestia uma capa nova. Os dois estavam sozinhos no campo.",
+   "texto": "Naquela ocasião, Jeroboão saiu de Jerusalém, e o profeta Aías, o silonita, o encontrou no caminho. Aías vestia uma capa nova, e os dois estavam sozinhos no campo.",
    "notas": [],
    "referencias": []
   },
@@ -3198,7 +3198,7 @@
   {
    "capitulo": 11,
    "versiculo": 33,
-   "texto": "Isso é porque eles me abandonaram e se curvaram diante de Astarote, a deusa dos sidônios, de Quemos, o deus de Moabe, e de Milcom, o deus dos amonitas. Não andaram nos meus caminhos, fazendo o que é certo aos meus olhos e cumprindo os meus decretos e as minhas normas, como fez Davi, pai de Salomão.",
+   "texto": "Faço isso porque eles me abandonaram e se curvaram diante de Astarote, a deusa dos sidônios, de Quemos, o deus de Moabe, e de Milcom, o deus dos amonitas. Não andaram nos meus caminhos, fazendo o que é certo aos meus olhos e cumprindo os meus decretos e as minhas normas, como fez Davi, pai de Salomão.",
    "notas": [],
    "referencias": []
   },
@@ -3212,7 +3212,7 @@
   {
    "capitulo": 11,
    "versiculo": 35,
-   "texto": "É da mão do filho dele que tirarei o reino, e o darei a você, isto é, as dez tribos.",
+   "texto": "É da mão do filho dele que tirarei o reino, e a você darei as dez tribos.",
    "notas": [],
    "referencias": []
   },
@@ -3235,7 +3235,7 @@
   {
    "capitulo": 11,
    "versiculo": 38,
-   "texto": "Se você ouvir tudo o que eu lhe ordenar, andar nos meus caminhos e fizer o que é certo aos meus olhos, guardando os meus decretos e os meus mandamentos, como fez Davi, meu servo, eu estarei com você. Construirei para você uma casa firme, como construí para Davi, e lhe darei Israel.",
+   "texto": "Se você ouvir tudo o que eu lhe ordenar, andar nos meus caminhos e fizer o que é certo aos meus olhos, guardando os meus decretos e os meus mandamentos, como fez Davi, meu servo, eu estarei com você, lhe construirei uma casa firme, como construí para Davi, e lhe darei Israel.",
    "notas": [],
    "referencias": []
   },
@@ -3249,7 +3249,7 @@
   {
    "capitulo": 11,
    "versiculo": 40,
-   "texto": "Salomão procurou matar Jeroboão. Mas Jeroboão se levantou, fugiu para o Egito, para junto de Sisaque, rei do Egito, e ficou no Egito até a morte de Salomão.",
+   "texto": "Salomão procurou matar Jeroboão, mas ele fugiu para o Egito, para junto do rei Sisaque, e ali ficou até a morte de Salomão.",
    "notas": [],
    "referencias": []
   },
@@ -3277,7 +3277,7 @@
   {
    "capitulo": 12,
    "versiculo": 1,
-   "texto": "Roboão foi a Siquém, porque todo o Israel tinha ido a Siquém para fazê-lo rei.",
+   "texto": "Roboão foi a Siquém, porque todo o Israel tinha ido até lá para fazê-lo rei.",
    "notas": [],
    "referencias": []
   },
@@ -3314,28 +3314,28 @@
   {
    "capitulo": 12,
    "versiculo": 6,
-   "texto": "O rei Roboão pediu conselho aos anciãos que tinham servido a Salomão, seu pai, quando ele ainda vivia: “O que vocês aconselham que eu responda a este povo?”.",
+   "texto": "O rei Roboão pediu conselho aos anciãos que tinham servido a Salomão, seu pai, quando ele ainda vivia: “O que vocês aconselham que eu responda a este povo?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 7,
-   "texto": "Eles lhe disseram: “Se hoje o senhor for servo deste povo e o servir, se responder a eles com boas palavras, eles serão seus servos para sempre”.",
+   "texto": "Eles lhe disseram: “Se hoje o senhor for servo deste povo e o servir, respondendo com boas palavras, eles serão seus servos para sempre”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 8,
-   "texto": "Mas ele abandonou o conselho que os anciãos lhe tinham dado e pediu conselho aos jovens que tinham crescido com ele e que o serviam.",
+   "texto": "Mas ele abandonou o conselho dos anciãos e foi consultar os jovens que tinham crescido com ele e que o serviam.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 9,
-   "texto": "Perguntou a eles: “O que vocês aconselham que respondamos a este povo, que me disse: ‘Alivie o jugo que seu pai pôs sobre nós’?”.",
+   "texto": "Perguntou-lhes: “O que vocês aconselham que respondamos a este povo, que me disse: ‘Alivie o jugo que seu pai pôs sobre nós’?”",
    "notas": [],
    "referencias": []
   },
@@ -3349,7 +3349,7 @@
   {
    "capitulo": 12,
    "versiculo": 11,
-   "texto": "Agora, pois, meu pai pôs sobre vocês um jugo pesado, e eu aumentarei o jugo de vocês. Meu pai castigou vocês com chicotes, e eu castigarei vocês com escorpiões’”.",
+   "texto": "Meu pai pôs sobre vocês um jugo pesado, e agora eu o aumentarei. Meu pai castigou vocês com chicotes, e eu os castigarei com escorpiões’”.",
    "notas": [
     "Talvez um chicote com pontas."
    ],
@@ -3365,21 +3365,21 @@
   {
    "capitulo": 12,
    "versiculo": 13,
-   "texto": "O rei respondeu ao povo com dureza. Abandonou o conselho que os anciãos lhe tinham dado",
+   "texto": "O rei respondeu ao povo com dureza. Abandonou o conselho dos anciãos",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 14,
-   "texto": "e falou a eles conforme o conselho dos jovens: “Meu pai tornou pesado o jugo de vocês, e eu aumentarei o jugo de vocês. Meu pai castigou vocês com chicotes, e eu castigarei vocês com escorpiões”.",
+   "texto": "e falou conforme o conselho dos jovens: “Meu pai tornou pesado o jugo de vocês, e eu o aumentarei. Meu pai castigou vocês com chicotes, e eu os castigarei com escorpiões”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 15,
-   "texto": "O rei não ouviu o povo, porque o rumo das coisas vinha do SENHOR, para que se cumprisse a palavra que o SENHOR tinha falado por meio de Aías, o silonita, a Jeroboão, filho de Nebate.",
+   "texto": "O rei não ouviu o povo, porque o rumo das coisas vinha do SENHOR, para que se cumprisse a palavra que ele tinha falado por meio de Aías, o silonita, a Jeroboão, filho de Nebate.",
    "notas": [],
    "referencias": [
     "1 Reis 11:29-39"
@@ -3388,7 +3388,7 @@
   {
    "capitulo": 12,
    "versiculo": 16,
-   "texto": "Quando todo o Israel viu que o rei não o ouvia, o povo deu esta resposta ao rei: “Que parte temos em Davi? Não temos herança no filho de Jessé! Para as suas tendas, Israel! Agora, cuide da sua casa, Davi!” E Israel foi para as suas tendas.",
+   "texto": "Quando todo o Israel viu que o rei não o ouvia, deu-lhe esta resposta: “Que parte temos com Davi? Não temos herança com o filho de Jessé! Para as suas tendas, ó Israel! Agora, cuide da sua casa, Davi!” E Israel foi para as suas tendas.",
    "notas": [],
    "referencias": [
     "2 Samuel 20:1"
@@ -3397,14 +3397,14 @@
   {
    "capitulo": 12,
    "versiculo": 17,
-   "texto": "Mas, sobre os israelitas que moravam nas cidades de Judá, Roboão continuou reinando.",
+   "texto": "Mas Roboão continuou reinando sobre os israelitas que moravam nas cidades de Judá.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 18,
-   "texto": "O rei Roboão enviou Adorão, que era encarregado dos trabalhos forçados, mas todo o Israel o apedrejou, e ele morreu. O rei Roboão conseguiu a custo subir no seu carro e fugir para Jerusalém.",
+   "texto": "O rei Roboão enviou Adorão, que era encarregado dos trabalhos forçados, mas todo o Israel o apedrejou, e ele morreu. O rei conseguiu a custo subir no seu carro e fugir para Jerusalém.",
    "notas": [],
    "referencias": []
   },
@@ -3467,14 +3467,14 @@
   {
    "capitulo": 12,
    "versiculo": 27,
-   "texto": "Se este povo subir para oferecer sacrifícios na casa do SENHOR, em Jerusalém, o coração deste povo voltará para o seu senhor, Roboão, rei de Judá. Eles me matarão e voltarão para Roboão, rei de Judá”.",
+   "texto": "Se este povo subir para oferecer sacrifícios na casa do SENHOR, em Jerusalém, o coração deles voltará para o seu senhor, Roboão, rei de Judá. Eles me matarão e voltarão para Roboão”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 28,
-   "texto": "Depois de se aconselhar, o rei fez dois bezerros de ouro e disse ao povo: “Vocês já subiram demais a Jerusalém. Aqui estão os seus deuses, Israel, que fizeram você subir da terra do Egito!”.",
+   "texto": "Depois de se aconselhar, o rei fez dois bezerros de ouro e disse ao povo: “Vocês já subiram demais a Jerusalém. Aqui estão os seus deuses, Israel, que fizeram você subir da terra do Egito!”",
    "notas": [],
    "referencias": [
     "Êxodo 32:4,8"
@@ -3497,14 +3497,14 @@
   {
    "capitulo": 12,
    "versiculo": 31,
-   "texto": "Jeroboão fez também templos nos lugares altos e fez sacerdotes, tirados de todo o povo, que não eram descendentes de Levi.",
+   "texto": "Jeroboão fez também templos nos lugares altos e pôs como sacerdotes gente tirada de todo o povo, que não descendia de Levi.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 32,
-   "texto": "Jeroboão fez uma festa no oitavo mês, no dia quinze do mês, como a festa que havia em Judá, e subiu ao altar. Assim fez em Betel, sacrificando aos bezerros que tinha feito. E pôs em Betel os sacerdotes dos lugares altos que tinha feito.",
+   "texto": "Fez uma festa no dia quinze do oitavo mês, como a que havia em Judá, e subiu ao altar. Assim fez em Betel, sacrificando aos bezerros que tinha feito, e ali pôs os sacerdotes dos lugares altos que tinha feito.",
    "notas": [],
    "referencias": []
   },
@@ -3538,7 +3538,7 @@
   {
    "capitulo": 13,
    "versiculo": 3,
-   "texto": "Naquele dia, ele deu um prodígio: “Este é o prodígio que o SENHOR anunciou: o altar vai se rachar, e as cinzas que estão sobre ele vão se derramar”.",
+   "texto": "Naquele dia, ele anunciou um prodígio: “Este é o prodígio que o SENHOR declarou: o altar vai se rachar, e as cinzas que estão sobre ele vão se derramar”.",
    "notas": [
     "Ou: o sinal de que o SENHOR falou"
    ],
@@ -3547,63 +3547,63 @@
   {
    "capitulo": 13,
    "versiculo": 4,
-   "texto": "Quando o rei ouviu a palavra que o homem de Deus clamou contra o altar de Betel, Jeroboão, de junto do altar, estendeu a mão e disse: “Prendam esse homem!”. Mas a mão que ele tinha estendido contra o homem secou, e ele não conseguia fazê-la voltar.",
+   "texto": "Quando ouviu a palavra que o homem de Deus clamou contra o altar de Betel, o rei Jeroboão, de junto do altar, estendeu a mão e disse: “Prendam esse homem!” Mas a mão que tinha estendido contra o homem secou, e o rei não conseguia recolhê-la.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 5,
-   "texto": "O altar se rachou, e as cinzas do altar se derramaram, conforme o prodígio que o homem de Deus tinha dado pela palavra do SENHOR.",
+   "texto": "O altar se rachou, e as cinzas se derramaram, conforme o prodígio que o homem de Deus tinha anunciado pela palavra do SENHOR.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 6,
-   "texto": "Então o rei disse ao homem de Deus: “Por favor, busque o favor do SENHOR, o seu Deus, e ore por mim, para que a minha mão volte a mim”. O homem de Deus buscou o favor do SENHOR, e a mão do rei voltou a ele e ficou como antes.",
+   "texto": "Então o rei lhe disse: “Eu lhe peço que busque o favor do SENHOR, o seu Deus, e ore por mim, para que a minha mão volte ao que era”. O homem de Deus buscou o favor do SENHOR, e a mão do rei voltou a ser como antes.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 7,
-   "texto": "O rei disse ao homem de Deus: “Venha comigo à minha casa, coma alguma coisa, e eu lhe darei um presente”.",
+   "texto": "O rei lhe disse: “Venha comigo à minha casa, coma alguma coisa, e eu lhe darei um presente”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 8,
-   "texto": "Mas o homem de Deus respondeu ao rei: “Mesmo que o senhor me desse metade da sua casa, eu não iria com o senhor, não comeria pão nem beberia água neste lugar.",
+   "texto": "Mas o homem de Deus respondeu: “Mesmo que o senhor me desse metade da sua casa, eu não iria com o senhor, não comeria pão nem beberia água neste lugar,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 9,
-   "texto": "Porque assim me foi ordenado pela palavra do SENHOR: ‘Não coma pão, não beba água e não volte pelo caminho por onde foi’”.",
+   "texto": "porque assim me foi ordenado pela palavra do SENHOR: ‘Não coma pão, não beba água e não volte pelo caminho por onde foi’”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 10,
-   "texto": "E ele foi por outro caminho; não voltou pelo caminho por onde tinha vindo a Betel.",
+   "texto": "E ele foi por outro caminho, e não pelo caminho por onde tinha vindo a Betel.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 11,
-   "texto": "Um velho profeta morava em Betel. Um filho seu veio lhe contar tudo o que o homem de Deus tinha feito naquele dia em Betel. Os filhos contaram também ao pai as palavras que ele tinha dito ao rei.",
+   "texto": "Morava em Betel um velho profeta. Um dos filhos veio lhe contar tudo o que o homem de Deus tinha feito ali naquele dia. Contaram também ao pai as palavras que ele tinha dito ao rei.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 12,
-   "texto": "O pai lhes perguntou: “Por qual caminho ele foi?”. Os filhos tinham visto o caminho por onde tinha ido o homem de Deus que veio de Judá.",
+   "texto": "O pai perguntou: “Por qual caminho ele foi?” Os filhos tinham visto por onde tinha ido o homem de Deus que veio de Judá.",
    "notas": [
     "Algumas traduções antigas trazem lhe mostraram."
    ],
@@ -3612,14 +3612,14 @@
   {
    "capitulo": 13,
    "versiculo": 13,
-   "texto": "Ele disse aos filhos: “Selem o jumento para mim”. Eles lhe selaram o jumento, e ele montou",
+   "texto": "Ele lhes disse: “Selem o jumento para mim”. Quando o selaram, ele montou",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 14,
-   "texto": "e foi atrás do homem de Deus. Encontrou-o sentado debaixo do terebinto e lhe perguntou: “Você é o homem de Deus que veio de Judá?”. Ele respondeu: “Sou eu”.",
+   "texto": "e foi atrás do homem de Deus. Encontrou-o sentado debaixo do terebinto e lhe perguntou: “Você é o homem de Deus que veio de Judá?” “Sou eu”, respondeu ele.",
    "notas": [],
    "referencias": []
   },
@@ -3633,42 +3633,42 @@
   {
    "capitulo": 13,
    "versiculo": 16,
-   "texto": "Ele respondeu: “Não posso voltar com você nem entrar com você. Não comerei pão nem beberei água com você neste lugar.",
+   "texto": "Ele respondeu: “Não posso voltar nem entrar com você. Não comerei pão nem beberei água com você neste lugar,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 17,
-   "texto": "Porque me foi dito pela palavra do SENHOR: ‘Não coma pão nem beba água ali, e não volte pelo caminho por onde foi’”.",
+   "texto": "porque me foi dito pela palavra do SENHOR: ‘Não coma pão nem beba água ali, e não volte pelo caminho por onde foi’”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 18,
-   "texto": "O outro lhe disse: “Eu também sou profeta, como você, e um anjo me falou pela palavra do SENHOR: ‘Faça-o voltar com você à sua casa, para que coma pão e beba água’”. Mas estava mentindo para ele.",
+   "texto": "O outro lhe disse: “Eu também sou profeta, como você, e um anjo me falou pela palavra do SENHOR: ‘Faça-o voltar com você à sua casa, para que coma pão e beba água’”. Mas estava mentindo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 19,
-   "texto": "E o homem de Deus voltou com ele, comeu pão na casa dele e bebeu água.",
+   "texto": "E o homem de Deus voltou com ele, e na casa dele comeu pão e bebeu água.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 20,
-   "texto": "Eles estavam sentados à mesa quando a palavra do SENHOR veio ao profeta que o tinha feito voltar.",
+   "texto": "Estavam sentados à mesa quando a palavra do SENHOR veio ao profeta que o tinha feito voltar.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 21,
-   "texto": "Ele clamou ao homem de Deus que tinha vindo de Judá: “Assim diz o SENHOR: ‘Você se rebelou contra a ordem do SENHOR e não guardou o mandamento que o SENHOR, o seu Deus, lhe deu.",
+   "texto": "Ele clamou ao homem de Deus que tinha vindo de Judá: “Assim diz o SENHOR: ‘Você se rebelou contra a ordem do SENHOR e não guardou o mandamento que ele, o seu Deus, lhe deu.",
    "notas": [],
    "referencias": []
   },
@@ -3689,14 +3689,14 @@
   {
    "capitulo": 13,
    "versiculo": 24,
-   "texto": "Ele partiu, e um leão o encontrou no caminho e o matou. O seu cadáver ficou jogado no caminho, com o jumento parado ao lado dele e o leão parado ao lado do cadáver.",
+   "texto": "Ele partiu, e um leão o encontrou no caminho e o matou. O cadáver ficou jogado no caminho, com o jumento e o leão parados ao lado dele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 25,
-   "texto": "Uns homens que passavam viram o cadáver jogado no caminho e o leão parado ao lado do cadáver, e foram contar isso na cidade onde morava o velho profeta.",
+   "texto": "Uns homens que passavam viram o cadáver jogado no caminho, com o leão parado ao lado, e foram contar isso na cidade onde morava o velho profeta.",
    "notas": [],
    "referencias": []
   },
@@ -3717,35 +3717,35 @@
   {
    "capitulo": 13,
    "versiculo": 28,
-   "texto": "e ele foi e encontrou o cadáver jogado no caminho, com o jumento e o leão parados ao lado do cadáver. O leão não tinha comido o cadáver nem despedaçado o jumento.",
+   "texto": "e ele foi e encontrou o cadáver jogado no caminho, com o jumento e o leão parados ao lado. O leão não tinha comido o cadáver nem despedaçado o jumento.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 29,
-   "texto": "O profeta levantou o cadáver do homem de Deus, o pôs sobre o jumento e o trouxe de volta. O velho profeta entrou na cidade para fazer luto e sepultá-lo.",
+   "texto": "O profeta levantou o cadáver do homem de Deus, o pôs sobre o jumento e o trouxe de volta para a sua cidade, para fazer luto e sepultá-lo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 30,
-   "texto": "Pôs o cadáver no seu próprio sepulcro, e lamentaram por ele: “Ai, meu irmão!”.",
+   "texto": "Pôs o cadáver no seu próprio sepulcro, e lamentaram por ele: “Ai, meu irmão!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 31,
-   "texto": "Depois de sepultá-lo, disse aos filhos: “Quando eu morrer, sepultem-me no sepulcro em que o homem de Deus está sepultado. Ponham os meus ossos ao lado dos ossos dele.",
+   "texto": "Depois de sepultá-lo, disse aos filhos: “Quando eu morrer, sepultem-me no sepulcro em que está o homem de Deus e ponham os meus ossos ao lado dos ossos dele,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 32,
-   "texto": "Porque com certeza se cumprirá a palavra que ele clamou, pela palavra do SENHOR, contra o altar que está em Betel e contra todos os templos dos lugares altos que estão nas cidades de Samaria”.",
+   "texto": "porque com certeza se cumprirá a palavra que ele clamou, pela palavra do SENHOR, contra o altar que está em Betel e contra todos os templos dos lugares altos nas cidades de Samaria”.",
    "notas": [],
    "referencias": [
     "2 Reis 23:16-18"
@@ -3754,7 +3754,7 @@
   {
    "capitulo": 13,
    "versiculo": 33,
-   "texto": "Depois disso, Jeroboão não deixou o seu mau caminho. Voltou a fazer sacerdotes dos lugares altos, tirados de todo o povo. A quem quisesse, ele consagrava, para que houvesse sacerdotes dos lugares altos.",
+   "texto": "Depois disso, Jeroboão não deixou o seu mau caminho. Voltou a fazer sacerdotes dos lugares altos, tirados de todo o povo. A quem quisesse, ele consagrava, e assim havia sacerdotes dos lugares altos.",
    "notas": [
     "Hebr.: enchia a mão, expressão que indica a posse do sacerdote no cargo."
    ],
@@ -3777,35 +3777,35 @@
   {
    "capitulo": 14,
    "versiculo": 2,
-   "texto": "Jeroboão disse à sua mulher: “Levante-se, por favor, e disfarce-se, para que não saibam que você é a mulher de Jeroboão. Vá a Siló. Lá está o profeta Aías, que falou que eu seria rei sobre este povo.",
+   "texto": "Jeroboão disse à sua mulher: “Levante-se, por favor, e disfarce-se, para que não saibam que você é a mulher de Jeroboão. Vá a Siló, onde está o profeta Aías, que falou que eu seria rei sobre este povo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 3,
-   "texto": "Leve com você dez pães, bolos e um frasco de mel e vá até ele. Ele lhe dirá o que vai acontecer com o menino”.",
+   "texto": "Leve com você dez pães, bolos e um frasco de mel e vá até ele, que lhe dirá o que vai acontecer com o menino”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 4,
-   "texto": "A mulher de Jeroboão fez assim: levantou-se, foi a Siló e chegou à casa de Aías. Aías não conseguia ver, porque os seus olhos estavam parados por causa da velhice.",
+   "texto": "Ela fez assim. Levantou-se, foi a Siló e chegou à casa de Aías, que já não conseguia ver, porque os seus olhos estavam parados por causa da velhice.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 5,
-   "texto": "Mas o SENHOR tinha dito a Aías: “A mulher de Jeroboão está vindo consultar você sobre o filho dela, porque ele está doente. Diga a ela isto e isto. Quando chegar, ela vai se fazer passar por outra”.",
+   "texto": "Mas o SENHOR lhe tinha dito: “A mulher de Jeroboão vem consultar você sobre o filho, porque ele está doente. Diga a ela isto e isto. Ao chegar, ela vai se fazer passar por outra”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 6,
-   "texto": "Quando Aías ouviu o som dos passos dela, que entrava pela porta, disse: “Entre, mulher de Jeroboão. Por que você se faz passar por outra? Fui enviado a você com uma mensagem dura.",
+   "texto": "Quando Aías ouviu o som dos passos dela entrando pela porta, disse: “Entre, mulher de Jeroboão. Por que você se faz passar por outra? Fui enviado a você com uma mensagem dura.",
    "notas": [],
    "referencias": []
   },
@@ -3826,7 +3826,7 @@
   {
    "capitulo": 14,
    "versiculo": 9,
-   "texto": "Você fez pior do que todos os que vieram antes de você. Foi e fez para você outros deuses e imagens de metal fundido, provocando a minha ira, e me jogou para trás das suas costas.",
+   "texto": "Você fez pior do que todos os que vieram antes de você. Fez para si outros deuses e imagens de metal fundido, provocando a minha ira, e me jogou para trás das costas.",
    "notas": [],
    "referencias": []
   },
@@ -3843,7 +3843,7 @@
   {
    "capitulo": 14,
    "versiculo": 11,
-   "texto": "Quem da casa de Jeroboão morrer na cidade, os cães o comerão; e quem morrer no campo, as aves do céu o comerão, porque o SENHOR falou’.",
+   "texto": "Quem da casa de Jeroboão morrer na cidade será comido pelos cães, e quem morrer no campo será comido pelas aves do céu, porque o SENHOR falou’.",
    "notas": [],
    "referencias": []
   },
@@ -3857,7 +3857,7 @@
   {
    "capitulo": 14,
    "versiculo": 13,
-   "texto": "Todo o Israel fará luto por ele e o sepultará. Pois só ele, da casa de Jeroboão, irá para um sepulcro, porque, na casa de Jeroboão, foi nele que se achou algo de bom para com o SENHOR, o Deus de Israel.",
+   "texto": "Todo o Israel fará luto por ele e o sepultará. Da casa de Jeroboão, só ele irá para um sepulcro, porque foi nele que se achou algo de bom para com o SENHOR, o Deus de Israel.",
    "notas": [],
    "referencias": []
   },
@@ -3890,7 +3890,7 @@
   {
    "capitulo": 14,
    "versiculo": 17,
-   "texto": "A mulher de Jeroboão se levantou, foi embora e chegou a Tirza. Quando ela chegou à entrada da casa, o menino morreu.",
+   "texto": "A mulher de Jeroboão se levantou e foi embora para Tirza. Quando ela chegou à entrada da casa, o menino morreu.",
    "notas": [],
    "referencias": []
   },
@@ -3953,7 +3953,7 @@
   {
    "capitulo": 14,
    "versiculo": 26,
-   "texto": "Levou os tesouros da casa do SENHOR e os tesouros da casa do rei. Levou tudo. Levou também todos os escudos de ouro que Salomão tinha feito.",
+   "texto": "Levou os tesouros da casa do SENHOR e os da casa do rei. Levou tudo, até os escudos de ouro que Salomão tinha feito.",
    "notas": [],
    "referencias": []
   },
@@ -3969,7 +3969,7 @@
   {
    "capitulo": 14,
    "versiculo": 28,
-   "texto": "Sempre que o rei ia à casa do SENHOR, os guardas levavam os escudos e depois os devolviam à sala dos guardas.",
+   "texto": "Sempre que o rei ia à casa do SENHOR, os guardas levavam os escudos e depois os devolviam à sua sala.",
    "notas": [],
    "referencias": []
   },
@@ -4013,21 +4013,21 @@
   {
    "capitulo": 15,
    "versiculo": 3,
-   "texto": "Ele andou em todos os pecados que seu pai tinha cometido antes dele, e o seu coração não foi inteiro para com o SENHOR, seu Deus, como o coração de Davi, seu antepassado.",
+   "texto": "Ele andou em todos os pecados que o pai tinha cometido antes dele, e o seu coração não foi inteiro para com o SENHOR, seu Deus, como o de Davi, seu antepassado.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 4,
-   "texto": "Mas, por causa de Davi, o SENHOR, seu Deus, lhe deu uma lâmpada em Jerusalém, levantando seu filho depois dele e mantendo Jerusalém de pé.",
+   "texto": "Mas, por causa de Davi, o SENHOR, seu Deus, lhe deu uma lâmpada em Jerusalém, levantando seu filho depois dele e mantendo Jerusalém de pé,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 5,
-   "texto": "Pois Davi tinha feito o que era certo aos olhos do SENHOR e, em todos os dias da sua vida, não se afastou de nada do que ele lhe tinha ordenado, a não ser no caso de Urias, o hitita.",
+   "texto": "porque Davi tinha feito o que era certo aos olhos do SENHOR e, em todos os dias da sua vida, não se afastou de nada do que ele lhe tinha ordenado, a não ser no caso de Urias, o hitita.",
    "notas": [],
    "referencias": [
     "2 Samuel 11"
@@ -4087,7 +4087,7 @@
   {
    "capitulo": 15,
    "versiculo": 13,
-   "texto": "Até de Maacá, sua mãe, ele tirou a posição de rainha-mãe, porque ela tinha feito uma imagem horrível para Aserá. Asa cortou essa imagem e a queimou no ribeiro do Cedrom.",
+   "texto": "Até de Maacá, sua mãe, ele tirou a posição de rainha-mãe, porque ela tinha feito uma imagem horrível para Aserá. Asa a cortou e a queimou no ribeiro do Cedrom.",
    "notas": [],
    "referencias": []
   },
@@ -4101,7 +4101,7 @@
   {
    "capitulo": 15,
    "versiculo": 15,
-   "texto": "Ele levou para a casa do SENHOR as coisas consagradas por seu pai e as consagradas por ele mesmo: prata, ouro e utensílios.",
+   "texto": "Ele levou para a casa do SENHOR as coisas consagradas por seu pai e por ele mesmo: prata, ouro e utensílios.",
    "notas": [
     "Assim a forma escrita no códice e 2 Crônicas 15:18. A leitura da margem traz e as coisas consagradas da casa do SENHOR."
    ],
@@ -4124,7 +4124,7 @@
   {
    "capitulo": 15,
    "versiculo": 18,
-   "texto": "Asa pegou toda a prata e o ouro que restavam nos tesouros da casa do SENHOR e os tesouros da casa do rei e os entregou aos seus servos. O rei Asa os enviou a Ben-Hadade, filho de Tabrimom, filho de Heziom, rei de Arã, que morava em Damasco, com esta mensagem:",
+   "texto": "Asa pegou toda a prata e o ouro que restavam nos tesouros da casa do SENHOR e os tesouros da casa do rei e os mandou pelos seus servos a Ben-Hadade, filho de Tabrimom, filho de Heziom, rei de Arã, que morava em Damasco, com esta mensagem:",
    "notas": [],
    "referencias": []
   },
@@ -4154,7 +4154,7 @@
   {
    "capitulo": 15,
    "versiculo": 22,
-   "texto": "Então o rei Asa convocou todo o Judá, sem exceção, e eles levaram embora as pedras e a madeira com que Baasa fortificava Ramá. Com esse material, o rei Asa fortificou Geba de Benjamim e Mispa.",
+   "texto": "Então o rei Asa convocou todo o Judá, sem exceção, e eles levaram embora as pedras e a madeira com que Baasa fortificava Ramá. Com esse material, o rei fortificou Geba de Benjamim e Mispa.",
    "notas": [],
    "referencias": []
   },
@@ -4189,21 +4189,21 @@
   {
    "capitulo": 15,
    "versiculo": 27,
-   "texto": "Baasa, filho de Aías, da casa de Issacar, conspirou contra ele. Baasa o feriu em Gibetom, que era dos filisteus, quando Nadabe e todo o Israel cercavam Gibetom.",
+   "texto": "Baasa, filho de Aías, da casa de Issacar, conspirou contra ele e o feriu em Gibetom, que era dos filisteus, quando Nadabe e todo o Israel cercavam a cidade.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 28,
-   "texto": "Baasa o matou no terceiro ano do reinado de Asa, rei de Judá, e reinou em seu lugar.",
+   "texto": "Matou-o no terceiro ano do reinado de Asa, rei de Judá, e reinou em seu lugar.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 29,
-   "texto": "Assim que começou a reinar, matou toda a casa de Jeroboão. Não deixou a Jeroboão ninguém que respirasse, até exterminar a sua casa, conforme a palavra que o SENHOR tinha falado por meio do seu servo Aías, o silonita.",
+   "texto": "Assim que começou a reinar, matou toda a casa de Jeroboão. Não deixou nela ninguém que respirasse, até exterminá-la, conforme a palavra que o SENHOR tinha falado por meio do seu servo Aías, o silonita.",
    "notas": [],
    "referencias": []
   },
@@ -4252,21 +4252,21 @@
   {
    "capitulo": 16,
    "versiculo": 2,
-   "texto": "“Eu o levantei do pó e o fiz líder sobre o meu povo Israel, mas você andou no caminho de Jeroboão e fez pecar o meu povo Israel, provocando a minha ira com os pecados deles.",
+   "texto": "“Eu o levantei do pó e o fiz líder sobre o meu povo Israel, mas você andou no caminho de Jeroboão e fez o meu povo pecar, provocando a minha ira com os pecados deles.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 3,
-   "texto": "Por isso, vou varrer o que restar de Baasa e da sua casa e farei a sua casa ficar como a casa de Jeroboão, filho de Nebate.",
+   "texto": "Por isso, vou varrer o que restar de Baasa e da sua casa, que farei ficar como a de Jeroboão, filho de Nebate.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 4,
-   "texto": "Quem da casa de Baasa morrer na cidade, os cães o comerão; e quem dela morrer no campo, as aves do céu o comerão”.",
+   "texto": "Quem da casa de Baasa morrer na cidade será comido pelos cães, e quem morrer no campo será comido pelas aves do céu”.",
    "notas": [],
    "referencias": []
   },
@@ -4287,7 +4287,7 @@
   {
    "capitulo": 16,
    "versiculo": 7,
-   "texto": "Foi também por meio do profeta Jeú, filho de Hanani, que a palavra do SENHOR veio contra Baasa e contra a casa dele. Isso foi por causa de todo o mal que Baasa fez aos olhos do SENHOR, provocando a ira dele com a obra das próprias mãos e tornando-se como a casa de Jeroboão, e também porque ele tinha destruído aquela casa.",
+   "texto": "Foi também por meio do profeta Jeú, filho de Hanani, que a palavra do SENHOR veio contra Baasa e a sua casa. Isso foi por causa de todo o mal que Baasa fez aos olhos do SENHOR, provocando a ira dele com a obra das próprias mãos e tornando-se como a casa de Jeroboão, e também porque a tinha destruído.",
    "notas": [],
    "referencias": []
   },
@@ -4301,14 +4301,14 @@
   {
    "capitulo": 16,
    "versiculo": 9,
-   "texto": "Zinri, seu servo, comandante da metade dos carros de guerra, conspirou contra ele. Elá estava em Tirza, bebendo até se embriagar na casa de Arza, administrador da casa do rei em Tirza.",
+   "texto": "Zinri, seu servo, comandante da metade dos carros de guerra, conspirou contra ele. Elá estava em Tirza, bebendo até se embriagar na casa de Arza, administrador do palácio naquela cidade.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 10,
-   "texto": "Zinri entrou, o feriu e o matou, no ano vinte e sete do reinado de Asa, rei de Judá, e reinou em seu lugar.",
+   "texto": "Zinri entrou, feriu e matou Elá, no ano vinte e sete do reinado de Asa, rei de Judá, e reinou em seu lugar.",
    "notas": [],
    "referencias": []
   },
@@ -4353,7 +4353,7 @@
   {
    "capitulo": 16,
    "versiculo": 16,
-   "texto": "O povo que estava acampado ouviu dizer: “Zinri conspirou e até matou o rei!”. Então, naquele dia, no acampamento, todo o Israel fez de Onri, comandante do exército, rei sobre Israel.",
+   "texto": "O povo acampado ouviu dizer: “Zinri conspirou e até matou o rei!” Naquele mesmo dia, ali no acampamento, todo o Israel fez de Onri, comandante do exército, o seu rei.",
    "notas": [],
    "referencias": []
   },
@@ -4367,7 +4367,7 @@
   {
    "capitulo": 16,
    "versiculo": 18,
-   "texto": "Quando Zinri viu que a cidade tinha sido tomada, entrou na fortaleza da casa do rei, pôs fogo na casa do rei, estando ele mesmo dentro, e morreu,",
+   "texto": "Quando Zinri viu que a cidade tinha sido tomada, entrou na fortaleza do palácio, pôs fogo no palácio, estando ele mesmo dentro, e morreu,",
    "notas": [],
    "referencias": []
   },
@@ -4388,14 +4388,14 @@
   {
    "capitulo": 16,
    "versiculo": 21,
-   "texto": "Então o povo de Israel se dividiu em dois: metade do povo seguia Tibni, filho de Ginate, para fazê-lo rei, e a outra metade seguia Onri.",
+   "texto": "Então o povo de Israel se dividiu. Metade seguia Tibni, filho de Ginate, para fazê-lo rei, e a outra metade seguia Onri.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 22,
-   "texto": "Mas o povo que seguia Onri foi mais forte que o povo que seguia Tibni, filho de Ginate. Tibni morreu, e Onri reinou.",
+   "texto": "Mas os que seguiam Onri foram mais fortes que os que seguiam Tibni, filho de Ginate. Tibni morreu, e Onri reinou.",
    "notas": [],
    "referencias": []
   },
@@ -4409,7 +4409,7 @@
   {
    "capitulo": 16,
    "versiculo": 24,
-   "texto": "Ele comprou de Semer o monte de Samaria por dois talentos de prata, construiu sobre o monte e deu à cidade que construiu o nome de Samaria, por causa de Semer, o dono do monte.",
+   "texto": "Ele comprou de Semer o monte de Samaria por dois talentos de prata e ali construiu uma cidade, a que deu o nome de Samaria, por causa de Semer, o dono do monte.",
    "notas": [
     "Cerca de 70 quilos.",
     "Em hebraico, Samaria (Shomron) e Semer (Shémer) têm sons parecidos."
@@ -4447,14 +4447,14 @@
   {
    "capitulo": 16,
    "versiculo": 29,
-   "texto": "No ano trinta e oito do reinado de Asa, rei de Judá, Acabe, filho de Onri, começou a reinar em Israel. Acabe, filho de Onri, reinou vinte e dois anos em Israel, em Samaria.",
+   "texto": "No ano trinta e oito do reinado de Asa, rei de Judá, Acabe, filho de Onri, começou a reinar em Israel e reinou vinte e dois anos em Samaria.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 30,
-   "texto": "Acabe, filho de Onri, fez o que era mau aos olhos do SENHOR, mais do que todos os que vieram antes dele.",
+   "texto": "Ele fez o que era mau aos olhos do SENHOR, mais do que todos os que vieram antes dele.",
    "notas": [],
    "referencias": []
   },
@@ -4523,14 +4523,14 @@
   {
    "capitulo": 17,
    "versiculo": 5,
-   "texto": "Ele foi e fez conforme a palavra do SENHOR: foi morar junto ao ribeiro de Querite, que fica a leste do Jordão.",
+   "texto": "Ele fez conforme a palavra do SENHOR e foi morar junto ao ribeiro de Querite, que fica a leste do Jordão.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 6,
-   "texto": "Os corvos lhe traziam pão e carne de manhã, e pão e carne à tarde, e ele bebia do ribeiro.",
+   "texto": "Os corvos lhe traziam pão e carne de manhã e também à tarde, e ele bebia do ribeiro.",
    "notas": [],
    "referencias": []
   },
@@ -4560,42 +4560,42 @@
   {
    "capitulo": 17,
    "versiculo": 10,
-   "texto": "Ele se levantou e foi para Sarepta. Quando chegou à porta da cidade, estava ali uma viúva juntando lenha. Ele a chamou e disse: “Por favor, pegue para mim um pouco de água na vasilha, para eu beber”.",
+   "texto": "Ele se levantou e foi para Sarepta. Quando chegou à porta da cidade, estava ali uma viúva juntando lenha. Ele a chamou e disse: “Por favor, traga para mim um pouco de água na vasilha, para eu beber”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 11,
-   "texto": "Quando ela ia pegar a água, ele a chamou e disse: “Por favor, traga para mim um pedaço de pão na sua mão”.",
+   "texto": "Quando ela ia buscar a água, ele a chamou e disse: “Por favor, traga para mim um pedaço de pão na mão”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 12,
-   "texto": "Ela respondeu: “Tão certo como vive o SENHOR, o seu Deus, não tenho nenhum pão assado; só um punhado de farinha no pote e um pouco de azeite na botija. Estou juntando uns dois pedaços de lenha para entrar e preparar isso para mim e para meu filho. Vamos comer e morrer”.",
+   "texto": "Ela respondeu: “Tão certo como vive o SENHOR, o seu Deus, não tenho nenhum pão assado, só um punhado de farinha no pote e um pouco de azeite na botija. Estou juntando uns dois pedaços de lenha para entrar e preparar isso para mim e para meu filho. Vamos comer e morrer”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 13,
-   "texto": "Elias lhe disse: “Não tenha medo. Vá e faça como você disse. Mas primeiro faça com isso um pão pequeno para mim e traga-o aqui; depois faça para você e para seu filho.",
+   "texto": "Elias lhe disse: “Não tenha medo. Vá e faça como disse. Mas primeiro faça com isso um pão pequeno para mim e traga-o aqui, e depois faça para você e para seu filho,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 14,
-   "texto": "Porque assim diz o SENHOR, o Deus de Israel: ‘A farinha do pote não acabará, e o azeite da botija não faltará, até o dia em que o SENHOR der chuva sobre a face da terra’”.",
+   "texto": "porque assim diz o SENHOR, o Deus de Israel: ‘A farinha do pote não acabará, e o azeite da botija não faltará, até o dia em que o SENHOR der chuva sobre a face da terra’”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 15,
-   "texto": "Ela foi e fez conforme a palavra de Elias. E ela, ele e a casa dela comeram por muitos dias.",
+   "texto": "Ela foi e fez conforme a palavra de Elias, e ela, ele e a casa dela comeram por muitos dias.",
    "notas": [],
    "referencias": []
   },
@@ -4609,35 +4609,35 @@
   {
    "capitulo": 17,
    "versiculo": 17,
-   "texto": "Depois dessas coisas, adoeceu o filho da mulher, a dona da casa. A doença foi tão grave que não restou nele fôlego.",
+   "texto": "Depois dessas coisas, adoeceu o filho da mulher, a dona da casa, e a doença foi tão grave que não restou nele fôlego.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 18,
-   "texto": "Ela disse a Elias: “O que eu tenho com você, homem de Deus? Você veio a mim para fazer lembrar a minha culpa e matar meu filho!”.",
+   "texto": "Ela disse a Elias: “O que eu tenho com você, homem de Deus? Você veio a mim para fazer lembrar a minha culpa e matar meu filho!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 19,
-   "texto": "Ele lhe respondeu: “Dê-me o seu filho”. Elias o tomou dos braços dela, o levou para o quarto de cima, onde estava morando, e o deitou na sua cama.",
+   "texto": "“Dê-me o seu filho”, respondeu ele. Tomou-o dos braços dela, levou-o para o quarto de cima, onde estava morando, e o deitou na sua cama.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 20,
-   "texto": "Então clamou ao SENHOR: “SENHOR, meu Deus, até sobre esta viúva, em cuja casa estou hospedado, trouxeste desgraça, matando o filho dela?”.",
+   "texto": "Então clamou ao SENHOR: “SENHOR, meu Deus, até sobre esta viúva, em cuja casa estou hospedado, trouxeste desgraça, matando o filho dela?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 21,
-   "texto": "Ele se estendeu três vezes sobre o menino e clamou ao SENHOR: “SENHOR, meu Deus, por favor, que a vida deste menino volte para dentro dele!”.",
+   "texto": "Ele se estendeu três vezes sobre o menino e clamou ao SENHOR: “SENHOR, meu Deus, por favor, que a vida deste menino volte para dentro dele!”",
    "notas": [],
    "referencias": []
   },
@@ -4651,14 +4651,14 @@
   {
    "capitulo": 17,
    "versiculo": 23,
-   "texto": "Elias pegou o menino, o levou do quarto de cima para dentro da casa e o entregou à mãe. E Elias disse: “Veja, seu filho está vivo!”.",
+   "texto": "Elias pegou o menino, o levou do quarto de cima para dentro da casa, o entregou à mãe e disse: “Veja, seu filho está vivo!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 24,
-   "texto": "A mulher disse a Elias: “Agora sei que você é homem de Deus e que a palavra do SENHOR na sua boca é verdade”.",
+   "texto": "A mulher lhe disse: “Agora sei que você é homem de Deus e que a palavra do SENHOR na sua boca é verdade”.",
    "notas": [],
    "referencias": []
   },
@@ -4679,42 +4679,42 @@
   {
    "capitulo": 18,
    "versiculo": 3,
-   "texto": "Acabe chamou Obadias, o administrador do palácio. Obadias temia muito o SENHOR:",
+   "texto": "Acabe chamou Obadias, o administrador do palácio, que temia muito o SENHOR.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 4,
-   "texto": "quando Jezabel eliminava os profetas do SENHOR, ele pegou cem profetas, os escondeu em cavernas, cinquenta homens em cada uma, e os sustentou com pão e água.",
+   "texto": "Quando Jezabel eliminava os profetas do SENHOR, Obadias pegou cem deles, os escondeu em cavernas, cinquenta em cada uma, e os sustentou com pão e água.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 5,
-   "texto": "Acabe disse a Obadias: “Percorra a terra, vá a todas as fontes de água e a todos os ribeiros. Talvez achemos capim para manter vivos os cavalos e as mulas, e não tenhamos de eliminar parte dos animais”.",
+   "texto": "Acabe lhe disse: “Percorra a terra e vá a todas as fontes de água e a todos os ribeiros. Talvez achemos capim para manter vivos os cavalos e as mulas, e não tenhamos de eliminar parte dos animais”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 6,
-   "texto": "Eles dividiram entre si a terra para percorrê-la: Acabe foi sozinho por um caminho, e Obadias foi sozinho por outro.",
+   "texto": "Eles dividiram entre si a terra para percorrê-la. Acabe foi sozinho por um caminho, e Obadias, também sozinho, por outro.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 7,
-   "texto": "Obadias estava a caminho quando Elias veio ao seu encontro. Ele o reconheceu, caiu com o rosto em terra e disse: “É mesmo o senhor, meu senhor Elias?”.",
+   "texto": "Obadias estava a caminho quando Elias veio ao seu encontro. Obadias o reconheceu, caiu com o rosto em terra e disse: “É mesmo o senhor, meu senhor Elias?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 8,
-   "texto": "Elias respondeu: “Sou eu. Vá dizer ao seu senhor: ‘Elias está aqui’”.",
+   "texto": "“Sou eu”, respondeu Elias. “Vá dizer ao seu senhor: ‘Elias está aqui’”.",
    "notas": [],
    "referencias": []
   },
@@ -4728,7 +4728,7 @@
   {
    "capitulo": 18,
    "versiculo": 10,
-   "texto": "Tão certo como vive o SENHOR, o seu Deus, não há nação nem reino aonde o rei não tenha mandado gente à sua procura. Quando diziam: ‘Ele não está aqui’, o rei fazia aquele reino ou aquela nação jurar que não o tinham encontrado.",
+   "texto": "Tão certo como vive o SENHOR, o seu Deus, não há nação nem reino aonde o rei não tenha mandado gente à sua procura. Quando diziam: ‘Ele não está aqui’, o rei fazia aquele reino ou aquela nação jurar que não tinham encontrado o senhor.",
    "notas": [],
    "referencias": []
   },
@@ -4749,14 +4749,14 @@
   {
    "capitulo": 18,
    "versiculo": 13,
-   "texto": "Não lhe contaram o que eu fiz quando Jezabel matava os profetas do SENHOR? Escondi em cavernas cem dos profetas do SENHOR, cinquenta homens em cada uma, e os sustentei com pão e água.",
+   "texto": "Não lhe contaram o que eu fiz quando Jezabel matava os profetas do SENHOR? Escondi cem deles em cavernas, cinquenta em cada uma, e os sustentei com pão e água.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 14,
-   "texto": "E agora o senhor me diz: ‘Vá dizer ao seu senhor: Elias está aqui’. Ele me matará!”.",
+   "texto": "E agora o senhor me diz: ‘Vá dizer ao seu senhor: Elias está aqui’. Ele me matará!”",
    "notas": [],
    "referencias": []
   },
@@ -4770,14 +4770,14 @@
   {
    "capitulo": 18,
    "versiculo": 16,
-   "texto": "Obadias foi ao encontro de Acabe e lhe deu a notícia, e Acabe foi ao encontro de Elias.",
+   "texto": "Obadias foi encontrar Acabe e lhe deu a notícia, e o rei foi ao encontro de Elias.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 17,
-   "texto": "Quando viu Elias, Acabe lhe disse: “É mesmo você, que traz desgraça a Israel?”.",
+   "texto": "Quando o viu, Acabe disse: “É mesmo você, que traz desgraça a Israel?”",
    "notas": [],
    "referencias": []
   },
@@ -4807,21 +4807,21 @@
   {
    "capitulo": 18,
    "versiculo": 21,
-   "texto": "Elias se aproximou de todo o povo e disse: “Até quando vocês vão mancar entre dois lados? Se o SENHOR é Deus, sigam-no; se é Baal, sigam Baal”. Mas o povo não lhe respondeu nada.",
+   "texto": "Elias se aproximou de todo o povo e disse: “Até quando vocês vão mancar entre dois lados? Se o SENHOR é Deus, sigam-no; se é Baal, sigam Baal”. Mas o povo não respondeu nada.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 22,
-   "texto": "Elias disse ao povo: “Só eu restei como profeta do SENHOR, mas os profetas de Baal são quatrocentos e cinquenta homens.",
+   "texto": "Então ele lhes disse: “Só eu restei como profeta do SENHOR, mas os profetas de Baal são quatrocentos e cinquenta homens.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 23,
-   "texto": "Deem-nos dois novilhos. Que eles escolham um para si, o cortem em pedaços e o ponham sobre a lenha, mas sem pôr fogo. Eu prepararei o outro novilho e o porei sobre a lenha, sem pôr fogo.",
+   "texto": "Deem-nos dois novilhos. Que eles escolham um para si, o cortem em pedaços e o ponham sobre a lenha, mas sem pôr fogo. Eu prepararei o outro e o porei sobre a lenha, também sem pôr fogo.",
    "notas": [],
    "referencias": []
   },
@@ -4842,7 +4842,7 @@
   {
    "capitulo": 18,
    "versiculo": 26,
-   "texto": "Eles pegaram o novilho que lhes foi dado, o prepararam e invocaram o nome de Baal desde a manhã até o meio-dia: “Baal, responde-nos!”. Mas não houve voz, e ninguém respondeu. E eles mancavam em volta do altar que tinham feito.",
+   "texto": "Eles pegaram o novilho que lhes foi dado, o prepararam e invocaram o nome de Baal desde a manhã até o meio-dia: “Baal, responde-nos!” Mas não houve voz, e ninguém respondeu. E eles mancavam em volta do altar que tinham feito.",
    "notas": [
     "O mesmo verbo do versículo 21. Aqui deve descrever uma dança ritual."
    ],
@@ -4877,14 +4877,14 @@
   {
    "capitulo": 18,
    "versiculo": 30,
-   "texto": "Elias disse a todo o povo: “Aproximem-se de mim”. Todo o povo se aproximou dele, e ele restaurou o altar do SENHOR, que tinha sido demolido.",
+   "texto": "Elias disse a todo o povo: “Aproximem-se de mim”. Todos se aproximaram, e ele restaurou o altar do SENHOR, que tinha sido demolido.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 31,
-   "texto": "Elias pegou doze pedras, conforme o número das tribos dos filhos de Jacó, a quem tinha vindo a palavra do SENHOR: “O seu nome será Israel”.",
+   "texto": "Pegou doze pedras, conforme o número das tribos dos filhos de Jacó, a quem tinha vindo a palavra do SENHOR: “O seu nome será Israel”.",
    "notas": [],
    "referencias": [
     "Gênesis 32:28; 35:10"
@@ -4893,7 +4893,7 @@
   {
    "capitulo": 18,
    "versiculo": 32,
-   "texto": "Com as pedras, construiu um altar em nome do SENHOR e fez em volta do altar uma valeta onde caberiam duas medidas de sementes.",
+   "texto": "Com elas construiu um altar em nome do SENHOR e fez em volta uma valeta onde caberiam duas medidas de sementes.",
    "notas": [
     "Hebr.: duas seás, cerca de quinze litros."
    ],
@@ -4902,14 +4902,14 @@
   {
    "capitulo": 18,
    "versiculo": 33,
-   "texto": "Arrumou a lenha, cortou o novilho em pedaços e o pôs sobre a lenha. Então disse: “Encham de água quatro jarros e derramem sobre o holocausto e sobre a lenha”.",
+   "texto": "Arrumou a lenha, cortou o novilho em pedaços e o pôs em cima dela. Então disse: “Encham de água quatro jarros e derramem sobre o holocausto e sobre a lenha”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 34,
-   "texto": "Disse: “Façam de novo”, e fizeram de novo. Disse: “Façam pela terceira vez”, e fizeram pela terceira vez.",
+   "texto": "“Façam de novo”, disse ele, e fizeram de novo. “Façam pela terceira vez”, disse, e fizeram pela terceira vez.",
    "notas": [],
    "referencias": []
   },
@@ -4946,14 +4946,14 @@
   {
    "capitulo": 18,
    "versiculo": 39,
-   "texto": "Todo o povo viu isso, caiu com o rosto em terra e disse: “O SENHOR é que é Deus! O SENHOR é que é Deus!”.",
+   "texto": "Quando viu isso, todo o povo caiu com o rosto em terra e disse: “O SENHOR é que é Deus! O SENHOR é que é Deus!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 40,
-   "texto": "Elias lhes disse: “Prendam os profetas de Baal! Que nenhum deles escape!”. Eles os prenderam, e Elias os fez descer ao ribeiro de Quisom e ali os degolou.",
+   "texto": "Elias lhes disse: “Prendam os profetas de Baal! Que nenhum deles escape!” Eles os prenderam, e Elias os fez descer ao ribeiro de Quisom, onde os degolou.",
    "notas": [],
    "referencias": []
   },
@@ -4974,7 +4974,7 @@
   {
    "capitulo": 18,
    "versiculo": 43,
-   "texto": "Ele disse ao seu ajudante: “Suba, por favor, e olhe na direção do mar”. O ajudante subiu, olhou e disse: “Não há nada”. Sete vezes Elias lhe disse: “Volte lá”.",
+   "texto": "Então disse ao seu ajudante: “Suba, por favor, e olhe na direção do mar”. Ele subiu, olhou e disse: “Não há nada”. Sete vezes Elias lhe disse: “Volte lá”.",
    "notas": [],
    "referencias": []
   },
@@ -5025,7 +5025,7 @@
   {
    "capitulo": 19,
    "versiculo": 4,
-   "texto": "Ele mesmo andou um dia pelo deserto, foi se sentar debaixo de uma giesta e pediu para morrer. Disse: “Já basta, SENHOR! Tira a minha vida, porque não sou melhor do que os meus antepassados”.",
+   "texto": "Ele mesmo andou um dia pelo deserto, foi se sentar debaixo de uma giesta e pediu para morrer, dizendo: “Já basta, SENHOR! Tira a minha vida, porque não sou melhor do que os meus antepassados”.",
    "notas": [
     "Arbusto do deserto."
    ],
@@ -5062,7 +5062,7 @@
   {
    "capitulo": 19,
    "versiculo": 9,
-   "texto": "Ali Elias entrou na caverna e passou a noite. E a palavra do SENHOR veio a ele: “O que você está fazendo aqui, Elias?”.",
+   "texto": "Ali Elias entrou na caverna e passou a noite. E a palavra do SENHOR veio a ele: “O que você está fazendo aqui, Elias?”",
    "notas": [],
    "referencias": []
   },
@@ -5094,7 +5094,7 @@
   {
    "capitulo": 19,
    "versiculo": 13,
-   "texto": "Quando Elias o ouviu, cobriu o rosto com o manto, saiu e ficou de pé na entrada da caverna. E uma voz lhe disse: “O que você está fazendo aqui, Elias?”.",
+   "texto": "Quando Elias o ouviu, cobriu o rosto com o manto, saiu e ficou de pé na entrada da caverna. E uma voz lhe disse: “O que você está fazendo aqui, Elias?”",
    "notas": [],
    "referencias": []
   },
@@ -5115,7 +5115,7 @@
   {
    "capitulo": 19,
    "versiculo": 16,
-   "texto": "Unja também Jeú, filho de Ninsi, como rei de Israel, e unja Eliseu, filho de Safate, de Abel-Meolá, como profeta no lugar de você.",
+   "texto": "Unja também Jeú, filho de Ninsi, como rei de Israel, e Eliseu, filho de Safate, de Abel-Meolá, como profeta no lugar de você.",
    "notas": [],
    "referencias": []
   },
@@ -5129,7 +5129,7 @@
   {
    "capitulo": 19,
    "versiculo": 18,
-   "texto": "Mas deixarei em Israel sete mil: todos os joelhos que não se dobraram diante de Baal e todas as bocas que não o beijaram”.",
+   "texto": "Mas deixarei em Israel sete mil, todos os joelhos que não se dobraram diante de Baal e todas as bocas que não o beijaram”.",
    "notas": [],
    "referencias": [
     "Romanos 11:4"
@@ -5138,14 +5138,14 @@
   {
    "capitulo": 19,
    "versiculo": 19,
-   "texto": "Elias saiu dali e encontrou Eliseu, filho de Safate, que estava arando. Havia doze juntas de bois à sua frente, e ele ia com a décima segunda. Elias passou por ele e lançou sobre ele o seu manto.",
+   "texto": "Elias saiu dali e encontrou Eliseu, filho de Safate, que estava arando. Havia doze juntas de bois à sua frente, e ele ia com a décima segunda. Elias passou por ele e lançou o manto sobre ele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 20,
-   "texto": "Eliseu deixou os bois, correu atrás de Elias e disse: “Deixe-me dar um beijo em meu pai e em minha mãe, e então seguirei o senhor”. Elias lhe respondeu: “Vá, volte, pois o que foi que eu lhe fiz?”",
+   "texto": "Eliseu deixou os bois, correu atrás de Elias e disse: “Deixe-me dar um beijo em meu pai e em minha mãe, e então seguirei o senhor”. “Vá, volte”, respondeu Elias, “pois o que foi que eu lhe fiz?”",
    "notas": [
     "Frase de sentido aberto. Elias pode estar deixando a decisão com Eliseu ou lembrando a importância do que acaba de fazer."
    ],
@@ -5154,7 +5154,7 @@
   {
    "capitulo": 19,
    "versiculo": 21,
-   "texto": "Eliseu voltou, pegou a junta de bois e a sacrificou. Com a madeira do arado e da canga, cozinhou a carne e a deu ao povo, e eles comeram. Depois se levantou, seguiu Elias e passou a servi-lo.",
+   "texto": "Eliseu voltou, pegou a junta de bois e a sacrificou. Com a madeira do arado e da canga, cozinhou a carne e a deu ao povo, que comeu. Depois se levantou, seguiu Elias e passou a servi-lo.",
    "notas": [
     "Hebr.: com os apetrechos dos bois."
    ],
@@ -5163,7 +5163,7 @@
   {
    "capitulo": 20,
    "versiculo": 1,
-   "texto": "Ben-Hadade, rei de Arã, reuniu todo o seu exército. Com ele estavam trinta e dois reis, com cavalos e carros de guerra. Ele subiu, cercou Samaria e a atacou.",
+   "texto": "Ben-Hadade, rei de Arã, reuniu todo o seu exército e, acompanhado de trinta e dois reis, com cavalos e carros de guerra, subiu, cercou Samaria e a atacou.",
    "notas": [],
    "referencias": []
   },
@@ -5177,14 +5177,14 @@
   {
    "capitulo": 20,
    "versiculo": 3,
-   "texto": "para lhe dizer: “Assim diz Ben-Hadade: ‘A sua prata e o seu ouro são meus, e as suas mulheres e os seus melhores filhos são meus’”.",
+   "texto": "para lhe dizer: “Assim diz Ben-Hadade: ‘A sua prata e o seu ouro são meus, e as suas mulheres e os seus melhores filhos também’”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 4,
-   "texto": "O rei de Israel respondeu: “Seja como diz o rei, meu senhor: eu sou seu, com tudo o que tenho”.",
+   "texto": "O rei de Israel respondeu: “Seja como diz o rei, meu senhor. Eu sou seu, com tudo o que tenho”.",
    "notas": [],
    "referencias": []
   },
@@ -5198,7 +5198,7 @@
   {
    "capitulo": 20,
    "versiculo": 6,
-   "texto": "Mas amanhã, a esta hora, vou enviar a você os meus servos. Eles vão revistar a sua casa e as casas dos seus servos, e vão pegar e levar tudo o que é precioso aos seus olhos’”.",
+   "texto": "Mas amanhã, a esta hora, vou enviar a você os meus servos. Eles vão revistar a sua casa e as dos seus servos e levar tudo o que é precioso aos seus olhos’”.",
    "notas": [],
    "referencias": []
   },
@@ -5226,7 +5226,7 @@
   {
    "capitulo": 20,
    "versiculo": 10,
-   "texto": "Ben-Hadade mandou lhe dizer: “Que os deuses me castiguem, e com todo o rigor, se o pó de Samaria bastar para encher as mãos de todo o povo que me segue!”.",
+   "texto": "Ben-Hadade mandou lhe dizer: “Que os deuses me castiguem, e com todo o rigor, se o pó de Samaria bastar para encher as mãos de todo o povo que me segue!”",
    "notas": [],
    "referencias": []
   },
@@ -5240,7 +5240,7 @@
   {
    "capitulo": 20,
    "versiculo": 12,
-   "texto": "Ben-Hadade ouviu essa resposta quando bebia com os reis nas tendas. Ele disse aos seus servos: “Tomem posição!”. E eles tomaram posição contra a cidade.",
+   "texto": "Ben-Hadade ouviu essa resposta quando bebia com os reis nas tendas. Então disse aos seus servos: “Tomem posição!” E eles tomaram posição contra a cidade.",
    "notas": [
     "Ou: em Sucote"
    ],
@@ -5256,35 +5256,35 @@
   {
    "capitulo": 20,
    "versiculo": 14,
-   "texto": "Acabe perguntou: “Por meio de quem?”. Ele respondeu: “Assim diz o SENHOR: ‘Por meio dos rapazes dos chefes das províncias’”. Acabe perguntou: “Quem vai começar a batalha?” Ele respondeu: “Você”.",
+   "texto": "“Por meio de quem?”, perguntou Acabe. Ele respondeu: “Assim diz o SENHOR: ‘Por meio dos rapazes dos chefes das províncias’”. “Quem vai começar a batalha?”, perguntou Acabe. “Você”, respondeu ele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 15,
-   "texto": "Acabe contou os rapazes dos chefes das províncias: eram duzentos e trinta e dois. Depois deles, contou todo o povo, todos os israelitas: sete mil.",
+   "texto": "Acabe contou os rapazes dos chefes das províncias, duzentos e trinta e dois ao todo. Depois deles, contou todo o povo, todos os israelitas, sete mil.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 16,
-   "texto": "Saíram ao meio-dia, quando Ben-Hadade bebia até se embriagar nas tendas, ele e os trinta e dois reis que o ajudavam.",
+   "texto": "Saíram ao meio-dia, quando Ben-Hadade bebia até se embriagar nas tendas, com os trinta e dois reis que o ajudavam.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 17,
-   "texto": "Os rapazes dos chefes das províncias saíram primeiro. Ben-Hadade enviou observadores, e eles lhe informaram: “Uns homens saíram de Samaria”.",
+   "texto": "Os rapazes dos chefes das províncias saíram primeiro. Ben-Hadade enviou observadores, que lhe informaram: “Uns homens saíram de Samaria”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 18,
-   "texto": "Ele disse: “Se foi pela paz que saíram, prendam-nos vivos; se foi pela guerra que saíram, prendam-nos vivos”.",
+   "texto": "Ele disse: “Se saíram pela paz, prendam-nos vivos. Se saíram pela guerra, prendam-nos vivos também”.",
    "notas": [],
    "referencias": []
   },
@@ -5321,7 +5321,7 @@
   {
    "capitulo": 20,
    "versiculo": 23,
-   "texto": "Os servos do rei de Arã lhe disseram: “Os deuses deles são deuses dos montes; por isso foram mais fortes do que nós. Mas, se lutarmos contra eles na planície, com certeza seremos mais fortes do que eles.",
+   "texto": "Os servos do rei de Arã lhe disseram: “Os deuses deles são deuses dos montes, e por isso foram mais fortes do que nós. Mas, se lutarmos contra eles na planície, com certeza seremos mais fortes do que eles.",
    "notas": [],
    "referencias": []
   },
@@ -5335,7 +5335,7 @@
   {
    "capitulo": 20,
    "versiculo": 25,
-   "texto": "Reúna um exército igual ao que o senhor perdeu, cavalo por cavalo e carro por carro. Vamos lutar contra eles na planície, e com certeza seremos mais fortes do que eles”. Ele ouviu a voz deles e assim fez.",
+   "texto": "Reúna um exército igual ao que o senhor perdeu, cavalo por cavalo e carro por carro. Vamos lutar contra eles na planície, e com certeza seremos mais fortes do que eles”. Ele os ouviu e assim fez.",
    "notas": [],
    "referencias": []
   },
@@ -5349,7 +5349,7 @@
   {
    "capitulo": 20,
    "versiculo": 27,
-   "texto": "Os israelitas também foram convocados, receberam provisões e saíram ao encontro deles. Acampados diante deles, os israelitas pareciam dois pequenos rebanhos de cabras, enquanto os arameus enchiam a terra.",
+   "texto": "Os israelitas também foram convocados, receberam provisões e saíram ao encontro deles. Acampados ali em frente, pareciam dois pequenos rebanhos de cabras, enquanto os arameus enchiam a terra.",
    "notas": [],
    "referencias": []
   },
@@ -5363,14 +5363,14 @@
   {
    "capitulo": 20,
    "versiculo": 29,
-   "texto": "Ficaram acampados uns diante dos outros durante sete dias. No sétimo dia, a batalha começou, e os israelitas mataram cem mil soldados de infantaria de Arã num só dia.",
+   "texto": "Ficaram acampados uns diante dos outros durante sete dias. No sétimo, a batalha começou, e os israelitas mataram num só dia cem mil soldados de infantaria de Arã.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 30,
-   "texto": "Os que restaram fugiram para Afeque, para dentro da cidade, e a muralha caiu sobre os vinte e sete mil homens que tinham restado. Ben-Hadade também tinha fugido. Entrou na cidade e foi de quarto em quarto.",
+   "texto": "Os que restaram, vinte e sete mil homens, fugiram para Afeque, para dentro da cidade, e a muralha caiu sobre eles. Ben-Hadade também tinha fugido. Entrou na cidade e foi de quarto em quarto.",
    "notas": [
     "Ou: entrou na cidade, no quarto mais escondido"
    ],
@@ -5379,7 +5379,7 @@
   {
    "capitulo": 20,
    "versiculo": 31,
-   "texto": "Os servos de Ben-Hadade lhe disseram: “Veja, temos ouvido que os reis da casa de Israel são reis bondosos. Vamos pôr pano de saco na cintura e cordas na cabeça e sair ao encontro do rei de Israel. Talvez ele poupe a sua vida”.",
+   "texto": "Os servos de Ben-Hadade lhe disseram: “Temos ouvido que os reis da casa de Israel são reis bondosos. Vamos pôr pano de saco na cintura e cordas na cabeça e sair ao encontro do rei de Israel. Talvez ele poupe a sua vida”.",
    "notas": [
     "Tecido áspero, usado em sinal de luto ou humilhação."
    ],
@@ -5388,14 +5388,14 @@
   {
    "capitulo": 20,
    "versiculo": 32,
-   "texto": "Puseram pano de saco na cintura e cordas na cabeça, foram ao rei de Israel e disseram: “O seu servo Ben-Hadade diz: ‘Por favor, deixe-me viver’”. Ele respondeu: “Ainda está vivo? Ele é meu irmão!”",
+   "texto": "Assim, com pano de saco na cintura e cordas na cabeça, foram ao rei de Israel e disseram: “O seu servo Ben-Hadade diz: ‘Por favor, deixe-me viver’”. “Ainda está vivo?”, respondeu ele. “É meu irmão!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 33,
-   "texto": "Os homens tomaram isso como bom sinal, aproveitaram logo a palavra dele e disseram: “Ben-Hadade é seu irmão!”. Ele disse: “Vão buscá-lo”. Ben-Hadade saiu ao encontro dele, e Acabe o fez subir no seu carro.",
+   "texto": "Os homens tomaram isso como bom sinal, aproveitaram logo a palavra dele e disseram: “Ben-Hadade é seu irmão!” “Vão buscá-lo”, disse o rei. Ben-Hadade saiu ao encontro de Acabe, que o fez subir no seu carro.",
    "notas": [],
    "referencias": []
   },
@@ -5411,7 +5411,7 @@
   {
    "capitulo": 20,
    "versiculo": 35,
-   "texto": "Um homem do grupo dos profetas disse ao seu companheiro, pela palavra do SENHOR: “Bata em mim, por favor!”. Mas o homem se recusou a bater nele.",
+   "texto": "Um homem do grupo dos profetas disse ao seu companheiro, pela palavra do SENHOR: “Bata em mim, por favor!” Mas o outro se recusou.",
    "notas": [
     "Hebr.: dos filhos dos profetas."
    ],
@@ -5420,14 +5420,14 @@
   {
    "capitulo": 20,
    "versiculo": 36,
-   "texto": "Então ele lhe disse: “Porque você não obedeceu à voz do SENHOR, assim que sair de perto de mim, o leão o matará”. Ele saiu de perto dele, e o leão o encontrou e o matou.",
+   "texto": "Então o profeta lhe disse: “Porque você não obedeceu à voz do SENHOR, assim que sair de perto de mim, um leão o matará”. O companheiro saiu dali, e um leão o encontrou e o matou.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 37,
-   "texto": "O profeta encontrou outro homem e disse: “Bata em mim, por favor!”. O homem bateu nele e o feriu.",
+   "texto": "O profeta encontrou outro homem e disse: “Bata em mim, por favor!” O homem bateu e o feriu.",
    "notas": [],
    "referencias": []
   },
@@ -5441,7 +5441,7 @@
   {
    "capitulo": 20,
    "versiculo": 39,
-   "texto": "Quando o rei passava, ele lhe gritou: “Este seu servo foi para o meio da batalha, e um homem saiu de lá, me trouxe outro homem e disse: ‘Guarde este homem. Se ele escapar, será a sua vida pela vida dele, ou você pagará um talento de prata’.",
+   "texto": "Quando o rei passava, ele lhe gritou: “Este seu servo foi para o meio da batalha, e alguém saiu de lá, me trouxe um homem e disse: ‘Guarde este homem. Se ele escapar, será a sua vida pela vida dele, ou você pagará um talento de prata’.",
    "notas": [],
    "referencias": []
   },
@@ -5476,21 +5476,21 @@
   {
    "capitulo": 21,
    "versiculo": 1,
-   "texto": "Depois dessas coisas, houve o caso da vinha de Nabote, o jezreelita. A vinha ficava em Jezreel, ao lado do palácio de Acabe, rei de Samaria.",
+   "texto": "Depois dessas coisas, houve o caso da vinha que Nabote, o jezreelita, tinha em Jezreel, ao lado do palácio de Acabe, rei de Samaria.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 2,
-   "texto": "Acabe disse a Nabote: “Dê-me a sua vinha, para eu fazer dela uma horta, porque fica perto, ao lado da minha casa. No lugar dela, eu lhe darei uma vinha melhor; ou, se você achar melhor, eu lhe darei o valor dela em prata”.",
+   "texto": "Acabe lhe disse: “Dê-me a sua vinha, para eu fazer dela uma horta, porque fica perto, ao lado da minha casa. Em troca, eu lhe darei uma vinha melhor ou, se você preferir, o valor dela em prata”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 3,
-   "texto": "Nabote respondeu a Acabe: “Longe de mim, diante do SENHOR, dar-lhe a herança dos meus antepassados!”.",
+   "texto": "“Longe de mim, diante do SENHOR, dar-lhe a herança dos meus antepassados!”, respondeu Nabote.",
    "notas": [],
    "referencias": []
   },
@@ -5504,21 +5504,21 @@
   {
    "capitulo": 21,
    "versiculo": 5,
-   "texto": "Jezabel, sua mulher, veio a ele e lhe perguntou: “Por que o seu espírito está tão contrariado, e você não come nada?”.",
+   "texto": "Jezabel, sua mulher, veio a ele e lhe perguntou: “Por que você está tão contrariado e não come nada?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 6,
-   "texto": "Ele respondeu: “Porque falei com Nabote, o jezreelita, e lhe disse: ‘Dê-me a sua vinha por prata ou, se quiser, eu lhe darei outra vinha no lugar dela’. Mas ele disse: ‘Não lhe darei a minha vinha’”.",
+   "texto": "“Porque falei com Nabote, o jezreelita”, respondeu ele. “Eu lhe disse: ‘Dê-me a sua vinha por prata ou, se quiser, eu lhe darei outra no lugar dela’. Mas ele disse: ‘Não lhe darei a minha vinha’”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 7,
-   "texto": "Jezabel, sua mulher, lhe disse: “É você que reina agora sobre Israel? Levante-se, coma, e que o seu coração se alegre. Eu lhe darei a vinha de Nabote, o jezreelita”.",
+   "texto": "Jezabel lhe disse: “É você que reina agora sobre Israel? Levante-se, coma e alegre o coração. Eu lhe darei a vinha de Nabote, o jezreelita”.",
    "notas": [
     "Ou: Agora você vai mostrar que reina sobre Israel!"
    ],
@@ -5534,14 +5534,14 @@
   {
    "capitulo": 21,
    "versiculo": 9,
-   "texto": "Nas cartas escreveu: “Proclamem um jejum e façam Nabote se sentar à frente do povo.",
+   "texto": "Nelas escreveu: “Proclamem um jejum e façam Nabote se sentar à frente do povo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 10,
-   "texto": "Façam dois homens perversos se sentar diante dele e testemunhar contra ele: ‘Você amaldiçoou Deus e o rei’. Depois levem Nabote para fora e o apedrejem até a morte”.",
+   "texto": "Ponham sentados diante dele dois homens perversos que testemunhem contra ele: ‘Você amaldiçoou Deus e o rei’. Depois o levem para fora e o apedrejem até a morte”.",
    "notas": [
     "Hebr.: filhos de beliáal, palavra que indica maldade ou inutilidade.",
     "Hebr.: abençoou, eufemismo para não escrever “amaldiçoar Deus”. Também no versículo 13."
@@ -5551,7 +5551,7 @@
   {
    "capitulo": 21,
    "versiculo": 11,
-   "texto": "Os homens da cidade de Nabote, os anciãos e os nobres que moravam na sua cidade, fizeram como Jezabel lhes tinha mandado dizer, como estava escrito nas cartas que ela lhes tinha enviado.",
+   "texto": "Os homens da cidade, os anciãos e os nobres que moravam ali, fizeram o que Jezabel tinha mandado, como estava escrito nas cartas que ela lhes enviou.",
    "notas": [],
    "referencias": []
   },
@@ -5565,7 +5565,7 @@
   {
    "capitulo": 21,
    "versiculo": 13,
-   "texto": "Os dois homens perversos vieram, se sentaram diante dele e, diante do povo, testemunharam contra Nabote: “Nabote amaldiçoou Deus e o rei”. Então o levaram para fora da cidade e o apedrejaram, e ele morreu.",
+   "texto": "Os dois homens perversos vieram, se sentaram diante dele e testemunharam contra ele na presença do povo: “Nabote amaldiçoou Deus e o rei”. Então o levaram para fora da cidade e o apedrejaram, e ele morreu.",
    "notas": [],
    "referencias": []
   },
@@ -5579,7 +5579,7 @@
   {
    "capitulo": 21,
    "versiculo": 15,
-   "texto": "Quando ouviu que Nabote tinha sido apedrejado e tinha morrido, Jezabel disse a Acabe: “Levante-se, tome posse da vinha que Nabote, o jezreelita, se recusou a lhe dar por prata, porque Nabote não está vivo; está morto”.",
+   "texto": "Quando ouviu que ele tinha sido apedrejado e tinha morrido, Jezabel disse a Acabe: “Levante-se, tome posse da vinha que Nabote, o jezreelita, se recusou a lhe dar por prata, porque ele já não está vivo; está morto”.",
    "notas": [],
    "referencias": []
   },
@@ -5607,14 +5607,14 @@
   {
    "capitulo": 21,
    "versiculo": 19,
-   "texto": "Diga a ele: ‘Assim diz o SENHOR: Você assassinou e ainda tomou posse?’ E diga a ele: ‘Assim diz o SENHOR: No lugar onde os cães lamberam o sangue de Nabote, os cães lamberão também o seu sangue’”.",
+   "texto": "Diga-lhe: ‘Assim diz o SENHOR: Você assassinou e ainda tomou posse?’ E diga também: ‘Assim diz o SENHOR: No lugar onde os cães lamberam o sangue de Nabote, eles lamberão o seu sangue, o seu também’”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 20,
-   "texto": "Acabe disse a Elias: “Então você me encontrou, meu inimigo?”. Elias respondeu: “Encontrei, porque você se vendeu para fazer o que é mau aos olhos do SENHOR.",
+   "texto": "“Então você me encontrou, meu inimigo?”, disse Acabe a Elias. “Encontrei”, respondeu ele, “porque você se vendeu para fazer o que é mau aos olhos do SENHOR.",
    "notas": [],
    "referencias": []
   },
@@ -5630,7 +5630,7 @@
   {
    "capitulo": 21,
    "versiculo": 22,
-   "texto": "Farei a sua casa ficar como a casa de Jeroboão, filho de Nebate, e como a casa de Baasa, filho de Aías, porque você provocou a minha ira e fez Israel pecar’.",
+   "texto": "Farei a sua casa ficar como a de Jeroboão, filho de Nebate, e como a de Baasa, filho de Aías, porque você provocou a minha ira e fez Israel pecar’.",
    "notas": [],
    "referencias": []
   },
@@ -5646,7 +5646,7 @@
   {
    "capitulo": 21,
    "versiculo": 24,
-   "texto": "Quem da casa de Acabe morrer na cidade, os cães o comerão; e quem morrer no campo, as aves do céu o comerão”.",
+   "texto": "Quem da casa de Acabe morrer na cidade será comido pelos cães, e quem morrer no campo será comido pelas aves do céu”.",
    "notas": [],
    "referencias": []
   },
@@ -5681,7 +5681,7 @@
   {
    "capitulo": 21,
    "versiculo": 29,
-   "texto": "“Você viu como Acabe se humilhou diante de mim? Porque ele se humilhou diante de mim, não trarei a desgraça nos dias dele; nos dias do filho dele trarei a desgraça sobre a casa de Acabe”.",
+   "texto": "“Você viu como Acabe se humilhou diante de mim? Porque ele se humilhou, não trarei a desgraça nos seus dias. É nos dias do filho dele que a trarei sobre a sua casa”.",
    "notas": [],
    "referencias": []
   },
@@ -5702,35 +5702,35 @@
   {
    "capitulo": 22,
    "versiculo": 3,
-   "texto": "O rei de Israel tinha dito aos seus servos: “Vocês não sabem que Ramote de Gileade é nossa? E nós ficamos parados, sem tomá-la da mão do rei de Arã!”.",
+   "texto": "O rei de Israel tinha dito aos seus servos: “Vocês não sabem que Ramote de Gileade é nossa? E nós ficamos parados, sem tomá-la da mão do rei de Arã!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 4,
-   "texto": "E perguntou a Josafá: “Você vai comigo à guerra em Ramote de Gileade?”. Josafá respondeu ao rei de Israel: “Eu sou como você, o meu povo é como o seu povo, e os meus cavalos são como os seus cavalos”.",
+   "texto": "E perguntou a Josafá: “Você vai comigo à guerra em Ramote de Gileade?” Josafá respondeu: “Eu sou como você, o meu povo é como o seu povo, e os meus cavalos são como os seus cavalos”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 5,
-   "texto": "Mas Josafá disse ao rei de Israel: “Consulte primeiro, por favor, a palavra do SENHOR”.",
+   "texto": "Mas disse também ao rei de Israel: “Consulte primeiro, por favor, a palavra do SENHOR”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 6,
-   "texto": "O rei de Israel reuniu os profetas, cerca de quatrocentos homens, e lhes perguntou: “Devo ir à guerra contra Ramote de Gileade ou devo desistir?”. Eles responderam: “Suba, e o Senhor a entregará na mão do rei”.",
+   "texto": "O rei de Israel reuniu os profetas, cerca de quatrocentos homens, e lhes perguntou: “Devo ir à guerra contra Ramote de Gileade ou devo desistir?” Eles responderam: “Suba, e o Senhor a entregará na mão do rei”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 7,
-   "texto": "Josafá perguntou: “Não há aqui mais algum profeta do SENHOR, por meio de quem possamos fazer a consulta?”.",
+   "texto": "Josafá perguntou: “Não há aqui mais algum profeta do SENHOR, por meio de quem possamos fazer a consulta?”",
    "notas": [],
    "referencias": []
   },
@@ -5772,28 +5772,28 @@
   {
    "capitulo": 22,
    "versiculo": 13,
-   "texto": "O mensageiro que tinha ido chamar Micaías lhe disse: “Veja, as palavras dos profetas, a uma só voz, são boas para o rei. Que a sua palavra seja como a de cada um deles: fale o que é bom”.",
+   "texto": "O mensageiro que tinha ido chamar Micaías lhe disse: “As palavras dos profetas, a uma só voz, são boas para o rei. Que a sua palavra seja como a de cada um deles, e fale o que é bom”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 14,
-   "texto": "Micaías respondeu: “Tão certo como o SENHOR vive, o que o SENHOR me disser, isso falarei”.",
+   "texto": "Micaías respondeu: “Tão certo como vive o SENHOR, falarei aquilo que o SENHOR me disser”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 15,
-   "texto": "Quando ele chegou, o rei lhe perguntou: “Micaías, devemos ir à guerra contra Ramote de Gileade ou devemos desistir?”. Ele respondeu: “Suba e seja vitorioso! O SENHOR a entregará na mão do rei”.",
+   "texto": "Quando ele chegou, o rei lhe perguntou: “Micaías, devemos ir à guerra contra Ramote de Gileade ou devemos desistir?” Ele respondeu: “Suba e seja vitorioso! O SENHOR a entregará na mão do rei”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 16,
-   "texto": "O rei lhe disse: “Quantas vezes terei de fazer você jurar que me falará só a verdade em nome do SENHOR?”.",
+   "texto": "O rei lhe disse: “Quantas vezes terei de fazer você jurar que me falará só a verdade em nome do SENHOR?”",
    "notas": [],
    "referencias": []
   },
@@ -5811,7 +5811,7 @@
   {
    "capitulo": 22,
    "versiculo": 18,
-   "texto": "O rei de Israel disse a Josafá: “Eu não lhe disse que ele não profetiza nada de bom a meu respeito, só o mal?”.",
+   "texto": "O rei de Israel disse a Josafá: “Eu não lhe disse que ele não profetiza nada de bom a meu respeito, só o mal?”",
    "notas": [],
    "referencias": []
   },
@@ -5825,7 +5825,7 @@
   {
    "capitulo": 22,
    "versiculo": 20,
-   "texto": "O SENHOR perguntou: ‘Quem enganará Acabe, para que ele suba e caia em Ramote de Gileade?’ Um dizia uma coisa, e outro dizia outra.",
+   "texto": "O SENHOR perguntou: ‘Quem enganará Acabe, para que ele suba e caia em Ramote de Gileade?’ Um dizia uma coisa, outro dizia outra.",
    "notas": [],
    "referencias": []
   },
@@ -5841,7 +5841,7 @@
   {
    "capitulo": 22,
    "versiculo": 22,
-   "texto": "O SENHOR lhe perguntou: ‘De que modo?’ Ele respondeu: ‘Vou sair e ser um espírito de mentira na boca de todos os profetas dele’. O SENHOR disse: ‘Você o enganará e conseguirá. Saia e faça assim’.",
+   "texto": "‘De que modo?’, perguntou o SENHOR. Ele respondeu: ‘Vou sair e ser um espírito de mentira na boca de todos os profetas dele’. O SENHOR disse: ‘Você o enganará e conseguirá. Saia e faça assim’.",
    "notas": [],
    "referencias": []
   },
@@ -5855,7 +5855,7 @@
   {
    "capitulo": 22,
    "versiculo": 24,
-   "texto": "Zedequias, filho de Quenaaná, se aproximou, deu um tapa no rosto de Micaías e disse: “Por onde foi que o Espírito do SENHOR saiu de mim para falar com você?”.",
+   "texto": "Zedequias, filho de Quenaaná, se aproximou, deu um tapa no rosto de Micaías e disse: “Por onde foi que o Espírito do SENHOR saiu de mim para falar com você?”",
    "notas": [],
    "referencias": []
   },
@@ -5876,14 +5876,14 @@
   {
    "capitulo": 22,
    "versiculo": 27,
-   "texto": "e diga: ‘Assim diz o rei: Ponham este homem na prisão e deem a ele o pão da aflição e a água da aflição, até que eu volte em paz’”.",
+   "texto": "e diga: ‘Assim diz o rei: Ponham este homem na prisão e deem a ele o pão e a água da aflição, até que eu volte em paz’”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 28,
-   "texto": "Micaías disse: “Se você de fato voltar em paz, o SENHOR não falou por meio de mim”. E acrescentou: “Ouçam, todos os povos!”.",
+   "texto": "“Se você de fato voltar em paz, o SENHOR não falou por meio de mim”, disse Micaías. E acrescentou: “Ouçam, todos os povos!”",
    "notas": [],
    "referencias": []
   },
@@ -5897,7 +5897,7 @@
   {
    "capitulo": 22,
    "versiculo": 30,
-   "texto": "O rei de Israel disse a Josafá: “Vou me disfarçar para entrar na batalha, mas você, vista as suas roupas”. O rei de Israel se disfarçou e entrou na batalha.",
+   "texto": "O rei de Israel disse a Josafá: “Vou me disfarçar para entrar na batalha, mas você, vista as suas roupas”. E, disfarçado, o rei de Israel entrou na batalha.",
    "notas": [],
    "referencias": []
   },
@@ -5911,14 +5911,14 @@
   {
    "capitulo": 22,
    "versiculo": 32,
-   "texto": "Quando viram Josafá, os chefes dos carros disseram: “Com certeza é o rei de Israel!”. E se voltaram contra ele para atacá-lo. Josafá gritou,",
+   "texto": "Quando viram Josafá, os chefes dos carros disseram: “Com certeza é o rei de Israel!” E se voltaram contra ele para atacá-lo. Josafá gritou,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 33,
-   "texto": "e, quando os chefes dos carros viram que não era o rei de Israel, deixaram de persegui-lo.",
+   "texto": "e, quando eles viram que não era o rei de Israel, deixaram de persegui-lo.",
    "notas": [],
    "referencias": []
   },
@@ -5939,21 +5939,21 @@
   {
    "capitulo": 22,
    "versiculo": 36,
-   "texto": "Ao pôr do sol, um grito correu pelo acampamento: “Cada um para a sua cidade! Cada um para a sua terra!”.",
+   "texto": "Ao pôr do sol, um grito correu pelo acampamento: “Cada um para a sua cidade! Cada um para a sua terra!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 37,
-   "texto": "O rei morreu e foi levado a Samaria, e em Samaria sepultaram o rei.",
+   "texto": "O rei morreu e foi levado a Samaria, onde o sepultaram.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 38,
-   "texto": "Lavaram o carro no reservatório de Samaria, e os cães lamberam o sangue dele, e as prostitutas se banharam ali, conforme a palavra que o SENHOR tinha falado.",
+   "texto": "Lavaram o carro no reservatório de Samaria, os cães lamberam o sangue dele, e as prostitutas se banharam ali, conforme a palavra que o SENHOR tinha falado.",
    "notas": [
     "Ou: onde as prostitutas se banhavam"
    ],
@@ -5964,7 +5964,7 @@
   {
    "capitulo": 22,
    "versiculo": 39,
-   "texto": "Os outros atos de Acabe, e tudo o que ele fez, a casa de marfim que construiu e todas as cidades que construiu, estão escritos no livro das crônicas dos reis de Israel.",
+   "texto": "Os outros atos de Acabe, e tudo o que ele fez, a casa de marfim e todas as cidades que construiu, estão escritos no livro das crônicas dos reis de Israel.",
    "notas": [],
    "referencias": []
   },
@@ -5992,7 +5992,7 @@
   {
    "capitulo": 22,
    "versiculo": 43,
-   "texto": "Josafá andou em todo o caminho de Asa, seu pai, e não se afastou dele; fez o que era certo aos olhos do SENHOR. Mas os lugares altos não foram tirados; o povo ainda sacrificava e queimava incenso neles.",
+   "texto": "Josafá andou em todo o caminho de Asa, seu pai, sem se afastar dele, fazendo o que era certo aos olhos do SENHOR. Mas os lugares altos não foram tirados, e o povo ainda sacrificava e queimava incenso neles.",
    "notas": [
     "No hebraico, esta última frase é o versículo 44, e os versículos seguintes têm um número a mais."
    ],
@@ -6029,14 +6029,14 @@
   {
    "capitulo": 22,
    "versiculo": 48,
-   "texto": "Josafá fez navios de Társis para irem a Ofir buscar ouro. Mas eles não foram, porque se quebraram em Eziom-Geber.",
+   "texto": "Josafá fez navios de Társis para irem a Ofir buscar ouro, mas eles não foram, porque se quebraram em Eziom-Geber.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 49,
-   "texto": "Então Acazias, filho de Acabe, disse a Josafá: “Que os meus servos vão com os seus servos nos navios”. Mas Josafá não quis.",
+   "texto": "Então Acazias, filho de Acabe, lhe disse: “Que os meus servos vão com os seus nos navios”. Mas Josafá não quis.",
    "notas": [],
    "referencias": []
   },
@@ -6050,21 +6050,21 @@
   {
    "capitulo": 22,
    "versiculo": 51,
-   "texto": "No ano dezessete do reinado de Josafá, rei de Judá, Acazias, filho de Acabe, começou a reinar em Israel, em Samaria, e reinou dois anos em Israel.",
+   "texto": "No ano dezessete do reinado de Josafá, rei de Judá, Acazias, filho de Acabe, começou a reinar em Israel, em Samaria, e reinou dois anos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 52,
-   "texto": "Ele fez o que era mau aos olhos do SENHOR e andou no caminho de seu pai, no caminho de sua mãe e no caminho de Jeroboão, filho de Nebate, que tinha feito Israel pecar.",
+   "texto": "Ele fez o que era mau aos olhos do SENHOR e andou no caminho de seu pai e de sua mãe e no caminho de Jeroboão, filho de Nebate, que tinha feito Israel pecar.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 53,
-   "texto": "Serviu a Baal e se prostrou diante dele, e provocou a ira do SENHOR, o Deus de Israel, conforme tudo o que seu pai tinha feito.",
+   "texto": "Serviu a Baal, se prostrou diante dele e provocou a ira do SENHOR, o Deus de Israel, conforme tudo o que seu pai tinha feito.",
    "notas": [],
    "referencias": []
   }
