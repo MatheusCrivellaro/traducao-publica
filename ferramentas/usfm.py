@@ -96,7 +96,7 @@ daniel 27-DAN Daniel Dan 0.1
 oseias 28-HOS Oseias Hos 0.1
 joel 29-JOL Joel Joel 0.1
 amos 30-AMO Amós Amos 0.1
-obadias 31-OBA Obadias Obad -
+obadias 31-OBA Obadias Obad 0.1
 jonas 32-JON Jonas Jonah 0.3
 miqueias 33-MIC Miqueias Mic -
 naum 34-NAM Naum Nah -
