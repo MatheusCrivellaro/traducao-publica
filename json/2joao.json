@@ -1,6 +1,6 @@
 {
  "traducao": "Tradução Pública",
- "versao": "0.1",
+ "versao": "0.2",
  "licenca": "CC0 1.0",
  "idioma": "pt-BR",
  "livro": "2 João",
@@ -20,21 +20,21 @@
   {
    "capitulo": 1,
    "versiculo": 2,
-   "texto": "por causa da verdade que permanece em nós. E ela estará conosco para sempre.",
+   "texto": "por causa da verdade que permanece em nós e vai estar conosco para sempre.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 3,
-   "texto": "Estarão conosco graça, misericórdia e paz, da parte de Deus Pai e da parte de Jesus Cristo, o Filho do Pai, em verdade e amor.",
+   "texto": "Estarão conosco graça, misericórdia e paz, da parte de Deus Pai e de Jesus Cristo, o Filho do Pai, em verdade e amor.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 4,
-   "texto": "Fiquei muito alegre porque encontrei entre os seus filhos alguns que andam na verdade, conforme o mandamento que recebemos do Pai.",
+   "texto": "Fiquei muito alegre por encontrar entre os seus filhos alguns que andam na verdade, conforme o mandamento que recebemos do Pai.",
    "notas": [],
    "referencias": []
   },
@@ -48,7 +48,7 @@
   {
    "capitulo": 1,
    "versiculo": 6,
-   "texto": "E o amor é isto: andarmos segundo os mandamentos dele. Este é o mandamento, como vocês ouviram desde o princípio: que andem no amor.",
+   "texto": "E o amor é andarmos segundo os mandamentos dele. O mandamento, como vocês ouviram desde o princípio, é que andem no amor.",
    "notas": [
     "Gr.: que andem nele. Pode ser também “no mandamento”."
    ],
@@ -57,7 +57,7 @@
   {
    "capitulo": 1,
    "versiculo": 7,
-   "texto": "Porque muitos enganadores saíram pelo mundo, os que não confessam que Jesus Cristo vem em carne. Esse é o enganador e o anticristo.",
+   "texto": "Pois muitos enganadores saíram pelo mundo, os que não confessam que Jesus Cristo vem em carne. Quem é assim é o enganador e o anticristo.",
    "notas": [],
    "referencias": []
   },
@@ -73,28 +73,28 @@
   {
    "capitulo": 1,
    "versiculo": 9,
-   "texto": "Todo aquele que vai além e não permanece no ensino de Cristo não tem Deus. Quem permanece no ensino, esse tem tanto o Pai como o Filho.",
+   "texto": "Todo aquele que vai além e não permanece no ensino de Cristo não tem Deus. Quem permanece nesse ensino tem tanto o Pai como o Filho.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 10,
-   "texto": "Se alguém vem a vocês e não traz esse ensino, não o recebam em casa nem o cumprimentem.",
+   "texto": "Se alguém vem a vocês e não traz esse ensino, não o recebam em casa nem o cumprimentem,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 11,
-   "texto": "Pois quem o cumprimenta participa das suas obras más.",
+   "texto": "porque quem o cumprimenta participa das suas obras más.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 12,
-   "texto": "Embora tivesse muito que lhes escrever, não quis fazê-lo com papel e tinta. Em vez disso, espero ir até vocês e falar face a face, para que a alegria de vocês seja completa.",
+   "texto": "Tenho muito que lhes escrever, mas não quis fazê-lo com papel e tinta. Em vez disso, espero ir até vocês e falar face a face, para que a alegria de vocês seja completa.",
    "notas": [
     "Gr.: boca a boca",
     "Alguns manuscritos: a nossa alegria"

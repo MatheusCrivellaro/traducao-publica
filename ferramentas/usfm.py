@@ -8,7 +8,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 #   sblgnt: nome do arquivo e prefixo no texto; aparato: prefixo no aparato;
 #   macula: código no MACULA; numero: Mateus 40 ... Apocalipse 66 (dicionário da UBS).
 LIVROS = {
-    "romanos": {"usfm": RAIZ / "usfm/46-ROM.usfm", "nome": "Romanos", "versao": "0.5",
+    "romanos": {"usfm": RAIZ / "usfm/46-ROM.usfm", "nome": "Romanos", "versao": "0.6",
                 "sblgnt": "Rom", "aparato": "Romans", "macula": "ROM", "numero": 45},
     "1corintios": {"usfm": RAIZ / "usfm/47-1CO.usfm", "nome": "1 Coríntios", "versao": "0.2",
                    "sblgnt": "1Cor", "aparato": "1 Corinthians", "macula": "1CO", "numero": 46},
@@ -34,11 +34,11 @@ LIVROS = {
              "sblgnt": "Titus", "aparato": "Titus", "macula": "TIT", "numero": 56},
     "filemom": {"usfm": RAIZ / "usfm/58-PHM.usfm", "nome": "Filemom", "versao": "0.1",
                 "sblgnt": "Phlm", "aparato": "Philemon", "macula": "PHM", "numero": 57},
-    "1joao": {"usfm": RAIZ / "usfm/63-1JN.usfm", "nome": "1 João", "versao": "0.1",
+    "1joao": {"usfm": RAIZ / "usfm/63-1JN.usfm", "nome": "1 João", "versao": "0.2",
               "sblgnt": "1John", "aparato": "1 John", "macula": "1JN", "numero": 62},
-    "2joao": {"usfm": RAIZ / "usfm/64-2JN.usfm", "nome": "2 João", "versao": "0.1",
+    "2joao": {"usfm": RAIZ / "usfm/64-2JN.usfm", "nome": "2 João", "versao": "0.2",
               "sblgnt": "2John", "aparato": "2 John", "macula": "2JN", "numero": 63},
-    "3joao": {"usfm": RAIZ / "usfm/65-3JN.usfm", "nome": "3 João", "versao": "0.1",
+    "3joao": {"usfm": RAIZ / "usfm/65-3JN.usfm", "nome": "3 João", "versao": "0.2",
               "sblgnt": "3John", "aparato": "3 John", "macula": "3JN", "numero": 64},
     "joao": {"usfm": RAIZ / "usfm/44-JHN.usfm", "nome": "João", "versao": "0.2",
              "sblgnt": "John", "aparato": "John", "macula": "JHN", "numero": 43},
@@ -58,7 +58,7 @@ LIVROS = {
              "sblgnt": "1Pet", "aparato": "1 Peter", "macula": "1PE", "numero": 60},
     "2pedro": {"usfm": RAIZ / "usfm/62-2PE.usfm", "nome": "2 Pedro", "versao": "0.1",
              "sblgnt": "2Pet", "aparato": "2 Peter", "macula": "2PE", "numero": 61},
-    "judas": {"usfm": RAIZ / "usfm/66-JUD.usfm", "nome": "Judas", "versao": "0.1",
+    "judas": {"usfm": RAIZ / "usfm/66-JUD.usfm", "nome": "Judas", "versao": "0.2",
              "sblgnt": "Jude", "aparato": "Jude", "macula": "JUD", "numero": 65},
     "apocalipse": {"usfm": RAIZ / "usfm/67-REV.usfm", "nome": "Apocalipse", "versao": "0.1",
              "sblgnt": "Rev", "aparato": "Revelation", "macula": "REV", "numero": 66},

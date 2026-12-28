@@ -1,6 +1,6 @@
 {
  "traducao": "Tradução Pública",
- "versao": "0.1",
+ "versao": "0.2",
  "licenca": "CC0 1.0",
  "idioma": "pt-BR",
  "livro": "Judas",
@@ -25,14 +25,14 @@
   {
    "capitulo": 1,
    "versiculo": 3,
-   "texto": "Amados, eu estava com todo empenho em lhes escrever sobre a salvação que temos em comum, mas senti necessidade de lhes escrever para encorajá-los a lutar pela fé, que foi transmitida aos santos uma vez por todas.",
+   "texto": "Amados, eu tinha todo o empenho em lhes escrever sobre a salvação que temos em comum, mas senti necessidade de escrever para encorajá-los a lutar pela fé, que foi transmitida aos santos uma vez por todas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 4,
-   "texto": "Pois entraram às escondidas alguns homens, que há muito tempo já estavam marcados por escrito para esta condenação. São ímpios, que transformam a graça do nosso Deus em devassidão e negam Jesus Cristo, nosso único Soberano e Senhor.",
+   "texto": "Pois entraram às escondidas alguns homens, há muito tempo marcados por escrito para esta condenação. São ímpios, que transformam a graça do nosso Deus em devassidão e negam Jesus Cristo, nosso único Soberano e Senhor.",
    "notas": [],
    "referencias": []
   },
@@ -51,7 +51,7 @@
   {
    "capitulo": 1,
    "versiculo": 6,
-   "texto": "E os anjos que não guardaram a sua própria posição, mas abandonaram a sua morada, ele tem guardado em trevas, com correntes eternas, para o julgamento do grande dia.",
+   "texto": "E os anjos que não guardaram a sua posição, mas abandonaram a própria morada, ele os tem guardado em trevas, com correntes eternas, para o julgamento do grande dia.",
    "notas": [],
    "referencias": []
   },
@@ -69,7 +69,7 @@
   {
    "capitulo": 1,
    "versiculo": 8,
-   "texto": "No entanto, também estes, da mesma forma, levados por seus sonhos, contaminam a carne, rejeitam a autoridade e falam mal dos seres gloriosos.",
+   "texto": "No entanto, estes fazem o mesmo. Levados por seus sonhos, contaminam a carne, rejeitam a autoridade e falam mal dos seres gloriosos.",
    "notas": [
     "Gr.: das glórias. Também em 2 Pedro 2:10."
    ],
@@ -78,7 +78,7 @@
   {
    "capitulo": 1,
    "versiculo": 9,
-   "texto": "Mas o arcanjo Miguel, quando discutia com o Diabo e disputava o corpo de Moisés, não se atreveu a fazer contra ele uma acusação ofensiva, mas disse: “Que o Senhor o repreenda!”.",
+   "texto": "Mas o arcanjo Miguel, quando discutia com o Diabo e disputava o corpo de Moisés, não se atreveu a fazer contra ele uma acusação ofensiva, mas disse: “Que o Senhor o repreenda!”",
    "notas": [
     "A história não está no Antigo Testamento. Vem de uma tradição judaica. A frase lembra Zacarias 3:2."
    ],
@@ -87,14 +87,14 @@
   {
    "capitulo": 1,
    "versiculo": 10,
-   "texto": "Estes, porém, falam mal de tudo o que não conhecem. E naquilo que entendem por instinto, como os animais irracionais, são destruídos.",
+   "texto": "Estes, porém, falam mal de tudo o que não conhecem, e aquilo que entendem por instinto, como os animais irracionais, é o que os destrói.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 11,
-   "texto": "Ai deles! Pois foram pelo caminho de Caim, por pagamento se lançaram no erro de Balaão e foram destruídos na rebelião de Coré.",
+   "texto": "Ai deles, porque seguiram o caminho de Caim, por pagamento se lançaram no erro de Balaão e foram destruídos na rebelião de Coré!",
    "notas": [],
    "referencias": [
     "Gênesis 4:3-8; Números 22–24; 16:1-35"
@@ -137,28 +137,28 @@
   {
    "capitulo": 1,
    "versiculo": 16,
-   "texto": "Estes são queixosos, descontentes com a sua sorte, que seguem os seus próprios desejos. A sua boca fala palavras arrogantes, e eles bajulam os outros por interesse.",
+   "texto": "Estes são queixosos, descontentes com a sua sorte, e seguem os próprios desejos. Da sua boca saem palavras arrogantes, e eles bajulam os outros por interesse.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 17,
-   "texto": "Vocês, porém, amados, lembrem-se das palavras ditas de antemão pelos apóstolos do nosso Senhor Jesus Cristo.",
+   "texto": "Vocês, porém, amados, lembrem-se das palavras ditas de antemão pelos apóstolos do nosso Senhor Jesus Cristo,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 18,
-   "texto": "Eles lhes diziam: “No fim dos tempos haverá zombadores, que seguirão os seus próprios desejos ímpios”.",
+   "texto": "que lhes diziam: “No fim dos tempos haverá zombadores, que seguirão os próprios desejos ímpios”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 19,
-   "texto": "Estes são os que causam divisões, são pessoas naturais e não têm o Espírito.",
+   "texto": "Estes são os que causam divisões, pessoas naturais que não têm o Espírito.",
    "notas": [
     "Isto é, vivem só pela natureza humana. Ver 1 Coríntios 2:14."
    ],
@@ -167,28 +167,28 @@
   {
    "capitulo": 1,
    "versiculo": 20,
-   "texto": "Vocês, porém, amados, edifiquem a si mesmos na sua santíssima fé, orando no Espírito Santo.",
+   "texto": "Vocês, porém, amados, edifiquem a si mesmos na sua santíssima fé, orem no Espírito Santo",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 21,
-   "texto": "Guardem-se no amor de Deus, enquanto esperam a misericórdia do nosso Senhor Jesus Cristo, para a vida eterna.",
+   "texto": "e guardem-se no amor de Deus, enquanto esperam a misericórdia do nosso Senhor Jesus Cristo, para a vida eterna.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 22,
-   "texto": "Tenham misericórdia dos que duvidam;",
+   "texto": "Tenham misericórdia dos que duvidam,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 23,
-   "texto": "salvem outros, arrancando-os do fogo; de outros, tenham misericórdia com temor, odiando até a roupa manchada pela carne.",
+   "texto": "salvem outros, arrancando-os do fogo, e de outros tenham misericórdia com temor, odiando até a roupa manchada pela carne.",
    "notas": [
     "O texto dos versículos 22 e 23 varia nos manuscritos."
    ],

@@ -1,6 +1,6 @@
 {
  "traducao": "Tradução Pública",
- "versao": "0.1",
+ "versao": "0.2",
  "licenca": "CC0 1.0",
  "idioma": "pt-BR",
  "livro": "3 João",
@@ -28,35 +28,35 @@
   {
    "capitulo": 1,
    "versiculo": 3,
-   "texto": "Pois fiquei muito alegre quando alguns irmãos chegaram e deram testemunho da sua verdade, de como você anda na verdade.",
+   "texto": "Pois fiquei muito alegre quando alguns irmãos chegaram e deram testemunho da sua verdade, de como você anda nela.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 4,
-   "texto": "Não tenho alegria maior do que esta: ouvir que os meus filhos andam na verdade.",
+   "texto": "Não tenho alegria maior do que ouvir que os meus filhos andam na verdade.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 5,
-   "texto": "Amado, você é fiel em tudo o que faz pelos irmãos, e isso por irmãos que são de fora.",
+   "texto": "Amado, você é fiel em tudo o que faz pelos irmãos, mesmo quando são de fora.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 6,
-   "texto": "Eles deram testemunho do seu amor diante da igreja. Você fará bem em ajudá-los a seguir viagem de modo digno de Deus.",
+   "texto": "Eles deram testemunho do seu amor diante da igreja. Você fará bem em ajudá-los a seguir viagem de modo digno de Deus,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 7,
-   "texto": "Porque foi pelo Nome que eles saíram, sem receber nada dos gentios.",
+   "texto": "porque foi pelo Nome que eles saíram, sem receber nada dos gentios.",
    "notas": [],
    "referencias": []
   },
@@ -79,7 +79,7 @@
   {
    "capitulo": 1,
    "versiculo": 10,
-   "texto": "Por isso, se eu for aí, vou trazer à lembrança as obras que ele faz, espalhando disparates contra nós com palavras más. E, não contente com isso, ele mesmo não recebe os irmãos, impede os que querem recebê-los e ainda os expulsa da igreja.",
+   "texto": "Por isso, se eu for aí, vou trazer à lembrança o que ele faz, espalhando disparates contra nós com palavras más. E, não contente com isso, ele mesmo não recebe os irmãos, impede os que querem recebê-los e ainda os expulsa da igreja.",
    "notas": [],
    "referencias": []
   },
@@ -93,7 +93,7 @@
   {
    "capitulo": 1,
    "versiculo": 12,
-   "texto": "Demétrio tem o testemunho de todos e da própria verdade. Nós também damos testemunho, e você sabe que o nosso testemunho é verdadeiro.",
+   "texto": "Demétrio tem o testemunho de todos e da própria verdade. Nós também o damos, e você sabe que o nosso testemunho é verdadeiro.",
    "notas": [],
    "referencias": []
   },
@@ -107,7 +107,7 @@
   {
    "capitulo": 1,
    "versiculo": 14,
-   "texto": "Mas espero vê-lo em breve, e falaremos face a face.",
+   "texto": "Espero vê-lo em breve, e falaremos face a face.",
    "notas": [
     "Gr.: boca a boca"
    ],
@@ -116,7 +116,7 @@
   {
    "capitulo": 1,
    "versiculo": 15,
-   "texto": "A paz esteja com você. Os amigos mandam lembranças a você. Mande lembranças aos amigos, a cada um pelo nome.",
+   "texto": "A paz esteja com você. Os amigos lhe mandam lembranças. Dê lembranças aos amigos, a cada um pelo nome.",
    "notas": [],
    "referencias": []
   }
