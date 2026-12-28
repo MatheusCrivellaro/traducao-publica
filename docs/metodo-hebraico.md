@@ -84,6 +84,7 @@ Perder um "e" de sequência não precisa de registro. Perder **contraste, causa 
 - repetir a raiz não basta: a combinação tem de existir em português. "Voltar atrás do mau caminho" soa como ir atrás dele; melhor "deixar o mau caminho"
 - a ligação falsa também nasce ao contrário: antes de fechar o livro, conferir se a mesma expressão portuguesa de peso não cobre hebraicos diferentes
 - lida sozinha, a frase com a palavra-guia tem de dizer o mesmo que o hebraico: "se perde na sua justiça" não é "morre"
+- toda combinação se testa pelo sentido que já tem em português: "de boca aberta" é espantado, "entregar os pontos" é desistir
 - palavra comum repetida por acaso segue o português
 
 ## Corpo, imagens e Deus
@@ -100,9 +101,11 @@ Perder um "e" de sequência não precisa de registro. Perder **contraste, causa 
 - **Linha curta.** O hebraico diz muito com três palavras. Cortar o que o português permite: artigo, "que", verbo de ligação.
 - **Uma ideia por linha.** Evitar oração dentro de oração e "que" mais de uma vez na linha. Em comparação longa, primeiro o que se compara, depois a imagem.
 - **Verbo omitido** na segunda linha pode ficar omitido só se ela se entende sozinha; senão, repete-se o verbo.
-- **Quem é "ele"?** No começo de cada estrofe ou cena, o nome aparece ("Deus", "Israel", "a Babilônia"); depois, cada pronome tem um só dono. O nome entra no lugar do pronome só quando a confusão é real, e tem de ser um nome que o contexto já deu; nunca um rótulo nosso ("povo infiel"). Se a identidade é discutida, nota.
+- **Quem é "ele"?** No começo de cada estrofe ou cena, o nome aparece ("Deus", "Israel", "a Babilônia"); depois, cada pronome tem um só dono. O nome entra no lugar do pronome só quando a confusão é real, e tem de ser um nome que o contexto já deu; nunca um rótulo nosso ("povo infiel"). Antes de trocar, tentar o pronome com uma nota. Se a identidade é discutida, fica o pronome, com nota. Troca de pessoa no hebraico ("vocês", depois "você") fica no texto, sem vocativo.
 - **Entre linhas:** o ו não vira "pois" nem "depois"; o כי de causa não some sem motivo.
 - **Sinônimos** do paralelismo ficam diferentes; não se repete a mesma palavra em português onde o hebraico variou, se houver outra boa.
+- **Pausa principal** do versículo: o verbo de antes dela não recebe o objeto de depois.
+- **Um só tempo por cena:** se a cena está no presente, o *qatal* do meio dela também fica.
 - **Linhas** pelo sentido e pelos acentos massoréticos: `\q1` abre, `\q2` continua. Estrofe nova só com mudança clara: `\b`.
 - **Profetas:** poesia onde o paralelismo é claro; na dúvida, prosa.
 - **Acróstico:** nota no começo, sem forçar o alfabeto português. No Salmo 119, as letras hebraicas ficam como títulos (`\qa`).
@@ -117,7 +120,7 @@ Perder um "e" de sequência não precisa de registro. Perder **contraste, causa 
 - **Listas** (genealogias, ofertas, fronteiras) mantêm a repetição da fórmula; não se resumem.
 - **Fórmulas dos profetas:** כה אמר יהוה, "assim diz o SENHOR"; נאם יהוה, "declara o SENHOR"; "a palavra do SENHOR veio a".
 - **Aspas na fala de Deus:** quando o oráculo tem uma fórmula ("assim diz", "declara", "disse"), no começo, no meio ou no fim, a fala inteira vai entre aspas, até a voz mudar. Oráculo em primeira pessoa sem nenhuma fórmula fica sem aspas. Mudança de voz pede aspas, verbo de fala ou estrofe nova; nunca só a troca de "eu" por "ele".
-- **Quem fala** precisa estar claro. Quando é discutido, nota. Fala dentro de fala: aspas simples.
+- **Quem fala** precisa estar claro. Quando é discutido, nota. Fala dentro de fala: aspas simples. A mensagem que chegaria ao terceiro nível fica sem aspas próprias, só com "Assim diz…:".
 
 ## Nome de Deus
 
@@ -138,6 +141,7 @@ Nota no primeiro uso de SENHOR em cada livro só em Gênesis e em Êxodo 3; nos 
 
 - Com Deus, "tu". Deus fala com as pessoas por "você" e "vocês".
 - Fala cerimoniosa com rei ou superior: "o senhor", "o rei", e "este seu servo" quando a humildade pesa. Entre iguais, "você".
+- Visitante que o texto só depois revela como Deus ou anjo: "o senhor", com minúscula, até a pessoa o reconhecer; daí em diante, "tu".
 - "O senhor" e "SENHOR" soam iguais. Quando os dois cairiam na mesma frase, a pessoa é chamada pelo título ("o rei", "meu pai") ou por "você".
 - Leis e discursos que alternam "você" e "vocês": seguir o hebraico, sem mudar no meio da frase.
 - Povo, cidade ou nação no singular feminino (Sião, Babilônia): "você", concordando com a imagem.
@@ -172,7 +176,8 @@ Poucas: uma nota só entra se mudar o entendimento de quem lê.
 - [ ] As palavras-guia continuam aparecendo?
 - [ ] Todo SENHOR tem o Nome no hebraico, e todo Nome aparece?
 - [ ] Que palavra do hebraico sustenta cada palavra e cada oração do português? ("talvez", "depois", explicações)
-- [ ] Perdi contraste, causa ou finalidade ao cortar um "e"?
+- [ ] Perdi contraste, causa ou finalidade ao cortar um "e", um "mas" ou um "pois"? O corte não vale para כי אם, para o ו de contraste nem para גם … גם.
+- [ ] Inventei causa? "Por isso", "porque" e "pois" precisam de apoio; o ו sozinho quase nunca basta.
 - [ ] Suavizei algo dito de Deus ou do corpo?
 - [ ] Todo "ele", "ela", "seu" tem um só dono possível para quem ouve?
 - [ ] As duas linhas do paralelismo dizem o que cada uma diz?

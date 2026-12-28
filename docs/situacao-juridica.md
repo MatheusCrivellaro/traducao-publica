@@ -23,6 +23,7 @@ A lei não fixa uma porcentagem proibida. O que decide é se uma tradução foi 
 
 | Livro | NAA | NVI | Almeida Séc. 21 | JFAA | ARA | KJA | NVT | NTLH | TB (livre) | Bíblia Livre (livre) |
 |---|---|---|---|---|---|---|---|---|---|---|
+| Gênesis | 19,7% | 13,4% | 15,0% | 10,7% | 9,9% | 7,8% | 7,4% | 6,4% | 9,9% | 7,4% |
 | Levítico | 14,8% | 14,1% | 14,1% | 8,3% | 8,2% | 5,6% | 7,2% | 3,0% | 7,2% | 4,0% |
 | Juízes | 17,6% | 12,3% | 15,0% | 10,3% | 8,5% | 6,5% | 7,8% | 6,0% | 7,8% | 6,6% |
 | Rute | 14,4% | 9,4% | 9,0% | 4,2% | 3,3% | 3,0% | 6,1% | 4,6% | 4,4% | 3,3% |

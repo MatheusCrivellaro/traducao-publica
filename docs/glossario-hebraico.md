@@ -138,7 +138,7 @@ Cada **sentido** tem uma tradução preferida. "Também" mostra onde o contexto 
 
 | Hebraico | Tradução | Cuidado |
 |---|---|---|
-| ים־סוף | mar Vermelho | Nota em Êx 13:18: "mar dos Juncos" |
+| ים־סוף | mar Vermelho | Nota em Êx 10:19: "mar dos Juncos" |
 | נֶגֶב; שְׁפֵלָה; עֲרָבָה; מִדְבָּר | Neguebe; Sefelá; Arabá; deserto | |
 | נַחַל; נָהָר | ribeiro; rio. "O Rio" = Eufrates (nota) | |
 | כַּשְׂדִּים; אֲרָם; כּוּשׁ | caldeus; Arã, arameus; Cuxe | Nota: Cuxe fica ao sul do Egito |
@@ -146,3 +146,16 @@ Cada **sentido** tem uma tradução preferida. "Também" mostra onde o contexto 
 | פֶּחָה; סֶגֶן | governador; magistrado | |
 | שׂוֹטֵר; שַׂר | oficial; chefe, príncipe | |
 | שַׂק | pano de saco | Nota no primeiro uso |
+
+## Cores, tecidos e gestos
+
+| Hebraico | Português |
+|---|---|
+| ארגמן; תכלת | púrpura; tecido azul |
+| שני, תולעת שני; תולע | escarlate; carmesim |
+| בוץ, שש; שק | linho fino; pano de saco |
+| נסך | oferta de bebida (o rito); derramar (o verbo) |
+| שום על לב | dar importância, pensar em, guardar no coração, conforme a frase; não "pôr no coração" |
+| חבש | enfaixar |
+| דרך, בוס, רמס | pisar, pisotear |
+| מן partitivo | "um pouco de" |

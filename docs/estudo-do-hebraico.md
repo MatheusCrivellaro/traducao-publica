@@ -100,3 +100,4 @@ O método foi testado em livros de estilos e épocas diferentes. Jonas, Isaías 
 | **Daniel** | Causa só com apoio no original (כל־קבל די não é כל־קבל דנה); "do senhor" no lugar de "seu" quando há dois donos; pronome discutido continua pronome, com nota |
 | **Levítico** | "Um pouco de" para a parte tirada do todo; termos do ritual fixos do começo ao fim; nota de medida diz o valor da fração, não o da unidade |
 | **Juízes** | "O senhor" e "SENHOR" não caem na mesma frase; peso sem unidade vira "peças", com nota; כי e גם conferidos um a um |
+| **Gênesis** | Visitante ainda não reconhecido: "o senhor", com minúscula. "Unir-se a" fica só para a relação sexual. "Porque" e "por isso" só onde o hebraico dá a causa |
