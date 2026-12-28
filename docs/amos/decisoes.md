@@ -10,7 +10,7 @@
 | הפך | transformar; destruir |
 | משפט; צדקה | direito; justiça |
 | ארמון | palácio |
-| דל; אביון | necessitado; carente |
+| דל; אביון | pobre; necessitado |
 | נחם | se arrepender (7:3, 6) |
 | אבל | luto |
 
