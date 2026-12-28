@@ -18,7 +18,11 @@ from usfm import LIVROS, RAIZ, ler, ler_grego, livro_pedido, versiculos
 
 # Exceções ao SBLGNT, justificadas em docs/<livro>/decisoes-textuais.md
 OMITIDOS = {"romanos": {(16, 24)}}
-ACRESCENTADOS = {"romanos": {(16, 25), (16, 26), (16, 27)}}
+ACRESCENTADOS = {
+    "romanos": {(16, 25), (16, 26), (16, 27)},
+    # João 7:53–8:11: só no aparato do SBLGNT (Robinson-Pierpont). Vai entre colchetes, com nota.
+    "joao": {(7, 53)} | {(8, v) for v in range(1, 12)},
+}
 # Radical grego (sem acentos) -> português esperado no mesmo versículo
 TERMOS_COMUNS = {
     r"\bδικαιοσυν": r"justi[çf]", r"\bπιστ(ις|ιν|ει|εως)\b": r"\bfé\b|fidelidade",
@@ -50,6 +54,11 @@ TERMOS["1timoteo"] = TERMOS_COMUNS
 TERMOS["tito"] = TERMOS_COMUNS
 TERMOS["filemom"] = TERMOS_COMUNS
 TERMOS["2timoteo"] = TERMOS_COMUNS
+TERMOS["1joao"] = TERMOS["2joao"] = TERMOS["3joao"] = TERMOS["joao"] = {
+    **TERMOS_COMUNS, r"\bαγαπ": r"\bam[aeo]|amor", r"\bμαρτυρ": r"testemunh", r"\bκοσμ(ος|ου|ω|ον)\b": r"mundo",
+    r"\bαληθ|\bαληθει": r"verda", r"\bζω(η|ης|ην)\b": r"vida", r"\b(μενω|μενει|μενετε|μεν(ων|ειν)|μειν|εμειν)": r"permane|fic|hosped|mora",
+    r"\bεντολ": r"mandamento|orde|mand", r"\bφωσ|\bφωτ": r"luz", r"\bσκοτ": r"escur",
+}
 
 # Conectivo grego -> marcas possíveis em português. A ausência pode ser legítima
 # (dois-pontos, "é que", pergunta); o relatório só pede que se olhe.

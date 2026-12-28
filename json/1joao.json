@@ -1,0 +1,807 @@
+{
+ "traducao": "Tradução Livre",
+ "versao": "0.1",
+ "licenca": "CC0 1.0",
+ "idioma": "pt-BR",
+ "livro": "1 João",
+ "titulo": "Primeira Carta de João",
+ "versiculos": [
+  {
+   "capitulo": 1,
+   "versiculo": 1,
+   "texto": "Nós anunciamos o que era desde o princípio, o que ouvimos, o que vimos com os nossos olhos, o que contemplamos e as nossas mãos apalparam, a respeito da Palavra da vida.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 2,
+   "texto": "A vida se manifestou, e nós a vimos, e damos testemunho, e anunciamos a vocês a vida eterna, que estava com o Pai e se manifestou a nós.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 3,
+   "texto": "O que vimos e ouvimos anunciamos também a vocês, para que vocês também tenham comunhão conosco. E a nossa comunhão é com o Pai e com o seu Filho, Jesus Cristo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 4,
+   "texto": "Nós escrevemos isto para que a nossa alegria seja completa.",
+   "notas": [
+    "Muitos manuscritos: a alegria de vocês"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 5,
+   "texto": "E esta é a mensagem que ouvimos dele e anunciamos a vocês: Deus é luz, e nenhuma escuridão existe nele.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 6,
+   "texto": "Se dizemos que temos comunhão com ele e andamos na escuridão, mentimos e não praticamos a verdade.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 7,
+   "texto": "Mas, se andamos na luz, como ele está na luz, temos comunhão uns com os outros, e o sangue de Jesus, seu Filho, nos purifica de todo pecado.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 8,
+   "texto": "Se dizemos que não temos pecado, enganamos a nós mesmos, e a verdade não está em nós.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 9,
+   "texto": "Se confessamos os nossos pecados, ele é fiel e justo para nos perdoar os pecados e nos purificar de toda injustiça.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 10,
+   "texto": "Se dizemos que não pecamos, fazemos dele um mentiroso, e a palavra dele não está em nós.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 1,
+   "texto": "Meus filhinhos, escrevo-lhes isto para que vocês não pequem. Mas, se alguém pecar, temos um Defensor junto do Pai: Jesus Cristo, o justo.",
+   "notas": [
+    "Gr.: parakletos, alguém chamado para ajudar e defender. A mesma palavra está em João 14:16."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 2,
+   "texto": "E ele mesmo é a expiação pelos nossos pecados, e não só pelos nossos, mas também pelos do mundo inteiro.",
+   "notas": [
+    "Isto é, aquele por quem os pecados são perdoados. A palavra grega é da família de “lugar de expiação”, em Romanos 3:25."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 3,
+   "texto": "E é assim que sabemos que o conhecemos: se guardamos os mandamentos dele.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 4,
+   "texto": "Quem diz: “Eu o conheço”, mas não guarda os seus mandamentos, é mentiroso, e a verdade não está nele.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 5,
+   "texto": "Mas, se alguém guarda a palavra dele, nessa pessoa o amor de Deus verdadeiramente chegou à perfeição. É assim que sabemos que estamos nele.",
+   "notas": [
+    "Pode ser o amor que Deus tem ou o amor que se tem a Deus. O mesmo vale para 3:17."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 6,
+   "texto": "Quem diz que permanece nele deve andar como ele andou.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 7,
+   "texto": "Amados, não lhes escrevo um mandamento novo, mas um mandamento antigo, que vocês tinham desde o princípio. O mandamento antigo é a palavra que vocês ouviram.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 8,
+   "texto": "Por outro lado, é novo o mandamento que lhes escrevo, e isso é verdadeiro nele e em vocês, porque a escuridão está passando e a luz verdadeira já brilha.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 9,
+   "texto": "Quem diz que está na luz e odeia o seu irmão está na escuridão até agora.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 10,
+   "texto": "Quem ama o seu irmão permanece na luz, e nele não há tropeço.",
+   "notas": [
+    "Isto é, nada que faça cair a ele ou a outros."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 11,
+   "texto": "Mas quem odeia o seu irmão está na escuridão e anda na escuridão, e não sabe para onde vai, porque a escuridão cegou os seus olhos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 12,
+   "texto": "Escrevo a vocês, filhinhos, porque os seus pecados foram perdoados por causa do nome dele.",
+   "notas": [
+    "Ou: que. O mesmo vale para os versículos 13 e 14."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 13,
+   "texto": "Escrevo a vocês, pais, porque conheceram aquele que é desde o princípio. Escrevo a vocês, jovens, porque venceram o Maligno.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 14,
+   "texto": "Escrevi a vocês, filhos, porque conheceram o Pai. Escrevi a vocês, pais, porque conheceram aquele que é desde o princípio. Escrevi a vocês, jovens, porque são fortes, a palavra de Deus permanece em vocês e vocês venceram o Maligno.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 15,
+   "texto": "Não amem o mundo nem as coisas que estão no mundo. Se alguém ama o mundo, o amor do Pai não está nele.",
+   "notas": [
+    "Pode ser o amor que o Pai tem ou o amor que se tem ao Pai."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 16,
+   "texto": "Porque tudo o que está no mundo, o desejo da carne, o desejo dos olhos e a arrogância pelos bens da vida, não é do Pai, mas é do mundo.",
+   "notas": [
+    "Gr.: a arrogância da vida"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 17,
+   "texto": "E o mundo está passando, e também o seu desejo; mas quem faz a vontade de Deus permanece para sempre.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 18,
+   "texto": "Filhos, é a última hora. Assim como vocês ouviram que o anticristo vem, também agora surgiram muitos anticristos. É por isso que sabemos que é a última hora.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 19,
+   "texto": "Eles saíram do nosso meio, mas não eram dos nossos. Porque, se fossem dos nossos, teriam permanecido conosco. Mas foi para se manifestar que nenhum deles é dos nossos.",
+   "notas": [
+    "Ou: que nem todos são dos nossos"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 20,
+   "texto": "E vocês têm uma unção que vem do Santo, e todos vocês têm conhecimento.",
+   "notas": [
+    "Na unção, derramava-se óleo sobre alguém para consagrá-lo. A palavra grega é da família de Cristo, “ungido”, e de anticristo.",
+    "Muitos manuscritos: e sabem todas as coisas"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 21,
+   "texto": "Se lhes escrevi, não foi por vocês não conhecerem a verdade, mas porque a conhecem e porque nenhuma mentira é da verdade.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 22,
+   "texto": "Quem é o mentiroso, a não ser quem nega que Jesus é o Cristo? O anticristo é este: quem nega o Pai e o Filho.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 23,
+   "texto": "Todo aquele que nega o Filho também não tem o Pai. Quem confessa o Filho tem também o Pai.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 24,
+   "texto": "Quanto a vocês, o que ouviram desde o princípio deve permanecer em vocês. Se permanecer em vocês o que desde o princípio ouviram, também vocês permanecerão no Filho e no Pai.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 25,
+   "texto": "E a promessa que ele mesmo nos fez é esta: a vida eterna.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 26,
+   "texto": "Escrevi-lhes isto a respeito dos que enganam vocês.",
+   "notas": [
+    "Ou: tentam enganar"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 27,
+   "texto": "Quanto a vocês, a unção que receberam dele permanece em vocês, e vocês não precisam que ninguém os ensine. Mas, como a unção dele os ensina a respeito de tudo, e é verdadeira, e não é mentira, permaneçam nele, assim como ela os ensinou.",
+   "notas": [
+    "Ou: vocês permanecem nele"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 28,
+   "texto": "E agora, filhinhos, permaneçam nele, para que tenhamos confiança quando ele se manifestar e não sejamos envergonhados diante dele na sua vinda.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 29,
+   "texto": "Se vocês sabem que ele é justo, reconhecem que todo aquele que pratica a justiça nasceu dele.",
+   "notas": [
+    "Ou: reconheçam"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 1,
+   "texto": "Vejam que grande amor o Pai nos deu: sermos chamados filhos de Deus. E é o que somos! É por isto que o mundo não nos conhece: porque não o conheceu.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 2,
+   "texto": "Amados, agora somos filhos de Deus, e ainda não se manifestou o que seremos. Sabemos que, quando ele se manifestar, seremos semelhantes a ele, porque o veremos como ele é.",
+   "notas": [
+    "Ou: quando isso se manifestar"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 3,
+   "texto": "E todo aquele que põe nele essa esperança purifica a si mesmo, assim como ele é puro.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 4,
+   "texto": "Todo aquele que pratica o pecado pratica também a violação da lei, e o pecado é a violação da lei.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 5,
+   "texto": "E vocês sabem que ele se manifestou para tirar os pecados, e nele não há pecado.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 6,
+   "texto": "Todo aquele que permanece nele não peca; todo aquele que peca não o viu nem o conheceu.",
+   "notas": [
+    "O verbo grego está no presente, e muitos entendem: não vive pecando. O mesmo vale para 3:9 e 5:18. Ver 1:8–2:1."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 7,
+   "texto": "Filhinhos, que ninguém os engane. Quem pratica a justiça é justo, assim como ele é justo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 8,
+   "texto": "Quem pratica o pecado é do Diabo, porque o Diabo peca desde o princípio. Foi para isto que o Filho de Deus se manifestou: para destruir as obras do Diabo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 9,
+   "texto": "Todo aquele que nasceu de Deus não pratica o pecado, porque nele permanece a semente de Deus. E não pode pecar, porque nasceu de Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 10,
+   "texto": "É assim que se manifestam os filhos de Deus e os filhos do Diabo: quem não pratica a justiça não é de Deus, nem quem não ama o seu irmão.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 11,
+   "texto": "Porque esta é a mensagem que vocês ouviram desde o princípio: que amemos uns aos outros.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 12,
+   "texto": "Não sejamos como Caim, que era do Maligno e degolou o seu irmão. E por que o degolou? Porque as suas obras eram más, e as do seu irmão, justas.",
+   "notas": [],
+   "referencias": [
+    "Gênesis 4:8"
+   ]
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 13,
+   "texto": "Não se admirem, irmãos, se o mundo odeia vocês.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 14,
+   "texto": "Nós sabemos que passamos da morte para a vida, porque amamos os irmãos. Quem não ama permanece na morte.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 15,
+   "texto": "Todo aquele que odeia o seu irmão é assassino, e vocês sabem que nenhum assassino tem a vida eterna permanecendo em si.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 16,
+   "texto": "Foi assim que conhecemos o amor: Jesus deu a sua vida por nós. Nós também devemos dar a vida pelos irmãos.",
+   "notas": [
+    "Gr.: aquele"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 17,
+   "texto": "Mas, se alguém tem os bens do mundo, vê o seu irmão passar necessidade e lhe fecha o coração, como o amor de Deus permanece nele?",
+   "notas": [
+    "Gr.: as entranhas"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 18,
+   "texto": "Filhinhos, não amemos com palavras nem com a língua, mas com obras e em verdade.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 19,
+   "texto": "É assim que saberemos que somos da verdade, e diante dele acalmaremos o nosso coração,",
+   "notas": [
+    "Gr.: persuadiremos"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 20,
+   "texto": "se o nosso coração nos condenar. Porque Deus é maior do que o nosso coração e conhece tudo.",
+   "notas": [
+    "A ligação dos versículos 19 e 20 é difícil em grego."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 21,
+   "texto": "Amados, se o coração não nos condena, temos confiança diante de Deus",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 22,
+   "texto": "e recebemos dele o que pedimos, porque guardamos os seus mandamentos e fazemos o que lhe agrada.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 23,
+   "texto": "E este é o seu mandamento: que creiamos no nome do seu Filho, Jesus Cristo, e amemos uns aos outros, conforme o mandamento que ele nos deu.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 24,
+   "texto": "E quem guarda os mandamentos de Deus permanece em Deus, e Deus nele. E é assim que sabemos que ele permanece em nós: pelo Espírito que ele nos deu.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 1,
+   "texto": "Amados, não creiam em todo espírito, mas ponham à prova os espíritos, para ver se são de Deus, porque muitos falsos profetas saíram pelo mundo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 2,
+   "texto": "É assim que vocês conhecem o Espírito de Deus: todo espírito que confessa que Jesus Cristo veio em carne é de Deus,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 3,
+   "texto": "e todo espírito que não confessa Jesus não é de Deus. Esse é o espírito do anticristo. Vocês ouviram que ele vem, e agora ele já está no mundo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 4,
+   "texto": "Vocês são de Deus, filhinhos, e os venceram, porque maior é aquele que está em vocês do que aquele que está no mundo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 5,
+   "texto": "Eles são do mundo; por isso falam como quem é do mundo, e o mundo os ouve.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 6,
+   "texto": "Nós somos de Deus. Quem conhece Deus nos ouve; quem não é de Deus não nos ouve. É a partir disto que conhecemos o Espírito da verdade e o espírito do engano.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 7,
+   "texto": "Amados, amemos uns aos outros, porque o amor vem de Deus, e todo aquele que ama nasceu de Deus e conhece Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 8,
+   "texto": "Quem não ama não conheceu Deus, porque Deus é amor.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 9,
+   "texto": "Foi assim que o amor de Deus se manifestou entre nós: Deus enviou o seu Filho único ao mundo, para que vivamos por meio dele.",
+   "notas": [
+    "Ou: em nós"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 10,
+   "texto": "O amor está nisto: não em termos nós amado a Deus, mas em que ele nos amou e enviou o seu Filho como expiação pelos nossos pecados.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 11,
+   "texto": "Amados, se Deus nos amou assim, nós também devemos amar uns aos outros.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 12,
+   "texto": "Ninguém jamais contemplou a Deus. Se amamos uns aos outros, Deus permanece em nós, e o amor dele chegou à perfeição em nós.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 13,
+   "texto": "É assim que sabemos que permanecemos nele, e ele em nós: ele nos deu do seu Espírito.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 14,
+   "texto": "E nós contemplamos e damos testemunho de que o Pai enviou o Filho como Salvador do mundo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 15,
+   "texto": "Se alguém confessa que Jesus é o Filho de Deus, Deus permanece nele, e ele em Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 16,
+   "texto": "E nós conhecemos o amor que Deus tem por nós e cremos nele. Deus é amor. Quem permanece no amor permanece em Deus, e Deus permanece nele.",
+   "notas": [
+    "Gr.: em nós"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 17,
+   "texto": "É assim que o amor chegou à perfeição entre nós, para que tenhamos confiança no dia do julgamento: porque, assim como ele é, também nós somos neste mundo.",
+   "notas": [
+    "Gr.: aquele. Provavelmente Jesus."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 18,
+   "texto": "No amor não há medo. Pelo contrário, o amor perfeito lança fora o medo, porque o medo tem a ver com castigo, e quem tem medo não chegou à perfeição no amor.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 19,
+   "texto": "Nós amamos porque ele nos amou primeiro.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 20,
+   "texto": "Se alguém diz: “Eu amo a Deus”, mas odeia o seu irmão, é mentiroso. Pois quem não ama o seu irmão, a quem vê, não pode amar a Deus, a quem não vê.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 21,
+   "texto": "E este é o mandamento que temos dele: quem ama a Deus ame também o seu irmão.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 1,
+   "texto": "Todo aquele que crê que Jesus é o Cristo nasceu de Deus, e todo aquele que ama quem o gerou ama também quem dele nasceu.",
+   "notas": [
+    "Em grego, gerou e nasceu são o mesmo verbo."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 2,
+   "texto": "É assim que sabemos que amamos os filhos de Deus: quando amamos a Deus e praticamos os seus mandamentos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 3,
+   "texto": "Pois o amor a Deus é isto: guardarmos os seus mandamentos. E os seus mandamentos não são pesados,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 4,
+   "texto": "porque tudo o que nasceu de Deus vence o mundo. E esta é a vitória que venceu o mundo: a nossa fé.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 5,
+   "texto": "E quem é que vence o mundo, senão aquele que crê que Jesus é o Filho de Deus?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 6,
+   "texto": "Este é aquele que veio por meio de água e sangue: Jesus Cristo. Ele veio não só com a água, mas com a água e com o sangue. E o Espírito é quem dá testemunho, porque o Espírito é a verdade.",
+   "notas": [
+    "Muitos entendem que a água é o batismo de Jesus, e o sangue, a sua morte."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 7,
+   "texto": "Porque são três os que dão testemunho:",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 8,
+   "texto": "o Espírito, a água e o sangue; e os três estão de acordo.",
+   "notas": [
+    "Algumas Bíblias antigas trazem nos versículos 7 e 8: os que dão testemunho no céu: o Pai, a Palavra e o Espírito Santo; e esses três são um. E três são os que dão testemunho na terra. O trecho falta nos manuscritos gregos antigos."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 9,
+   "texto": "Se recebemos o testemunho dos seres humanos, o testemunho de Deus é maior, porque este é o testemunho de Deus: ele deu testemunho do seu Filho.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 10,
+   "texto": "Quem crê no Filho de Deus tem o testemunho em si mesmo. Quem não crê em Deus fez dele um mentiroso, porque não creu no testemunho que Deus deu do seu Filho.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 11,
+   "texto": "E o testemunho é este: Deus nos deu a vida eterna, e essa vida está no seu Filho.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 12,
+   "texto": "Quem tem o Filho tem a vida; quem não tem o Filho de Deus não tem a vida.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 13,
+   "texto": "Escrevi-lhes isto para que saibam que têm a vida eterna, vocês que creem no nome do Filho de Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 14,
+   "texto": "E esta é a confiança que temos diante dele: se pedimos alguma coisa segundo a sua vontade, ele nos ouve.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 15,
+   "texto": "E, se sabemos que ele nos ouve no que pedimos, sabemos que temos o que lhe pedimos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 16,
+   "texto": "Se alguém vir o seu irmão cometer um pecado que não leva à morte, peça por ele, e Deus lhe dará vida. Isso vale para os que cometem pecado que não leva à morte. Existe pecado que leva à morte, e não digo que se deva pedir por esse.",
+   "notas": [
+    "Gr.: e lhe dará vida. Pode ser Deus ou quem pede."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 17,
+   "texto": "Toda injustiça é pecado, e existe pecado que não leva à morte.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 18,
+   "texto": "Sabemos que todo aquele que nasceu de Deus não peca; mas Aquele que nasceu de Deus o guarda, e o Maligno não toca nele.",
+   "notas": [
+    "Isto é, provavelmente Jesus.",
+    "Muitos manuscritos: guarda a si mesmo"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 19,
+   "texto": "Sabemos que somos de Deus e que o mundo inteiro está nas mãos do Maligno.",
+   "notas": [
+    "Gr.: está deitado no Maligno"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 20,
+   "texto": "E sabemos que o Filho de Deus veio e nos deu entendimento para conhecermos o Verdadeiro. E estamos no Verdadeiro, no seu Filho, Jesus Cristo. Este é o Deus verdadeiro e a vida eterna.",
+   "notas": [
+    "Pode ser Jesus Cristo ou o Pai."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 21,
+   "texto": "Filhinhos, guardem-se dos ídolos.",
+   "notas": [],
+   "referencias": []
+  }
+ ]
+}

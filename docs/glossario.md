@@ -1,6 +1,6 @@
 # Glossário do Novo Testamento
 
-Vale para todos os livros. Cada **sentido** do grego tem uma tradução preferida, definida a partir do grego e dos domínios de Louw-Nida (L&N). "Também" mostra onde o contexto pede outra palavra, com o livro: **Rm** (Romanos), **1Co** e **2Co** (Coríntios), **Gl** (Gálatas), **Ef** (Efésios), **Fp** (Filipenses), **Cl** (Colossenses), **1Ts** e **2Ts** (1 e 2 Tessalonicenses), **1Tm** e **2Tm** (1 e 2 Timóteo), **Tt** (Tito), **Fm** (Filemom).
+Vale para todos os livros. Cada **sentido** do grego tem uma tradução preferida, definida a partir do grego e dos domínios de Louw-Nida (L&N). "Também" mostra onde o contexto pede outra palavra, com o livro: **Rm** (Romanos), **1Co** e **2Co** (Coríntios), **Gl** (Gálatas), **Ef** (Efésios), **Fp** (Filipenses), **Cl** (Colossenses), **1Ts** e **2Ts** (1 e 2 Tessalonicenses), **1Tm** e **2Tm** (1 e 2 Timóteo), **Tt** (Tito), **Fm** (Filemom), **1Jo**, **2Jo** e **3Jo** (1, 2 e 3 João).
 
 Até aqui cobre os termos desses livros. As propostas para os próximos estão no [guia](guia-novo-testamento.md) e passam para cá quando forem usadas. Se um livro novo precisar de outra tradução, ela entra em "Também", com o motivo.
 
@@ -127,6 +127,21 @@ Até aqui cobre os termos desses livros. As propostas para os próximos estão n
 | παρουσία | vinda | presença (2Co 10:10; Fp 2:12) | |
 | ἅρπαξ | assaltante | | "Ladrão" fica para κλέπτης |
 | ἰδιώτης | não iniciado | | Nota em 1Co 14:16 |
+
+## Palavras das cartas de João
+
+| Grego | Tradução | Também | Motivo |
+|---|---|---|---|
+| λόγος (de Cristo) | Palavra | | 1Jo 1:1 |
+| μένω | permanecer | | Repetido sempre que o português aceita |
+| σκοτία, σκότος | escuridão | trevas nas cartas de Paulo | Palavra de uso comum, ao lado de "luz" |
+| παράκλητος | Defensor | | Nota em 1Jo 2:1 |
+| ἱλασμός | expiação | | Mesma família de ἱλαστήριον. Nota em 1Jo 2:2 |
+| μονογενής | único | | 1Jo 4:9 |
+| ὁ πονηρός | o Maligno | | |
+| χρῖσμα | unção | | Nota em 1Jo 2:20 |
+| τεκνία; παιδία | filhinhos; filhos | | Palavras diferentes ficam diferentes |
+| ἐν τούτῳ | é assim que | é nisto que | Fórmula que se repete em 1 João |
 
 ## Expressões
 

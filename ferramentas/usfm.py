@@ -34,6 +34,12 @@ LIVROS = {
              "sblgnt": "Titus", "aparato": "Titus", "macula": "TIT", "numero": 56},
     "filemom": {"usfm": RAIZ / "usfm/58-PHM.usfm", "nome": "Filemom", "versao": "0.1",
                 "sblgnt": "Phlm", "aparato": "Philemon", "macula": "PHM", "numero": 57},
+    "1joao": {"usfm": RAIZ / "usfm/63-1JN.usfm", "nome": "1 João", "versao": "0.1",
+              "sblgnt": "1John", "aparato": "1 John", "macula": "1JN", "numero": 62},
+    "2joao": {"usfm": RAIZ / "usfm/64-2JN.usfm", "nome": "2 João", "versao": "0.1",
+              "sblgnt": "2John", "aparato": "2 John", "macula": "2JN", "numero": 63},
+    "3joao": {"usfm": RAIZ / "usfm/65-3JN.usfm", "nome": "3 João", "versao": "0.1",
+              "sblgnt": "3John", "aparato": "3 John", "macula": "3JN", "numero": 64},
 }
 BLOCOS = {"p", "m", "q1", "q2"}
 CABECALHO = {"id", "usfm", "ide", "h", "toc1", "toc2", "toc3", "mt1", "mt2"}
