@@ -103,7 +103,7 @@ naum 34-NAM Naum Nah 0.1
 habacuque 35-HAB Habacuque Hab 0.1
 sofonias 36-ZEP Sofonias Zeph 0.1
 ageu 37-HAG Ageu Hag 0.1
-zacarias 38-ZEC Zacarias Zech -
+zacarias 38-ZEC Zacarias Zech 0.1
 malaquias 39-MAL Malaquias Mal -
 """
 ANTIGO = {}
