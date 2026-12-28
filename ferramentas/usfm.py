@@ -60,7 +60,7 @@ LIVROS = {
              "sblgnt": "2Pet", "aparato": "2 Peter", "macula": "2PE", "numero": 61},
     "judas": {"usfm": RAIZ / "usfm/66-JUD.usfm", "nome": "Judas", "versao": "0.2",
              "sblgnt": "Jude", "aparato": "Jude", "macula": "JUD", "numero": 65},
-    "apocalipse": {"usfm": RAIZ / "usfm/67-REV.usfm", "nome": "Apocalipse", "versao": "0.1",
+    "apocalipse": {"usfm": RAIZ / "usfm/67-REV.usfm", "nome": "Apocalipse", "versao": "0.2",
              "sblgnt": "Rev", "aparato": "Revelation", "macula": "REV", "numero": 66},
 }
 # Antigo Testamento: pasta, arquivo USFM, nome, nome do arquivo em fontes/wlc e versão ("-": ainda não traduzido).

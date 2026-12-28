@@ -1,6 +1,6 @@
 {
  "traducao": "Tradução Pública",
- "versao": "0.1",
+ "versao": "0.2",
  "licenca": "CC0 1.0",
  "idioma": "pt-BR",
  "livro": "Apocalipse",
@@ -9,7 +9,7 @@
   {
    "capitulo": 1,
    "versiculo": 1,
-   "texto": "Revelação de Jesus Cristo, que Deus lhe deu para que mostrasse aos seus escravos o que deve acontecer em breve. Ele a deu a conhecer por meio do seu anjo, que enviou ao seu escravo João,",
+   "texto": "Revelação de Jesus Cristo, que Deus lhe deu para mostrar aos seus escravos o que deve acontecer em breve. Ele a deu a conhecer por meio do seu anjo, enviado ao seu escravo João,",
    "notas": [
     "Em grego, apokalypsis, de onde vem o nome do livro."
    ],
@@ -32,7 +32,7 @@
   {
    "capitulo": 1,
    "versiculo": 4,
-   "texto": "João, às sete igrejas da província da Ásia: que a graça e a paz estejam com vocês, da parte daquele que é, que era e que vem, da parte dos sete espíritos que estão diante do seu trono",
+   "texto": "João, às sete igrejas da província da Ásia: graça e paz a vocês, da parte daquele que é, que era e que vem, da parte dos sete espíritos que estão diante do seu trono",
    "notas": [
     "Província romana, no oeste da atual Turquia."
    ],
@@ -63,7 +63,7 @@
   {
    "capitulo": 1,
    "versiculo": 7,
-   "texto": "Vejam! Ele vem com as nuvens, e todo olho o verá, até os que o traspassaram; e todas as tribos da terra baterão no peito por causa dele. Sim, amém.",
+   "texto": "Vejam, ele vem com as nuvens, e todo olho o verá, até os que o traspassaram, e todas as tribos da terra baterão no peito por causa dele. Sim, amém.",
    "notas": [],
    "referencias": [
     "Daniel 7:13; Zacarias 12:10,12"
@@ -81,7 +81,7 @@
   {
    "capitulo": 1,
    "versiculo": 9,
-   "texto": "Eu, João, irmão de vocês e, com vocês, participante da aflição, do Reino e da perseverança em Jesus, estava na ilha que se chama Patmos, por causa da palavra de Deus e do testemunho de Jesus.",
+   "texto": "Eu, João, irmão de vocês, com quem participo da aflição, do Reino e da perseverança em Jesus, estava na ilha que se chama Patmos, por causa da palavra de Deus e do testemunho de Jesus.",
    "notas": [],
    "referencias": []
   },
@@ -113,7 +113,7 @@
   {
    "capitulo": 1,
    "versiculo": 13,
-   "texto": "e, no meio dos candelabros, alguém como um filho de homem, vestido com uma roupa que ia até os pés e com um cinto de ouro em volta do peito.",
+   "texto": "e, no meio deles, alguém como um filho de homem, vestido com uma roupa que ia até os pés e com um cinto de ouro em volta do peito.",
    "notas": [],
    "referencias": [
     "Daniel 7:13"
@@ -122,7 +122,7 @@
   {
    "capitulo": 1,
    "versiculo": 14,
-   "texto": "A sua cabeça e os seus cabelos eram brancos como lã branca, como neve, e os seus olhos, como chama de fogo.",
+   "texto": "Tinha a cabeça e os cabelos brancos como lã branca, como neve, e os olhos como chama de fogo.",
    "notas": [],
    "referencias": [
     "Daniel 7:9"
@@ -131,7 +131,7 @@
   {
    "capitulo": 1,
    "versiculo": 15,
-   "texto": "Os seus pés eram semelhantes a bronze polido, como que refinado numa fornalha, e a sua voz era como o som de muitas águas.",
+   "texto": "Os pés eram semelhantes a bronze polido, como que refinado numa fornalha, e a voz era como o som de muitas águas.",
    "notas": [
     "O sentido exato da palavra grega é incerto. Também em 2:18."
    ],
@@ -142,7 +142,7 @@
   {
    "capitulo": 1,
    "versiculo": 16,
-   "texto": "Na mão direita ele tinha sete estrelas. Da sua boca saía uma espada de dois gumes, afiada. O seu rosto era como o sol quando brilha com toda a sua força.",
+   "texto": "Tinha na mão direita sete estrelas, e da boca lhe saía uma espada afiada, de dois gumes. O seu rosto era como o sol quando brilha com toda a força.",
    "notas": [],
    "referencias": []
   },
@@ -158,7 +158,7 @@
   {
    "capitulo": 1,
    "versiculo": 18,
-   "texto": "e aquele que vive. Estive morto, mas veja: estou vivo para todo o sempre e tenho as chaves da morte e do mundo dos mortos.",
+   "texto": "e aquele que vive. Estive morto, mas veja, estou vivo para todo o sempre e tenho as chaves da morte e do mundo dos mortos.",
    "notas": [
     "Gr.: Hades. Também em 6:8; 20:13-14."
    ],
@@ -183,14 +183,14 @@
   {
    "capitulo": 2,
    "versiculo": 1,
-   "texto": "“Ao anjo da igreja em Éfeso, escreva: ‘Assim diz aquele que segura na mão direita as sete estrelas, aquele que anda no meio dos sete candelabros de ouro:",
+   "texto": "“Ao anjo da igreja em Éfeso, escreva: ‘Assim diz aquele que segura na mão direita as sete estrelas e anda no meio dos sete candelabros de ouro:",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 2,
-   "texto": "Conheço as suas obras, o seu trabalho duro e a sua perseverança. Sei que você não consegue suportar gente má. Você pôs à prova os que se dizem apóstolos, mas não são, e descobriu que são mentirosos.",
+   "texto": "Conheço as suas obras, o seu trabalho duro e a sua perseverança, e sei que você não consegue suportar gente má. Pôs à prova os que se dizem apóstolos, mas não são, e descobriu que são mentirosos.",
    "notas": [],
    "referencias": []
   },
@@ -204,14 +204,14 @@
   {
    "capitulo": 2,
    "versiculo": 4,
-   "texto": "Mas tenho contra você isto: você abandonou o seu primeiro amor.",
+   "texto": "Mas tenho isto contra você: abandonou o seu primeiro amor.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 5,
-   "texto": "Portanto, lembre-se de onde caiu, arrependa-se e faça as primeiras obras. Se não, virei até você e tirarei o seu candelabro do lugar, se você não se arrepender.",
+   "texto": "Portanto, lembre-se de onde caiu, arrependa-se e faça as primeiras obras. Se não, virei até você e tirarei o seu candelabro do lugar, caso não se arrependa.",
    "notas": [],
    "referencias": []
   },
@@ -241,14 +241,14 @@
   {
    "capitulo": 2,
    "versiculo": 9,
-   "texto": "Conheço a sua aflição e a sua pobreza, mas você é rico. Conheço também a blasfêmia dos que dizem ser judeus e não são, mas são uma sinagoga de Satanás.",
+   "texto": "Conheço a sua aflição e a sua pobreza, mas você é rico. Conheço também a blasfêmia dos que se dizem judeus e não são, mas são uma sinagoga de Satanás.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 10,
-   "texto": "Não tenha medo de nada do que você vai sofrer. Vejam: o Diabo vai lançar alguns de vocês na prisão, para que sejam postos à prova, e vocês terão aflição durante dez dias. Seja fiel até a morte, e eu lhe darei a coroa da vida.",
+   "texto": "Não tenha medo de nada do que você vai sofrer. O Diabo vai lançar alguns de vocês na prisão, para que sejam postos à prova, e vocês terão aflição durante dez dias. Seja fiel até a morte, e eu lhe darei a coroa da vida.",
    "notas": [],
    "referencias": []
   },
@@ -269,7 +269,7 @@
   {
    "capitulo": 2,
    "versiculo": 13,
-   "texto": "Sei onde você mora: onde está o trono de Satanás. Mas você se mantém firme no meu nome e não negou a fé em mim nem nos dias de Antipas, a minha testemunha, o meu fiel, que foi morto entre vocês, onde Satanás mora.",
+   "texto": "Sei onde você mora, aí onde está o trono de Satanás. Mas você se mantém firme no meu nome e não negou a fé em mim nem nos dias de Antipas, a minha testemunha, o meu fiel, que foi morto entre vocês, aí onde Satanás mora.",
    "notas": [
     "Gr.: a minha fé"
    ],
@@ -278,7 +278,7 @@
   {
    "capitulo": 2,
    "versiculo": 14,
-   "texto": "Mas tenho umas poucas coisas contra você: você tem aí gente que segue firme o ensino de Balaão, que ensinava Balaque a pôr uma pedra de tropeço diante dos israelitas, para comerem carne sacrificada aos ídolos e praticarem imoralidade sexual.",
+   "texto": "Mas tenho umas poucas coisas contra você, porque aí há gente que segue firme o ensino de Balaão, que ensinava Balaque a pôr uma pedra de tropeço diante dos israelitas, para comerem carne sacrificada aos ídolos e praticarem imoralidade sexual.",
    "notas": [],
    "referencias": [
     "Números 25:1-2; 31:16"
@@ -287,7 +287,7 @@
   {
    "capitulo": 2,
    "versiculo": 15,
-   "texto": "Assim, você também tem gente que segue firme, do mesmo modo, o ensino dos nicolaítas.",
+   "texto": "Assim, do mesmo modo, você também tem gente que segue firme o ensino dos nicolaítas.",
    "notas": [],
    "referencias": []
   },
@@ -301,7 +301,7 @@
   {
    "capitulo": 2,
    "versiculo": 17,
-   "texto": "Quem tem ouvidos, ouça o que o Espírito diz às igrejas. A quem vencer, darei do maná escondido. E lhe darei uma pedra branca e, sobre a pedra, um novo nome escrito, que ninguém conhece, a não ser quem o recebe.’”",
+   "texto": "Quem tem ouvidos, ouça o que o Espírito diz às igrejas. A quem vencer, darei do maná escondido. E lhe darei uma pedra branca, e nela escrito um novo nome, que ninguém conhece, a não ser quem o recebe.’”",
    "notas": [],
    "referencias": [
     "Êxodo 16:31-35"
@@ -310,21 +310,21 @@
   {
    "capitulo": 2,
    "versiculo": 18,
-   "texto": "“Ao anjo da igreja em Tiatira, escreva: ‘Assim diz o Filho de Deus, aquele que tem olhos como chama de fogo e cujos pés são semelhantes a bronze polido:",
+   "texto": "“Ao anjo da igreja em Tiatira, escreva: ‘Assim diz o Filho de Deus, que tem olhos como chama de fogo e pés semelhantes a bronze polido:",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 19,
-   "texto": "Conheço as suas obras, o seu amor, a sua fé, o seu serviço e a sua perseverança. As suas últimas obras são mais do que as primeiras.",
+   "texto": "Conheço as suas obras, o seu amor, a sua fé, o seu serviço e a sua perseverança. As suas últimas obras superam as primeiras.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 20,
-   "texto": "Mas tenho contra você isto: você tolera essa mulher, Jezabel, que se diz profetisa. Ela ensina e engana os meus escravos, levando-os a praticar imoralidade sexual e a comer carne sacrificada aos ídolos.",
+   "texto": "Mas tenho isto contra você: tolera essa mulher, Jezabel, que se diz profetisa e que ensina e engana os meus escravos, levando-os a praticar imoralidade sexual e a comer carne sacrificada aos ídolos.",
    "notas": [],
    "referencias": [
     "1 Reis 16:31"
@@ -333,14 +333,14 @@
   {
    "capitulo": 2,
    "versiculo": 21,
-   "texto": "Dei a ela tempo para que se arrependesse, mas ela não quer se arrepender da sua imoralidade sexual.",
+   "texto": "Dei a ela tempo para se arrepender, mas ela não quer se arrepender da sua imoralidade sexual.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 22,
-   "texto": "Vejam: eu a lanço numa cama, e lanço em grande aflição os que cometem adultério com ela, se não se arrependerem das obras dela.",
+   "texto": "Vejam, eu a lanço numa cama, e em grande aflição os que cometem adultério com ela, se não se arrependerem das obras dela.",
    "notas": [],
    "referencias": []
   },
@@ -359,14 +359,14 @@
   {
    "capitulo": 2,
    "versiculo": 24,
-   "texto": "Mas digo a vocês, os outros que estão em Tiatira, a todos os que não têm esse ensino e não conheceram, como eles dizem, as coisas profundas de Satanás: não ponho sobre vocês nenhum outro peso.",
+   "texto": "Mas a vocês, os outros que estão em Tiatira, todos os que não têm esse ensino nem conheceram, como eles dizem, as coisas profundas de Satanás, eu digo que não ponho sobre vocês nenhum outro peso.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 25,
-   "texto": "Só segurem firme o que vocês têm, até que eu venha.",
+   "texto": "Só segurem firme o que têm, até que eu venha.",
    "notas": [],
    "referencias": []
   },
@@ -403,7 +403,7 @@
   {
    "capitulo": 3,
    "versiculo": 1,
-   "texto": "“Ao anjo da igreja em Sardes, escreva: ‘Assim diz aquele que tem os sete espíritos de Deus e as sete estrelas: Conheço as suas obras: você tem a fama de quem vive, mas está morto.",
+   "texto": "“Ao anjo da igreja em Sardes, escreva: ‘Assim diz aquele que tem os sete espíritos de Deus e as sete estrelas: Conheço as suas obras. Você tem a fama de estar vivo, mas está morto.",
    "notas": [
     "Gr.: o nome"
    ],
@@ -419,7 +419,7 @@
   {
    "capitulo": 3,
    "versiculo": 3,
-   "texto": "Portanto, lembre-se de como você recebeu e ouviu; guarde isso e arrependa-se. Se, então, você não vigiar, virei como ladrão, e você não saberá a que hora virei até você.",
+   "texto": "Portanto, lembre-se de como recebeu e ouviu, guarde isso e arrependa-se. Se, então, você não vigiar, virei como ladrão, e você não saberá a que hora virei até você.",
    "notas": [],
    "referencias": []
   },
@@ -435,7 +435,7 @@
   {
    "capitulo": 3,
    "versiculo": 5,
-   "texto": "Quem vencer será vestido assim, com roupas brancas. Nunca apagarei o nome dele do livro da vida e confessarei o nome dele diante do meu Pai e diante dos seus anjos.",
+   "texto": "Quem vencer será vestido assim, com roupas brancas. Nunca apagarei o nome dele do livro da vida e confessarei esse nome diante do meu Pai e dos seus anjos.",
    "notas": [],
    "referencias": [
     "Êxodo 32:32-33"
@@ -460,14 +460,14 @@
   {
    "capitulo": 3,
    "versiculo": 8,
-   "texto": "Conheço as suas obras. Veja: diante de você pus aberta uma porta que ninguém pode fechar. Sei que a sua força é pequena, e você guardou a minha palavra e não negou o meu nome.",
+   "texto": "Conheço as suas obras. Veja, diante de você pus uma porta aberta, e ninguém pode fechá-la. Sei que você tem pouca força, que guardou a minha palavra e não negou o meu nome.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 9,
-   "texto": "Veja o que farei com alguns da sinagoga de Satanás, que se dizem judeus e não são, mas mentem: farei que eles venham, se prostrem diante dos seus pés e reconheçam que eu amei você.",
+   "texto": "Veja, farei que alguns da sinagoga de Satanás, que se dizem judeus e não são, mas mentem, venham, se prostrem diante dos seus pés e reconheçam que eu amei você.",
    "notas": [],
    "referencias": [
     "Isaías 60:14; 43:4"
@@ -476,7 +476,7 @@
   {
    "capitulo": 3,
    "versiculo": 10,
-   "texto": "Porque você guardou a minha palavra de perseverança, eu também guardarei você da hora da provação que está para vir sobre o mundo inteiro, para pôr à prova os moradores da terra.",
+   "texto": "Você guardou a minha palavra de perseverança, e por isso eu também o guardarei da hora da provação, a que está para vir sobre o mundo inteiro, para pôr à prova os moradores da terra.",
    "notas": [
     "Ou: a palavra sobre a minha perseverança"
    ],
@@ -529,14 +529,14 @@
   {
    "capitulo": 3,
    "versiculo": 17,
-   "texto": "Você diz: “Sou rico, fiquei rico e não preciso de nada”, e não sabe que é o miserável, digno de pena, pobre, cego e nu.",
+   "texto": "Você diz: “Sou rico, enriqueci e não preciso de nada”, e não sabe que é o miserável, digno de pena, pobre, cego e nu.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 18,
-   "texto": "Por isso aconselho você a comprar de mim ouro refinado no fogo, para que fique rico; roupas brancas, para que se vista e não apareça a vergonha da sua nudez; e colírio, para que passe nos olhos e veja.",
+   "texto": "Por isso eu o aconselho a comprar de mim ouro refinado no fogo, para ficar rico; roupas brancas, para se vestir e não deixar aparecer a vergonha da sua nudez; e colírio, para passar nos olhos e ver.",
    "notas": [],
    "referencias": []
   },
@@ -552,7 +552,7 @@
   {
    "capitulo": 3,
    "versiculo": 20,
-   "texto": "Veja: estou em pé à porta e bato. Se alguém ouvir a minha voz e abrir a porta, entrarei onde ele está e jantarei com ele, e ele comigo.",
+   "texto": "Veja, estou em pé à porta e bato. Se alguém ouvir a minha voz e abrir a porta, entrarei onde ele está e jantarei com ele, e ele comigo.",
    "notas": [],
    "referencias": []
   },
@@ -573,14 +573,14 @@
   {
    "capitulo": 4,
    "versiculo": 1,
-   "texto": "Depois disso, olhei, e havia uma porta aberta no céu. E a primeira voz que eu tinha ouvido falar comigo, como de trombeta, disse: “Suba aqui, e eu lhe mostrarei o que deve acontecer”.",
+   "texto": "Depois disso, olhei, e havia uma porta aberta no céu. E a primeira voz, aquela que eu tinha ouvido falar comigo como uma trombeta, disse: “Suba aqui, e eu lhe mostrarei o que deve acontecer”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 2,
-   "texto": "Logo depois disso, fui tomado pelo Espírito. E havia um trono posto no céu, e alguém estava sentado no trono.",
+   "texto": "Logo depois disso, fui tomado pelo Espírito. Havia um trono no céu, e nele alguém estava sentado.",
    "notas": [
     "Ou: “… o que deve acontecer depois disso”. Logo"
    ],
@@ -591,7 +591,7 @@
   {
    "capitulo": 4,
    "versiculo": 3,
-   "texto": "Aquele que estava sentado tinha a aparência de pedra de jaspe e de sárdio, e em volta do trono havia um arco-íris com a aparência de esmeralda.",
+   "texto": "Aquele que estava sentado tinha a aparência de pedra de jaspe e de sárdio, e em volta do trono havia um arco-íris que parecia esmeralda.",
    "notas": [
     "Jaspe e sárdio são pedras preciosas. O sárdio é vermelho."
    ],
@@ -600,7 +600,7 @@
   {
    "capitulo": 4,
    "versiculo": 4,
-   "texto": "Em volta do trono havia vinte e quatro tronos, e nesses tronos estavam sentados vinte e quatro anciãos, vestidos com roupas brancas e com coroas de ouro na cabeça.",
+   "texto": "Vinte e quatro tronos rodeavam o trono, e neles estavam sentados vinte e quatro anciãos, vestidos com roupas brancas e com coroas de ouro na cabeça.",
    "notas": [
     "Gr.: presbíteros. Também nos outros lugares do livro em que eles aparecem."
    ],
@@ -609,7 +609,7 @@
   {
    "capitulo": 4,
    "versiculo": 5,
-   "texto": "Do trono saem relâmpagos, estrondos e trovões, e diante do trono estão acesas sete tochas de fogo, que são os sete espíritos de Deus.",
+   "texto": "Do trono saem relâmpagos, estrondos e trovões, e diante dele estão acesas sete tochas de fogo, que são os sete espíritos de Deus.",
    "notas": [
     "Gr.: vozes. Também em 8:5; 11:19; 16:18."
    ],
@@ -618,14 +618,14 @@
   {
    "capitulo": 4,
    "versiculo": 6,
-   "texto": "Diante do trono há como que um mar de vidro, semelhante ao cristal. No meio do trono e em volta do trono há quatro seres viventes cheios de olhos, na frente e atrás.",
+   "texto": "Diante do trono há como que um mar de vidro, semelhante ao cristal. No meio do trono e em volta dele há quatro seres viventes cheios de olhos, na frente e atrás.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 7,
-   "texto": "O primeiro ser vivente é semelhante a um leão; o segundo, semelhante a um bezerro; o terceiro tem o rosto como de homem; e o quarto é semelhante a uma águia voando.",
+   "texto": "O primeiro ser vivente é semelhante a um leão; o segundo, a um bezerro; o terceiro tem o rosto como de homem; e o quarto é semelhante a uma águia voando.",
    "notas": [],
    "referencias": [
     "Ezequiel 1:5-10"
@@ -634,7 +634,7 @@
   {
    "capitulo": 4,
    "versiculo": 8,
-   "texto": "Cada um dos quatro seres viventes tem seis asas e está cheio de olhos, em volta e por dentro. Eles não descansam, nem de dia nem de noite, e dizem: “Santo, santo, santo é o Senhor Deus, o Todo-Poderoso, aquele que era, que é e que vem”.",
+   "texto": "Cada um dos quatro seres viventes tem seis asas e está cheio de olhos, em volta e por dentro. Dia e noite, sem descanso, eles dizem: “Santo, santo, santo é o Senhor Deus, o Todo-Poderoso, aquele que era, que é e que vem”.",
    "notas": [],
    "referencias": [
     "Isaías 6:2-3"
@@ -643,7 +643,7 @@
   {
    "capitulo": 4,
    "versiculo": 9,
-   "texto": "Sempre que os seres viventes derem glória, honra e graças àquele que está sentado no trono, que vive para todo o sempre,",
+   "texto": "Sempre que os seres viventes derem glória, honra e graças àquele que está sentado no trono e vive para todo o sempre,",
    "notas": [],
    "referencias": []
   },
@@ -675,14 +675,14 @@
   {
    "capitulo": 5,
    "versiculo": 2,
-   "texto": "E vi um anjo forte, que proclamava em alta voz: “Quem é digno de abrir o livro e de romper os seus selos?”.",
+   "texto": "Vi também um anjo forte, que proclamava em alta voz: “Quem é digno de abrir o livro e romper os seus selos?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 3,
-   "texto": "Mas ninguém no céu, nem na terra, nem debaixo da terra podia abrir o livro nem olhar para ele.",
+   "texto": "Mas ninguém no céu, nem na terra, nem debaixo dela, podia abrir o livro nem olhar para ele.",
    "notas": [],
    "referencias": []
   },
@@ -696,7 +696,7 @@
   {
    "capitulo": 5,
    "versiculo": 5,
-   "texto": "Então um dos anciãos me disse: “Não chore. Veja: o Leão da tribo de Judá, a Raiz de Davi, venceu e pode abrir o livro e os seus sete selos”.",
+   "texto": "Então um dos anciãos me disse: “Não chore. Veja, o Leão da tribo de Judá, a Raiz de Davi, venceu e pode abrir o livro e os seus sete selos”.",
    "notas": [],
    "referencias": [
     "Gênesis 49:9; Isaías 11:1,10"
@@ -724,7 +724,7 @@
   {
    "capitulo": 5,
    "versiculo": 8,
-   "texto": "Quando ele pegou o livro, os quatro seres viventes e os vinte e quatro anciãos caíram diante do Cordeiro. Cada um tinha uma harpa e taças de ouro cheias de incenso, que são as orações dos santos.",
+   "texto": "Quando o pegou, caíram diante do Cordeiro os quatro seres viventes e os vinte e quatro anciãos, cada um com uma harpa e com taças de ouro cheias de incenso, que são as orações dos santos.",
    "notas": [],
    "referencias": [
     "Salmo 141:2"
@@ -733,7 +733,7 @@
   {
    "capitulo": 5,
    "versiculo": 9,
-   "texto": "E eles cantavam um cântico novo: “Tu és digno de pegar o livro e de abrir os seus selos, porque foste morto e com o teu sangue compraste para Deus gente de toda tribo, língua, povo e nação.",
+   "texto": "Eles cantavam um cântico novo: “Tu és digno de pegar o livro e de abrir os seus selos, porque foste morto e com o teu sangue compraste para Deus gente de toda tribo, língua, povo e nação.",
    "notas": [
     "Muitos manuscritos: nos compraste para Deus"
    ],
@@ -751,7 +751,7 @@
   {
    "capitulo": 5,
    "versiculo": 11,
-   "texto": "E eu vi e ouvi a voz de muitos anjos em volta do trono, dos seres viventes e dos anciãos. O número deles era de milhões e milhões, milhares e milhares.",
+   "texto": "Então olhei e ouvi a voz de muitos anjos em volta do trono, dos seres viventes e dos anciãos. Eram milhões e milhões, milhares e milhares,",
    "notas": [
     "Gr.: miríades de miríades e milhares de milhares. Uma miríade são dez mil."
    ],
@@ -762,28 +762,28 @@
   {
    "capitulo": 5,
    "versiculo": 12,
-   "texto": "Eles diziam em alta voz: “Digno é o Cordeiro que foi morto de receber poder, riqueza, sabedoria, força, honra, glória e louvor”.",
+   "texto": "e diziam em alta voz: “Digno é o Cordeiro que foi morto de receber poder, riqueza, sabedoria, força, honra, glória e louvor”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 13,
-   "texto": "E ouvi toda criatura que está no céu, na terra, debaixo da terra e no mar, e tudo o que há neles, dizer: “Àquele que está sentado no trono e ao Cordeiro sejam o louvor, a honra, a glória e o poder para todo o sempre!”",
+   "texto": "Ouvi também todas as criaturas que estão no céu, na terra, debaixo da terra e no mar, e tudo o que neles há, dizerem: “Àquele que está sentado no trono e ao Cordeiro sejam o louvor, a honra, a glória e o poder para todo o sempre!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 14,
-   "texto": "Os quatro seres viventes diziam: “Amém!”. E os anciãos caíram e adoraram.",
+   "texto": "Os quatro seres viventes diziam: “Amém!” E os anciãos caíram e adoraram.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 1,
-   "texto": "E vi quando o Cordeiro abriu um dos sete selos. Ouvi, então, um dos quatro seres viventes, que dizia com voz como de trovão: “Venha!”.",
+   "texto": "Vi o Cordeiro abrir um dos sete selos e ouvi um dos quatro seres viventes, que dizia com voz como de trovão: “Venha!”",
    "notas": [],
    "referencias": []
   },
@@ -799,21 +799,21 @@
   {
    "capitulo": 6,
    "versiculo": 3,
-   "texto": "Quando ele abriu o segundo selo, ouvi o segundo ser vivente dizer: “Venha!”.",
+   "texto": "Quando ele abriu o segundo selo, ouvi o segundo ser vivente dizer: “Venha!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 4,
-   "texto": "E saiu outro cavalo, vermelho como fogo. A quem o montava foi dado o poder de tirar a paz da terra, para que as pessoas matassem umas às outras. E lhe foi dada uma grande espada.",
+   "texto": "E saiu outro cavalo, vermelho como fogo. A quem o montava foi dado o poder de tirar a paz da terra, para que as pessoas matassem umas às outras. Foi-lhe dada também uma grande espada.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 5,
-   "texto": "Quando ele abriu o terceiro selo, ouvi o terceiro ser vivente dizer: “Venha!”. Olhei, e havia um cavalo preto. Quem o montava tinha na mão uma balança.",
+   "texto": "Quando ele abriu o terceiro selo, ouvi o terceiro ser vivente dizer: “Venha!” Olhei, e havia um cavalo preto. Quem o montava tinha na mão uma balança.",
    "notas": [],
    "referencias": []
   },
@@ -830,7 +830,7 @@
   {
    "capitulo": 6,
    "versiculo": 7,
-   "texto": "Quando ele abriu o quarto selo, ouvi a voz do quarto ser vivente, que dizia: “Venha!”.",
+   "texto": "Quando ele abriu o quarto selo, ouvi a voz do quarto ser vivente dizer: “Venha!”",
    "notas": [],
    "referencias": []
   },
@@ -856,7 +856,7 @@
   {
    "capitulo": 6,
    "versiculo": 10,
-   "texto": "Elas gritaram em alta voz: “Até quando, ó Soberano santo e verdadeiro, deixarás de julgar os moradores da terra e de vingar neles o nosso sangue?”.",
+   "texto": "Elas gritaram em alta voz: “Até quando, ó Soberano santo e verdadeiro, deixarás de julgar os moradores da terra e de vingar neles o nosso sangue?”",
    "notas": [],
    "referencias": [
     "Deuteronômio 32:43; Salmo 79:10"
@@ -865,14 +865,14 @@
   {
    "capitulo": 6,
    "versiculo": 11,
-   "texto": "A cada uma delas foi dada uma veste branca, e lhes foi dito que descansassem ainda um pouco de tempo, até que se completasse também o número dos seus companheiros e irmãos que iam ser mortos como elas.",
+   "texto": "A cada uma delas foi dada uma veste branca, e lhes foi dito que descansassem ainda um pouco, até que se completasse também o número dos seus companheiros e irmãos que iam ser mortos como elas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 12,
-   "texto": "E vi quando ele abriu o sexto selo. Aconteceu um grande terremoto, o sol ficou preto como pano de saco feito de pelos, e a lua inteira ficou como sangue.",
+   "texto": "Vi quando ele abriu o sexto selo, e houve um grande terremoto. O sol ficou preto como pano de saco feito de pelos, e a lua ficou toda como sangue.",
    "notas": [
     "Tecido escuro e áspero, usado como sinal de luto."
    ],
@@ -883,14 +883,14 @@
   {
    "capitulo": 6,
    "versiculo": 13,
-   "texto": "As estrelas do céu caíram na terra, como a figueira lança os seus figos verdes ao ser sacudida por um vento forte.",
+   "texto": "As estrelas do céu caíram na terra, como caem os figos verdes quando um vento forte sacode a figueira.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 14,
-   "texto": "O céu foi retirado como um rolo que se enrola, e todos os montes e ilhas foram tirados do lugar.",
+   "texto": "O céu foi retirado como um rolo que se enrola, e todos os montes e ilhas foram movidos do seu lugar.",
    "notas": [],
    "referencias": [
     "Isaías 34:4"
@@ -917,7 +917,7 @@
   {
    "capitulo": 6,
    "versiculo": 17,
-   "texto": "porque chegou o grande dia da ira deles. E quem pode ficar de pé?”.",
+   "texto": "porque chegou o grande dia da ira deles. E quem pode ficar de pé?”",
    "notas": [],
    "referencias": [
     "Malaquias 3:2"
@@ -926,21 +926,21 @@
   {
    "capitulo": 7,
    "versiculo": 1,
-   "texto": "Depois disso, vi quatro anjos em pé nos quatro cantos da terra. Eles seguravam os quatro ventos da terra, para que nenhum vento soprasse sobre a terra, nem sobre o mar, nem sobre árvore nenhuma.",
+   "texto": "Depois disso, vi quatro anjos em pé nos quatro cantos da terra, segurando os quatro ventos da terra, para que nenhum deles soprasse na terra, nem no mar, nem em árvore nenhuma.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 2,
-   "texto": "E vi outro anjo, que subia do nascente do sol com o selo do Deus vivo. Ele gritou em alta voz aos quatro anjos a quem foi dado o poder de causar dano à terra e ao mar:",
+   "texto": "Vi também outro anjo, que subia do nascente do sol com o selo do Deus vivo. Ele gritou em alta voz aos quatro anjos a quem foi dado o poder de causar dano à terra e ao mar:",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 3,
-   "texto": "“Não causem dano à terra, nem ao mar, nem às árvores, até que marquemos com o selo a testa dos escravos do nosso Deus”.",
+   "texto": "“Não causem dano à terra, nem ao mar, nem às árvores, até marcarmos com o selo a testa dos escravos do nosso Deus”.",
    "notas": [],
    "referencias": [
     "Ezequiel 9:4"
@@ -949,7 +949,7 @@
   {
    "capitulo": 7,
    "versiculo": 4,
-   "texto": "E ouvi o número dos que foram marcados com o selo: cento e quarenta e quatro mil, de todas as tribos dos israelitas:",
+   "texto": "E ouvi o número dos que foram marcados com o selo, cento e quarenta e quatro mil, de todas as tribos dos israelitas:",
    "notas": [],
    "referencias": []
   },
@@ -984,7 +984,7 @@
   {
    "capitulo": 7,
    "versiculo": 9,
-   "texto": "Depois disso, olhei, e havia uma grande multidão, que ninguém podia contar, de toda nação, tribo, povo e língua. Estavam em pé diante do trono e diante do Cordeiro, com vestes brancas e com ramos de palmeira nas mãos,",
+   "texto": "Depois disso, olhei, e havia uma grande multidão, que ninguém podia contar, de toda nação, tribo, povo e língua. Estavam em pé diante do trono e do Cordeiro, com vestes brancas e ramos de palmeira nas mãos,",
    "notas": [],
    "referencias": []
   },
@@ -998,7 +998,7 @@
   {
    "capitulo": 7,
    "versiculo": 11,
-   "texto": "Todos os anjos estavam em pé em volta do trono, dos anciãos e dos quatro seres viventes. Eles caíram com o rosto no chão diante do trono e adoraram a Deus,",
+   "texto": "Todos os anjos, que estavam em pé em volta do trono, dos anciãos e dos quatro seres viventes, caíram com o rosto no chão diante do trono e adoraram a Deus,",
    "notas": [],
    "referencias": []
   },
@@ -1012,14 +1012,14 @@
   {
    "capitulo": 7,
    "versiculo": 13,
-   "texto": "Um dos anciãos tomou a palavra e me perguntou: “Estes que estão com vestes brancas, quem são e de onde vieram?”.",
+   "texto": "Um dos anciãos tomou a palavra e me perguntou: “Estes que estão com vestes brancas, quem são e de onde vieram?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 14,
-   "texto": "Eu lhe respondi: “Meu senhor, o senhor sabe”. E ele me disse: “Estes são os que vêm da grande aflição. Eles lavaram as suas vestes e as tornaram brancas no sangue do Cordeiro.",
+   "texto": "Eu lhe respondi: “Meu senhor, o senhor sabe”. E ele me disse: “Estes são os que vêm da grande aflição. Lavaram as suas vestes e as tornaram brancas no sangue do Cordeiro.",
    "notas": [],
    "referencias": [
     "Daniel 12:1"
@@ -1068,7 +1068,7 @@
   {
    "capitulo": 8,
    "versiculo": 3,
-   "texto": "Outro anjo veio e ficou em pé junto ao altar, com um incensário de ouro. Foi-lhe dado muito incenso, para que o oferecesse com as orações de todos os santos sobre o altar de ouro que está diante do trono.",
+   "texto": "Veio outro anjo, com um incensário de ouro, e ficou em pé junto ao altar. Foi-lhe dado muito incenso, para que o oferecesse com as orações de todos os santos sobre o altar de ouro que está diante do trono.",
    "notas": [],
    "referencias": []
   },
@@ -1082,7 +1082,7 @@
   {
    "capitulo": 8,
    "versiculo": 5,
-   "texto": "Então o anjo pegou o incensário, encheu-o do fogo do altar e o lançou na terra. Houve então trovões, estrondos, relâmpagos e um terremoto.",
+   "texto": "Então o anjo pegou o incensário, encheu-o do fogo do altar e o lançou na terra, e houve trovões, estrondos, relâmpagos e um terremoto.",
    "notas": [],
    "referencias": []
   },
@@ -1096,7 +1096,7 @@
   {
    "capitulo": 8,
    "versiculo": 7,
-   "texto": "O primeiro anjo tocou a sua trombeta. Houve granizo e fogo misturados com sangue, que foram lançados sobre a terra. A terça parte da terra foi queimada, a terça parte das árvores foi queimada, e toda erva verde foi queimada.",
+   "texto": "O primeiro anjo tocou a sua trombeta, e houve granizo e fogo misturados com sangue, que foram lançados sobre a terra. A terça parte da terra foi queimada, e com ela a terça parte das árvores e toda a erva verde.",
    "notas": [],
    "referencias": [
     "Êxodo 9:23-25"
@@ -1105,7 +1105,7 @@
   {
    "capitulo": 8,
    "versiculo": 8,
-   "texto": "O segundo anjo tocou a sua trombeta. E foi lançado no mar algo como um grande monte que ardia em fogo. A terça parte do mar virou sangue,",
+   "texto": "O segundo anjo tocou a sua trombeta, e foi lançado no mar algo como um grande monte que ardia em fogo. A terça parte do mar virou sangue,",
    "notas": [],
    "referencias": [
     "Êxodo 7:20-21"
@@ -1114,21 +1114,21 @@
   {
    "capitulo": 8,
    "versiculo": 9,
-   "texto": "morreu a terça parte das criaturas vivas do mar, e a terça parte dos navios foi destruída.",
+   "texto": "morreu a terça parte das criaturas vivas que nele havia, e a terça parte dos navios foi destruída.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 10,
-   "texto": "O terceiro anjo tocou a sua trombeta. E caiu do céu uma grande estrela, que ardia como uma tocha. Ela caiu sobre a terça parte dos rios e sobre as fontes das águas.",
+   "texto": "O terceiro anjo tocou a sua trombeta, e caiu do céu uma grande estrela, que ardia como uma tocha e foi cair sobre a terça parte dos rios e sobre as fontes das águas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 11,
-   "texto": "O nome da estrela é Absinto. A terça parte das águas virou absinto, e muita gente morreu por causa das águas, porque elas ficaram amargas.",
+   "texto": "O nome da estrela é Absinto. A terça parte das águas virou absinto, e muita gente morreu por causa delas, porque ficaram amargas.",
    "notas": [
     "Planta muito amarga."
    ],
@@ -1139,7 +1139,7 @@
   {
    "capitulo": 8,
    "versiculo": 12,
-   "texto": "O quarto anjo tocou a sua trombeta. E foi atingida a terça parte do sol, a terça parte da lua e a terça parte das estrelas, para que a terça parte deles escurecesse, e a terça parte do dia ficasse sem luz, e do mesmo modo a noite.",
+   "texto": "O quarto anjo tocou a sua trombeta, e foi atingida a terça parte do sol, da lua e das estrelas, para que a terça parte deles escurecesse, e a terça parte do dia ficasse sem luz, e do mesmo modo a noite.",
    "notas": [],
    "referencias": [
     "Êxodo 10:21-23"
@@ -1148,21 +1148,21 @@
   {
    "capitulo": 8,
    "versiculo": 13,
-   "texto": "E olhei e ouvi uma águia que voava pelo meio do céu e dizia em alta voz: “Ai, ai, ai dos moradores da terra, por causa dos toques de trombeta que faltam, dos três anjos que ainda vão tocar!”.",
+   "texto": "Olhei e ouvi uma águia que voava pelo meio do céu e dizia em alta voz: “Ai, ai, ai dos moradores da terra, por causa dos outros toques de trombeta, que os três anjos ainda vão dar!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 1,
-   "texto": "O quinto anjo tocou a sua trombeta. Vi uma estrela que tinha caído do céu na terra, e lhe foi dada a chave do poço do abismo.",
+   "texto": "O quinto anjo tocou a sua trombeta, e vi uma estrela que tinha caído do céu na terra. A ela foi dada a chave do poço do abismo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 2,
-   "texto": "Ela abriu o poço do abismo, e do poço subiu fumaça, como a fumaça de uma grande fornalha. O sol e o ar escureceram com a fumaça do poço.",
+   "texto": "Ela abriu o poço do abismo, e dele subiu fumaça como a de uma grande fornalha. O sol e o ar escureceram com a fumaça do poço.",
    "notas": [],
    "referencias": [
     "Êxodo 19:18"
@@ -1180,14 +1180,14 @@
   {
    "capitulo": 9,
    "versiculo": 4,
-   "texto": "Foi-lhes dito que não causassem dano à erva da terra, nem a planta verde nenhuma, nem a árvore nenhuma, mas só às pessoas que não têm o selo de Deus na testa.",
+   "texto": "Foi-lhes dito que não causassem dano à erva da terra, nem a qualquer planta verde ou árvore, mas só às pessoas que não têm o selo de Deus na testa.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 5,
-   "texto": "Não lhes foi permitido matá-las, mas sim que fossem atormentadas durante cinco meses. O tormento era como o tormento do escorpião quando fere uma pessoa.",
+   "texto": "Não lhes foi permitido matá-las, mas sim que elas fossem atormentadas durante cinco meses, com um tormento como o do escorpião quando fere uma pessoa.",
    "notas": [],
    "referencias": []
   },
@@ -1203,7 +1203,7 @@
   {
    "capitulo": 9,
    "versiculo": 7,
-   "texto": "Os gafanhotos eram parecidos com cavalos preparados para a guerra. Tinham na cabeça algo como coroas semelhantes ao ouro, e o rosto deles era como rosto de gente.",
+   "texto": "Os gafanhotos eram parecidos com cavalos preparados para a guerra. Tinham na cabeça algo como coroas semelhantes ao ouro, e o rosto era como o de gente.",
    "notas": [],
    "referencias": [
     "Joel 2:4-5"
@@ -1212,7 +1212,7 @@
   {
    "capitulo": 9,
    "versiculo": 8,
-   "texto": "Tinham cabelos como cabelos de mulher, e os dentes eram como dentes de leão.",
+   "texto": "Tinham cabelos como os de mulher e dentes como os de leão.",
    "notas": [],
    "referencias": [
     "Joel 1:6"
@@ -1221,21 +1221,21 @@
   {
    "capitulo": 9,
    "versiculo": 9,
-   "texto": "As suas couraças eram como couraças de ferro, e o barulho das suas asas, como o barulho de carros de muitos cavalos que correm para a guerra.",
+   "texto": "As suas couraças eram como couraças de ferro, e o barulho das asas era como o de carros de muitos cavalos que correm para a guerra.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 10,
-   "texto": "Têm caudas e ferrões semelhantes aos dos escorpiões, e nas caudas está o seu poder de causar dano às pessoas durante cinco meses.",
+   "texto": "Têm caudas e ferrões semelhantes aos dos escorpiões, e é nas caudas que está o seu poder de causar dano às pessoas durante cinco meses.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 11,
-   "texto": "Têm sobre eles, como rei, o anjo do abismo. O nome dele em hebraico é Abadom, e em grego ele tem o nome de Apoliom.",
+   "texto": "Têm como rei o anjo do abismo, cujo nome é Abadom, em hebraico, e Apoliom, em grego.",
    "notas": [
     "Abadom quer dizer “destruição”; Apoliom, “destruidor”."
    ],
@@ -1244,14 +1244,14 @@
   {
    "capitulo": 9,
    "versiculo": 12,
-   "texto": "O primeiro ai passou. Vejam: depois disso, ainda vêm dois ais.",
+   "texto": "O primeiro ai passou. Vejam, ainda vêm dois ais depois disso.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 13,
-   "texto": "O sexto anjo tocou a sua trombeta. E ouvi uma voz que vinha dos chifres do altar de ouro que está diante de Deus.",
+   "texto": "O sexto anjo tocou a sua trombeta, e ouvi uma voz que vinha dos chifres do altar de ouro que está diante de Deus",
    "notas": [
     "Muitos manuscritos: dos quatro chifres"
    ],
@@ -1260,35 +1260,35 @@
   {
    "capitulo": 9,
    "versiculo": 14,
-   "texto": "Ela disse ao sexto anjo, o que tinha a trombeta: “Solte os quatro anjos presos junto ao grande rio Eufrates”.",
+   "texto": "e que disse ao sexto anjo, o que tinha a trombeta: “Solte os quatro anjos presos junto ao grande rio Eufrates”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 15,
-   "texto": "E foram soltos os quatro anjos que estavam preparados para a hora, o dia, o mês e o ano, para matarem a terça parte da humanidade.",
+   "texto": "E foram soltos os quatro anjos que estavam preparados para aquela hora, dia, mês e ano, para matarem a terça parte da humanidade.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 16,
-   "texto": "O número dos soldados da cavalaria era de duzentos milhões; eu ouvi o número deles.",
+   "texto": "Os soldados da cavalaria eram duzentos milhões. Eu ouvi esse número.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 17,
-   "texto": "E foi assim que vi, na visão, os cavalos e os que os montavam: tinham couraças vermelhas como fogo, azuis como jacinto e amarelas como enxofre. As cabeças dos cavalos eram como cabeças de leões, e da sua boca saíam fogo, fumaça e enxofre.",
+   "texto": "Foi assim que vi, na visão, os cavalos e os que os montavam. Tinham couraças vermelhas como fogo, azuis como jacinto e amarelas como enxofre. As cabeças dos cavalos eram como as de leões, e da sua boca saíam fogo, fumaça e enxofre.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 18,
-   "texto": "Por essas três pragas foi morta a terça parte da humanidade: pelo fogo, pela fumaça e pelo enxofre que saíam da boca deles.",
+   "texto": "Por essas três pragas, o fogo, a fumaça e o enxofre que saíam da boca deles, foi morta a terça parte da humanidade.",
    "notas": [],
    "referencias": []
   },
@@ -1302,7 +1302,7 @@
   {
    "capitulo": 9,
    "versiculo": 20,
-   "texto": "As outras pessoas, as que não foram mortas por essas pragas, nem assim se arrependeram das obras das suas mãos, para deixar de adorar os demônios e os ídolos de ouro, prata, bronze, pedra e madeira, que não são capazes de ver, de ouvir nem de andar.",
+   "texto": "As outras pessoas, as que não foram mortas por essas pragas, nem assim se arrependeram das obras das suas mãos, a ponto de deixar de adorar os demônios e os ídolos de ouro, prata, bronze, pedra e madeira, que não podem ver, ouvir nem andar.",
    "notas": [],
    "referencias": [
     "Salmo 115:4-7; Daniel 5:23"
@@ -1311,14 +1311,14 @@
   {
    "capitulo": 9,
    "versiculo": 21,
-   "texto": "E não se arrependeram dos seus assassinatos, nem das suas feitiçarias, nem da sua imoralidade sexual, nem dos seus roubos.",
+   "texto": "Também não se arrependeram dos seus assassinatos, das suas feitiçarias, da sua imoralidade sexual nem dos seus roubos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 1,
-   "texto": "Vi outro anjo forte, que descia do céu, vestido com uma nuvem. O arco-íris estava sobre a sua cabeça, o seu rosto era como o sol, e os seus pés, como colunas de fogo.",
+   "texto": "Vi outro anjo forte, que descia do céu, vestido com uma nuvem e com o arco-íris sobre a cabeça. O seu rosto era como o sol, e os pés, como colunas de fogo.",
    "notas": [],
    "referencias": []
   },
@@ -1332,14 +1332,14 @@
   {
    "capitulo": 10,
    "versiculo": 3,
-   "texto": "e gritou em alta voz, como um leão que ruge. Quando ele gritou, os sete trovões falaram com as suas vozes.",
+   "texto": "e gritou em alta voz, como um leão que ruge. Quando ele gritou, os sete trovões fizeram ouvir as suas vozes.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 4,
-   "texto": "E, quando os sete trovões falaram, eu ia escrever. Mas ouvi do céu uma voz que dizia: “Feche com selo o que os sete trovões falaram e não o escreva”.",
+   "texto": "Quando os sete trovões falaram, eu ia escrever, mas ouvi do céu uma voz que dizia: “Feche com selo o que os sete trovões disseram e não o escreva”.",
    "notas": [
     "Isto é, guarde em segredo."
    ],
@@ -1377,14 +1377,14 @@
   {
    "capitulo": 10,
    "versiculo": 8,
-   "texto": "A voz que eu tinha ouvido do céu falou comigo outra vez e disse: “Vá e pegue o livro que está aberto na mão do anjo que está em pé sobre o mar e sobre a terra”.",
+   "texto": "A voz que eu tinha ouvido do céu falou comigo outra vez e disse: “Vá e pegue o livro aberto que está na mão do anjo em pé sobre o mar e sobre a terra”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 9,
-   "texto": "Fui até o anjo e lhe disse que me desse o livrinho. Ele me respondeu: “Pegue-o e coma-o. Ele vai amargar o seu estômago, mas na sua boca será doce como mel”.",
+   "texto": "Fui até o anjo e lhe pedi que me desse o livrinho. “Pegue-o e coma-o”, respondeu ele. “Vai amargar o seu estômago, mas na sua boca será doce como mel”.",
    "notas": [],
    "referencias": [
     "Ezequiel 2:8–3:3"
@@ -1393,7 +1393,7 @@
   {
    "capitulo": 10,
    "versiculo": 10,
-   "texto": "Peguei o livrinho da mão do anjo e o comi. Na minha boca, ele era doce como mel; mas, quando o comi, o meu estômago ficou amargo.",
+   "texto": "Peguei o livrinho da mão do anjo e o comi. Na minha boca, ele era doce como mel, mas, depois que o comi, o meu estômago ficou amargo.",
    "notas": [],
    "referencias": []
   },
@@ -1442,14 +1442,14 @@
   {
    "capitulo": 11,
    "versiculo": 5,
-   "texto": "Se alguém quer lhes causar dano, sai fogo da boca delas e devora os inimigos delas. E quem quiser lhes causar dano deve ser morto assim.",
+   "texto": "Se alguém quer lhes causar dano, sai da boca delas um fogo que devora os seus inimigos. É assim que deve ser morto quem quiser lhes causar dano.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 6,
-   "texto": "Elas têm autoridade para fechar o céu, para que não caia chuva nos dias da sua profecia. Têm também autoridade sobre as águas, para mudá-las em sangue, e para ferir a terra com todo tipo de praga, sempre que quiserem.",
+   "texto": "Elas têm autoridade para fechar o céu, para que não chova nos dias da sua profecia. Têm também autoridade sobre as águas, para transformá-las em sangue, e para ferir a terra com todo tipo de praga, sempre que quiserem.",
    "notas": [],
    "referencias": [
     "1 Reis 17:1; Êxodo 7:17-20"
@@ -1476,21 +1476,21 @@
   {
    "capitulo": 11,
    "versiculo": 9,
-   "texto": "Durante três dias e meio, gente dos povos, tribos, línguas e nações verá os corpos delas e não deixará que sejam postos num túmulo.",
+   "texto": "Durante três dias e meio, gente dos povos, tribos, línguas e nações verá os corpos e não deixará que sejam postos num túmulo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 10,
-   "texto": "Os moradores da terra se alegrarão por causa delas, festejarão e mandarão presentes uns aos outros, porque esses dois profetas atormentaram os moradores da terra.",
+   "texto": "Os moradores da terra se alegrarão por causa delas, festejarão e trocarão presentes, porque esses dois profetas atormentaram os moradores da terra.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 11,
-   "texto": "Mas, depois dos três dias e meio, um sopro de vida vindo de Deus entrou nelas, e elas ficaram em pé. E um grande medo caiu sobre os que as viam.",
+   "texto": "Mas, depois dos três dias e meio, um sopro de vida vindo de Deus entrou nelas, e elas se puseram de pé. Um grande medo caiu sobre os que as viam.",
    "notas": [
     "Ou: espírito"
    ],
@@ -1501,35 +1501,35 @@
   {
    "capitulo": 11,
    "versiculo": 12,
-   "texto": "Elas ouviram uma voz forte do céu, que lhes dizia: “Subam aqui!”. E subiram ao céu na nuvem, e os seus inimigos as viram.",
+   "texto": "Elas ouviram do céu uma voz forte, que lhes dizia: “Subam aqui!” E subiram ao céu na nuvem, à vista dos seus inimigos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 13,
-   "texto": "Naquela hora houve um grande terremoto, e a décima parte da cidade caiu. Sete mil pessoas morreram no terremoto, e os outros ficaram com muito medo e deram glória ao Deus do céu.",
+   "texto": "Naquela hora houve um grande terremoto, e a décima parte da cidade caiu. Sete mil pessoas morreram no terremoto, e as outras ficaram com muito medo e deram glória ao Deus do céu.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 14,
-   "texto": "O segundo ai passou. Vejam: o terceiro ai vem logo.",
+   "texto": "O segundo ai passou. Vejam, o terceiro vem logo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 15,
-   "texto": "O sétimo anjo tocou a sua trombeta. E houve no céu vozes fortes, que diziam: “O reino do mundo passou a ser do nosso Senhor e do seu Cristo, e ele reinará para todo o sempre”.",
+   "texto": "O sétimo anjo tocou a sua trombeta, e houve no céu vozes fortes, que diziam: “O reino do mundo passou a ser do nosso Senhor e do seu Cristo, e ele reinará para todo o sempre”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 16,
-   "texto": "E os vinte e quatro anciãos que estão sentados nos seus tronos diante de Deus caíram com o rosto no chão e adoraram a Deus,",
+   "texto": "Os vinte e quatro anciãos que estão sentados nos seus tronos diante de Deus caíram com o rosto no chão e o adoraram,",
    "notas": [],
    "referencias": []
   },
@@ -1575,7 +1575,7 @@
   {
    "capitulo": 12,
    "versiculo": 3,
-   "texto": "E apareceu outro sinal no céu: um grande dragão vermelho como fogo, com sete cabeças e dez chifres e com sete diademas nas cabeças.",
+   "texto": "E apareceu no céu outro sinal: um grande dragão vermelho como fogo, com sete cabeças, dez chifres e sete diademas nas cabeças.",
    "notas": [
     "O diadema é a coroa de quem reina."
    ],
@@ -1586,7 +1586,7 @@
   {
    "capitulo": 12,
    "versiculo": 4,
-   "texto": "A sua cauda arrasta a terça parte das estrelas do céu, e ele as lançou sobre a terra. O dragão ficou em pé diante da mulher que estava para dar à luz, para devorar o filho dela assim que ele nascesse.",
+   "texto": "A sua cauda arrastou a terça parte das estrelas do céu e as lançou sobre a terra. O dragão ficou em pé diante da mulher que estava para dar à luz, para devorar o filho dela assim que nascesse.",
    "notas": [],
    "referencias": [
     "Daniel 8:10"
@@ -1595,7 +1595,7 @@
   {
    "capitulo": 12,
    "versiculo": 5,
-   "texto": "Ela deu à luz um filho homem, que vai pastorear todas as nações com vara de ferro. E o filho dela foi arrebatado para junto de Deus e do seu trono.",
+   "texto": "Ela deu à luz um filho homem, que vai pastorear todas as nações com vara de ferro. E o filho foi arrebatado para junto de Deus e do seu trono.",
    "notas": [],
    "referencias": [
     "Salmo 2:9"
@@ -1604,7 +1604,7 @@
   {
    "capitulo": 12,
    "versiculo": 6,
-   "texto": "A mulher fugiu para o deserto, onde tem um lugar preparado por Deus, para que ali a alimentem durante mil duzentos e sessenta dias.",
+   "texto": "A mulher fugiu para o deserto, onde tem um lugar preparado por Deus, para ali ser alimentada durante mil duzentos e sessenta dias.",
    "notas": [],
    "referencias": []
   },
@@ -1627,7 +1627,7 @@
   {
    "capitulo": 12,
    "versiculo": 9,
-   "texto": "E foi lançado para baixo o grande dragão, a antiga serpente, que se chama Diabo e Satanás, o que engana o mundo inteiro. Ele foi lançado na terra, e os seus anjos foram lançados com ele.",
+   "texto": "O grande dragão, a antiga serpente, que se chama Diabo e Satanás e que engana o mundo inteiro, foi lançado para baixo. Foi lançado na terra, e com ele os seus anjos.",
    "notas": [],
    "referencias": [
     "Gênesis 3:1-15"
@@ -1636,7 +1636,7 @@
   {
    "capitulo": 12,
    "versiculo": 10,
-   "texto": "E ouvi uma voz forte no céu, que dizia: “Agora chegou a salvação, o poder e o Reino do nosso Deus, e a autoridade do seu Cristo. Porque foi lançado para baixo o acusador dos nossos irmãos, que os acusava diante do nosso Deus, dia e noite.",
+   "texto": "E ouvi uma voz forte no céu, que dizia: “Agora chegou a salvação, o poder e o Reino do nosso Deus, e a autoridade do seu Cristo, porque foi lançado para baixo o acusador dos nossos irmãos, que os acusava diante do nosso Deus, dia e noite.",
    "notas": [],
    "referencias": [
     "Jó 1:9-11; Zacarias 3:1"
@@ -1666,7 +1666,7 @@
   {
    "capitulo": 12,
    "versiculo": 14,
-   "texto": "Mas foram dadas à mulher as duas asas da grande águia, para voar ao deserto, ao lugar dela, onde ela é alimentada durante um tempo, tempos e metade de um tempo, longe da serpente.",
+   "texto": "Mas foram dadas à mulher as duas asas da grande águia, para que voasse até o seu lugar no deserto, onde ela é alimentada durante um tempo, tempos e metade de um tempo, longe da serpente.",
    "notas": [
     "Isto é, três tempos e meio. Comparar com os 1.260 dias do versículo 6."
    ],
@@ -1677,14 +1677,14 @@
   {
    "capitulo": 12,
    "versiculo": 15,
-   "texto": "A serpente lançou da boca, atrás da mulher, água como um rio, para que ela fosse arrastada pela correnteza.",
+   "texto": "A serpente lançou da boca, atrás da mulher, água como um rio, para que a correnteza a arrastasse.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 16,
-   "texto": "Mas a terra ajudou a mulher: abriu a boca e engoliu o rio que o dragão tinha lançado da sua boca.",
+   "texto": "Mas a terra ajudou a mulher. Abriu a boca e engoliu o rio que o dragão tinha lançado da boca.",
    "notas": [],
    "referencias": []
   },
@@ -1716,7 +1716,7 @@
   {
    "capitulo": 13,
    "versiculo": 2,
-   "texto": "A besta que vi era semelhante a um leopardo, com pés como os de urso e boca como boca de leão. E o dragão deu a ela o seu poder, o seu trono e uma grande autoridade.",
+   "texto": "A besta que vi era semelhante a um leopardo. Os pés eram como os de urso, e a boca, como a de leão. E o dragão deu a ela o seu poder, o seu trono e uma grande autoridade.",
    "notas": [],
    "referencias": [
     "Daniel 7:3-7"
@@ -1725,7 +1725,7 @@
   {
    "capitulo": 13,
    "versiculo": 3,
-   "texto": "Uma das cabeças da besta parecia ferida de morte, mas a sua ferida mortal foi curada. E a terra inteira se admirou e foi atrás da besta.",
+   "texto": "Uma das cabeças da besta parecia ferida de morte, mas a ferida mortal foi curada. A terra inteira se admirou e foi atrás da besta.",
    "notas": [
     "Em grego, a expressão é quase a mesma de 5:6, sobre o Cordeiro: como se tivesse sido morta."
    ],
@@ -1734,7 +1734,7 @@
   {
    "capitulo": 13,
    "versiculo": 4,
-   "texto": "Adoraram o dragão, porque ele tinha dado autoridade à besta, e adoraram a besta, dizendo: “Quem é semelhante à besta? E quem pode guerrear contra ela?”.",
+   "texto": "Adoraram o dragão, porque ele tinha dado autoridade à besta, e adoraram a besta, dizendo: “Quem é semelhante à besta? Quem pode guerrear contra ela?”",
    "notas": [],
    "referencias": []
   },
@@ -1750,7 +1750,7 @@
   {
    "capitulo": 13,
    "versiculo": 6,
-   "texto": "Ela abriu a boca em blasfêmias contra Deus, para blasfemar contra o seu nome e contra a sua tenda, isto é, os que moram no céu.",
+   "texto": "Ela abriu a boca para blasfemar contra Deus, contra o seu nome e contra a sua tenda, isto é, os que moram no céu.",
    "notas": [],
    "referencias": []
   },
@@ -1766,7 +1766,7 @@
   {
    "capitulo": 13,
    "versiculo": 8,
-   "texto": "E a adorarão todos os moradores da terra, aqueles cujo nome não está escrito, desde a criação do mundo, no livro da vida do Cordeiro que foi morto.",
+   "texto": "Todos os moradores da terra a adorarão, aqueles cujo nome não está escrito, desde a criação do mundo, no livro da vida do Cordeiro que foi morto.",
    "notas": [
     "Ou: no livro da vida do Cordeiro que foi morto desde a criação do mundo. Ver 17:8."
    ],
@@ -1816,14 +1816,14 @@
   {
    "capitulo": 13,
    "versiculo": 14,
-   "texto": "Por causa dos sinais que lhe foi permitido fazer na presença da besta, ela engana os moradores da terra. Diz a eles que façam uma imagem da besta que tem a ferida da espada e voltou a viver.",
+   "texto": "Por causa dos sinais que lhe foi permitido fazer na presença da besta, ela engana os moradores da terra, dizendo a eles que façam uma imagem da besta que tem a ferida da espada e voltou a viver.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 15,
-   "texto": "Foi-lhe permitido dar sopro à imagem da besta, para que a imagem da besta até falasse e fizesse que fossem mortos todos os que não a adorassem.",
+   "texto": "Foi-lhe permitido dar sopro à imagem da besta, para que a imagem até falasse e fizesse que fossem mortos todos os que não a adorassem.",
    "notas": [
     "Ou: espírito"
    ],
@@ -1834,14 +1834,14 @@
   {
    "capitulo": 13,
    "versiculo": 16,
-   "texto": "Ela faz que a todos, pequenos e grandes, ricos e pobres, livres e escravos, seja dada uma marca na mão direita ou na testa,",
+   "texto": "Ela faz que todos, pequenos e grandes, ricos e pobres, livres e escravos, recebam uma marca na mão direita ou na testa,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 17,
-   "texto": "e que ninguém possa comprar ou vender, a não ser quem tem a marca: o nome da besta ou o número do nome dela.",
+   "texto": "e que ninguém possa comprar ou vender, a não ser quem tem a marca, isto é, o nome da besta ou o número do nome dela.",
    "notas": [],
    "referencias": []
   },
@@ -1858,21 +1858,21 @@
   {
    "capitulo": 14,
    "versiculo": 1,
-   "texto": "Olhei, e o Cordeiro estava em pé sobre o monte Sião, e com ele cento e quarenta e quatro mil, que tinham escritos na testa o nome dele e o nome do seu Pai.",
+   "texto": "Olhei, e o Cordeiro estava em pé sobre o monte Sião, e com ele cento e quarenta e quatro mil, que tinham escritos na testa o nome dele e o do seu Pai.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 2,
-   "texto": "E ouvi um som do céu, como o som de muitas águas e como o som de um forte trovão. O som que ouvi era como de harpistas tocando as suas harpas.",
+   "texto": "E ouvi do céu um som como o de muitas águas e como o de um forte trovão. O som que ouvi era como o de harpistas tocando as suas harpas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 3,
-   "texto": "Eles cantavam como que um cântico novo diante do trono e diante dos quatro seres viventes e dos anciãos. E ninguém podia aprender o cântico, só os cento e quarenta e quatro mil, os que foram comprados da terra.",
+   "texto": "Diante do trono, dos quatro seres viventes e dos anciãos, eles cantavam como que um cântico novo, que ninguém podia aprender, só os cento e quarenta e quatro mil, os que foram comprados da terra.",
    "notas": [],
    "referencias": []
   },
@@ -1911,7 +1911,7 @@
   {
    "capitulo": 14,
    "versiculo": 8,
-   "texto": "Seguiu-o outro anjo, o segundo, que dizia: “Caiu, caiu a grande Babilônia, que fez todas as nações beberem do vinho da fúria da sua prostituição!”.",
+   "texto": "Seguiu-o outro anjo, o segundo, que dizia: “Caiu, caiu a grande Babilônia, que fez todas as nações beberem do vinho da fúria da sua prostituição!”",
    "notas": [
     "Ou: da paixão. Também em 18:3."
    ],
@@ -1929,7 +1929,7 @@
   {
    "capitulo": 14,
    "versiculo": 10,
-   "texto": "também beberá do vinho da fúria de Deus, servido puro no cálice da sua ira. E será atormentado com fogo e enxofre diante dos santos anjos e diante do Cordeiro.",
+   "texto": "também beberá do vinho da fúria de Deus, servido puro no cálice da sua ira. E será atormentado com fogo e enxofre diante dos santos anjos e do Cordeiro.",
    "notas": [],
    "referencias": [
     "Jeremias 25:15; Isaías 51:17"
@@ -1956,14 +1956,14 @@
   {
    "capitulo": 14,
    "versiculo": 13,
-   "texto": "E ouvi uma voz do céu, que dizia: “Escreva: Felizes são os mortos que, de agora em diante, morrem no Senhor”. “Sim”, diz o Espírito, “para que descansem dos seus trabalhos duros, pois as obras deles os seguem.”",
+   "texto": "E ouvi uma voz do céu, que dizia: “Escreva: Felizes são os mortos que, de agora em diante, morrem no Senhor”. “Sim”, diz o Espírito, “para que descansem do seu trabalho duro, pois as suas obras os seguem.”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 14,
-   "texto": "Olhei, e havia uma nuvem branca, e sobre a nuvem estava sentado alguém como um filho de homem, com uma coroa de ouro na cabeça e uma foice afiada na mão.",
+   "texto": "Olhei, e havia uma nuvem branca, e sobre ela estava sentado alguém como um filho de homem, com uma coroa de ouro na cabeça e uma foice afiada na mão.",
    "notas": [],
    "referencias": [
     "Daniel 7:13"
@@ -1990,21 +1990,21 @@
   {
    "capitulo": 14,
    "versiculo": 17,
-   "texto": "Outro anjo saiu do santuário que está no céu. Ele também tinha uma foice afiada.",
+   "texto": "Outro anjo saiu do santuário que está no céu, também com uma foice afiada.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 18,
-   "texto": "E do altar saiu outro anjo, que tinha autoridade sobre o fogo. Ele chamou em alta voz o que tinha a foice afiada e disse: “Use a sua foice afiada e corte os cachos da videira da terra, porque as uvas dela estão maduras”.",
+   "texto": "E do altar saiu outro anjo, o que tinha autoridade sobre o fogo, e chamou em alta voz o que tinha a foice afiada: “Use a sua foice afiada e colha os cachos da videira da terra, porque as uvas dela estão maduras”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 19,
-   "texto": "O anjo lançou a sua foice sobre a terra, colheu as uvas da videira da terra e as lançou no grande lagar da fúria de Deus.",
+   "texto": "O anjo lançou a sua foice sobre a terra, colheu as uvas da videira da terra e as jogou no grande lagar da fúria de Deus.",
    "notas": [
     "Tanque em que as uvas eram pisadas para fazer vinho."
    ],
@@ -2013,7 +2013,7 @@
   {
    "capitulo": 14,
    "versiculo": 20,
-   "texto": "O lagar foi pisado fora da cidade, e dele saiu sangue, que chegou até os freios dos cavalos, numa distância de mil e seiscentos estádios.",
+   "texto": "O lagar foi pisado fora da cidade, e dele saiu sangue, que chegou até os freios dos cavalos, por uma distância de mil e seiscentos estádios.",
    "notas": [
     "Cerca de trezentos quilômetros. Um estádio tinha uns 185 metros."
    ],
@@ -2031,7 +2031,7 @@
   {
    "capitulo": 15,
    "versiculo": 2,
-   "texto": "E vi como que um mar de vidro misturado com fogo. Os que tinham vencido a besta, a sua imagem e o número do nome dela estavam em pé sobre o mar de vidro, com as harpas de Deus.",
+   "texto": "Vi como que um mar de vidro misturado com fogo e, em pé sobre ele, os que tinham vencido a besta, a sua imagem e o número do nome dela. Tinham as harpas de Deus",
    "notas": [
     "Ou: junto a"
    ],
@@ -2040,7 +2040,7 @@
   {
    "capitulo": 15,
    "versiculo": 3,
-   "texto": "Eles cantavam o cântico de Moisés, escravo de Deus, e o cântico do Cordeiro: “Grandes e maravilhosas são as tuas obras, Senhor Deus, o Todo-Poderoso! Justos e verdadeiros são os teus caminhos, ó Rei dos séculos!",
+   "texto": "e cantavam o cântico de Moisés, escravo de Deus, e o cântico do Cordeiro: “Grandes e maravilhosas são as tuas obras, Senhor Deus, o Todo-Poderoso! Justos e verdadeiros são os teus caminhos, ó Rei dos séculos!",
    "notas": [
     "Muitos manuscritos: Rei das nações"
    ],
@@ -2060,14 +2060,14 @@
   {
    "capitulo": 15,
    "versiculo": 5,
-   "texto": "Depois disso, olhei, e se abriu no céu o santuário da tenda do testemunho.",
+   "texto": "Depois disso, olhei, e no céu se abriu o santuário da tenda do testemunho.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 6,
-   "texto": "Do santuário saíram os sete anjos com as sete pragas, vestidos de linho puro e brilhante, com cintos de ouro em volta do peito.",
+   "texto": "Dele saíram os sete anjos com as sete pragas, vestidos de linho puro e brilhante, com cintos de ouro em volta do peito.",
    "notas": [],
    "referencias": []
   },
@@ -2081,7 +2081,7 @@
   {
    "capitulo": 15,
    "versiculo": 8,
-   "texto": "E o santuário se encheu da fumaça que vinha da glória de Deus e do seu poder. Ninguém podia entrar no santuário até que se completassem as sete pragas dos sete anjos.",
+   "texto": "O santuário se encheu da fumaça que vinha da glória de Deus e do seu poder, e ninguém podia entrar nele até que se completassem as sete pragas dos sete anjos.",
    "notas": [],
    "referencias": [
     "1 Reis 8:10-11; Isaías 6:4"
@@ -2097,7 +2097,7 @@
   {
    "capitulo": 16,
    "versiculo": 2,
-   "texto": "O primeiro foi e derramou a sua taça sobre a terra. E feridas ruins e dolorosas surgiram nas pessoas que tinham a marca da besta e adoravam a sua imagem.",
+   "texto": "O primeiro foi e derramou a sua taça sobre a terra, e feridas ruins e dolorosas surgiram nas pessoas que tinham a marca da besta e adoravam a sua imagem.",
    "notas": [],
    "referencias": [
     "Êxodo 9:10"
@@ -2106,7 +2106,7 @@
   {
    "capitulo": 16,
    "versiculo": 3,
-   "texto": "O segundo derramou a sua taça no mar. E o mar virou sangue, como de um morto, e morreu todo ser vivo que havia no mar.",
+   "texto": "O segundo derramou a sua taça no mar, que virou sangue, como o de um morto, e morreu todo ser vivo que nele havia.",
    "notas": [],
    "referencias": [
     "Êxodo 7:17-21"
@@ -2122,14 +2122,14 @@
   {
    "capitulo": 16,
    "versiculo": 5,
-   "texto": "E ouvi o anjo das águas dizer: “Justo és tu, aquele que é e que era, o Santo, porque julgaste estas coisas.",
+   "texto": "E ouvi o anjo das águas dizer: “Justo és tu, aquele que é e que era, o Santo, porque julgaste estas coisas,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 6,
-   "texto": "Porque eles derramaram o sangue de santos e de profetas, e tu lhes deste sangue para beber. É o que merecem”.",
+   "texto": "pois eles derramaram o sangue de santos e de profetas, e tu lhes deste sangue para beber. É o que merecem”.",
    "notas": [
     "Gr.: São dignos, como em 3:4."
    ],
@@ -2147,14 +2147,14 @@
   {
    "capitulo": 16,
    "versiculo": 8,
-   "texto": "O quarto derramou a sua taça sobre o sol, e foi permitido ao sol queimar as pessoas com fogo.",
+   "texto": "O quarto derramou a sua taça sobre o sol, e lhe foi permitido queimar as pessoas com fogo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 9,
-   "texto": "E as pessoas foram queimadas por um calor intenso. Elas blasfemaram contra o nome de Deus, que tem autoridade sobre essas pragas, e não se arrependeram nem lhe deram glória.",
+   "texto": "Queimadas por um calor intenso, elas blasfemaram contra o nome de Deus, que tem autoridade sobre essas pragas, e não se arrependeram nem lhe deram glória.",
    "notas": [],
    "referencias": []
   },
@@ -2170,21 +2170,21 @@
   {
    "capitulo": 16,
    "versiculo": 11,
-   "texto": "e blasfemaram contra o Deus do céu por causa das suas dores e das suas feridas, e não se arrependeram das suas obras.",
+   "texto": "e blasfemaram contra o Deus do céu por causa das suas dores e feridas, e não se arrependeram das suas obras.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 12,
-   "texto": "O sexto derramou a sua taça sobre o grande rio Eufrates, e a água dele secou, para que ficasse preparado o caminho dos reis que vêm do nascente do sol.",
+   "texto": "O sexto derramou a sua taça sobre o grande rio Eufrates, cuja água secou, para que ficasse preparado o caminho dos reis que vêm do nascente do sol.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 13,
-   "texto": "E vi que da boca do dragão, da boca da besta e da boca do falso profeta saíam três espíritos impuros, parecidos com rãs.",
+   "texto": "Vi então três espíritos impuros, parecidos com rãs, saírem da boca do dragão, da boca da besta e da boca do falso profeta.",
    "notas": [],
    "referencias": [
     "Êxodo 8:3"
@@ -2193,21 +2193,21 @@
   {
    "capitulo": 16,
    "versiculo": 14,
-   "texto": "Pois são espíritos de demônios que fazem sinais. Eles vão até os reis do mundo inteiro, para reuni-los para a guerra do grande dia do Deus Todo-Poderoso.",
+   "texto": "Pois são espíritos de demônios, que fazem sinais e vão até os reis do mundo inteiro, a fim de reuni-los para a guerra do grande dia do Deus Todo-Poderoso.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 15,
-   "texto": "(“Vejam: venho como ladrão. Feliz é quem vigia e guarda as suas roupas, para que não ande nu e não vejam a sua vergonha.”)",
+   "texto": "(“Vejam, venho como ladrão. Feliz é quem vigia e guarda as suas roupas, para que não ande nu e não vejam a sua vergonha.”)",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 16,
-   "texto": "E eles os reuniram no lugar que em hebraico se chama Armagedom.",
+   "texto": "E os reis foram reunidos no lugar que em hebraico se chama Armagedom.",
    "notas": [
     "Provavelmente “monte de Megido”, lugar de batalhas antigas. Ver Juízes 5:19 e 2 Reis 23:29."
    ],
@@ -2216,14 +2216,14 @@
   {
    "capitulo": 16,
    "versiculo": 17,
-   "texto": "O sétimo derramou a sua taça no ar. E do santuário, do trono, saiu uma voz forte, que dizia: “Está feito!”.",
+   "texto": "O sétimo derramou a sua taça no ar, e do santuário, do trono, saiu uma voz forte, que dizia: “Está feito!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 18,
-   "texto": "Houve relâmpagos, estrondos, trovões e um grande terremoto. Nunca houve, desde que há gente na terra, um terremoto tão forte e tão grande.",
+   "texto": "Houve relâmpagos, estrondos, trovões e um grande terremoto. Desde que há gente na terra, nunca houve um tão forte e tão grande.",
    "notas": [],
    "referencias": [
     "Daniel 12:1"
@@ -2246,7 +2246,7 @@
   {
    "capitulo": 16,
    "versiculo": 21,
-   "texto": "Do céu caíram sobre as pessoas grandes pedras de granizo, de uns trinta quilos cada uma. E as pessoas blasfemaram contra Deus por causa da praga do granizo, porque essa praga é muito grande.",
+   "texto": "Grandes pedras de granizo, de uns trinta quilos cada uma, caíram do céu sobre as pessoas, que blasfemaram contra Deus por causa da praga do granizo, porque essa praga é muito grande.",
    "notas": [
     "Gr.: do peso de um talento"
    ],
@@ -2257,7 +2257,7 @@
   {
    "capitulo": 17,
    "versiculo": 1,
-   "texto": "Um dos sete anjos que tinham as sete taças veio e falou comigo: “Venha cá. Vou lhe mostrar o julgamento da grande prostituta que está sentada sobre muitas águas.",
+   "texto": "Um dos sete anjos que tinham as sete taças veio e me disse: “Venha cá. Vou lhe mostrar o julgamento da grande prostituta que está sentada sobre muitas águas.",
    "notas": [],
    "referencias": [
     "Jeremias 51:13"
@@ -2282,7 +2282,7 @@
   {
    "capitulo": 17,
    "versiculo": 4,
-   "texto": "A mulher estava vestida de púrpura e escarlate e enfeitada com ouro, pedras preciosas e pérolas. Tinha na mão um cálice de ouro cheio de coisas detestáveis e das impurezas da sua prostituição.",
+   "texto": "A mulher, vestida de púrpura e escarlate e enfeitada com ouro, pedras preciosas e pérolas, tinha na mão um cálice de ouro cheio de coisas detestáveis e das impurezas da sua prostituição.",
    "notas": [],
    "referencias": []
   },
@@ -2298,14 +2298,14 @@
   {
    "capitulo": 17,
    "versiculo": 6,
-   "texto": "E vi que a mulher estava bêbada com o sangue dos santos e com o sangue das testemunhas de Jesus. Quando a vi, fiquei muito admirado.",
+   "texto": "E vi que a mulher estava bêbada com o sangue dos santos e com o das testemunhas de Jesus. Quando a vi, fiquei muito admirado.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 7,
-   "texto": "O anjo me disse: “Por que você ficou admirado? Eu vou lhe dizer o mistério da mulher e da besta que a carrega, a que tem as sete cabeças e os dez chifres.",
+   "texto": "“Por que você ficou admirado?”, disse-me o anjo. “Eu vou lhe contar o mistério da mulher e da besta que a carrega, a que tem as sete cabeças e os dez chifres.",
    "notas": [],
    "referencias": []
   },
@@ -2333,7 +2333,7 @@
   {
    "capitulo": 17,
    "versiculo": 11,
-   "texto": "E a besta que era e não é, ela mesma é o oitavo. Ela é dos sete e vai para a destruição.",
+   "texto": "Quanto à besta que era e não é, ela mesma é o oitavo. É dos sete e vai para a destruição.",
    "notas": [],
    "referencias": []
   },
@@ -2349,14 +2349,14 @@
   {
    "capitulo": 17,
    "versiculo": 13,
-   "texto": "Eles têm um só propósito e dão à besta o seu poder e a sua autoridade.",
+   "texto": "Eles têm um só propósito e entregam à besta o seu poder e a sua autoridade.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 14,
-   "texto": "Eles lutarão contra o Cordeiro, e o Cordeiro os vencerá, porque é Senhor dos senhores e Rei dos reis. E os que estão com ele são chamados, escolhidos e fiéis”.",
+   "texto": "Lutarão contra o Cordeiro, e o Cordeiro os vencerá, porque é Senhor dos senhores e Rei dos reis. E os que estão com ele são chamados, escolhidos e fiéis”.",
    "notas": [],
    "referencias": []
   },
@@ -2379,7 +2379,7 @@
   {
    "capitulo": 17,
    "versiculo": 17,
-   "texto": "Pois Deus pôs no coração deles executar o propósito dele, ter um só propósito e dar o seu reino à besta, até que se cumpram as palavras de Deus.",
+   "texto": "Pois Deus lhes pôs no coração que executassem o propósito dele, que tivessem um só propósito e que entregassem à besta o reino que têm, até que se cumpram as palavras de Deus.",
    "notas": [],
    "referencias": []
   },
@@ -2421,7 +2421,7 @@
   {
    "capitulo": 18,
    "versiculo": 4,
-   "texto": "E ouvi outra voz do céu, que dizia: “Saia dela, povo meu, para que vocês não participem dos seus pecados nem recebam das suas pragas.",
+   "texto": "E ouvi outra voz do céu, que dizia: “Saia dela, povo meu, para que vocês não participem dos seus pecados nem recebam das suas pragas,",
    "notas": [],
    "referencias": [
     "Jeremias 51:45"
@@ -2430,7 +2430,7 @@
   {
    "capitulo": 18,
    "versiculo": 5,
-   "texto": "Pois os pecados dela se amontoaram até o céu, e Deus se lembrou das suas injustiças.",
+   "texto": "porque os pecados dela se amontoaram até o céu, e Deus se lembrou das suas injustiças.",
    "notas": [
     "Gr.: se grudaram"
    ],
@@ -2441,7 +2441,7 @@
   {
    "capitulo": 18,
    "versiculo": 6,
-   "texto": "Paguem a ela como ela pagou; deem-lhe em dobro, conforme as suas obras; no cálice em que ela misturou bebida, misturem para ela o dobro.",
+   "texto": "Paguem a ela como ela pagou, deem-lhe em dobro, conforme as suas obras. No cálice em que ela misturou bebida, misturem para ela o dobro.",
    "notas": [],
    "referencias": [
     "Salmo 137:8; Jeremias 50:29"
@@ -2450,7 +2450,7 @@
   {
    "capitulo": 18,
    "versiculo": 7,
-   "texto": "Quanto ela se glorificou e viveu no luxo, deem-lhe outro tanto de tormento e de luto. Porque ela diz no seu coração: ‘Estou sentada como rainha; não sou viúva e nunca verei luto’.",
+   "texto": "Deem-lhe tanto tormento e luto quanto ela se glorificou e viveu no luxo. Porque ela diz no seu coração: ‘Estou sentada como rainha, não sou viúva e nunca verei luto’.",
    "notas": [],
    "referencias": [
     "Isaías 47:7-9"
@@ -2466,14 +2466,14 @@
   {
    "capitulo": 18,
    "versiculo": 9,
-   "texto": "Os reis da terra, que se prostituíram e viveram no luxo com ela, vão chorar e bater no peito por causa dela, quando virem a fumaça do seu incêndio.",
+   "texto": "Os reis da terra, que com ela se prostituíram e viveram no luxo, vão chorar e bater no peito por causa dela, quando virem a fumaça do seu incêndio.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 10,
-   "texto": "De pé, bem longe, por medo do tormento dela, dirão: “Ai, ai, ó grande cidade, Babilônia, cidade forte! Porque numa só hora veio o seu julgamento”.",
+   "texto": "De pé, bem longe, com medo do tormento dela, dirão: “Ai, ai, ó grande cidade, Babilônia, cidade forte, porque numa só hora veio o seu julgamento!”",
    "notas": [],
    "referencias": []
   },
@@ -2489,7 +2489,7 @@
   {
    "capitulo": 18,
    "versiculo": 12,
-   "texto": "mercadoria de ouro, prata, pedras preciosas e pérolas; linho fino, púrpura, seda e escarlate; todo tipo de madeira perfumada; todo tipo de objeto de marfim, de madeira muito valiosa, de bronze, de ferro e de mármore;",
+   "texto": "ouro, prata, pedras preciosas e pérolas; linho fino, púrpura, seda e escarlate; todo tipo de madeira perfumada; todo tipo de objeto de marfim, de madeira muito valiosa, de bronze, de ferro e de mármore;",
    "notas": [],
    "referencias": []
   },
@@ -2505,28 +2505,28 @@
   {
    "capitulo": 18,
    "versiculo": 14,
-   "texto": "“O fruto que a sua alma desejava foi embora de você; tudo o que era luxo e brilho está perdido para você e nunca mais será encontrado.”",
+   "texto": "“O fruto que a sua alma desejava se afastou de você, e tudo o que era luxo e brilho está perdido para você e nunca mais será encontrado.”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 15,
-   "texto": "Os comerciantes dessas coisas, que ficaram ricos com ela, ficarão de pé, bem longe, por medo do tormento dela, chorando e se lamentando,",
+   "texto": "Os comerciantes dessas coisas, que ficaram ricos com ela, ficarão de pé, bem longe, com medo do tormento dela, chorando e se lamentando,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 16,
-   "texto": "e dirão: “Ai, ai, a grande cidade, que se vestia de linho fino, púrpura e escarlate e se enfeitava com ouro, pedras preciosas e pérolas!",
+   "texto": "e dirão: “Ai, ai, a grande cidade, que se vestia de linho fino, púrpura e escarlate e se enfeitava com ouro, pedras preciosas e pérolas,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 17,
-   "texto": "Pois numa só hora se arruinou tanta riqueza!” Todo piloto, todos os que viajam pelo mar, os marinheiros e todos os que trabalham no mar ficaram de pé, bem longe,",
+   "texto": "porque numa só hora se arruinou tanta riqueza!” Todos os pilotos, todos os que viajam pelo mar, os marinheiros e os que trabalham no mar ficaram de pé, bem longe,",
    "notas": [
     "Gr.: todo o que navega para um lugar"
    ],
@@ -2537,14 +2537,14 @@
   {
    "capitulo": 18,
    "versiculo": 18,
-   "texto": "e, ao verem a fumaça do seu incêndio, gritavam: “Que cidade é semelhante à grande cidade?”.",
+   "texto": "e, ao verem a fumaça do seu incêndio, gritavam: “Que cidade é semelhante à grande cidade?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 19,
-   "texto": "E jogavam pó sobre a cabeça e gritavam, chorando e se lamentando: “Ai, ai, a grande cidade! Com a sua opulência ficaram ricos todos os que tinham navios no mar. Pois numa só hora ela se arruinou!”",
+   "texto": "Jogavam pó sobre a cabeça e gritavam, chorando e se lamentando: “Ai, ai, a grande cidade, que com a sua opulência enriqueceu todos os que tinham navios no mar, porque numa só hora ela se arruinou!”",
    "notas": [],
    "referencias": []
   },
@@ -2560,7 +2560,7 @@
   {
    "capitulo": 18,
    "versiculo": 21,
-   "texto": "Então um anjo forte levantou uma pedra, como uma grande pedra de moinho, e a lançou no mar, dizendo: “Assim, com violência, será lançada a grande cidade, a Babilônia, e nunca mais será encontrada.",
+   "texto": "Então um anjo forte levantou uma pedra, grande como a de um moinho, e a lançou no mar, dizendo: “Assim, com violência, será lançada a grande cidade, a Babilônia, e nunca mais será encontrada.",
    "notas": [],
    "referencias": [
     "Jeremias 51:63-64"
@@ -2603,7 +2603,7 @@
   {
    "capitulo": 19,
    "versiculo": 2,
-   "texto": "porque verdadeiros e justos são os seus julgamentos. Porque ele julgou a grande prostituta, que corrompia a terra com a sua prostituição, e vingou o sangue dos seus escravos, derramado pela mão dela”.",
+   "texto": "porque verdadeiros e justos são os seus julgamentos, pois ele julgou a grande prostituta, que corrompia a terra com a sua prostituição, e vingou o sangue dos seus escravos, derramado pela mão dela”.",
    "notas": [],
    "referencias": [
     "Deuteronômio 32:43"
@@ -2621,7 +2621,7 @@
   {
    "capitulo": 19,
    "versiculo": 4,
-   "texto": "E caíram os vinte e quatro anciãos e os quatro seres viventes e adoraram a Deus, que está sentado no trono, dizendo: “Amém! Aleluia!”.",
+   "texto": "Os vinte e quatro anciãos e os quatro seres viventes caíram e adoraram a Deus, que está sentado no trono, dizendo: “Amém! Aleluia!”",
    "notas": [],
    "referencias": []
   },
@@ -2637,7 +2637,7 @@
   {
    "capitulo": 19,
    "versiculo": 6,
-   "texto": "E ouvi algo como a voz de uma grande multidão, como o som de muitas águas e como o som de fortes trovões, que dizia: “Aleluia! Pois começou a reinar o Senhor Deus, o Todo-Poderoso.",
+   "texto": "E ouvi algo como a voz de uma grande multidão, como o som de muitas águas e de fortes trovões, que dizia: “Aleluia, porque começou a reinar o Senhor Deus, o Todo-Poderoso!",
    "notas": [
     "Muitos manuscritos: o Senhor, o nosso Deus"
    ],
@@ -2653,14 +2653,14 @@
   {
    "capitulo": 19,
    "versiculo": 8,
-   "texto": "Foi-lhe dado que se vestisse de linho fino, brilhante e puro.” Pois o linho fino são os atos de justiça dos santos.",
+   "texto": "Foi-lhe dado vestir-se de linho fino, brilhante e puro.” Pois o linho fino são os atos de justiça dos santos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 9,
-   "texto": "E o anjo me disse: “Escreva: Felizes são os que foram convidados para o jantar do casamento do Cordeiro”. E me disse: “Estas são as verdadeiras palavras de Deus”.",
+   "texto": "E o anjo me disse: “Escreva: Felizes são os convidados para o jantar do casamento do Cordeiro”. E disse ainda: “Estas são as verdadeiras palavras de Deus”.",
    "notas": [
     "Gr.: ele"
    ],
@@ -2695,7 +2695,7 @@
   {
    "capitulo": 19,
    "versiculo": 13,
-   "texto": "Está vestido com um manto mergulhado em sangue, e o nome com que é chamado é a Palavra de Deus.",
+   "texto": "Está vestido com um manto mergulhado em sangue, e o nome pelo qual é chamado é a Palavra de Deus.",
    "notas": [],
    "referencias": [
     "Isaías 63:1-3",
@@ -2712,7 +2712,7 @@
   {
    "capitulo": 19,
    "versiculo": 15,
-   "texto": "Da sua boca sai uma espada afiada, para com ela ferir as nações. Ele as pastoreará com vara de ferro e ele mesmo pisa o lagar do vinho da fúria da ira do Deus Todo-Poderoso.",
+   "texto": "Da sua boca sai uma espada afiada, para ferir com ela as nações. Ele as pastoreará com vara de ferro e é ele mesmo que pisa o lagar do vinho da fúria da ira do Deus Todo-Poderoso.",
    "notas": [],
    "referencias": [
     "Salmo 2:9"
@@ -2728,7 +2728,7 @@
   {
    "capitulo": 19,
    "versiculo": 17,
-   "texto": "E vi um anjo em pé no sol. Ele gritou em alta voz a todas as aves que voavam pelo meio do céu: “Venham! Juntem-se para o grande jantar de Deus,",
+   "texto": "Vi também um anjo em pé no sol, que gritou em alta voz a todas as aves que voavam pelo meio do céu: “Venham! Juntem-se para o grande jantar de Deus,",
    "notas": [],
    "referencias": [
     "Ezequiel 39:17-20"
@@ -2751,7 +2751,7 @@
   {
    "capitulo": 19,
    "versiculo": 20,
-   "texto": "A besta foi presa, e com ela o falso profeta, que tinha feito na presença dela os sinais com que enganou os que receberam a marca da besta e os que adoravam a sua imagem. Os dois foram lançados vivos no lago de fogo que arde com enxofre.",
+   "texto": "A besta foi presa, e com ela o falso profeta, que tinha feito na presença dela os sinais com que enganou os que receberam a marca da besta e adoravam a sua imagem. Os dois foram lançados vivos no lago de fogo que arde com enxofre.",
    "notas": [],
    "referencias": []
   },
@@ -2779,7 +2779,7 @@
   {
    "capitulo": 20,
    "versiculo": 3,
-   "texto": "Lançou-o no abismo, fechou a entrada e pôs um selo sobre ela, para que não enganasse mais as nações, até que se completassem os mil anos. Depois disso, é preciso que ele seja solto por pouco tempo.",
+   "texto": "Lançou-o no abismo, fechou a entrada e a selou por cima dele, para que não enganasse mais as nações, até que se completassem os mil anos. Depois disso, é preciso que ele seja solto por pouco tempo.",
    "notas": [],
    "referencias": []
   },
@@ -2828,7 +2828,7 @@
   {
    "capitulo": 20,
    "versiculo": 9,
-   "texto": "Elas subiram pela extensão da terra e cercaram o acampamento dos santos e a cidade amada. Então fogo desceu do céu e as devorou.",
+   "texto": "Elas subiram pela extensão da terra e cercaram o acampamento dos santos e a cidade amada. Então desceu fogo do céu e as devorou.",
    "notas": [],
    "referencias": [
     "2 Reis 1:10; Ezequiel 38:22"
@@ -2844,14 +2844,14 @@
   {
    "capitulo": 20,
    "versiculo": 11,
-   "texto": "Vi um grande trono branco e aquele que estava sentado nele. Da sua presença fugiram a terra e o céu, e não se achou lugar para eles.",
+   "texto": "Vi um grande trono branco e aquele que nele estava sentado. Da sua presença fugiram a terra e o céu, e não se achou lugar para eles.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 12,
-   "texto": "E vi os mortos, grandes e pequenos, em pé diante do trono, e foram abertos livros. Foi aberto também outro livro, que é o da vida. E os mortos foram julgados pelo que estava escrito nos livros, conforme as suas obras.",
+   "texto": "E vi os mortos, grandes e pequenos, em pé diante do trono, e foram abertos livros. Foi aberto também outro, o livro da vida. Os mortos foram julgados pelo que estava escrito nos livros, conforme as suas obras.",
    "notas": [],
    "referencias": [
     "Daniel 7:10"
@@ -2860,21 +2860,21 @@
   {
    "capitulo": 20,
    "versiculo": 13,
-   "texto": "O mar entregou os mortos que nele estavam, a morte e o mundo dos mortos entregaram os mortos que neles estavam, e cada um foi julgado conforme as suas obras.",
+   "texto": "O mar entregou os mortos que nele estavam, a morte e o mundo dos mortos entregaram os seus, e cada um foi julgado conforme as suas obras.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 14,
-   "texto": "Então a morte e o mundo dos mortos foram lançados no lago de fogo. Esta é a segunda morte: o lago de fogo.",
+   "texto": "Então a morte e o mundo dos mortos foram lançados no lago de fogo. Esta é a segunda morte, o lago de fogo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 15,
-   "texto": "E, se alguém não foi achado escrito no livro da vida, foi lançado no lago de fogo.",
+   "texto": "E quem não foi achado escrito no livro da vida foi lançado no lago de fogo.",
    "notas": [],
    "referencias": []
   },
@@ -2899,7 +2899,7 @@
   {
    "capitulo": 21,
    "versiculo": 3,
-   "texto": "E ouvi uma voz forte, vinda do trono, que dizia: “Vejam: a tenda de Deus está com os seres humanos, e ele morará com eles. Eles serão os seus povos, e o próprio Deus estará com eles.",
+   "texto": "E ouvi uma voz forte, vinda do trono, que dizia: “Vejam, a tenda de Deus está com os seres humanos, e ele morará com eles. Eles serão os seus povos, e o próprio Deus estará com eles.",
    "notas": [
     "Em grego, o verbo é da mesma família de “tenda”. Ver 7:15 e João 1:14.",
     "Alguns manuscritos: o seu povo"
@@ -2920,7 +2920,7 @@
   {
    "capitulo": 21,
    "versiculo": 5,
-   "texto": "Aquele que estava sentado no trono disse: “Vejam: eu faço tudo novo”. E disse: “Escreva, porque estas palavras são fiéis e verdadeiras”.",
+   "texto": "Aquele que estava sentado no trono disse: “Vejam, eu faço tudo novo”. E disse: “Escreva, porque estas palavras são fiéis e verdadeiras”.",
    "notas": [
     "Ou: “Escreva: Estas palavras são fiéis e verdadeiras”"
    ],
@@ -2958,7 +2958,7 @@
   {
    "capitulo": 21,
    "versiculo": 9,
-   "texto": "Um dos sete anjos que tinham as sete taças cheias das sete últimas pragas veio e falou comigo: “Venha cá. Vou lhe mostrar a noiva, a esposa do Cordeiro”.",
+   "texto": "Um dos sete anjos que tinham as sete taças cheias das sete últimas pragas veio e me disse: “Venha cá. Vou lhe mostrar a noiva, a esposa do Cordeiro”.",
    "notas": [],
    "referencias": []
   },
@@ -2974,14 +2974,14 @@
   {
    "capitulo": 21,
    "versiculo": 11,
-   "texto": "com a glória de Deus. O seu brilho era semelhante ao de uma pedra muito preciosa, como pedra de jaspe, clara como cristal.",
+   "texto": "com a glória de Deus. O seu brilho era semelhante ao de uma pedra muito preciosa, como o jaspe, clara como cristal.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 12,
-   "texto": "Tinha uma muralha grande e alta, com doze portas, e junto às portas, doze anjos. Nas portas havia nomes escritos, que são os das doze tribos dos israelitas:",
+   "texto": "Tinha uma muralha grande e alta, com doze portas e, junto a elas, doze anjos. Nas portas estavam escritos os nomes das doze tribos dos israelitas.",
    "notas": [],
    "referencias": [
     "Ezequiel 48:30-34"
@@ -2990,28 +2990,28 @@
   {
    "capitulo": 21,
    "versiculo": 13,
-   "texto": "três portas ao leste, três portas ao norte, três portas ao sul e três portas ao oeste.",
+   "texto": "Havia três portas ao leste, três ao norte, três ao sul e três ao oeste.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 14,
-   "texto": "A muralha da cidade tinha doze alicerces, e sobre eles, doze nomes, os dos doze apóstolos do Cordeiro.",
+   "texto": "A muralha da cidade tinha doze alicerces, e neles estavam os doze nomes dos doze apóstolos do Cordeiro.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 15,
-   "texto": "Quem falava comigo tinha como medida uma cana de ouro, para medir a cidade, as portas e a muralha dela.",
+   "texto": "Quem falava comigo levava uma cana de ouro como medida, para medir a cidade, as portas e a muralha dela.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 16,
-   "texto": "A cidade é quadrada: o comprimento é igual à largura. Ele mediu a cidade com a cana: doze mil estádios. O comprimento, a largura e a altura dela são iguais.",
+   "texto": "A cidade é quadrada, com o comprimento igual à largura. Ele mediu a cidade com a cana, e ela tinha doze mil estádios. O comprimento, a largura e a altura são iguais.",
    "notas": [
     "Cerca de 2.200 quilômetros."
    ],
@@ -3020,7 +3020,7 @@
   {
    "capitulo": 21,
    "versiculo": 17,
-   "texto": "E mediu a muralha: cento e quarenta e quatro côvados, em medida humana, que é também a do anjo.",
+   "texto": "Mediu também a muralha, que tinha cento e quarenta e quatro côvados, em medida humana, que é também a do anjo.",
    "notas": [
     "Cerca de 65 metros. O texto não diz se é a altura ou a espessura."
    ],
@@ -3036,7 +3036,7 @@
   {
    "capitulo": 21,
    "versiculo": 19,
-   "texto": "Os alicerces da muralha da cidade eram enfeitados com todo tipo de pedra preciosa. O primeiro alicerce era jaspe; o segundo, safira; o terceiro, calcedônia; o quarto, esmeralda;",
+   "texto": "Os alicerces da muralha da cidade eram enfeitados com todo tipo de pedra preciosa. O primeiro era jaspe; o segundo, safira; o terceiro, calcedônia; o quarto, esmeralda;",
    "notas": [],
    "referencias": [
     "Isaías 54:11-12"
@@ -3052,7 +3052,7 @@
   {
    "capitulo": 21,
    "versiculo": 21,
-   "texto": "E as doze portas eram doze pérolas; cada porta era de uma única pérola. E a rua principal da cidade era de ouro puro, como vidro transparente.",
+   "texto": "As doze portas eram doze pérolas, e cada porta era feita de uma pérola só. A rua principal da cidade era de ouro puro, como vidro transparente.",
    "notas": [],
    "referencias": []
   },
@@ -3066,7 +3066,7 @@
   {
    "capitulo": 21,
    "versiculo": 23,
-   "texto": "A cidade não precisa do sol nem da lua para brilharem nela, pois a glória de Deus a iluminou, e a sua lâmpada é o Cordeiro.",
+   "texto": "A cidade não precisa de sol nem de lua que brilhem nela, pois a glória de Deus a iluminou, e a sua lâmpada é o Cordeiro.",
    "notas": [],
    "referencias": [
     "Isaías 60:19"
@@ -3075,7 +3075,7 @@
   {
    "capitulo": 21,
    "versiculo": 24,
-   "texto": "As nações andarão à luz dela, e os reis da terra trazem para ela a sua glória.",
+   "texto": "As nações andarão à luz dela, e os reis da terra lhe trazem a sua glória.",
    "notas": [],
    "referencias": [
     "Isaías 60:3-5"
@@ -3139,7 +3139,7 @@
   {
    "capitulo": 22,
    "versiculo": 4,
-   "texto": "Eles verão o rosto dele, e o nome dele estará na testa deles.",
+   "texto": "Eles verão o rosto dele e terão o nome dele na testa.",
    "notas": [],
    "referencias": []
   },
@@ -3155,7 +3155,7 @@
   {
    "capitulo": 22,
    "versiculo": 6,
-   "texto": "E o anjo me disse: “Estas palavras são fiéis e verdadeiras. E o Senhor, Deus dos espíritos dos profetas, enviou o seu anjo para que mostrasse aos seus escravos o que deve acontecer em breve”.",
+   "texto": "E o anjo me disse: “Estas palavras são fiéis e verdadeiras. E o Senhor, Deus dos espíritos dos profetas, enviou o seu anjo para mostrar aos seus escravos o que deve acontecer em breve”.",
    "notas": [
     "Gr.: ele"
    ],
@@ -3164,14 +3164,14 @@
   {
    "capitulo": 22,
    "versiculo": 7,
-   "texto": "“Vejam: venho logo! Feliz é quem guarda as palavras da profecia deste livro.”",
+   "texto": "“Vejam, venho logo! Feliz é quem guarda as palavras da profecia deste livro.”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 8,
-   "texto": "Eu, João, sou quem ouviu e viu essas coisas. Quando as ouvi e vi, caí aos pés do anjo que me mostrava essas coisas, para adorá-lo.",
+   "texto": "Eu, João, sou quem ouviu e viu essas coisas. Quando as ouvi e vi, caí aos pés do anjo que me mostrava isso, para adorá-lo.",
    "notas": [],
    "referencias": []
   },
@@ -3185,7 +3185,7 @@
   {
    "capitulo": 22,
    "versiculo": 10,
-   "texto": "E me disse: “Não sele as palavras da profecia deste livro, pois o tempo está próximo.",
+   "texto": "E me disse ainda: “Não sele as palavras da profecia deste livro, pois o tempo está próximo.",
    "notas": [],
    "referencias": [
     "Daniel 12:4"
@@ -3201,7 +3201,7 @@
   {
    "capitulo": 22,
    "versiculo": 12,
-   "texto": "“Vejam: venho logo! E trago comigo a minha recompensa, para dar a cada um conforme a sua obra.",
+   "texto": "“Vejam, venho logo! E trago comigo a minha recompensa, para dar a cada um conforme a sua obra.",
    "notas": [],
    "referencias": [
     "Isaías 40:10"
@@ -3217,7 +3217,7 @@
   {
    "capitulo": 22,
    "versiculo": 14,
-   "texto": "Felizes são os que lavam as suas vestes, para que tenham direito à árvore da vida e entrem na cidade pelas portas.",
+   "texto": "Felizes são os que lavam as suas vestes, para terem direito à árvore da vida e entrarem na cidade pelas portas.",
    "notas": [
     "Muitos manuscritos: que cumprem os seus mandamentos"
    ],
@@ -3233,7 +3233,7 @@
   {
    "capitulo": 22,
    "versiculo": 16,
-   "texto": "“Eu, Jesus, enviei o meu anjo para dar a vocês testemunho dessas coisas nas igrejas. Eu sou a raiz e o descendente de Davi, a brilhante estrela da manhã.”",
+   "texto": "“Eu, Jesus, enviei o meu anjo para dar testemunho dessas coisas a vocês nas igrejas. Eu sou a raiz e o descendente de Davi, a brilhante estrela da manhã.”",
    "notas": [],
    "referencias": [
     "Isaías 11:1,10; Números 24:17"
@@ -3242,7 +3242,7 @@
   {
    "capitulo": 22,
    "versiculo": 17,
-   "texto": "O Espírito e a noiva dizem: “Venha!”. E quem ouve diga: “Venha!”. Quem tem sede venha; quem quiser receba de graça a água da vida.",
+   "texto": "O Espírito e a noiva dizem: “Venha!” E quem ouve diga: “Venha!” Quem tem sede venha, e quem quiser receba de graça a água da vida.",
    "notas": [
     "O pedido pode ser dirigido a Jesus, como em 22:20, ou a quem tem sede, como no fim do versículo."
    ],
@@ -3253,7 +3253,7 @@
   {
    "capitulo": 22,
    "versiculo": 18,
-   "texto": "Eu dou testemunho a todo aquele que ouve as palavras da profecia deste livro: se alguém lhes acrescentar alguma coisa, Deus acrescentará a ele as pragas escritas neste livro.",
+   "texto": "A todo aquele que ouve as palavras da profecia deste livro eu dou testemunho de que, se alguém lhes acrescentar alguma coisa, Deus acrescentará a ele as pragas escritas neste livro.",
    "notas": [],
    "referencias": [
     "Deuteronômio 4:2"
@@ -3269,7 +3269,7 @@
   {
    "capitulo": 22,
    "versiculo": 20,
-   "texto": "Aquele que dá testemunho dessas coisas diz: “Sim, venho logo!”. Amém. Vem, Senhor Jesus!",
+   "texto": "Aquele que dá testemunho dessas coisas diz: “Sim, venho logo!” Amém. Vem, Senhor Jesus!",
    "notas": [],
    "referencias": []
   },
