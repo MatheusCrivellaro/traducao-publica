@@ -60,6 +60,8 @@ LIVROS = {
              "sblgnt": "2Pet", "aparato": "2 Peter", "macula": "2PE", "numero": 61},
     "judas": {"usfm": RAIZ / "usfm/66-JUD.usfm", "nome": "Judas", "versao": "0.1",
              "sblgnt": "Jude", "aparato": "Jude", "macula": "JUD", "numero": 65},
+    "apocalipse": {"usfm": RAIZ / "usfm/67-REV.usfm", "nome": "Apocalipse", "versao": "0.1",
+             "sblgnt": "Rev", "aparato": "Revelation", "macula": "REV", "numero": 66},
 }
 BLOCOS = {"p", "m", "q1", "q2"}
 CABECALHO = {"id", "usfm", "ide", "h", "toc1", "toc2", "toc3", "mt1", "mt2"}
