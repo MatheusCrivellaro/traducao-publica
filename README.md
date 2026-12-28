@@ -1,4 +1,4 @@
-<p align="center"><a href="https://claude.ai/artifact/1buCtwp8snwUML93HfFqKq"><img src="docs/imagens/capa.png" alt="Bíblia Tradução Pública: colinas, oliveiras e uma cidade no monte, em azulejo azul e branco" width="100%"></a></p>
+<p align="center"><a href="https://claude.ai/artifact/1buCtwp8snwUML93HfFqKq"><img src="docs/imagens/capa.jpg" alt="Tradução Pública: pintura a óleo em tons de azul, com uma cidade branca no alto do monte, um rio e oliveiras" width="100%"></a></p>
 
 <h1 align="center">Tradução Pública (TP)</h1>
 
@@ -23,7 +23,7 @@ O texto busca duas coisas ao mesmo tempo: dizer o que o original diz e soar como
 |:---:|:---:|:---:|:---:|:---:|
 | completa | Antigo e Novo Testamento | numeração das Bíblias em português | outras leituras e contexto | entre passagens ligadas |
 
-## Um gostinho
+## Como é o texto
 
 > **Salmo 23:1-3**<br>
 > O SENHOR é o meu pastor:<br>
@@ -42,7 +42,7 @@ O texto busca duas coisas ao mesmo tempo: dizer o que o original diz e soar como
 
 ## Leia no aplicativo
 
-<p align="center"><a href="https://claude.ai/artifact/1buCtwp8snwUML93HfFqKq"><img src="docs/imagens/aplicativo.png" alt="Três telas do aplicativo: o Salmo 23 com um versículo destacado, João 1 no fundo escuro e a busca pela palavra esperança" width="100%"></a></p>
+<p align="center"><a href="https://claude.ai/artifact/1buCtwp8snwUML93HfFqKq"><img src="docs/imagens/aplicativo.jpg" alt="Três telas do aplicativo: o Salmo 23 com um versículo destacado, a página inicial à noite e a busca pela palavra esperança" width="100%"></a></p>
 
 Abre no navegador, no celular ou no computador, sem instalar nada:
 
@@ -146,4 +146,5 @@ Sem nome de livro, os programas usam Romanos. Opcionalmente, `pip install usfm-g
 | Guias por livro | [Antigo Testamento](docs/guia-antigo-testamento.md) · [Novo Testamento](docs/guia-novo-testamento.md) |
 | Textos-base | [Hebraico](docs/texto-hebraico.md) · [grego](docs/texto-grego.md) |
 | Estudos | [Métodos de tradução](docs/estudo-dos-metodos.md) · [hebraico](docs/estudo-do-hebraico.md) |
+| Imagens | [Skill de pintura a óleo](.claude/skills/pintura-a-oleo/SKILL.md): a capa e os azulejos são pintados por código |
 | Arquivos e direitos | [Formato](docs/formato.md) · [situação jurídica](docs/situacao-juridica.md) · [créditos](ATRIBUICOES.md) |

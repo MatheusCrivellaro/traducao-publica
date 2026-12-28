@@ -1,0 +1,63 @@
+---
+name: pintura-a-oleo
+description: Pinta imagens com aparência de tinta a óleo usando só código (numpy), sem gerador de imagens. Use para criar ou refazer a capa, ilustrações e azulejos da Tradução Pública, ou quando pedirem um quadro, uma paisagem ou um ornamento pintado.
+---
+
+# Pintura a óleo
+
+O quadro é feito de milhares de pinceladas. Cada uma tem cerdas, carga de tinta e relevo; a luz entra só no fim.
+
+```sh
+pip install numpy pillow numba
+python3 exemplos/capa.py dia capa.png        # ou: noite
+python3 exemplos/azulejos.py pasta/          # faixa que se repete e vinheta de capítulo
+```
+
+Um terceiro número muda o tamanho: `capa.py dia teste.png .6` serve de estudo rápido. A mesma semente dá sempre o mesmo quadro.
+
+## Como pintar
+
+1. **Decida a cena em uma frase:** o que se olha primeiro, de onde vem a luz e onde fica o espaço calmo para o título.
+2. **Monte o plano:** uma imagem de cores lisas (`plano`) e um mapa de direções (`ang`). Céu, montes e água entram aqui. O plano não é o quadro, é o guia.
+3. **Pinte do pincel grande ao pequeno** com `Tela.camada`. Cada camada só toca onde a tela ainda está diferente do plano. Pincel fino, só no ponto de interesse.
+4. **Acrescente à mão** o que tem forma própria (casas, árvores, ondas, capim), de trás para a frente.
+5. **Ilumine** com `Tela.luz` e salve.
+6. **Olhe e corrija:** o quadro inteiro primeiro, depois recortes. Escolha os três piores defeitos e refaça.
+
+## Ferramentas de `tinta.py`
+
+| Função | Para quê |
+|---|---|
+| `Tela.camada` | Cobrir áreas seguindo o plano e a direção |
+| `Tela.pincelada` | Um gesto. `ponta`: 0 chato, 1 redondo, 2 que afina no fim |
+| `Tela.placa` | Encher uma forma com espátula, sem passar da borda |
+| `mistura` | Misturar pigmentos sem clarear como luz |
+| `nuvem`, `curva`, `mascara`, `borra` | Ruído, curvas suaves, recortes, desfoque |
+
+## O que deixa natural
+
+- **Nada reto, nada igual.** Parede entorta, janela não alinha, telhado varia. Sorteie tamanho, espaço e inclinação.
+- **Árvore cresce.** Tronco torto que se divide; uns galhos sobem, outros pendem. A folha nasce no ramo, e entre as copas passa céu. Bola de folhas sobre um palito não serve.
+- **Agrupe e deixe falhas.** Capim em touceiras, moitas em grupos, sulcos interrompidos.
+- **Tinta grossa na luz, fina na sombra.** Relevo igual em tudo parece plástico.
+- **Longe é mais claro e mais azul.** Contraste forte, só perto ou no ponto de interesse.
+
+## Defeitos comuns
+
+| Defeito | Correção |
+|---|---|
+| Azul acinzentado e sujo | Clarear com azul claro. Creme, só perto do sol |
+| Parece costura ou pontilhado | Trocar pontos iguais por traços longos com falhas |
+| Copa de algodão | Menos folhas claras; massa escura por baixo |
+| Forma dura, de computador | `torto`, cores vizinhas soltas e `molha` por volta de .3 |
+| Pontinhos brancos numa curva | Pincel largo demais para a curva |
+
+## Identidade da Tradução Pública
+
+- **Cores:** azul-cobalto `#17328a`, `#2f5cc4`, `#8fb0ec`; esmalte `#f3f7ff`; luz creme `#fff1d6`. O âmbar `#ffc774` aparece só nas janelas à noite e nos sinais de nota.
+- **Ornamento:** azulejo pintado, em faixa ou como moldura do número do capítulo.
+- **Letra:** Hanken Grotesk, moderna e sem serifa. A pintura é artística; a letra é limpa.
+
+## Origem
+
+O código foi escrito do zero para este projeto e segue a licença dele (CC0). As ideias gerais vêm da pintura por camadas de Hertzmann (1998) e da leitura de skills abertas de pintura por código: [claude-painting-skill](https://github.com/bosphorify/claude-painting-skill), [oil-paint-agents](https://github.com/halfprice06/oil-paint-agents), [claude-drawing-skill](https://github.com/cloveric/claude-drawing-skill) e [code-painter](https://github.com/Kanji-Miyatani/code-painter).
