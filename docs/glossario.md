@@ -1,6 +1,6 @@
 # Glossário do Novo Testamento
 
-Vale para todos os livros. Cada **sentido** do grego tem uma tradução preferida, definida a partir do grego e dos domínios de Louw-Nida (L&N). "Também" mostra onde o contexto pede outra palavra, com o livro: **Rm** (Romanos), **1Co** e **2Co** (Coríntios), **Gl** (Gálatas), **Ef** (Efésios), **Fp** (Filipenses), **Cl** (Colossenses), **1Ts** e **2Ts** (1 e 2 Tessalonicenses), **1Tm** e **2Tm** (1 e 2 Timóteo), **Tt** (Tito), **Fm** (Filemom), **1Jo**, **2Jo** e **3Jo** (1, 2 e 3 João), **Jo** (João).
+Vale para todos os livros. Cada **sentido** do grego tem uma tradução preferida, definida a partir do grego e dos domínios de Louw-Nida (L&N). "Também" mostra onde o contexto pede outra palavra, com o livro: **Rm** (Romanos), **1Co** e **2Co** (Coríntios), **Gl** (Gálatas), **Ef** (Efésios), **Fp** (Filipenses), **Cl** (Colossenses), **1Ts** e **2Ts** (1 e 2 Tessalonicenses), **1Tm** e **2Tm** (1 e 2 Timóteo), **Tt** (Tito), **Fm** (Filemom), **1Jo**, **2Jo** e **3Jo** (1, 2 e 3 João), **Jo** (João), **Mc** (Marcos).
 
 Até aqui cobre os termos desses livros. As propostas para os próximos estão no [guia](guia-novo-testamento.md) e passam para cá quando forem usadas. Se um livro novo precisar de outra tradução, ela entra em "Também", com o motivo.
 
@@ -154,12 +154,39 @@ Até aqui cobre os termos desses livros. As propostas para os próximos estão n
 | λῃστής | assaltante | | "Ladrão" fica para κλέπτης |
 | ὑγιής | são | | |
 
+## Evangelhos
+
+| Grego | Tradução | Também | Motivo |
+|---|---|---|---|
+| βασιλεία τοῦ θεοῦ | Reino de Deus | | |
+| ἀρχιερεῖς | chefes dos sacerdotes | "sumo sacerdote", no singular | |
+| πρεσβύτεροι | presbíteros | antigos (Mc 7:3-5) | Em "tradição dos antigos" são os mestres do passado |
+| συνέδριον | Sinédrio | tribunal, no plural (Mc 13:9) | Nota na primeira vez |
+| τελώνης | cobrador de impostos | | Nota na primeira vez |
+| δαιμόνιον, δαιμονίζομαι | demônio, estar endemoninhado | | |
+| πνεῦμα ἀκάθαρτον | espírito impuro | | Mesma família de "puro" e "impuro" |
+| λεπρός, καθαρίζω | leproso, purificar | | Nota: a palavra cobria várias doenças de pele |
+| δύναμις | milagre | poder | "Sinal" fica para σημεῖον |
+| παραβολή | parábola | | |
+| σκανδαλίζω | fazer tropeçar; tropeçar | ofender-se | A imagem fica |
+| παραδίδωμι | entregar | trair, quando é Judas | |
+| κηρύσσω | proclamar | | Como em Paulo |
+| γέεννα; ᾅδης | inferno; mundo dos mortos | | Lugares diferentes. Notas com a palavra grega |
+| ψυχή | vida | alma (Mc 14:34) | Nota em Mc 8:35 |
+| κράβαττος; κλίνη | maca; cama | | |
+| κόφινος; σπυρίς | cesto; cesto grande | | Mc 8:19-20 |
+| εὐλογέω; εὐχαριστέω (à mesa) | dizer a bênção; dar graças | | |
+| βδέλυγμα τῆς ἐρημώσεως | abominação que causa devastação | | Daniel 9:27 |
+| γρηγορέω | vigiar | | |
+| δόλος | astúcia | engano (Mc 7:22) | |
+| καταπέτασμα | cortina | | Do templo |
+
 ## Expressões
 
 | Grego | Tradução | Motivo |
 |---|---|---|
-| ἀμὴν ἀμὴν λέγω ὑμῖν | Em verdade, em verdade eu lhes digo | Sempre igual; com uma só pessoa, "eu lhe digo" |
-| υἱὸς τοῦ ἀνθρώπου | Filho do Homem | Título. Nota em Jo 1:51 |
+| ἀμὴν λέγω ὑμῖν | Em verdade eu lhes digo | Sempre igual; dobrado em João; com uma só pessoa, "eu lhe digo" |
+| υἱὸς τοῦ ἀνθρώπου | Filho do Homem | Título. Nota na primeira vez em cada Evangelho |
 | μὴ γένοιτο | Longe disso! | Curto e enfático como no grego; o literal é "que não aconteça!" |
 | τί οὖν ἐροῦμεν; | O que diremos, então? | Fórmula repetida, sempre igual |
 | ἢ ἀγνοεῖτε; | Ou vocês não sabem…? | |

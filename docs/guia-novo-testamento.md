@@ -149,7 +149,7 @@ A técnica se decide **no versículo**, pelo que está no grego. A tabela só av
 
 ## 5. Decisões que valem para o NT inteiro
 
-O [glossário](glossario.md) já cobre os termos das cartas de Paulo e dos escritos de João. Faltam palavras frequentes nos outros livros. **As propostas abaixo ainda não foram testadas em tradução.** Devem ser confirmadas no primeiro livro em que aparecerem e então passar para o glossário.
+O [glossário](glossario.md) já cobre os termos das cartas de Paulo, dos escritos de João e de Marcos. Faltam palavras frequentes nos outros livros. **As propostas abaixo ainda não foram testadas em tradução.** Devem ser confirmadas no primeiro livro em que aparecerem e então passar para o glossário.
 
 ### Termos
 
@@ -172,7 +172,7 @@ O [glossário](glossario.md) já cobre os termos das cartas de Paulo e dos escri
 | κόσμος | 185 | mundo | Em João oscila entre criação, humanidade e oposição a Deus; manter a palavra |
 | μένω | 118 | permanecer | Em João e 1 João, repetir sempre que o português aceitar |
 | αἰώνιος | 69 | eterno | |
-| ᾅδης, γέεννα | 10; 12 | Hades, geena | Lugares diferentes; não juntar em "inferno". Nota na primeira vez |
+| ᾅδης, γέεννα | 10; 12 | mundo dos mortos, inferno | Lugares diferentes. Nota com a palavra grega |
 
 ### Decisões para os Evangelhos
 
@@ -225,7 +225,7 @@ A numeração tradicional os conta, mas o texto-base não os traz: Mt 17:21; 18:
 
 | Trecho | No SBLGNT | Proposta |
 |---|---|---|
-| **Marcos 16:9-20** | No texto, entre colchetes duplos ⟦ ⟧. O "final curto" também aparece, junto do v. 8 | Traduzir entre colchetes, com título próprio e nota. Final curto em nota |
+| **Marcos 16:9-20** | No texto, entre colchetes duplos ⟦ ⟧. O "final curto" também aparece, junto do v. 8 | Feito: entre colchetes, com título próprio e nota. Final curto em nota |
 | **João 7:53–8:11** | **Não está no texto.** O grego aparece só no aparato, pela edição Robinson-Pierpont | Feito: traduzido do aparato, entre colchetes, com nota. É exceção ao texto-base, como a doxologia de Romanos |
 
 ### Onde o SBLGNT surpreende
@@ -247,7 +247,7 @@ O aparato registra cerca de 550 pontos em que o SBLGNT se afasta do NA28 **[D]**
 | Ap 5:10 | "reinam" | "reinarão" |
 | Ap 15:3 | "Rei dos séculos" | "Rei das nações" |
 
-Em Mc 1:41, Jo 1:34 e Hb 2:9 o SBLGNT segue leituras com pouco apoio de outras edições. Em João seguimos o SBLGNT, com nota; os outros dois ficam para quando chegar a vez deles.
+Em Mc 1:41, Jo 1:34 e Hb 2:9 o SBLGNT segue leituras com pouco apoio de outras edições. Em Marcos e João seguimos o SBLGNT, com nota; Hebreus fica para quando chegar a vez dele.
 
 **Outras variantes conhecidas, também com nota:** Mt 6:13 (final do Pai-Nosso); Mt 27:16 (Jesus Barrabás); Lc 2:14; 22:43-44; 23:34; Jo 1:18; At 20:28; Ef 1:1; 2Ts 2:13 ("primeiros frutos" ou "desde o princípio"); 1Tm 3:16; 1Pe 3:18 ("sofreu" ou "morreu"); Jd 5. Em 1Jo 5:7-8, o acréscimo sobre o Pai, a Palavra e o Espírito não está no SBLGNT nem no aparato; vale nota, porque muitos leitores o conhecem.
 
@@ -299,7 +299,7 @@ As técnicas são as da seção 3. Ao começar um livro, confirme e complete a f
 **Marcos**
 - *Como o autor escreve:* Liga quase tudo com "e" (97 vezes por mil palavras), usa muito o presente histórico e "logo" (εὐθύς, 42 vezes).
 - *Técnica de tradução:* Presente histórico no passado. "E" e "logo" conforme a função em cada frase. Aramaico mantido, com a tradução que o autor dá.
-- *Passagens difíceis:* 1:1 e 1:41 (seção 6); 5:41; 16:8 e 16:9-20.
+- *Passagens difíceis:* Já traduzido. Ver [decisões](marcos/decisoes.md).
 
 **Lucas**
 - *Como o autor escreve:* Vocabulário amplo, com 289 palavras que só ele usa. 1:1-4 é um período longo; a partir de 1:5 há muitas expressões semíticas.
@@ -436,11 +436,11 @@ As técnicas são as da seção 3. Ao começar um livro, confirme e complete a f
 
 ## 8. Ordem sugerida
 
-As treze cartas de Paulo, o Evangelho e as três cartas de João estão traduzidos. O que falta, começando pelo que está mais perto do que já sabemos:
+As treze cartas de Paulo, o Evangelho e as três cartas de João e o Evangelho de Marcos estão traduzidos. O que falta, começando pelo que está mais perto do que já sabemos:
 
 | Etapa | Livros | Por quê |
 |---|---|---|
-| 1. Narrativa | Marcos, Mateus, Lucas, Atos | Marcos primeiro: boa parte dele reaparece nos outros dois |
+| 1. Narrativa | Mateus, Lucas, Atos | Comparar sempre com Marcos: boa parte dele reaparece nos outros dois |
 | 2. Gerais | Tiago, 1 Pedro, Judas, 2 Pedro, Hebreus | Vocabulário mais raro |
 | 3. Final | Apocalipse | Retoma imagens de quase todos os outros |
 

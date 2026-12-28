@@ -60,6 +60,19 @@ TERMOS["1joao"] = TERMOS["2joao"] = TERMOS["3joao"] = TERMOS["joao"] = {
     r"\bεντολ": r"mandamento|orde|mand", r"\bφωσ|\bφωτ": r"luz", r"\bσκοτ": r"escur",
 }
 
+TERMOS["marcos"] = TERMOS["mateus"] = TERMOS["lucas"] = TERMOS["atos"] = {
+    **TERMOS_COMUNS, r"\bβασιλει(α|αν|ας|αι)\b": r"rein", r"\bμαθητ(α|η|ω)": r"discípul", r"\bγραμματε": r"escriba|secretári",
+    r"\bαρχιερε(ισ|ων|υσιν)": r"chefes dos sacerdotes", r"\bμετανο": r"arrepend", r"\bουραν": r"céu|celest",
+    r"\bδαιμον": r"demôni|demon", r"\bπαραβολ": r"parábola|comparaç",
+}
+TERMOS["hebreus"] = TERMOS["tiago"] = TERMOS["1pedro"] = TERMOS["2pedro"] = TERMOS["judas"] = {
+    **TERMOS_COMUNS, r"\bδιαθηκ": r"aliança|testamento", r"\bαρχιερε": r"sumo sacerdote", r"\bδιαβολ": r"Diabo",
+}
+TERMOS["apocalipse"] = {
+    **TERMOS_COMUNS, r"\bαρνι": r"[Cc]ordeiro", r"\bθηρι": r"best|animais|feras", r"\bθρον": r"trono", r"\bζω(α|ον|ων|οισ)\b": r"seres? viv|quarto ser",
+    r"\bνικ(α|ω|η)": r"venc|vitó", r"\bσφραγ": r"sel(o|a|ou)", r"\bμαρτυρ": r"testemunh",
+}
+
 # Conectivo grego -> marcas possíveis em português. A ausência pode ser legítima
 # (dois-pontos, "é que", pergunta); o relatório só pede que se olhe.
 CONECTIVOS = {

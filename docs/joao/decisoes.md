@@ -68,3 +68,7 @@ Seguimos o SBLGNT. Estes são os lugares mais importantes em que ele difere do N
 - **Palavras suavizadas:** "já estão bêbados" (2:10), "brigavam" (6:52).
 - **Quem age:** em 16:21, é a mulher que já não se lembra da aflição; em 19:39, os perfumes são levados na segunda ida de Nicodemos.
 - **Trechos longos em comum com outras versões:** os que não eram frase literal foram refeitos a partir do grego.
+
+## Versão 0.2
+
+Em 5:8-11, "esteira" passou a "maca", como em Marcos 2, onde a palavra grega é a mesma.
