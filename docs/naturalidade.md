@@ -37,6 +37,14 @@ O mesmo capítulo em outras traduções também repete: em Gênesis 1, "Deus" ap
 
 Não trocar por sinônimo enfeitado: "o Criador" no lugar de "Deus" acrescenta ideia e é também um vício de escrita automática.
 
+**A régua são as outras traduções.** Onde elas também repetem, a repetição pode ficar. O alvo é o que passa delas. Em cada capítulo, contamos quantas palavras voltam a menos de 25 palavras de distância:
+
+- nosso número dentro da faixa das nove: não se mexe por causa da repetição
+- acima de **todas**: exagero, e o capítulo é revisto
+- palavra que só na nossa se repete: revista uma a uma
+
+Hoje, 280 dos 1.189 capítulos passam de todas as outras. As palavras que mais sobram são "dele", "deles", "disse", "casa" e termos técnicos em listas, como "pasto" e "côvados". Os livros com maior parte de capítulos acima são 1 e 2 Samuel, 1 Reis, Gênesis, Jonas e os muito curtos.
+
 **Nome de volta** quando muda a cena, quando muda o sujeito ou quando houver dúvida sobre quem age.
 
 **Dois-pontos** só antes de fala, citação e lista. No resto, vírgula, "que", "porque", "e" ou ponto.
