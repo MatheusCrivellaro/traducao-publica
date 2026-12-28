@@ -27,6 +27,7 @@ O texto busca duas coisas ao mesmo tempo: dizer o que o grego diz e soar como po
 | **Tito** | 0.1 | [1](texto/tito/01.md) · [2](texto/tito/02.md) · [3](texto/tito/03.md) | [decisões](docs/tito/decisoes.md) |
 | **Filemom** | 0.1 | [1](texto/filemom/01.md) | [decisões](docs/filemom/decisoes.md) |
 | **Hebreus** | 0.1 | [1](texto/hebreus/01.md) · [2](texto/hebreus/02.md) · [3](texto/hebreus/03.md) · [4](texto/hebreus/04.md) · [5](texto/hebreus/05.md) · [6](texto/hebreus/06.md) · [7](texto/hebreus/07.md) · [8](texto/hebreus/08.md) · [9](texto/hebreus/09.md) · [10](texto/hebreus/10.md) · [11](texto/hebreus/11.md) · [12](texto/hebreus/12.md) · [13](texto/hebreus/13.md) | [decisões](docs/hebreus/decisoes.md) |
+| **Tiago** | 0.1 | [1](texto/tiago/01.md) · [2](texto/tiago/02.md) · [3](texto/tiago/03.md) · [4](texto/tiago/04.md) · [5](texto/tiago/05.md) | [decisões](docs/tiago/decisoes.md) |
 | **1 João** | 0.1 | [1](texto/1joao/01.md) · [2](texto/1joao/02.md) · [3](texto/1joao/03.md) · [4](texto/1joao/04.md) · [5](texto/1joao/05.md) | [decisões](docs/1joao/decisoes.md) |
 | **2 João** | 0.1 | [1](texto/2joao/01.md) | [decisões](docs/2joao/decisoes.md) |
 | **3 João** | 0.1 | [1](texto/3joao/01.md) | [decisões](docs/3joao/decisoes.md) |
