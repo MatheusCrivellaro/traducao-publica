@@ -10,12 +10,13 @@ O nome diz o principal: o texto é público. É de todos e não tem dono.
 
 ### Antigo Testamento
 
-Em andamento: 3 de 39 livros.
+Em andamento: 4 de 39 livros.
 
 | Livro | Versão | Capítulos | Decisões |
 |---|---|---|---|
 | **Rute** | 0.1 | [1](texto/rute/01.md) · [2](texto/rute/02.md) · [3](texto/rute/03.md) · [4](texto/rute/04.md) | [decisões](docs/rute/decisoes.md) |
 | **Lamentações** | 0.1 | [1](texto/lamentacoes/01.md) · [2](texto/lamentacoes/02.md) · [3](texto/lamentacoes/03.md) · [4](texto/lamentacoes/04.md) · [5](texto/lamentacoes/05.md) | [decisões](docs/lamentacoes/decisoes.md) |
+| **Daniel** | 0.1 | [1](texto/daniel/01.md) · [2](texto/daniel/02.md) · [3](texto/daniel/03.md) · [4](texto/daniel/04.md) · [5](texto/daniel/05.md) · [6](texto/daniel/06.md) · [7](texto/daniel/07.md) · [8](texto/daniel/08.md) · [9](texto/daniel/09.md) · [10](texto/daniel/10.md) · [11](texto/daniel/11.md) · [12](texto/daniel/12.md) | [decisões](docs/daniel/decisoes.md) |
 | **Jonas** | 0.3 | [1](texto/jonas/01.md) · [2](texto/jonas/02.md) · [3](texto/jonas/03.md) · [4](texto/jonas/04.md) | [decisões](docs/jonas/decisoes.md) |
 
 ### Novo Testamento
