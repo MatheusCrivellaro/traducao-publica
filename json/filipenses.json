@@ -562,8 +562,10 @@
   {
    "capitulo": 3,
    "versiculo": 15,
-   "texto": "Todos nós que somos maduros,{nGr.: *perfeitos*, da mesma família de “aperfeiçoado”, no versículo 12.} então, tenhamos esse modo de pensar. E, se em alguma coisa vocês pensam de outro modo, também isso Deus lhes revelará.",
-   "notas": [],
+   "texto": "Todos nós que somos maduros, então, tenhamos esse modo de pensar. E, se em alguma coisa vocês pensam de outro modo, também isso Deus lhes revelará.",
+   "notas": [
+    "Gr.: perfeitos, da mesma família de “aperfeiçoado”, no versículo 12."
+   ],
    "referencias": []
   },
   {
@@ -713,8 +715,10 @@
   {
    "capitulo": 4,
    "versiculo": 15,
-   "texto": "E vocês, filipenses, também sabem que, no começo do evangelho,{nIsto é, quando o evangelho começou a ser anunciado entre vocês.} quando saí da Macedônia, nenhuma igreja participou comigo em conta de dar e receber, a não ser vocês, e mais ninguém.",
-   "notas": [],
+   "texto": "E vocês, filipenses, também sabem que, no começo do evangelho, quando saí da Macedônia, nenhuma igreja participou comigo em conta de dar e receber, a não ser vocês, e mais ninguém.",
+   "notas": [
+    "Isto é, quando o evangelho começou a ser anunciado entre vocês."
+   ],
    "referencias": []
   },
   {
