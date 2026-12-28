@@ -181,7 +181,7 @@ Tomadas em João. Valem para Mateus, Marcos, Lucas e Atos.
 | Questão | Decisão |
 |---|---|
 | **Como as pessoas tratam Jesus** | "O senhor" para quem fala com respeito: discípulos, quem pede ajuda, a multidão. "Você" para parentes, adversários e Pilatos |
-| **Como se fala com Deus** | "Tu", também nas orações de Jesus |
+| **Como se fala com Deus** | "Tu", também nas orações de Jesus. Vale também para o Jesus exaltado no céu (At 7:59; 9:5) |
 | **Como Jesus fala com os outros** | "Você" e "vocês"; "o senhor" para autoridades, como Pilatos e o sumo sacerdote |
 | **Κύριε** | "Senhor" quando o texto mostra fé; "senhor" quando é só cortesia |
 | **Ἀμὴν λέγω ὑμῖν** | "Em verdade eu lhes digo", sempre igual; dobrado em João |
@@ -314,7 +314,7 @@ As técnicas são as da seção 3. Ao começar um livro, confirme e complete a f
 **Atos**
 - *Como o autor escreve:* Frase média de 25 palavras, muitos particípios e 421 palavras que só aparecem ali, várias de navegação e administração.
 - *Técnica de tradução:* Dividir frases. Definir a relação de cada particípio. Termos técnicos no dicionário.
-- *Passagens difíceis:* 9, 22 e 26 (três relatos da conversão de Paulo, com as diferenças mantidas); 13:48; 16:10 (começo do "nós"); 19:32; 20:28; versículos ausentes (seção 6).
+- *Passagens difíceis:* Já traduzido. Ver [decisões](atos/decisoes.md).
 
 ### Cartas de Paulo
 
@@ -436,13 +436,12 @@ As técnicas são as da seção 3. Ao começar um livro, confirme e complete a f
 
 ## 8. Ordem sugerida
 
-As treze cartas de Paulo, os quatro Evangelhos e as três cartas de João estão traduzidos. O que falta, começando pelo que está mais perto do que já sabemos:
+Os quatro Evangelhos, Atos, as treze cartas de Paulo e as três cartas de João estão traduzidos. O que falta, começando pelo que está mais perto do que já sabemos:
 
 | Etapa | Livros | Por quê |
 |---|---|---|
-| 1. Narrativa | Atos | Continua Lucas |
-| 2. Gerais | Tiago, 1 Pedro, Judas, 2 Pedro, Hebreus | Vocabulário mais raro |
-| 3. Final | Apocalipse | Retoma imagens de quase todos os outros |
+| 1. Gerais | Tiago, 1 Pedro, Judas, 2 Pedro, Hebreus | Vocabulário mais raro |
+| 2. Final | Apocalipse | Retoma imagens de quase todos os outros |
 
 ---
 

@@ -193,6 +193,24 @@ Até aqui cobre os termos desses livros. As propostas para os próximos estão n
 | λύτρωσις, ἀπολύτρωσις | libertação (Lc 1:68; 2:38; 21:28) | resgate, em Paulo | Em Lucas, a libertação do povo |
 | οἰκονόμος | administrador | | Lc 12:42; 16:1-8 |
 
+## Atos
+
+| Grego | Tradução | Também | Motivo |
+|---|---|---|---|
+| ἀρχηγός | Líder | Autor (At 3:15) | Quem vai à frente e abre o caminho. Nota em At 3:15 |
+| παρρησία | coragem | franqueza, confiança (cartas) | Falar abertamente |
+| τέρατα καὶ σημεῖα | prodígios e sinais | | |
+| ὁμοθυμαδόν | unidos, todos juntos | | |
+| αἵρεσις | grupo | seita (At 24:5, 14; 28:22) | "Seita" na boca de adversários |
+| Ἑλληνισταί | judeus de língua grega | | Nota em At 6:1 |
+| φοβούμενος, σεβόμενος τὸν θεόν | que teme a Deus, que adora a Deus | | |
+| προσήλυτος | convertido ao judaísmo | | |
+| ὁ δίκαιος (Jesus) | o Justo | | |
+| Ναζωραῖος | o Nazareno | | |
+| χιλίαρχος, σπεῖρα | comandante, tropa | | |
+| ἀνθύπατος | procônsul | | Nota em At 13:7 |
+| κοιμάομαι (morrer) | adormecer | | Nota: morrer |
+
 ## Expressões
 
 | Grego | Tradução | Motivo |
