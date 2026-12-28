@@ -1,6 +1,6 @@
 {
  "traducao": "Tradução Pública",
- "versao": "0.2",
+ "versao": "0.3",
  "licenca": "CC0 1.0",
  "idioma": "pt-BR",
  "livro": "Esdras",
@@ -34,14 +34,14 @@
   {
    "capitulo": 1,
    "versiculo": 4,
-   "texto": "E a todos os que restaram, em qualquer lugar onde morem como estrangeiros, os homens desse lugar ajudem com prata, ouro, bens e animais, além das ofertas voluntárias para a casa de Deus em Jerusalém”.",
+   "texto": "E, em qualquer lugar onde morem como estrangeiros os que restaram, que os homens desse lugar os ajudem com prata, ouro, bens e animais, além das ofertas voluntárias para a casa de Deus em Jerusalém”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 5,
-   "texto": "Então se levantaram os chefes das famílias de Judá e de Benjamim, os sacerdotes e os levitas, todos aqueles cujo espírito Deus tinha despertado, para subir e construir a casa do SENHOR em Jerusalém.",
+   "texto": "Então os chefes das famílias de Judá e de Benjamim, os sacerdotes e os levitas, todos aqueles cujo espírito Deus tinha despertado, se levantaram para subir e construir a casa do SENHOR em Jerusalém.",
    "notas": [],
    "referencias": []
   },
@@ -55,21 +55,21 @@
   {
    "capitulo": 1,
    "versiculo": 7,
-   "texto": "O rei Ciro mandou tirar os objetos da casa do SENHOR que Nabucodonosor tinha tirado de Jerusalém e posto na casa do seu deus.",
+   "texto": "O rei Ciro mandou trazer os objetos da casa do SENHOR que Nabucodonosor tinha tirado de Jerusalém e posto na casa do seu deus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 8,
-   "texto": "Ciro, rei da Pérsia, os tirou por meio do tesoureiro Mitredate, que os entregou contados a Sesbazar, o príncipe de Judá.",
+   "texto": "Mandou trazê-los por meio do tesoureiro Mitredate, que os entregou contados a Sesbazar, o príncipe de Judá.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 9,
-   "texto": "Este era o número deles: trinta bacias de ouro, mil bacias de prata, vinte e nove facas,",
+   "texto": "Eram trinta bacias de ouro, mil bacias de prata, vinte e nove facas,",
    "notas": [
     "O sentido exato dos nomes de alguns destes objetos é incerto."
    ],
@@ -85,7 +85,7 @@
   {
    "capitulo": 1,
    "versiculo": 11,
-   "texto": "Todos os objetos de ouro e de prata eram cinco mil e quatrocentos. Sesbazar levou tudo isso quando os exilados subiram da Babilônia para Jerusalém.",
+   "texto": "Ao todo, os objetos de ouro e de prata eram cinco mil e quatrocentos. Sesbazar levou tudo isso quando os exilados subiram da Babilônia para Jerusalém.",
    "notas": [
     "A soma dos números dados na lista é menor."
    ],
@@ -94,7 +94,7 @@
   {
    "capitulo": 2,
    "versiculo": 1,
-   "texto": "Estes são os habitantes da província que subiram do cativeiro, dentre os exilados que Nabucodonosor, rei da Babilônia, tinha levado para a Babilônia. Eles voltaram a Jerusalém e a Judá, cada um para a sua cidade.",
+   "texto": "Estes são os habitantes da província que subiram do cativeiro, dentre os exilados que Nabucodonosor, rei da Babilônia, tinha levado para lá. Eles voltaram a Jerusalém e a Judá, cada um para a sua cidade.",
    "notas": [],
    "referencias": [
     "Neemias 7:6-73"
@@ -542,7 +542,7 @@
   {
    "capitulo": 2,
    "versiculo": 64,
-   "texto": "Toda a assembleia junta era de quarenta e duas mil, trezentas e sessenta pessoas,",
+   "texto": "A assembleia toda somava quarenta e duas mil, trezentas e sessenta pessoas,",
    "notas": [
     "A soma dos números da lista é menor: 29.818."
    ],
@@ -558,21 +558,21 @@
   {
    "capitulo": 2,
    "versiculo": 66,
-   "texto": "Os seus cavalos eram setecentos e trinta e seis; as suas mulas, duzentas e quarenta e cinco;",
+   "texto": "Havia ainda setecentos e trinta e seis cavalos, duzentas e quarenta e cinco mulas,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 67,
-   "texto": "os seus camelos, quatrocentos e trinta e cinco; e os jumentos, seis mil, setecentos e vinte.",
+   "texto": "quatrocentos e trinta e cinco camelos e seis mil, setecentos e vinte jumentos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 68,
-   "texto": "Alguns dos chefes das famílias, quando chegaram à casa do SENHOR em Jerusalém, fizeram ofertas voluntárias para a casa de Deus, para que ela fosse reerguida no seu lugar.",
+   "texto": "Quando chegaram à casa do SENHOR em Jerusalém, alguns dos chefes das famílias fizeram ofertas voluntárias para que a casa de Deus fosse reerguida no seu lugar.",
    "notas": [],
    "referencias": []
   },
@@ -589,7 +589,7 @@
   {
    "capitulo": 2,
    "versiculo": 70,
-   "texto": "Os sacerdotes, os levitas, alguns do povo, os cantores, os porteiros e os servos do templo passaram a morar nas suas cidades, e todo o Israel, nas suas cidades.",
+   "texto": "Os sacerdotes, os levitas, alguns do povo, os cantores, os porteiros e os servos do templo passaram a morar nas suas cidades, e todo o Israel também.",
    "notas": [],
    "referencias": []
   },
@@ -603,7 +603,7 @@
   {
    "capitulo": 3,
    "versiculo": 2,
-   "texto": "Então Jesua, filho de Jozadaque, com os seus irmãos, os sacerdotes, e Zorobabel, filho de Salatiel, com os seus irmãos, se levantaram e construíram o altar do Deus de Israel, para oferecer sobre ele holocaustos, como está escrito na lei de Moisés, homem de Deus.",
+   "texto": "Então Jesua, filho de Jozadaque, com os seus irmãos sacerdotes, e Zorobabel, filho de Salatiel, com os seus irmãos, se levantaram e construíram o altar do Deus de Israel, para oferecer nele holocaustos, como está escrito na lei de Moisés, homem de Deus.",
    "notas": [
     "Ofertas queimadas por inteiro no altar."
    ],
@@ -612,7 +612,7 @@
   {
    "capitulo": 3,
    "versiculo": 3,
-   "texto": "Ergueram o altar sobre as suas bases, porque estavam com medo dos povos dessas terras, e ofereceram sobre ele holocaustos ao SENHOR, os holocaustos da manhã e da tarde.",
+   "texto": "Ergueram o altar sobre as suas bases, porque estavam com medo dos povos dessas terras, e nele ofereceram ao SENHOR os holocaustos da manhã e da tarde.",
    "notas": [],
    "referencias": []
   },
@@ -626,14 +626,14 @@
   {
    "capitulo": 3,
    "versiculo": 5,
-   "texto": "Depois disso, ofereceram o holocausto contínuo, os holocaustos das luas novas e de todas as festas santas do SENHOR, e os de todos os que faziam ofertas voluntárias ao SENHOR.",
+   "texto": "Depois disso, ofereceram o holocausto contínuo, os das luas novas e de todas as festas santas do SENHOR, e os de todos os que lhe faziam ofertas voluntárias.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 6,
-   "texto": "Desde o primeiro dia do sétimo mês, começaram a oferecer holocaustos ao SENHOR, mas os alicerces do templo do SENHOR não tinham sido lançados.",
+   "texto": "Começaram a oferecer holocaustos ao SENHOR no primeiro dia do sétimo mês, mas os alicerces do templo do SENHOR não tinham sido lançados.",
    "notas": [],
    "referencias": []
   },
@@ -647,14 +647,14 @@
   {
    "capitulo": 3,
    "versiculo": 8,
-   "texto": "No segundo ano depois que chegaram à casa de Deus em Jerusalém, no segundo mês, começaram a obra Zorobabel, filho de Salatiel, Jesua, filho de Jozadaque, os outros irmãos deles, os sacerdotes e os levitas, e todos os que tinham vindo do cativeiro para Jerusalém. Encarregaram os levitas de vinte anos para cima de dirigir a obra da casa do SENHOR.",
+   "texto": "No segundo mês do segundo ano depois da chegada à casa de Deus em Jerusalém, Zorobabel, filho de Salatiel, Jesua, filho de Jozadaque, os outros irmãos deles, os sacerdotes e os levitas, e todos os que tinham vindo do cativeiro para Jerusalém começaram a obra. Encarregaram os levitas de vinte anos para cima de dirigir os trabalhos da casa do SENHOR.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 9,
-   "texto": "Jesua, com os seus filhos e os seus irmãos, e Cadmiel, com os seus filhos, descendentes de Judá, se apresentaram juntos para dirigir os que trabalhavam na casa de Deus, e também os descendentes de Henadade, com os seus filhos e os seus irmãos, os levitas.",
+   "texto": "Jesua, com os seus filhos e irmãos, e Cadmiel, com os seus filhos, descendentes de Judá, se apresentaram juntos para dirigir os que trabalhavam na casa de Deus, assim como os levitas descendentes de Henadade, com os seus filhos e irmãos.",
    "notas": [
     "Provavelmente o mesmo que Hodavias (2:40)."
    ],
@@ -670,7 +670,7 @@
   {
    "capitulo": 3,
    "versiculo": 11,
-   "texto": "Cantavam uns aos outros, louvando e agradecendo ao SENHOR, “porque ele é bom, porque o seu amor leal por Israel dura para sempre”. E todo o povo deu um grande grito, louvando o SENHOR, porque os alicerces da casa do SENHOR tinham sido lançados.",
+   "texto": "Cantavam uns aos outros, louvando e agradecendo ao SENHOR, “porque ele é bom, porque o seu amor leal por Israel dura para sempre”. E todo o povo deu um grande grito de louvor ao SENHOR, porque os alicerces da sua casa tinham sido lançados.",
    "notas": [],
    "referencias": [
     "Salmo 136:1; Jeremias 33:11"
@@ -679,28 +679,28 @@
   {
    "capitulo": 3,
    "versiculo": 12,
-   "texto": "Mas muitos dos sacerdotes, dos levitas e dos chefes das famílias, os velhos que tinham visto a primeira casa, choravam em voz alta quando viram com os próprios olhos lançar os alicerces desta casa. E muitos outros levantavam a voz com gritos de alegria.",
+   "texto": "Mas muitos dos sacerdotes, dos levitas e dos chefes das famílias, os velhos que tinham visto a primeira casa, choravam em voz alta ao ver com os próprios olhos o lançamento dos alicerces desta. E muitos outros levantavam a voz com gritos de alegria.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 13,
-   "texto": "O povo não conseguia distinguir o som dos gritos de alegria do som do choro do povo, porque o povo dava grandes gritos, e o som se ouvia de longe.",
+   "texto": "Não se conseguia distinguir os gritos de alegria do som do choro, porque o povo gritava com toda a força, e o som se ouvia de longe.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 1,
-   "texto": "Os adversários de Judá e de Benjamim ouviram que os exilados estavam construindo um templo para o SENHOR, o Deus de Israel.",
+   "texto": "Quando os adversários de Judá e de Benjamim ouviram que os exilados estavam construindo um templo para o SENHOR, o Deus de Israel,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 2,
-   "texto": "Foram falar com Zorobabel e com os chefes das famílias e lhes disseram: “Vamos construir com vocês, porque, assim como vocês, buscamos o seu Deus e oferecemos sacrifícios a ele, desde os dias de Esar-Hadom, rei da Assíria, que nos trouxe para cá”.",
+   "texto": "foram falar com Zorobabel e com os chefes das famílias e lhes disseram: “Vamos construir com vocês, porque, assim como vocês, buscamos o seu Deus e lhe oferecemos sacrifícios desde os dias de Esar-Hadom, rei da Assíria, que nos trouxe para cá”.",
    "notas": [
     "Reinou de 681 a 669 a.C."
    ],
@@ -709,28 +709,28 @@
   {
    "capitulo": 4,
    "versiculo": 3,
-   "texto": "Zorobabel, Jesua e os outros chefes das famílias de Israel responderam: “Não cabe a vocês construir conosco uma casa para o nosso Deus. Somos nós, sozinhos, que a construiremos para o SENHOR, o Deus de Israel, como nos ordenou o rei Ciro, rei da Pérsia”.",
+   "texto": "Zorobabel, Jesua e os outros chefes das famílias de Israel responderam: “Não cabe a vocês construir conosco uma casa para o nosso Deus. Nós sozinhos a construiremos para o SENHOR, o Deus de Israel, como nos ordenou Ciro, rei da Pérsia”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 4,
-   "texto": "Então o povo da terra passou a desanimar o povo de Judá e a lhe meter medo, para que não construísse.",
+   "texto": "Então o povo da terra passou a desanimar o povo de Judá e a amedrontá-lo, para que não construísse.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 5,
-   "texto": "Contratavam conselheiros contra ele, para frustrar o seu plano, durante todos os dias de Ciro, rei da Pérsia, e até o reinado de Dario, rei da Pérsia.",
+   "texto": "Contratavam conselheiros para frustrar o plano dos judeus, durante todo o reinado de Ciro e até o de Dario, reis da Pérsia.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 6,
-   "texto": "No reinado de Assuero, no começo do seu reinado, escreveram uma acusação contra os moradores de Judá e de Jerusalém.",
+   "texto": "No começo do reinado de Assuero, escreveram uma acusação contra os moradores de Judá e de Jerusalém.",
    "notas": [
     "Mais conhecido como Xerxes. Os versículos 6 a 23 contam fatos posteriores, do mesmo tipo de oposição. O versículo 24 volta ao tempo de Dario."
    ],
@@ -739,7 +739,7 @@
   {
    "capitulo": 4,
    "versiculo": 7,
-   "texto": "E, nos dias de Artaxerxes, Bislão, Mitredate, Tabeel e os outros companheiros deles escreveram a Artaxerxes, rei da Pérsia. O texto da carta estava escrito em letras aramaicas e traduzido para o aramaico.",
+   "texto": "E, nos dias de Artaxerxes, Bislão, Mitredate, Tabeel e os outros companheiros deles escreveram a esse rei da Pérsia. A carta vinha em letras aramaicas, traduzida para o aramaico.",
    "notas": [
     "De 4:8 a 6:18, o livro está em aramaico, língua parecida com o hebraico e usada em todo o Oriente antigo."
    ],
@@ -781,7 +781,7 @@
   {
    "capitulo": 4,
    "versiculo": 12,
-   "texto": "Saiba o rei que os judeus que subiram daí até nós chegaram a Jerusalém e estão reconstruindo a cidade rebelde e má. Estão terminando as muralhas e reparando os alicerces.",
+   "texto": "Saiba o rei que os judeus que subiram daí para cá chegaram a Jerusalém e estão reconstruindo a cidade rebelde e má. Estão terminando as muralhas e reparando os alicerces.",
    "notas": [],
    "referencias": []
   },
@@ -795,7 +795,7 @@
   {
    "capitulo": 4,
    "versiculo": 14,
-   "texto": "Ora, como comemos o sal do palácio e não convém que vejamos a desonra do rei, mandamos informar o rei,",
+   "texto": "Ora, como comemos o sal do palácio e não convém que vejamos o rei ser desonrado, mandamos informá-lo,",
    "notas": [
     "Isto é, estamos a serviço do rei e lhe devemos lealdade."
    ],
@@ -804,7 +804,7 @@
   {
    "capitulo": 4,
    "versiculo": 15,
-   "texto": "para que se procure no livro dos registros dos seus pais. No livro dos registros, o senhor achará e saberá que essa cidade é uma cidade rebelde, que prejudica reis e províncias, e que nela se fazem revoltas desde os tempos antigos. Foi por isso que essa cidade foi destruída.",
+   "texto": "para que se procure no livro dos registros dos seus pais. Nele o senhor descobrirá que essa é uma cidade rebelde, que prejudica reis e províncias, e que nela se fazem revoltas desde os tempos antigos. Foi por isso que ela foi destruída.",
    "notas": [],
    "referencias": []
   },
@@ -834,35 +834,35 @@
   {
    "capitulo": 4,
    "versiculo": 19,
-   "texto": "Foi dada ordem por mim, e procuraram e acharam que essa cidade, desde os tempos antigos, se levanta contra os reis, e que nela se fazem rebeliões e revoltas.",
+   "texto": "Por ordem minha, foi feita uma busca, e se achou que essa cidade, desde os tempos antigos, se levanta contra os reis, e que nela se fazem rebeliões e revoltas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 20,
-   "texto": "Houve reis poderosos em Jerusalém, que dominaram toda a região a oeste do Eufrates, e a eles se pagavam imposto, tributo e taxa.",
+   "texto": "Houve em Jerusalém reis poderosos, que dominaram toda a região a oeste do Eufrates e recebiam imposto, tributo e taxa.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 21,
-   "texto": "Agora, deem ordem para que esses homens parem e essa cidade não seja reconstruída, até que seja dada ordem por mim.",
+   "texto": "Agora, deem ordem para que esses homens parem. Essa cidade não deve ser reconstruída enquanto eu não mandar.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 22,
-   "texto": "Tomem cuidado para não falhar nisso. Por que deixar crescer o dano, em prejuízo dos reis?”.",
+   "texto": "Tomem cuidado para não falhar nisso. Por que deixar crescer o dano, em prejuízo dos reis?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 23,
-   "texto": "Logo que a cópia da carta do rei Artaxerxes foi lida diante de Reum, do escriba Sinsai e dos companheiros deles, eles foram às pressas a Jerusalém, até os judeus, e os fizeram parar à força, com tropas.",
+   "texto": "Logo que a cópia da carta do rei Artaxerxes foi lida diante de Reum, do escriba Sinsai e dos companheiros deles, eles foram às pressas até os judeus, em Jerusalém, e os obrigaram a parar, à força e com tropas.",
    "notas": [],
    "referencias": []
   },
@@ -876,7 +876,7 @@
   {
    "capitulo": 5,
    "versiculo": 1,
-   "texto": "Os profetas Ageu e Zacarias, filho de Ido, profetizaram aos judeus que estavam em Judá e em Jerusalém, em nome do Deus de Israel, que estava sobre eles.",
+   "texto": "Os profetas Ageu e Zacarias, filho de Ido, profetizaram aos judeus de Judá e de Jerusalém em nome do Deus de Israel, que estava sobre eles.",
    "notas": [],
    "referencias": [
     "Ageu 1:1; Zacarias 1:1"
@@ -885,14 +885,14 @@
   {
    "capitulo": 5,
    "versiculo": 2,
-   "texto": "Então Zorobabel, filho de Salatiel, e Jesua, filho de Jozadaque, se levantaram e começaram a construir a casa de Deus em Jerusalém. Com eles estavam os profetas de Deus, que os ajudavam.",
+   "texto": "Então Zorobabel, filho de Salatiel, e Jesua, filho de Jozadaque, se levantaram e começaram a construir a casa de Deus em Jerusalém. Os profetas de Deus estavam com eles e os ajudavam.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 3,
-   "texto": "Naquele mesmo tempo, Tatenai, governador da região a oeste do Eufrates, Setar-Bozenai e os companheiros deles foram até lá e lhes disseram: “Quem deu ordem a vocês para construir esta casa e terminar esta estrutura?”.",
+   "texto": "Naquele mesmo tempo, Tatenai, governador da região a oeste do Eufrates, Setar-Bozenai e os companheiros deles foram até lá e disseram: “Quem deu ordem a vocês para construir esta casa e terminar esta estrutura?”",
    "notas": [
     "O sentido exato da palavra traduzida por estrutura é incerto."
    ],
@@ -901,7 +901,7 @@
   {
    "capitulo": 5,
    "versiculo": 4,
-   "texto": "E lhes perguntaram também: “Quais são os nomes dos homens que estão construindo este edifício?”.",
+   "texto": "E lhes perguntaram também: “Como se chamam os homens que estão construindo este edifício?”",
    "notas": [
     "Leitura de algumas traduções antigas. O aramaico traz perguntamos, como na carta (5:9)."
    ],
@@ -910,49 +910,49 @@
   {
    "capitulo": 5,
    "versiculo": 5,
-   "texto": "Mas o olho do Deus deles estava sobre os anciãos dos judeus, e não os fizeram parar, até que um relatório chegasse a Dario e voltasse uma carta sobre isso.",
+   "texto": "Mas o olho do Deus deles estava sobre os anciãos dos judeus, que não foram obrigados a parar até que um relatório chegasse a Dario e voltasse uma carta sobre isso.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 6,
-   "texto": "Esta é a cópia da carta que enviaram ao rei Dario Tatenai, governador da região a oeste do Eufrates, Setar-Bozenai e os companheiros dele, os oficiais da região a oeste do Eufrates.",
+   "texto": "Esta é a cópia da carta enviada ao rei Dario por Tatenai, governador da região a oeste do Eufrates, por Setar-Bozenai e pelos companheiros dele, os oficiais dessa região.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 7,
-   "texto": "Enviaram-lhe um relatório, em que estava escrito assim: “Ao rei Dario, toda a paz!",
+   "texto": "No relatório que lhe enviaram estava escrito assim: “Ao rei Dario, toda a paz!",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 8,
-   "texto": "Saiba o rei que fomos à província de Judá, à casa do grande Deus. Ela está sendo construída com blocos de pedra, e vigas de madeira estão sendo postas nas paredes. Esse trabalho é feito com diligência e prospera nas mãos deles.",
+   "texto": "Saiba o rei que fomos à província de Judá, à casa do grande Deus. Ela está sendo construída com blocos de pedra, e vigas de madeira estão sendo postas nas paredes. O trabalho é feito com diligência e prospera nas mãos deles.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 9,
-   "texto": "Então perguntamos àqueles anciãos e lhes dissemos assim: ‘Quem deu ordem a vocês para construir esta casa e terminar esta estrutura?’.",
+   "texto": "Então perguntamos àqueles anciãos: ‘Quem deu ordem a vocês para construir esta casa e terminar esta estrutura?’",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 10,
-   "texto": "Perguntamos também os nomes deles, para informar o senhor e para lhe escrever os nomes dos homens que estão à frente deles.",
+   "texto": "Perguntamos também como se chamavam, para informar o senhor por escrito dos nomes dos homens que estão à frente deles.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 11,
-   "texto": "Eles nos deram esta resposta: ‘Nós somos servos do Deus do céu e da terra e estamos reconstruindo a casa que foi construída há muitos anos. Um grande rei de Israel a construiu e terminou.",
+   "texto": "Eles nos deram esta resposta: ‘Somos servos do Deus do céu e da terra e estamos reconstruindo a casa que um grande rei de Israel construiu e terminou há muitos anos.",
    "notas": [],
    "referencias": []
   },
@@ -966,56 +966,56 @@
   {
    "capitulo": 5,
    "versiculo": 13,
-   "texto": "No entanto, no primeiro ano de Ciro, rei da Babilônia, o rei Ciro deu ordem para construir esta casa de Deus.",
+   "texto": "No entanto, no seu primeiro ano, Ciro, rei da Babilônia, deu ordem para construir esta casa de Deus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 14,
-   "texto": "Também os objetos de ouro e de prata da casa de Deus, que Nabucodonosor tinha tirado do templo de Jerusalém e levado para o templo da Babilônia, o rei Ciro os tirou do templo da Babilônia. Eles foram entregues a um homem chamado Sesbazar, que ele tinha posto como governador.",
+   "texto": "Ele também tirou do templo da Babilônia os objetos de ouro e de prata da casa de Deus, que Nabucodonosor tinha levado do templo de Jerusalém para lá. Eles foram entregues a um homem chamado Sesbazar, que Ciro tinha posto como governador.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 15,
-   "texto": "O rei lhe disse: Pegue estes objetos, vá e deposite-os no templo de Jerusalém, e que a casa de Deus seja construída no seu lugar.",
+   "texto": "O rei lhe disse que pegasse esses objetos e fosse depositá-los no templo de Jerusalém, e que a casa de Deus fosse construída no seu lugar.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 16,
-   "texto": "Então esse Sesbazar veio e lançou os alicerces da casa de Deus em Jerusalém. Desde então até agora ela está sendo construída, e não está completa’.",
+   "texto": "Então esse Sesbazar veio e lançou os alicerces da casa de Deus em Jerusalém. Desde então ela está sendo construída, e até agora não ficou pronta’.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 17,
-   "texto": "Agora, se parecer bem ao rei, que se procure na casa do tesouro do rei, aí na Babilônia, se é verdade que foi dada ordem pelo rei Ciro para construir essa casa de Deus em Jerusalém. E que o rei nos envie a sua decisão sobre isso”.",
+   "texto": "Agora, se parecer bem ao rei, que se procure na casa dos seus tesouros, aí na Babilônia, se é verdade que o rei Ciro deu ordem para construir essa casa de Deus em Jerusalém. E que o rei nos envie a sua decisão sobre isso”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 1,
-   "texto": "Então o rei Dario deu ordem, e procuraram na casa dos documentos, onde se guardavam os tesouros, na Babilônia.",
+   "texto": "Então o rei Dario deu ordem, e procuraram na casa dos documentos da Babilônia, onde se guardavam os tesouros.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 2,
-   "texto": "E em Ecbátana, na fortaleza que fica na província da Média, foi achado um rolo, em que estava escrito assim: “Registro.",
+   "texto": "E foi em Ecbátana, na fortaleza que fica na província da Média, que se achou um rolo em que estava escrito assim: “Registro.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 3,
-   "texto": "No primeiro ano do rei Ciro, o rei Ciro deu ordem sobre a casa de Deus em Jerusalém: que a casa seja construída como lugar onde se oferecem sacrifícios, e que os seus alicerces sejam assentados. Terá sessenta côvados de altura e sessenta de largura,",
+   "texto": "No primeiro ano do seu reinado, o rei Ciro deu ordem sobre a casa de Deus em Jerusalém. Que ela seja construída como lugar onde se oferecem sacrifícios, e que os seus alicerces sejam assentados. Terá sessenta côvados de altura e sessenta de largura,",
    "notas": [
     "Cerca de 27 metros cada medida. O texto não dá o comprimento."
    ],
@@ -1031,14 +1031,14 @@
   {
    "capitulo": 6,
    "versiculo": 5,
-   "texto": "Também os objetos de ouro e de prata da casa de Deus, que Nabucodonosor tirou do templo de Jerusalém e levou para a Babilônia, sejam devolvidos, e cada um vá para o seu lugar no templo de Jerusalém. Você os depositará na casa de Deus”.",
+   "texto": "Que sejam devolvidos também os objetos de ouro e de prata da casa de Deus, que Nabucodonosor tirou do templo de Jerusalém e levou para a Babilônia. Cada um irá para o seu lugar no templo de Jerusalém, e você os depositará na casa de Deus”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 6,
-   "texto": "“Agora, Tatenai, governador da região a oeste do Eufrates, Setar-Bozenai e os companheiros deles, os oficiais da região a oeste do Eufrates, fiquem longe de lá!",
+   "texto": "“Agora, Tatenai, governador da região a oeste do Eufrates, Setar-Bozenai e os companheiros deles, os oficiais dessa região, fiquem longe de lá!",
    "notas": [
     "Aqui começa a resposta de Dario à carta de Tatenai."
    ],
@@ -1047,14 +1047,14 @@
   {
    "capitulo": 6,
    "versiculo": 7,
-   "texto": "Deixem em paz o trabalho dessa casa de Deus. Que o governador dos judeus e os anciãos dos judeus construam essa casa de Deus no seu lugar.",
+   "texto": "Deixem em paz o trabalho dessa casa de Deus, e que o governador e os anciãos dos judeus a construam no seu lugar.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 8,
-   "texto": "Também dou ordem sobre o que vocês devem fazer com esses anciãos dos judeus, para a construção dessa casa de Deus: com os bens do rei, vindos do imposto da região a oeste do Eufrates, a despesa desses homens será paga com diligência, para que não parem.",
+   "texto": "Também dou ordem sobre o que vocês devem fazer com esses anciãos, para a construção dessa casa de Deus. Com os bens do rei, vindos do imposto da região a oeste do Eufrates, será paga com diligência a despesa desses homens, para que não parem.",
    "notas": [],
    "referencias": []
   },
@@ -1099,14 +1099,14 @@
   {
    "capitulo": 6,
    "versiculo": 14,
-   "texto": "Os anciãos dos judeus construíam e prosperavam com a profecia do profeta Ageu e de Zacarias, filho de Ido. Terminaram a construção por ordem do Deus de Israel e por ordem de Ciro, de Dario e de Artaxerxes, rei da Pérsia.",
+   "texto": "Os anciãos dos judeus construíam e prosperavam com a profecia de Ageu, o profeta, e de Zacarias, filho de Ido. Terminaram a construção por ordem do Deus de Israel e por ordem de Ciro, de Dario e de Artaxerxes, rei da Pérsia.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 15,
-   "texto": "Esta casa ficou pronta no terceiro dia do mês de adar, no sexto ano do reinado do rei Dario.",
+   "texto": "A casa ficou pronta no terceiro dia do mês de adar, no sexto ano do reinado do rei Dario.",
    "notas": [
     "Em março de 515 a.C."
    ],
@@ -1122,7 +1122,7 @@
   {
    "capitulo": 6,
    "versiculo": 17,
-   "texto": "Para a dedicação desta casa de Deus, ofereceram cem novilhos, duzentos carneiros, quatrocentos cordeiros e, como oferta pelo pecado por todo o Israel, doze bodes, conforme o número das tribos de Israel.",
+   "texto": "Para essa dedicação, ofereceram cem novilhos, duzentos carneiros, quatrocentos cordeiros e, como oferta pelo pecado por todo o Israel, doze bodes, conforme o número das tribos de Israel.",
    "notas": [],
    "referencias": []
   },
@@ -1145,21 +1145,21 @@
   {
    "capitulo": 6,
    "versiculo": 20,
-   "texto": "porque os sacerdotes e os levitas tinham se purificado, todos juntos, e estavam todos puros. Abateram o cordeiro da Páscoa para todos os exilados, para os seus irmãos, os sacerdotes, e para si mesmos.",
+   "texto": "porque os sacerdotes e os levitas tinham se purificado todos juntos, e todos estavam puros. Abateram o cordeiro da Páscoa para todos os exilados, para os seus irmãos sacerdotes e para si mesmos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 21,
-   "texto": "Comeram dele os israelitas que tinham voltado do exílio e todos os que tinham se separado da impureza das nações da terra e se unido a eles, para buscar o SENHOR, o Deus de Israel.",
+   "texto": "Comeram dele os israelitas que tinham voltado do exílio e todos os que tinham se separado da impureza das nações da terra e se unido a eles para buscar o SENHOR, o Deus de Israel.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 22,
-   "texto": "E celebraram com alegria a festa dos Pães sem Fermento, durante sete dias, porque o SENHOR lhes tinha dado alegria e tinha voltado para eles o coração do rei da Assíria, para fortalecer as mãos deles na obra da casa de Deus, o Deus de Israel.",
+   "texto": "Também celebraram com alegria, por sete dias, a festa dos Pães sem Fermento, porque o SENHOR os tinha alegrado e feito o coração do rei da Assíria se voltar para eles, a fim de lhes fortalecer as mãos na obra da casa de Deus, o Deus de Israel.",
    "notas": [
     "Isto é, o rei da Pérsia, que dominava as terras do antigo império assírio."
    ],
@@ -1205,14 +1205,14 @@
   {
    "capitulo": 7,
    "versiculo": 6,
-   "texto": "esse Esdras subiu da Babilônia. Ele era um escriba hábil na lei de Moisés, que o SENHOR, o Deus de Israel, tinha dado. O rei lhe deu tudo o que ele pediu, porque a mão do SENHOR, seu Deus, estava sobre ele.",
+   "texto": "esse Esdras subiu da Babilônia. Era um escriba hábil na lei de Moisés, dada pelo SENHOR, o Deus de Israel. O rei lhe deu tudo o que ele pediu, porque a mão do SENHOR, seu Deus, estava sobre ele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 7,
-   "texto": "Alguns dos israelitas, dos sacerdotes, dos levitas, dos cantores, dos porteiros e dos servos do templo também subiram a Jerusalém, no sétimo ano do rei Artaxerxes.",
+   "texto": "No sétimo ano do rei Artaxerxes, também subiram a Jerusalém alguns dos israelitas, sacerdotes, levitas, cantores, porteiros e servos do templo.",
    "notas": [
     "Provavelmente 458 a.C."
    ],
@@ -1221,28 +1221,28 @@
   {
    "capitulo": 7,
    "versiculo": 8,
-   "texto": "Esdras chegou a Jerusalém no quinto mês, no sétimo ano do rei.",
+   "texto": "Esdras chegou à cidade no quinto mês desse sétimo ano do rei.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 9,
-   "texto": "Pois no primeiro dia do primeiro mês começou a subida da Babilônia, e no primeiro dia do quinto mês ele chegou a Jerusalém, porque a boa mão do seu Deus estava sobre ele.",
+   "texto": "A subida da Babilônia tinha começado no primeiro dia do primeiro mês, e ele chegou a Jerusalém no primeiro dia do quinto, porque a boa mão do seu Deus estava sobre ele,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 10,
-   "texto": "Porque Esdras tinha preparado o coração para estudar a lei do SENHOR, praticá-la e ensinar em Israel os decretos e as normas.",
+   "texto": "pois Esdras tinha preparado o coração para estudar a lei do SENHOR, praticá-la e ensinar em Israel os decretos e as normas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 11,
-   "texto": "Esta é a cópia da carta que o rei Artaxerxes deu a Esdras, sacerdote e escriba, escriba das palavras dos mandamentos do SENHOR e dos seus decretos para Israel:",
+   "texto": "Esta é a cópia da carta que o rei Artaxerxes deu a Esdras, sacerdote e escriba das palavras dos mandamentos do SENHOR e dos seus decretos para Israel:",
    "notas": [],
    "referencias": []
   },
@@ -1259,14 +1259,14 @@
   {
    "capitulo": 7,
    "versiculo": 13,
-   "texto": "Dou esta ordem: todo aquele do povo de Israel, dos seus sacerdotes e dos levitas que, no meu reino, quiser de livre vontade ir a Jerusalém com você, pode ir.",
+   "texto": "Dou ordem para que todo aquele do povo de Israel, dos seus sacerdotes e dos levitas que, no meu reino, quiser de livre vontade ir a Jerusalém com você possa ir.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 14,
-   "texto": "Pois você é enviado pelo rei e pelos seus sete conselheiros para examinar a situação de Judá e de Jerusalém segundo a lei do seu Deus, que está nas suas mãos,",
+   "texto": "Você é enviado pelo rei e pelos seus sete conselheiros para examinar a situação de Judá e de Jerusalém segundo a lei do seu Deus, que está nas suas mãos,",
    "notas": [],
    "referencias": []
   },
@@ -1287,42 +1287,42 @@
   {
    "capitulo": 7,
    "versiculo": 17,
-   "texto": "Por isso, com esse dinheiro, compre com diligência novilhos, carneiros e cordeiros, com as suas ofertas de cereal e as suas ofertas de bebida, e apresente-os sobre o altar da casa do Deus de vocês em Jerusalém.",
+   "texto": "Com esse dinheiro, portanto, compre com diligência novilhos, carneiros e cordeiros, com as ofertas de cereal e de bebida que os acompanham, e apresente tudo sobre o altar da casa do Deus de vocês em Jerusalém.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 18,
-   "texto": "E o que parecer bem a você e aos seus irmãos fazer com o resto da prata e do ouro, façam conforme a vontade do Deus de vocês.",
+   "texto": "Com o resto da prata e do ouro, façam o que parecer bem a você e aos seus irmãos, conforme a vontade do Deus de vocês.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 19,
-   "texto": "Os objetos que lhe são dados para o serviço da casa do seu Deus, entregue-os diante do Deus de Jerusalém.",
+   "texto": "Entregue diante do Deus de Jerusalém os objetos que lhe são dados para o serviço da casa do seu Deus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 20,
-   "texto": "E o mais que for necessário para a casa do seu Deus, e que lhe couber fornecer, você tirará da casa do tesouro do rei.",
+   "texto": "E tudo o mais que for necessário para essa casa, e que lhe couber fornecer, você tirará da casa do tesouro do rei.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 21,
-   "texto": "Eu, o rei Artaxerxes, dou esta ordem a todos os tesoureiros da região a oeste do Eufrates: tudo o que lhes pedir o sacerdote Esdras, escriba da lei do Deus do céu, seja feito com diligência,",
+   "texto": "Eu, o rei Artaxerxes, ordeno a todos os tesoureiros da região a oeste do Eufrates que façam com diligência tudo o que lhes pedir o sacerdote Esdras, escriba da lei do Deus do céu,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 22,
-   "texto": "até cem talentos de prata, cem coros de trigo, cem batos de vinho, cem batos de azeite, e sal sem limite.",
+   "texto": "até cem talentos de prata, cem coros de trigo, cem batos de vinho, cem batos de azeite e sal sem limite.",
    "notas": [
     "Mais de 3 toneladas.",
     "Uns 22 mil litros.",
@@ -1333,7 +1333,7 @@
   {
    "capitulo": 7,
    "versiculo": 23,
-   "texto": "Tudo o que for ordem do Deus do céu seja feito com zelo para a casa do Deus do céu. Por que viria a ira contra o reino do rei e dos seus filhos?",
+   "texto": "Tudo o que o Deus do céu ordenar seja feito com zelo para a sua casa. Por que viria a ira contra o reino do rei e dos seus filhos?",
    "notas": [],
    "referencias": []
   },
@@ -1347,7 +1347,7 @@
   {
    "capitulo": 7,
    "versiculo": 25,
-   "texto": "E você, Esdras, conforme a sabedoria do seu Deus, que está nas suas mãos, nomeie magistrados e juízes para julgar todo o povo da região a oeste do Eufrates, todos os que conhecem as leis do seu Deus. E, a quem não as conhece, vocês as ensinarão.",
+   "texto": "E você, Esdras, conforme a sabedoria do seu Deus, que está nas suas mãos, nomeie magistrados e juízes para julgar todo o povo da região a oeste do Eufrates, todos os que conhecem as leis do seu Deus. E ensinem a quem não as conhece.",
    "notas": [],
    "referencias": []
   },
@@ -1481,7 +1481,7 @@
   {
    "capitulo": 8,
    "versiculo": 15,
-   "texto": "Eu os reuni junto ao rio que corre para Aava, e acampamos ali três dias. Observei o povo e os sacerdotes e não achei ali nenhum dos descendentes de Levi.",
+   "texto": "Eu os reuni junto ao rio que corre para Aava, e acampamos ali três dias. Observei o povo e os sacerdotes e não achei entre eles nenhum dos descendentes de Levi.",
    "notas": [],
    "referencias": []
   },
@@ -1495,7 +1495,7 @@
   {
    "capitulo": 8,
    "versiculo": 17,
-   "texto": "Dei a eles ordem de ir a Ido, o chefe no lugar chamado Casifia. Pus na boca deles as palavras que deviam dizer a Ido e aos seus irmãos, os servos do templo, no lugar chamado Casifia, para que nos trouxessem ministros para a casa do nosso Deus.",
+   "texto": "Mandei que fossem a Ido, o chefe no lugar chamado Casifia, e pus na boca deles o que deviam dizer a ele e aos seus irmãos, os servos do templo, nesse lugar, para que nos trouxessem ministros para a casa do nosso Deus.",
    "notas": [
     "Leitura de algumas traduções antigas. O hebraico traz a Ido, seu irmão, os servos do templo."
    ],
@@ -1504,7 +1504,7 @@
   {
    "capitulo": 8,
    "versiculo": 18,
-   "texto": "A boa mão do nosso Deus estava sobre nós, e eles nos trouxeram um homem de entendimento, dos descendentes de Mali, filho de Levi, filho de Israel: Serebias, com os seus filhos e os seus irmãos, dezoito homens;",
+   "texto": "Como a boa mão do nosso Deus estava sobre nós, eles nos trouxeram um homem de entendimento, dos descendentes de Mali, filho de Levi, filho de Israel. Era Serebias, com os seus filhos e irmãos, dezoito homens;",
    "notas": [],
    "referencias": []
   },
@@ -1518,7 +1518,7 @@
   {
    "capitulo": 8,
    "versiculo": 20,
-   "texto": "e, dos servos do templo, que Davi e os chefes tinham dado para o serviço dos levitas, duzentos e vinte servos do templo, todos designados por nome.",
+   "texto": "e, dos servos do templo, que Davi e os chefes tinham dado para o serviço dos levitas, duzentos e vinte, todos designados por nome.",
    "notas": [],
    "referencias": []
   },
@@ -1532,14 +1532,14 @@
   {
    "capitulo": 8,
    "versiculo": 22,
-   "texto": "Porque eu tive vergonha de pedir ao rei soldados e cavaleiros para nos ajudar contra o inimigo no caminho, pois tínhamos dito ao rei: “A mão do nosso Deus está sobre todos os que o buscam, para o bem deles, mas o seu poder e a sua ira estão contra todos os que o abandonam”.",
+   "texto": "Tive vergonha de pedir ao rei soldados e cavaleiros para nos ajudar contra o inimigo no caminho, pois lhe tínhamos dito: “A mão do nosso Deus está sobre todos os que o buscam, para o bem deles, mas o seu poder e a sua ira estão contra todos os que o abandonam”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 23,
-   "texto": "Por isso, jejuamos e pedimos isso ao nosso Deus, e ele nos atendeu.",
+   "texto": "Por isso, jejuamos e fizemos esse pedido ao nosso Deus, e ele nos atendeu.",
    "notas": [],
    "referencias": []
   },
@@ -1555,14 +1555,14 @@
   {
    "capitulo": 8,
    "versiculo": 25,
-   "texto": "E pesei para eles a prata, o ouro e os objetos, a contribuição para a casa do nosso Deus que tinham oferecido o rei, os seus conselheiros, os seus chefes e todos os israelitas que estavam ali.",
+   "texto": "Pesei para eles a prata, o ouro e os objetos, a contribuição para a casa do nosso Deus oferecida pelo rei, pelos seus conselheiros e chefes e por todos os israelitas que estavam ali.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 26,
-   "texto": "Pesei e entreguei nas mãos deles seiscentos e cinquenta talentos de prata, objetos de prata que pesavam cem talentos, cem talentos de ouro,",
+   "texto": "Entreguei nas mãos deles, por peso, seiscentos e cinquenta talentos de prata, objetos de prata que pesavam cem talentos, cem talentos de ouro,",
    "notas": [
     "Mais de 20 toneladas."
    ],
@@ -1578,7 +1578,7 @@
   {
    "capitulo": 8,
    "versiculo": 28,
-   "texto": "Eu lhes disse: “Vocês são santos para o SENHOR, e os objetos são santos. A prata e o ouro são uma oferta voluntária ao SENHOR, o Deus dos pais de vocês.",
+   "texto": "Eu lhes disse: “Vocês são santos para o SENHOR, e os objetos também são. A prata e o ouro são uma oferta voluntária ao SENHOR, o Deus dos seus pais.",
    "notas": [],
    "referencias": []
   },
@@ -1592,7 +1592,7 @@
   {
    "capitulo": 8,
    "versiculo": 30,
-   "texto": "E os sacerdotes e os levitas receberam a prata, o ouro e os objetos que tinham sido pesados, para levá-los a Jerusalém, à casa do nosso Deus.",
+   "texto": "E os sacerdotes e os levitas receberam a prata, o ouro e os objetos já pesados, para levá-los a Jerusalém, à casa do nosso Deus.",
    "notas": [],
    "referencias": []
   },
@@ -1613,21 +1613,21 @@
   {
    "capitulo": 8,
    "versiculo": 33,
-   "texto": "No quarto dia, a prata, o ouro e os objetos foram pesados na casa do nosso Deus e postos nas mãos do sacerdote Meremote, filho de Urias. Com ele estava Eleazar, filho de Fineias, e com eles, os levitas Jozabade, filho de Jesua, e Noadias, filho de Binui.",
+   "texto": "No quarto dia, a prata, o ouro e os objetos foram pesados na casa do nosso Deus e postos nas mãos do sacerdote Meremote, filho de Urias. Eleazar, filho de Fineias, estava com ele, e também os levitas Jozabade, filho de Jesua, e Noadias, filho de Binui.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 34,
-   "texto": "Tudo foi conferido por número e por peso, e naquela ocasião todo o peso foi anotado.",
+   "texto": "Tudo foi conferido por número e por peso, e o peso total foi anotado naquela ocasião.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 35,
-   "texto": "Os que tinham vindo do cativeiro, os exilados, ofereceram holocaustos ao Deus de Israel: doze novilhos por todo o Israel, noventa e seis carneiros, setenta e sete cordeiros e doze bodes como oferta pelo pecado. Tudo isso foi holocausto ao SENHOR.",
+   "texto": "Os exilados que tinham vindo do cativeiro ofereceram holocaustos ao Deus de Israel: doze novilhos por todo o Israel, noventa e seis carneiros, setenta e sete cordeiros e doze bodes como oferta pelo pecado. Tudo isso foi holocausto ao SENHOR.",
    "notas": [],
    "referencias": []
   },
@@ -1644,14 +1644,14 @@
   {
    "capitulo": 9,
    "versiculo": 1,
-   "texto": "Quando isso terminou, os chefes vieram me dizer: “O povo de Israel, os sacerdotes e os levitas não se separaram dos povos destas terras e das abominações deles: dos cananeus, dos hititas, dos ferezeus, dos jebuseus, dos amonitas, dos moabitas, dos egípcios e dos amorreus.",
+   "texto": "Quando isso terminou, os chefes vieram me dizer: “O povo de Israel, os sacerdotes e os levitas não se separaram dos povos destas terras nem das suas abominações, as dos cananeus, dos hititas, dos ferezeus, dos jebuseus, dos amonitas, dos moabitas, dos egípcios e dos amorreus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 2,
-   "texto": "Porque tomaram filhas desses povos como mulheres para si e para os seus filhos, e a descendência santa se misturou com os povos destas terras. E os chefes e os oficiais foram os primeiros a pôr a mão nessa infidelidade”.",
+   "texto": "Tomaram filhas desses povos como mulheres para si e para os seus filhos, e a descendência santa se misturou com os povos destas terras. E os chefes e os oficiais foram os primeiros a pôr a mão nessa infidelidade”.",
    "notas": [],
    "referencias": []
   },
@@ -1693,7 +1693,7 @@
   {
    "capitulo": 9,
    "versiculo": 8,
-   "texto": "E agora, por um breve momento, o SENHOR, nosso Deus, nos mostrou o seu favor: deixou para nós alguns sobreviventes e nos deu uma estaca firme no seu santo lugar. Assim o nosso Deus ilumina os nossos olhos e nos dá um pouco de vida na nossa escravidão.",
+   "texto": "E agora, por um breve momento, o SENHOR, nosso Deus, nos mostrou o seu favor, deixando para nós alguns sobreviventes e dando-nos uma estaca firme no seu santo lugar. Assim o nosso Deus ilumina os nossos olhos e nos dá um pouco de vida na nossa escravidão.",
    "notas": [
     "Como a que prende a tenda no chão: um lugar seguro para ficar."
    ],
@@ -1702,28 +1702,28 @@
   {
    "capitulo": 9,
    "versiculo": 9,
-   "texto": "Porque somos escravos, mas na nossa escravidão o nosso Deus não nos abandonou. Ele estendeu sobre nós o seu amor leal diante dos reis da Pérsia, para nos dar vida, para levantarmos a casa do nosso Deus e reerguermos as ruínas dela, e para nos dar um muro em Judá e em Jerusalém.",
+   "texto": "Somos escravos, mas na nossa escravidão o nosso Deus não nos abandonou. Estendeu sobre nós o seu amor leal diante dos reis da Pérsia, para nos dar vida, para que levantássemos a casa do nosso Deus e reerguêssemos as ruínas dela, e para nos dar um muro em Judá e em Jerusalém.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 10,
-   "texto": "E agora, nosso Deus, o que diremos depois disso? Porque abandonamos os teus mandamentos,",
+   "texto": "E agora, nosso Deus, o que diremos depois disso? Abandonamos os teus mandamentos,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 11,
-   "texto": "que ordenaste por meio dos teus servos, os profetas: ‘A terra em que vocês estão entrando para tomar posse dela é uma terra imunda, pela imundície dos povos destas terras e pelas abominações com que a encheram de uma ponta à outra, na impureza deles.",
+   "texto": "que ordenaste por meio dos teus servos, os profetas: ‘A terra em que vocês estão entrando para tomar posse é imunda, pela imundície dos seus povos e pelas abominações com que eles, na sua impureza, a encheram de uma ponta à outra.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 12,
-   "texto": "Agora, pois, não deem as filhas de vocês aos filhos deles nem tomem as filhas deles para os filhos de vocês. Nunca busquem a paz nem o bem deles, para que vocês sejam fortes, comam o que a terra tem de bom e a deixem como herança aos filhos de vocês para sempre’.",
+   "texto": "Por isso, não deem as suas filhas aos filhos deles nem tomem as filhas deles para os seus filhos. Nunca busquem a paz nem o bem deles, para que vocês sejam fortes, comam o que a terra tem de bom e a deixem como herança aos seus filhos para sempre’.",
    "notas": [],
    "referencias": [
     "Deuteronômio 7:3; 23:6"
@@ -1739,14 +1739,14 @@
   {
    "capitulo": 9,
    "versiculo": 14,
-   "texto": "voltaremos a violar os teus mandamentos e a nos unir por casamento a povos que cometem essas abominações? Será que não ficarias irado conosco até acabar conosco, sem deixar resto nem sobrevivente?",
+   "texto": "voltaremos a violar os teus mandamentos e a nos unir por casamento a povos que cometem essas abominações? Não ficarias irado contra nós até acabar conosco, sem deixar resto nem sobrevivente?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 15,
-   "texto": "SENHOR, Deus de Israel, tu és justo! Porque o que resta de nós são sobreviventes, como hoje se vê. Aqui estamos diante de ti, na nossa culpa, porque ninguém pode ficar em pé diante de ti por causa disso”.",
+   "texto": "SENHOR, Deus de Israel, tu és justo, pois o que resta de nós são sobreviventes, como hoje se vê. Aqui estamos na tua presença com a nossa culpa, e por causa dela ninguém pode ficar em pé diante de ti”.",
    "notas": [],
    "referencias": []
   },
@@ -1760,14 +1760,14 @@
   {
    "capitulo": 10,
    "versiculo": 2,
-   "texto": "Secanias, filho de Jeiel, dos descendentes de Elão, disse a Esdras: “Nós fomos infiéis ao nosso Deus e nos casamos com mulheres estrangeiras, dos povos da terra. Mas agora há esperança para Israel, apesar disso.",
+   "texto": "Secanias, filho de Jeiel, dos descendentes de Elão, disse a Esdras: “Nós fomos infiéis ao nosso Deus e nos casamos com mulheres estrangeiras, dos povos da terra. Mas, apesar disso, agora há esperança para Israel.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 3,
-   "texto": "Agora, façamos uma aliança com o nosso Deus para mandar embora todas essas mulheres e os que nasceram delas, conforme o conselho do Senhor e dos que tremem diante do mandamento do nosso Deus. Que se faça conforme a lei.",
+   "texto": "Façamos, então, uma aliança com o nosso Deus para mandar embora todas essas mulheres e os que nasceram delas, conforme o conselho do Senhor e dos que tremem diante do mandamento do nosso Deus. Que se faça conforme a lei.",
    "notas": [
     "Com outras vogais: de meu senhor, isto é, de Esdras."
    ],
@@ -1776,21 +1776,21 @@
   {
    "capitulo": 10,
    "versiculo": 4,
-   "texto": "Levante-se, porque este assunto cabe a você, e nós estamos com você. Seja forte e aja!”.",
+   "texto": "Levante-se, porque este assunto cabe a você, e nós estamos ao seu lado. Seja forte e aja!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 5,
-   "texto": "Esdras se levantou e fez os chefes dos sacerdotes, os levitas e todo o Israel jurarem que agiriam assim. E eles juraram.",
+   "texto": "Esdras se levantou e fez os chefes dos sacerdotes, os levitas e todo o Israel jurarem que agiriam assim, e eles juraram.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 6,
-   "texto": "Então Esdras se levantou de diante da casa de Deus e foi para a sala de Joanã, filho de Eliasibe. Foi para lá e não comeu pão nem bebeu água, porque estava de luto pela infidelidade dos exilados.",
+   "texto": "Então saiu de diante da casa de Deus e foi para a sala de Joanã, filho de Eliasibe. Ali não comeu pão nem bebeu água, porque estava de luto pela infidelidade dos exilados.",
    "notas": [],
    "referencias": []
   },
@@ -1804,7 +1804,7 @@
   {
    "capitulo": 10,
    "versiculo": 8,
-   "texto": "Quem não viesse em três dias, conforme o conselho dos chefes e dos anciãos, teria todos os seus bens condenados à destruição e seria separado da assembleia dos exilados.",
+   "texto": "Conforme o conselho dos chefes e dos anciãos, quem não viesse em três dias teria todos os seus bens condenados à destruição e seria separado da assembleia dos exilados.",
    "notas": [
     "Ou: entregues ao santuário"
    ],
@@ -1813,7 +1813,7 @@
   {
    "capitulo": 10,
    "versiculo": 9,
-   "texto": "Em três dias, todos os homens de Judá e de Benjamim se reuniram em Jerusalém. Era o dia vinte do nono mês. Todo o povo se sentou na praça da casa de Deus, tremendo por causa daquele assunto e por causa das chuvas.",
+   "texto": "Em três dias, todos os homens de Judá e de Benjamim se reuniram em Jerusalém. Era o dia vinte do nono mês, e todo o povo se sentou na praça da casa de Deus, tremendo por causa daquele assunto e das chuvas.",
    "notas": [
     "Em dezembro, tempo de frio e chuva."
    ],
@@ -1829,7 +1829,7 @@
   {
    "capitulo": 10,
    "versiculo": 11,
-   "texto": "Agora, confessem ao SENHOR, o Deus dos pais de vocês, e façam a vontade dele: separem-se dos povos da terra e das mulheres estrangeiras”.",
+   "texto": "Agora, confessem ao SENHOR, o Deus dos seus pais, e façam a vontade dele. Separem-se dos povos da terra e das mulheres estrangeiras”.",
    "notas": [],
    "referencias": []
   },
@@ -1843,14 +1843,14 @@
   {
    "capitulo": 10,
    "versiculo": 13,
-   "texto": "Mas o povo é muito, e é tempo de chuvas, e não conseguimos ficar do lado de fora. E o trabalho não é para um dia nem para dois, porque foi muita a nossa rebeldia neste assunto.",
+   "texto": "Mas o povo é muito, estamos no tempo das chuvas e não conseguimos ficar do lado de fora. Além disso, o trabalho não é para um dia nem para dois, porque foi grande a nossa rebeldia neste assunto.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 14,
-   "texto": "Que os nossos chefes representem toda a assembleia. E todos os que, nas nossas cidades, se casaram com mulheres estrangeiras venham em datas marcadas, com os anciãos e os juízes de cada cidade, até que se afaste de nós o ardor da ira do nosso Deus por causa deste assunto”.",
+   "texto": "Que os nossos chefes representem toda a assembleia, e que venham em datas marcadas todos os que, nas nossas cidades, se casaram com mulheres estrangeiras, com os anciãos e os juízes de cada cidade, até que se afaste de nós o ardor da ira do nosso Deus por causa deste assunto”.",
    "notas": [],
    "referencias": []
   },
@@ -1866,7 +1866,7 @@
   {
    "capitulo": 10,
    "versiculo": 16,
-   "texto": "Os exilados fizeram assim. Foram separados o sacerdote Esdras e homens que eram chefes de família, segundo as suas casas paternas, todos por nome. No primeiro dia do décimo mês, eles se sentaram para examinar o caso,",
+   "texto": "Os exilados fizeram assim. Foram separados o sacerdote Esdras e alguns chefes de família, segundo as suas casas paternas, todos por nome. No primeiro dia do décimo mês, eles se sentaram para examinar o caso,",
    "notas": [],
    "referencias": []
   },
@@ -1880,7 +1880,7 @@
   {
    "capitulo": 10,
    "versiculo": 18,
-   "texto": "Entre os descendentes dos sacerdotes, foram achados estes, que tinham se casado com mulheres estrangeiras: dos descendentes de Jesua, filho de Jozadaque, e dos seus irmãos, Maaseias, Eliézer, Jaribe e Gedalias.",
+   "texto": "Entre os descendentes dos sacerdotes, estes tinham se casado com mulheres estrangeiras: dos descendentes de Jesua, filho de Jozadaque, e dos seus irmãos, Maaseias, Eliézer, Jaribe e Gedalias.",
    "notas": [],
    "referencias": []
   },

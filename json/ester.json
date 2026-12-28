@@ -1,6 +1,6 @@
 {
  "traducao": "Tradução Pública",
- "versao": "0.1",
+ "versao": "0.2",
  "licenca": "CC0 1.0",
  "idioma": "pt-BR",
  "livro": "Ester",
@@ -9,7 +9,7 @@
   {
    "capitulo": 1,
    "versiculo": 1,
-   "texto": "Foi no tempo de Assuero, o Assuero que reinou da Índia até Cuxe, sobre cento e vinte e sete províncias.",
+   "texto": "Foi no tempo de Assuero, aquele que reinou da Índia até Cuxe, sobre cento e vinte e sete províncias.",
    "notas": [
     "Em geral identificado com Xerxes I, rei da Pérsia de 486 a 465 a.C.",
     "Região ao sul do Egito."
@@ -19,14 +19,14 @@
   {
    "capitulo": 1,
    "versiculo": 2,
-   "texto": "Naqueles dias, quando o rei Assuero estava sentado no seu trono real, na cidadela de Susã,",
+   "texto": "Naqueles dias, o rei Assuero ocupava o seu trono real, na cidadela de Susã,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 3,
-   "texto": "no terceiro ano do seu reinado, ele deu um banquete a todos os seus príncipes e servos. Estavam diante dele o exército da Pérsia e da Média, os nobres e os chefes das províncias.",
+   "texto": "e, no terceiro ano do seu reinado, deu um banquete a todos os seus príncipes e servos. Estavam diante dele o exército da Pérsia e da Média, os nobres e os chefes das províncias.",
    "notas": [
     "Neste livro, em geral são altos homens da corte, não filhos do rei."
    ],
@@ -35,21 +35,21 @@
   {
    "capitulo": 1,
    "versiculo": 4,
-   "texto": "Por muitos dias, cento e oitenta dias, ele mostrou a riqueza e a glória do seu reino e a honra e o esplendor da sua grandeza.",
+   "texto": "Por muitos dias, cento e oitenta ao todo, ele mostrou a riqueza e a glória do seu reino e a honra e o esplendor da sua grandeza.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 5,
-   "texto": "Terminados esses dias, o rei deu um banquete de sete dias a todo o povo que se encontrava na cidadela de Susã, do maior ao menor, no pátio do jardim do palácio do rei.",
+   "texto": "Terminados esses dias, o rei deu um banquete de sete dias a todo o povo que se encontrava na cidadela de Susã, do maior ao menor, no pátio do jardim do seu palácio.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 6,
-   "texto": "Havia cortinas brancas, de algodão fino e de tecido azul, presas com cordões de linho fino e de púrpura a argolas de prata e a colunas de mármore. Havia divãs de ouro e de prata sobre um piso de pórfiro, mármore, madrepérola e pedras de valor.",
+   "texto": "Havia cortinas brancas, de algodão fino e de tecido azul, presas com cordões de linho fino e de púrpura a argolas de prata e a colunas de mármore, e divãs de ouro e de prata sobre um piso de pórfiro, mármore, madrepérola e pedras de valor.",
    "notas": [
     "O sentido exato de alguns materiais desta lista é incerto."
    ],
@@ -65,7 +65,7 @@
   {
    "capitulo": 1,
    "versiculo": 8,
-   "texto": "A lei, quanto à bebida, era não obrigar ninguém, porque o rei tinha dado esta ordem a todos os encarregados do seu palácio: que fizessem o que cada um quisesse.",
+   "texto": "Quanto à bebida, a lei era não obrigar ninguém, porque o rei tinha ordenado a todos os encarregados do seu palácio que fizessem o que cada um quisesse.",
    "notas": [],
    "referencias": []
   },
@@ -79,7 +79,7 @@
   {
    "capitulo": 1,
    "versiculo": 10,
-   "texto": "No sétimo dia, quando o coração do rei estava alegre com o vinho, ele mandou Meumã, Bizta, Harbona, Bigta, Abagta, Zetar e Carcas, os sete eunucos que serviam ao rei Assuero,",
+   "texto": "No sétimo dia, com o coração alegre por causa do vinho, o rei Assuero mandou Meumã, Bizta, Harbona, Bigta, Abagta, Zetar e Carcas, os sete eunucos que o serviam,",
    "notas": [
     "Ou: oficiais. O mesmo vale para o resto do livro."
    ],
@@ -95,14 +95,14 @@
   {
    "capitulo": 1,
    "versiculo": 12,
-   "texto": "Mas a rainha Vasti se recusou a ir, apesar da ordem do rei transmitida pelos eunucos. O rei ficou muito irado, e o seu furor se acendeu.",
+   "texto": "Mas a rainha Vasti se recusou a ir, apesar da ordem transmitida pelos eunucos. O rei ficou muito irado, e o seu furor se acendeu.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 13,
-   "texto": "O rei falou com os sábios que entendiam os tempos, porque era assim que os assuntos do rei eram tratados, diante de todos os que conheciam a lei e o direito.",
+   "texto": "O rei falou com os sábios que entendiam os tempos, porque era assim que se tratavam os seus assuntos, diante de todos os que conheciam a lei e o direito.",
    "notas": [],
    "referencias": []
   },
@@ -118,7 +118,7 @@
   {
    "capitulo": 1,
    "versiculo": 15,
-   "texto": "Ele perguntou: “Conforme a lei, o que se deve fazer com a rainha Vasti, por não ter cumprido a ordem do rei Assuero transmitida pelos eunucos?”.",
+   "texto": "Ele perguntou: “Conforme a lei, o que se deve fazer com a rainha Vasti, que não cumpriu a ordem do rei Assuero transmitida pelos eunucos?”",
    "notas": [],
    "referencias": []
   },
@@ -132,7 +132,7 @@
   {
    "capitulo": 1,
    "versiculo": 17,
-   "texto": "Porque a notícia do que a rainha fez chegará a todas as mulheres e as levará a desprezar os maridos. Elas dirão: ‘O rei Assuero mandou trazer a rainha Vasti à sua presença, e ela não foi’.",
+   "texto": "A notícia do que ela fez chegará a todas as mulheres e as levará a desprezar os maridos. Elas dirão: ‘O rei Assuero mandou trazer a rainha Vasti à sua presença, e ela não foi’.",
    "notas": [],
    "referencias": []
   },
@@ -146,14 +146,14 @@
   {
    "capitulo": 1,
    "versiculo": 19,
-   "texto": "Se parecer bem ao rei, que saia da parte dele uma ordem real, e que ela seja escrita nas leis da Pérsia e da Média, para que não seja revogada: Vasti não entrará mais na presença do rei Assuero, e o rei dará a posição de rainha a outra, melhor do que ela.",
+   "texto": "Se parecer bem ao rei, que saia da parte dele uma ordem real, escrita nas leis da Pérsia e da Média para que não seja revogada, de que Vasti não entre mais na presença do rei Assuero. E que o rei dê a posição de rainha a outra, melhor do que ela.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 20,
-   "texto": "O edito que o rei fizer será ouvido em todo o seu reino, por maior que ele seja, e todas as mulheres darão honra aos maridos, do maior ao menor”.",
+   "texto": "O edito que o rei fizer será ouvido em todo o seu reino, por maior que seja, e todas as mulheres darão honra aos maridos, do maior ao menor”.",
    "notas": [],
    "referencias": []
   },
@@ -167,7 +167,7 @@
   {
    "capitulo": 1,
    "versiculo": 22,
-   "texto": "Enviou cartas a todas as províncias do rei, a cada província na sua escrita e a cada povo na sua língua, para que todo homem fosse senhor na sua casa e falasse a língua do seu povo.",
+   "texto": "Enviou cartas a todas as suas províncias, a cada província na sua escrita e a cada povo na sua língua, para que todo homem fosse senhor na sua casa e falasse a língua do seu povo.",
    "notas": [],
    "referencias": []
   },
@@ -188,7 +188,7 @@
   {
    "capitulo": 2,
    "versiculo": 3,
-   "texto": "Que o rei nomeie encarregados em todas as províncias do seu reino, para que reúnam todas as moças virgens e bonitas na cidadela de Susã, na casa das mulheres, aos cuidados de Hegai, eunuco do rei e guarda das mulheres. E que elas recebam os seus tratamentos de beleza.",
+   "texto": "Que o rei nomeie encarregados em todas as províncias do seu reino, para que reúnam todas essas moças na cidadela de Susã, na casa das mulheres, aos cuidados de Hegai, eunuco do rei e guarda das mulheres. E que elas recebam os seus tratamentos de beleza.",
    "notas": [],
    "referencias": []
   },
@@ -209,7 +209,7 @@
   {
    "capitulo": 2,
    "versiculo": 6,
-   "texto": "Ele tinha sido levado de Jerusalém com os exilados que foram levados com Jeconias, rei de Judá, a quem Nabucodonosor, rei da Babilônia, levou para o exílio.",
+   "texto": "Ele tinha sido levado de Jerusalém com os exilados que Nabucodonosor, rei da Babilônia, deportou junto com Jeconias, rei de Judá.",
    "notas": [
     "A frase também pode se referir a Quis. Esse exílio foi em 597 a.C., mais de cem anos antes de Assuero."
    ],
@@ -218,70 +218,70 @@
   {
    "capitulo": 2,
    "versiculo": 7,
-   "texto": "Mordecai criava Hadassa, isto é, Ester, filha do tio dele, porque ela não tinha pai nem mãe. A moça tinha um belo porte e era bonita. Quando o pai e a mãe dela morreram, Mordecai a tomou como filha.",
+   "texto": "Mordecai criava Hadassa, isto é, Ester, filha do seu tio, porque ela não tinha pai nem mãe. A moça tinha um belo porte e era bonita. Quando os pais dela morreram, Mordecai a tomou como filha.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 8,
-   "texto": "Quando a ordem do rei e o seu decreto foram ouvidos, e muitas moças foram reunidas na cidadela de Susã, aos cuidados de Hegai, Ester foi levada ao palácio do rei, aos cuidados de Hegai, guarda das mulheres.",
+   "texto": "Quando a ordem do rei e o seu decreto foram divulgados, muitas moças foram reunidas na cidadela de Susã, aos cuidados de Hegai. Ester também foi levada ao palácio do rei e entregue a Hegai, guarda das mulheres.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 9,
-   "texto": "A moça agradou a Hegai e conquistou o favor dele. Ele se apressou em lhe dar os seus tratamentos de beleza e as suas porções de comida, e também sete moças escolhidas do palácio do rei. E a transferiu, com as suas moças, para o melhor lugar da casa das mulheres.",
+   "texto": "A moça agradou a Hegai e conquistou o favor dele. Ele se apressou em lhe dar os tratamentos de beleza e as porções de comida, e também sete moças escolhidas do palácio do rei. Depois a transferiu com elas para o melhor lugar da casa das mulheres.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 10,
-   "texto": "Ester não contou qual era o seu povo nem a sua parentela, porque Mordecai lhe tinha ordenado que não contasse.",
+   "texto": "Ester não contou qual era o seu povo nem a sua parentela, porque Mordecai lhe tinha ordenado que não o fizesse.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 11,
-   "texto": "Todos os dias, Mordecai andava diante do pátio da casa das mulheres, para saber se Ester estava bem e o que faziam com ela.",
+   "texto": "Todos os dias, ele andava diante do pátio da casa das mulheres, para saber se Ester estava bem e o que faziam com ela.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 12,
-   "texto": "A vez de cada moça ir até o rei Assuero chegava depois de doze meses, conforme a lei para as mulheres, porque esse era o tempo do seu tratamento de beleza: seis meses com óleo de mirra e seis meses com perfumes e outros tratamentos de beleza para mulheres.",
+   "texto": "A vez de cada moça ir até o rei Assuero só chegava depois de doze meses, conforme a lei para as mulheres. Esse era o tempo do tratamento de beleza, seis meses com óleo de mirra e seis com perfumes e outros cosméticos para mulheres.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 13,
-   "texto": "A moça ia então até o rei, e tudo o que ela pedisse lhe era dado para levar consigo da casa das mulheres ao palácio do rei.",
+   "texto": "Quando ia até o rei, a moça podia pedir o que quisesse para levar consigo da casa das mulheres ao palácio, e tudo lhe era dado.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 14,
-   "texto": "À tarde ela ia e, de manhã, voltava para a segunda casa das mulheres, aos cuidados de Saasgaz, eunuco do rei e guarda das concubinas. Não ia mais até o rei, a não ser que o rei a quisesse e ela fosse chamada pelo nome.",
+   "texto": "Ela ia à tarde e, de manhã, voltava para a segunda casa das mulheres, aos cuidados de Saasgaz, eunuco do rei e guarda das concubinas. Não ia mais até o rei, a não ser que ele a quisesse e a mandasse chamar pelo nome.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 15,
-   "texto": "Chegou a vez de Ester ir até o rei. Ela era filha de Abiail, tio de Mordecai, e Mordecai a tinha tomado como filha. Ester não pediu nada além do que disse Hegai, eunuco do rei e guarda das mulheres. E Ester conquistava o favor de todos os que a viam.",
+   "texto": "Chegou a vez de Ester ir até o rei. Ela era filha de Abiail, tio de Mordecai, que a tinha tomado como filha. Não pediu nada além do que disse Hegai, eunuco do rei e guarda das mulheres. E conquistava o favor de todos os que a viam.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 16,
-   "texto": "Ela foi levada ao rei Assuero, ao seu palácio real, no décimo mês, o mês de tebete, no sétimo ano do reinado dele.",
+   "texto": "Ela foi levada ao rei Assuero, ao seu palácio real, no décimo mês, o mês de tebete, do sétimo ano do reinado dele.",
    "notas": [
     "Entre dezembro e janeiro."
    ],
@@ -290,14 +290,14 @@
   {
    "capitulo": 2,
    "versiculo": 17,
-   "texto": "O rei amou Ester mais do que todas as mulheres, e ela conquistou o favor e a afeição dele mais do que todas as virgens. Ele pôs a coroa real na cabeça dela e a fez rainha no lugar de Vasti.",
+   "texto": "O rei amou Ester mais do que todas as outras mulheres, e nenhuma das virgens conquistou tanto o favor e a afeição dele. Ele lhe pôs na cabeça a coroa real e a fez rainha no lugar de Vasti.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 18,
-   "texto": "O rei deu um grande banquete a todos os seus príncipes e servos, o banquete de Ester. Concedeu um descanso às províncias e distribuiu presentes, conforme a generosidade do rei.",
+   "texto": "Depois deu um grande banquete a todos os seus príncipes e servos, o banquete de Ester. Concedeu um descanso às províncias e distribuiu presentes com generosidade de rei.",
    "notas": [
     "O sentido é incerto: talvez um feriado ou um alívio nos impostos."
    ],
@@ -315,28 +315,28 @@
   {
    "capitulo": 2,
    "versiculo": 20,
-   "texto": "Ester não tinha contado qual era a sua parentela nem o seu povo, como Mordecai lhe tinha ordenado. Ela cumpria as ordens de Mordecai, como no tempo em que ele a criava.",
+   "texto": "Ester não tinha contado qual era a sua parentela nem o seu povo, como Mordecai lhe tinha ordenado. Ela cumpria as ordens dele, como no tempo em que ele a criava.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 21,
-   "texto": "Naqueles dias, quando Mordecai estava sentado à porta do rei, Bigtã e Teres, dois eunucos do rei que guardavam a entrada, ficaram irados e procuravam estender a mão contra o rei Assuero.",
+   "texto": "Naqueles dias, quando Mordecai estava sentado à porta do rei, Bigtã e Teres, dois dos eunucos reais que guardavam a entrada, ficaram irados e procuravam estender a mão contra o rei Assuero.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 22,
-   "texto": "Mordecai soube disso e contou à rainha Ester, e Ester o disse ao rei em nome de Mordecai.",
+   "texto": "Mordecai soube disso e contou à rainha Ester, que avisou o rei em nome de Mordecai.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 23,
-   "texto": "O caso foi investigado e confirmado, e os dois foram enforcados numa forca. Isso foi escrito no livro das crônicas, na presença do rei.",
+   "texto": "O caso foi investigado e confirmado, e os dois foram enforcados. Isso foi escrito no livro das crônicas, na presença do rei.",
    "notas": [
     "Hebr.: pendurados num madeiro. Pode ser uma estaca em que se expunha o corpo do condenado. O mesmo vale para o resto do livro."
    ],
@@ -345,7 +345,7 @@
   {
    "capitulo": 3,
    "versiculo": 1,
-   "texto": "Depois dessas coisas, o rei Assuero engrandeceu Hamã, filho de Hamedata, o agagita. Ele o elevou e pôs a sua cadeira acima de todos os príncipes que estavam com ele.",
+   "texto": "Depois dessas coisas, o rei Assuero engrandeceu Hamã, filho de Hamedata, o agagita, elevando-o e pondo a sua cadeira acima de todos os príncipes que estavam com ele.",
    "notas": [
     "O nome lembra Agague, rei de Amaleque, inimigo de Israel (1 Samuel 15)."
    ],
@@ -354,42 +354,42 @@
   {
    "capitulo": 3,
    "versiculo": 2,
-   "texto": "Todos os servos do rei que ficavam à porta do rei se ajoelhavam e se prostravam diante de Hamã, porque o rei tinha dado essa ordem a respeito dele. Mas Mordecai não se ajoelhava nem se prostrava.",
+   "texto": "Todos os servos que ficavam à porta do rei se ajoelhavam e se prostravam diante de Hamã, porque assim o rei tinha ordenado a respeito dele. Mas Mordecai não se ajoelhava nem se prostrava.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 3,
-   "texto": "Os servos do rei que ficavam à porta do rei perguntaram a Mordecai: “Por que você desobedece à ordem do rei?”.",
+   "texto": "Os servos que ficavam à porta perguntaram a Mordecai: “Por que você desobedece à ordem do rei?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 4,
-   "texto": "Eles lhe falavam disso dia após dia, mas ele não lhes dava ouvidos. Então contaram a Hamã, para ver se as palavras de Mordecai se manteriam de pé, porque ele lhes tinha contado que era judeu.",
+   "texto": "Falavam-lhe disso dia após dia, mas ele não lhes dava ouvidos. Então contaram a Hamã, para ver se as palavras de Mordecai se manteriam de pé, porque ele lhes tinha dito que era judeu.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 5,
-   "texto": "Hamã viu que Mordecai não se ajoelhava nem se prostrava diante dele, e se encheu de furor.",
+   "texto": "Quando viu que Mordecai não se ajoelhava nem se prostrava diante dele, Hamã se encheu de furor.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 6,
-   "texto": "Mas achou pouco estender a mão só contra Mordecai, porque lhe tinham contado qual era o povo de Mordecai. Hamã procurou destruir todos os judeus, o povo de Mordecai, em todo o reino de Assuero.",
+   "texto": "Mas, como lhe tinham contado qual era o povo de Mordecai, achou pouco estender a mão só contra ele e procurou destruir todos os judeus, o povo de Mordecai, em todo o reino de Assuero.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 7,
-   "texto": "No primeiro mês, o mês de nisã, no décimo segundo ano do rei Assuero, lançaram o pur, isto é, a sorte, na presença de Hamã, dia por dia e mês por mês, até o décimo segundo mês, o mês de adar.",
+   "texto": "No primeiro mês, o de nisã, no décimo segundo ano do rei Assuero, lançaram na presença de Hamã o pur, isto é, a sorte, dia por dia e mês por mês, até o décimo segundo, o mês de adar.",
    "notas": [
     "Entre março e abril. O mês de adar fica entre fevereiro e março.",
     "O hebraico é muito breve. A Septuaginta diz que a sorte caiu num dia do mês de adar."
@@ -399,7 +399,7 @@
   {
    "capitulo": 3,
    "versiculo": 8,
-   "texto": "Hamã disse ao rei Assuero: “Há um povo espalhado e disperso entre os povos em todas as províncias do seu reino. As leis deles são diferentes das leis de todos os outros povos, e eles não cumprem as leis do rei. Não convém ao rei tolerá-los.",
+   "texto": "Hamã disse ao rei Assuero: “Há um povo espalhado e disperso entre os povos, em todas as províncias do seu reino. As leis deles são diferentes das de todos os outros, e eles não cumprem as leis do rei. Não convém ao rei tolerá-los.",
    "notas": [],
    "referencias": []
   },
@@ -422,14 +422,14 @@
   {
    "capitulo": 3,
    "versiculo": 11,
-   "texto": "O rei disse a Hamã: “A prata é sua, e o povo também, para fazer com ele o que lhe parecer bem”.",
+   "texto": "“A prata é sua”, disse o rei a Hamã, “e o povo também, para fazer com ele o que lhe parecer bem”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 12,
-   "texto": "Os escrivães do rei foram chamados no dia treze do primeiro mês, e se escreveu tudo o que Hamã ordenou aos sátrapas do rei, aos governadores de cada província e aos chefes de cada povo, a cada província na sua escrita e a cada povo na sua língua. Foi escrito em nome do rei Assuero e selado com o anel do rei.",
+   "texto": "No dia treze do primeiro mês, os escrivães do rei foram chamados, e se escreveu tudo o que Hamã ordenou aos sátrapas do rei, aos governadores de cada província e aos chefes de cada povo, a cada província na sua escrita e a cada povo na sua língua. Tudo foi escrito em nome do rei Assuero e selado com o seu anel.",
    "notas": [
     "Governadores das grandes regiões do império."
    ],
@@ -438,7 +438,7 @@
   {
    "capitulo": 3,
    "versiculo": 13,
-   "texto": "As cartas foram enviadas por mensageiros a todas as províncias do rei, para destruir, matar e exterminar todos os judeus, dos jovens aos velhos, crianças e mulheres, num só dia, o dia treze do décimo segundo mês, o mês de adar, e para saquear os seus bens.",
+   "texto": "Mensageiros saíram com as cartas para todas as províncias do rei. A ordem era destruir, matar e exterminar todos os judeus, dos jovens aos velhos, crianças e mulheres, num só dia, o dia treze do décimo segundo mês, o mês de adar, e saquear os seus bens.",
    "notas": [],
    "referencias": []
   },
@@ -468,91 +468,91 @@
   {
    "capitulo": 4,
    "versiculo": 2,
-   "texto": "Foi até diante da porta do rei, porque ninguém podia entrar pela porta do rei vestido de pano de saco.",
+   "texto": "Foi até diante da porta do rei, porque ninguém podia entrar por ela vestido de pano de saco.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 3,
-   "texto": "Em cada província, em todo lugar aonde chegavam a ordem do rei e o seu decreto, houve grande luto entre os judeus, com jejum, choro e lamento. Pano de saco e cinza eram a cama de muitos.",
+   "texto": "Em cada província, em todo lugar aonde chegavam a ordem do rei e o seu decreto, houve grande luto entre os judeus, com jejum, choro e lamento, e muitos se deitavam sobre pano de saco e cinza.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 4,
-   "texto": "As moças de Ester e os seus eunucos foram lhe contar isso, e a rainha ficou muito angustiada. Ela enviou roupas para que vestissem Mordecai e lhe tirassem o pano de saco, mas ele não aceitou.",
+   "texto": "As moças e os eunucos de Ester foram lhe contar isso, e a rainha ficou muito angustiada. Enviou roupas para que vestissem Mordecai e lhe tirassem o pano de saco, mas ele não aceitou.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 5,
-   "texto": "Então Ester chamou Hataque, um dos eunucos que o rei tinha posto a serviço dela, e lhe ordenou que fosse saber de Mordecai o que era aquilo e por que era aquilo.",
+   "texto": "Então Ester chamou Hataque, um dos eunucos que o rei tinha posto a serviço dela, e lhe ordenou que fosse saber de Mordecai o que era aquilo e qual era o motivo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 6,
-   "texto": "Hataque saiu para falar com Mordecai na praça da cidade, diante da porta do rei.",
+   "texto": "Hataque foi falar com Mordecai na praça da cidade, diante da porta do rei,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 7,
-   "texto": "Mordecai lhe contou tudo o que lhe tinha acontecido e a quantia exata de prata que Hamã tinha prometido pesar para os tesouros do rei em troca do extermínio dos judeus.",
+   "texto": "e Mordecai lhe contou tudo o que lhe tinha acontecido e a quantia exata de prata que Hamã tinha prometido pesar para os tesouros do rei em troca do extermínio dos judeus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 8,
-   "texto": "Também lhe deu uma cópia do documento do decreto publicado em Susã para destruí-los, a fim de que a mostrasse a Ester, lhe contasse tudo e lhe ordenasse que fosse até o rei suplicar e interceder diante dele pelo povo dela.",
+   "texto": "Também lhe deu uma cópia do decreto publicado em Susã para destruí-los, a fim de que a mostrasse a Ester, lhe contasse tudo e lhe ordenasse que fosse até o rei suplicar e interceder pelo povo dela.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 9,
-   "texto": "Hataque voltou e contou a Ester as palavras de Mordecai.",
+   "texto": "Hataque voltou e contou a Ester o que Mordecai tinha dito.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 10,
-   "texto": "Ester mandou Hataque dizer a Mordecai:",
+   "texto": "Ela o mandou dizer a Mordecai:",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 11,
-   "texto": "“Todos os servos do rei e o povo das províncias do rei sabem que, para qualquer homem ou mulher que vá até o rei, no pátio interno, sem ter sido chamado, há uma só lei: a morte. Só viverá aquele a quem o rei estender o cetro de ouro. E eu não sou chamada para ir até o rei há trinta dias”.",
+   "texto": "“Todos os servos do rei e o povo das suas províncias sabem que, para qualquer homem ou mulher que vá até o rei, no pátio interno, sem ter sido chamado, há uma só lei, a da morte. Só viverá aquele a quem ele estender o cetro de ouro. E eu não sou chamada para ir até o rei há trinta dias”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 12,
-   "texto": "Contaram a Mordecai as palavras de Ester,",
+   "texto": "Quando contaram a Mordecai as palavras de Ester,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 13,
-   "texto": "e Mordecai mandou responder a Ester: “Não pense que, por estar no palácio do rei, só você escapará entre todos os judeus.",
+   "texto": "ele mandou lhe responder: “Não pense que, por estar no palácio do rei, só você escapará entre todos os judeus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 14,
-   "texto": "Porque, se você se calar neste momento, alívio e livramento virão para os judeus de outro lugar, mas você e a família do seu pai perecerão. E quem sabe se não foi para um momento como este que você chegou à realeza?”.",
+   "texto": "Se você se calar neste momento, alívio e livramento virão para os judeus de outro lugar, mas você e a família do seu pai perecerão. E quem sabe se não foi para um momento como este que você chegou à realeza?”",
    "notas": [
     "O livro não menciona Deus. Muitos entendem estas palavras como uma alusão a ele."
    ],
@@ -568,7 +568,7 @@
   {
    "capitulo": 4,
    "versiculo": 16,
-   "texto": "“Vá, reúna todos os judeus que se encontram em Susã e jejuem por mim. Não comam nem bebam durante três dias, nem de noite nem de dia. Eu e as minhas moças também jejuaremos assim. Então irei até o rei, embora isso seja contra a lei. E, se eu tiver de perecer, perecerei”.",
+   "texto": "“Vá, reúna todos os judeus que se encontram em Susã e jejuem por mim. Durante três dias, não comam nem bebam, nem de noite nem de dia. Eu e as minhas moças também jejuaremos assim. Então irei até o rei, embora isso seja contra a lei. E, se eu tiver de perecer, perecerei”.",
    "notas": [],
    "referencias": []
   },
@@ -582,42 +582,42 @@
   {
    "capitulo": 5,
    "versiculo": 1,
-   "texto": "No terceiro dia, Ester vestiu as roupas reais e ficou em pé no pátio interno do palácio do rei, em frente aos aposentos do rei. O rei estava sentado no seu trono real, no palácio real, em frente à entrada.",
+   "texto": "No terceiro dia, Ester vestiu as roupas reais e ficou em pé no pátio interno do palácio, em frente aos aposentos do rei. Ele estava sentado no seu trono, dentro do palácio real, de frente para a entrada.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 2,
-   "texto": "Quando o rei viu a rainha Ester em pé no pátio, ela conquistou o favor dele. O rei estendeu a Ester o cetro de ouro que tinha na mão, e Ester se aproximou e tocou a ponta do cetro.",
+   "texto": "Quando o rei viu a rainha Ester em pé no pátio, ela conquistou o favor dele. O rei lhe estendeu o cetro de ouro que tinha na mão, e Ester se aproximou e tocou a ponta do cetro.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 3,
-   "texto": "O rei lhe disse: “O que há, rainha Ester? Qual é o seu desejo? Mesmo que seja metade do reino, lhe será dado”.",
+   "texto": "“O que há, rainha Ester?”, perguntou o rei. “Qual é o seu desejo? Mesmo que seja metade do reino, lhe será dado”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 4,
-   "texto": "Ester respondeu: “Se parecer bem ao rei, venha hoje o rei com Hamã ao banquete que preparei para ele”.",
+   "texto": "Ester respondeu: “Se parecer bem ao rei, venha ele hoje, com Hamã, ao banquete que preparei”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 5,
-   "texto": "O rei disse: “Tragam Hamã depressa, para que se faça o que Ester disse”. E o rei e Hamã foram ao banquete que Ester tinha preparado.",
+   "texto": "O rei ordenou: “Tragam Hamã depressa, para que se faça o que Ester disse”. E os dois foram ao banquete que ela tinha preparado.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 6,
-   "texto": "Durante o banquete de vinho, o rei disse a Ester: “Qual é o seu pedido? Ele lhe será dado. E qual é o seu desejo? Mesmo que seja metade do reino, será feito”.",
+   "texto": "Durante o banquete de vinho, o rei perguntou a Ester: “Qual é o seu pedido? Ele lhe será dado. E qual é o seu desejo? Mesmo que seja metade do reino, será feito”.",
    "notas": [],
    "referencias": []
   },
@@ -631,21 +631,21 @@
   {
    "capitulo": 5,
    "versiculo": 8,
-   "texto": "se tenho o favor do rei, e se parecer bem ao rei conceder o meu pedido e realizar o meu desejo, venha o rei com Hamã ao banquete que vou preparar para eles. E amanhã farei o que o rei disse”.",
+   "texto": "se tenho o favor do rei, e se lhe parecer bem conceder o meu pedido e realizar o meu desejo, venha o rei com Hamã ao banquete que vou preparar para os dois. E amanhã farei o que o rei disse”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 9,
-   "texto": "Naquele dia, Hamã saiu alegre e de coração contente. Mas, quando viu Mordecai à porta do rei, sem se levantar nem tremer diante dele, Hamã se encheu de furor contra Mordecai.",
+   "texto": "Naquele dia, Hamã saiu alegre e de coração contente. Mas, quando viu Mordecai à porta do rei, sem se levantar nem tremer na sua presença, encheu-se de furor contra ele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 10,
-   "texto": "Hamã se conteve e foi para casa. Mandou chamar os seus amigos e Zeres, sua mulher,",
+   "texto": "Conteve-se, porém, e foi para casa. Mandou chamar os seus amigos e Zeres, sua mulher,",
    "notas": [],
    "referencias": []
   },
@@ -659,7 +659,7 @@
   {
    "capitulo": 5,
    "versiculo": 12,
-   "texto": "E Hamã disse: “Além disso, a rainha Ester não levou ninguém com o rei ao banquete que ela preparou, a não ser a mim. E também para amanhã fui chamado por ela, com o rei.",
+   "texto": "“Além disso”, disse ele, “a rainha Ester só levou a mim, com o rei, ao banquete que preparou. E também para amanhã ela me chamou, com o rei.",
    "notas": [],
    "referencias": []
   },
@@ -673,7 +673,7 @@
   {
    "capitulo": 5,
    "versiculo": 14,
-   "texto": "Zeres, sua mulher, e todos os seus amigos lhe disseram: “Mande fazer uma forca de cinquenta côvados de altura e, de manhã, diga ao rei que enforquem Mordecai nela. E vá alegre com o rei ao banquete”. A proposta agradou a Hamã, e ele mandou fazer a forca.",
+   "texto": "Zeres, sua mulher, e todos os seus amigos lhe disseram: “Mande fazer uma forca de cinquenta côvados de altura e, de manhã, diga ao rei que enforquem Mordecai nela. Depois vá alegre com o rei ao banquete”. A proposta agradou a Hamã, e ele mandou fazer a forca.",
    "notas": [
     "Cerca de 22 metros."
    ],
@@ -682,77 +682,77 @@
   {
    "capitulo": 6,
    "versiculo": 1,
-   "texto": "Naquela noite, o rei perdeu o sono. Mandou trazer o livro das memórias, as crônicas, e elas foram lidas na presença do rei.",
+   "texto": "Naquela noite, o rei perdeu o sono e mandou trazer o livro das memórias, as crônicas, que foram lidas na sua presença.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 2,
-   "texto": "Achou-se escrito que Mordecai tinha denunciado Bigtã e Teres, dois eunucos do rei que guardavam a entrada e que procuraram estender a mão contra o rei Assuero.",
+   "texto": "Achou-se escrito que Mordecai tinha denunciado Bigtã e Teres, dois dos eunucos reais que guardavam a entrada, por terem procurado estender a mão contra o rei Assuero.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 3,
-   "texto": "O rei perguntou: “Que honra e que grandeza Mordecai recebeu por isso?”. Os jovens que serviam ao rei responderam: “Não se fez nada por ele”.",
+   "texto": "“Que honra e que grandeza Mordecai recebeu por isso?”, perguntou o rei. “Não se fez nada por ele”, responderam os jovens que o serviam.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 4,
-   "texto": "O rei perguntou: “Quem está no pátio?”. Hamã tinha entrado no pátio externo do palácio do rei, para dizer ao rei que enforcasse Mordecai na forca que tinha preparado para ele.",
+   "texto": "O rei perguntou: “Quem está no pátio?” Hamã tinha entrado no pátio externo do palácio, para dizer ao rei que enforcasse Mordecai na forca que tinha preparado para ele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 5,
-   "texto": "Os jovens do rei lhe responderam: “É Hamã que está no pátio”. O rei disse: “Que ele entre”.",
+   "texto": "“É Hamã que está lá”, responderam os jovens. “Que ele entre”, disse o rei.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 6,
-   "texto": "Hamã entrou, e o rei lhe perguntou: “O que se deve fazer ao homem a quem o rei quer honrar?”. Hamã disse no seu coração: “A quem o rei ia querer honrar mais do que a mim?”",
+   "texto": "Hamã entrou, e o rei lhe perguntou: “O que se deve fazer ao homem a quem o rei quer honrar?” Hamã pensou consigo mesmo: “A quem o rei iria querer prestar honra mais do que a mim?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 7,
-   "texto": "E Hamã respondeu ao rei: “Para o homem a quem o rei quer honrar,",
+   "texto": "E respondeu ao rei: “Para o homem a quem o rei quer honrar,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 8,
-   "texto": "tragam uma roupa real que o rei tenha vestido e um cavalo em que o rei tenha montado e que leve na cabeça uma coroa real.",
+   "texto": "tragam uma roupa real que o rei tenha vestido e um cavalo em que ele tenha montado e que leve na cabeça uma coroa real.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 9,
-   "texto": "Entreguem a roupa e o cavalo a um dos príncipes do rei, um dos nobres. Vistam o homem a quem o rei quer honrar, levem-no a cavalo pela praça da cidade e proclamem diante dele: ‘Assim se faz ao homem a quem o rei quer honrar!’”.",
+   "texto": "Entreguem a roupa e o cavalo a um dos príncipes do rei, um dos nobres. Vistam o homem a quem o rei quer honrar, levem-no a cavalo pela praça da cidade e proclamem diante dele: ‘Assim se faz ao homem a quem o rei quer honrar!’”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 10,
-   "texto": "O rei disse a Hamã: “Depressa! Pegue a roupa e o cavalo, como você disse, e faça assim ao judeu Mordecai, que se senta à porta do rei. Não deixe de fazer nada de tudo o que você disse”.",
+   "texto": "“Depressa!”, disse o rei a Hamã. “Pegue a roupa e o cavalo, como você disse, e faça assim ao judeu Mordecai, que se senta à porta do rei. Não deixe de fazer nada do que falou”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 11,
-   "texto": "Hamã pegou a roupa e o cavalo, vestiu Mordecai, levou-o a cavalo pela praça da cidade e proclamou diante dele: “Assim se faz ao homem a quem o rei quer honrar!”.",
+   "texto": "Hamã pegou a roupa e o cavalo, vestiu Mordecai, levou-o a cavalo pela praça da cidade e proclamou diante dele: “Assim se faz ao homem a quem o rei quer honrar!”",
    "notas": [],
    "referencias": []
   },
@@ -766,14 +766,14 @@
   {
    "capitulo": 6,
    "versiculo": 13,
-   "texto": "Hamã contou a Zeres, sua mulher, e a todos os seus amigos tudo o que lhe tinha acontecido. Os seus sábios e Zeres, sua mulher, lhe disseram: “Se Mordecai, diante de quem você começou a cair, é da descendência dos judeus, você não poderá com ele. Com certeza cairá diante dele”.",
+   "texto": "Contou a Zeres, sua mulher, e a todos os seus amigos tudo o que lhe tinha acontecido. Os seus sábios e a mulher lhe disseram: “Se Mordecai, diante de quem você começou a cair, é da descendência dos judeus, você não poderá com ele. Com certeza cairá diante dele”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 14,
-   "texto": "Eles ainda estavam falando com Hamã quando os eunucos do rei chegaram e se apressaram em levá-lo ao banquete que Ester tinha preparado.",
+   "texto": "Eles ainda estavam falando com Hamã quando os eunucos do rei chegaram e o levaram às pressas ao banquete que Ester tinha preparado.",
    "notas": [],
    "referencias": []
   },
@@ -787,21 +787,21 @@
   {
    "capitulo": 7,
    "versiculo": 2,
-   "texto": "Também nesse segundo dia, durante o banquete de vinho, o rei disse a Ester: “Qual é o seu pedido, rainha Ester? Ele lhe será dado. E qual é o seu desejo? Mesmo que seja metade do reino, será feito”.",
+   "texto": "Também nesse segundo dia, durante o banquete de vinho, o rei perguntou: “Qual é o seu pedido, rainha Ester? Ele lhe será dado. E qual é o seu desejo? Mesmo que seja metade do reino, será feito”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 3,
-   "texto": "A rainha Ester respondeu: “Se tenho o seu favor, ó rei, e se parecer bem ao rei, que me seja dada a minha vida: este é o meu pedido. E que me seja dado o meu povo: este é o meu desejo.",
+   "texto": "A rainha Ester respondeu: “Se tenho o seu favor, ó rei, e se lhe parecer bem, que me seja dada a minha vida, como meu pedido, e a do meu povo, como meu desejo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 4,
-   "texto": "Porque fomos vendidos, eu e o meu povo, para sermos destruídos, mortos e exterminados. Se tivéssemos sido vendidos como escravos e escravas, eu ficaria calada, porque essa aflição não justificaria causar prejuízo ao rei”.",
+   "texto": "Eu e o meu povo fomos vendidos para sermos destruídos, mortos e exterminados. Se tivéssemos sido vendidos como escravos e escravas, eu ficaria calada, porque essa aflição não justificaria causar prejuízo ao rei”.",
    "notas": [
     "Hebraico incerto. Outros entendem: mas o inimigo não pode compensar o prejuízo do rei."
    ],
@@ -810,28 +810,28 @@
   {
    "capitulo": 7,
    "versiculo": 5,
-   "texto": "O rei Assuero perguntou à rainha Ester: “Quem é ele? Onde está esse que se atreveu a fazer isso?”.",
+   "texto": "O rei Assuero perguntou à rainha Ester: “Quem é ele? Onde está esse que se atreveu a fazer isso?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 6,
-   "texto": "Ester respondeu: “Um adversário, um inimigo: este malvado Hamã!”. E Hamã ficou apavorado diante do rei e da rainha.",
+   "texto": "“O adversário e inimigo é este malvado Hamã!”, respondeu Ester. E Hamã ficou apavorado diante do rei e da rainha.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 7,
-   "texto": "O rei, no seu furor, se levantou do banquete de vinho e foi para o jardim do palácio. Hamã ficou ali para pedir à rainha Ester pela própria vida, porque viu que o rei já tinha decidido o mal contra ele.",
+   "texto": "O rei, no seu furor, se levantou do banquete de vinho e foi para o jardim do palácio. Hamã ficou ali para suplicar à rainha Ester pela própria vida, porque viu que o rei já tinha decidido o mal contra ele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 8,
-   "texto": "Quando o rei voltou do jardim do palácio para a sala do banquete de vinho, Hamã estava caído sobre o divã em que Ester se reclinava. O rei disse: “Será que ele quer até violentar a rainha, comigo em casa?”. Mal a palavra saiu da boca do rei, cobriram o rosto de Hamã.",
+   "texto": "Quando o rei voltou do jardim para a sala do banquete, Hamã estava caído sobre o divã em que Ester se reclinava. “Será que ele quer até violentar a rainha, comigo em casa?”, disse o rei. Mal a palavra saiu da sua boca, cobriram o rosto de Hamã.",
    "notas": [
     "Nos banquetes, as pessoas comiam e bebiam reclinadas em divãs."
    ],
@@ -840,7 +840,7 @@
   {
    "capitulo": 7,
    "versiculo": 9,
-   "texto": "Harbona, um dos eunucos a serviço do rei, disse: “Há também a forca que Hamã fez para Mordecai, aquele que falou para o bem do rei. Ela está em pé na casa de Hamã e tem cinquenta côvados de altura”. O rei disse: “Enforquem-no nela!”",
+   "texto": "Harbona, um dos eunucos a serviço do rei, disse: “Na casa de Hamã está também a forca de cinquenta côvados de altura que ele fez para Mordecai, aquele que falou para o bem do rei”. “Enforquem-no nela!”, disse o rei.",
    "notas": [],
    "referencias": []
   },
@@ -854,7 +854,7 @@
   {
    "capitulo": 8,
    "versiculo": 1,
-   "texto": "Naquele dia, o rei Assuero deu à rainha Ester a casa de Hamã, inimigo dos judeus. E Mordecai foi à presença do rei, porque Ester tinha contado o que ele era dela.",
+   "texto": "Naquele dia, o rei Assuero deu à rainha Ester a casa de Hamã, inimigo dos judeus. E Mordecai foi à presença do rei, porque Ester tinha contado qual era o parentesco entre eles.",
    "notas": [
     "Isto é, também os seus bens."
    ],
@@ -870,49 +870,49 @@
   {
    "capitulo": 8,
    "versiculo": 3,
-   "texto": "Ester falou de novo diante do rei. Caiu aos pés dele, chorou e lhe suplicou que afastasse a maldade de Hamã, o agagita, e o plano que ele tinha tramado contra os judeus.",
+   "texto": "Ester voltou a falar diante do rei. Caiu aos pés dele, chorou e lhe suplicou que afastasse a maldade de Hamã, o agagita, e o plano que ele tinha tramado contra os judeus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 4,
-   "texto": "O rei estendeu a Ester o cetro de ouro, e Ester se levantou, ficou em pé diante do rei",
+   "texto": "O rei lhe estendeu o cetro de ouro, e ela se levantou, ficou em pé diante dele",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 5,
-   "texto": "e disse: “Se parecer bem ao rei, se tenho o favor dele, se a proposta for justa diante do rei e se eu lhe agrado, que se escreva para revogar as cartas, o plano de Hamã, filho de Hamedata, o agagita, que ele escreveu para exterminar os judeus de todas as províncias do rei.",
+   "texto": "e disse: “Se parecer bem ao rei, se tenho o seu favor, se a proposta lhe parecer justa e se eu lhe agrado, que se escreva para revogar as cartas com o plano de Hamã, filho de Hamedata, o agagita, que ele escreveu para exterminar os judeus de todas as províncias do rei.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 6,
-   "texto": "Porque como eu poderia ver o mal que atingirá o meu povo? E como poderia ver o extermínio da minha parentela?”.",
+   "texto": "Como eu poderia ver o mal que atingirá o meu povo? Como poderia ver o extermínio da minha parentela?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 7,
-   "texto": "O rei Assuero disse à rainha Ester e ao judeu Mordecai: “Vejam, dei a Ester a casa de Hamã, e o enforcaram na forca, porque ele estendeu a mão contra os judeus.",
+   "texto": "O rei Assuero disse à rainha Ester e ao judeu Mordecai: “Vejam, dei a Ester a casa de Hamã, e ele foi enforcado, porque estendeu a mão contra os judeus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 8,
-   "texto": "E vocês, escrevam em nome do rei, a respeito dos judeus, o que lhes parecer bem e selem com o anel do rei. Porque um documento escrito em nome do rei e selado com o anel do rei não pode ser revogado”.",
+   "texto": "Agora escrevam vocês em nome do rei, a respeito dos judeus, o que lhes parecer bem e selem com o anel real, porque um documento escrito em nome do rei e selado com o seu anel não pode ser revogado”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 9,
-   "texto": "Os escrivães do rei foram chamados naquele momento, no dia vinte e três do terceiro mês, o mês de sivã. Escreveu-se tudo o que Mordecai ordenou aos judeus, aos sátrapas, aos governadores e aos chefes das províncias, da Índia até Cuxe, cento e vinte e sete províncias: a cada província na sua escrita e a cada povo na sua língua, e também aos judeus na sua escrita e na sua língua.",
+   "texto": "Naquele momento, no dia vinte e três do terceiro mês, o mês de sivã, os escrivães do rei foram chamados, e se escreveu tudo o que Mordecai ordenou aos judeus, aos sátrapas, aos governadores e aos chefes das cento e vinte e sete províncias, da Índia até Cuxe, a cada província na sua escrita e a cada povo na sua língua, e também aos judeus na sua escrita e na sua língua.",
    "notas": [
     "Entre maio e junho."
    ],
@@ -921,7 +921,7 @@
   {
    "capitulo": 8,
    "versiculo": 10,
-   "texto": "Mordecai escreveu em nome do rei Assuero, selou com o anel do rei e enviou as cartas por mensageiros a cavalo, montados em animais velozes do serviço real, filhos de éguas de raça.",
+   "texto": "Mordecai escreveu em nome do rei Assuero, selou as cartas com o anel real e as enviou por mensageiros a cavalo, montados em animais velozes do serviço do rei, filhos de éguas de raça.",
    "notas": [
     "O sentido exato das palavras sobre estes cavalos é incerto."
    ],
@@ -939,14 +939,14 @@
   {
    "capitulo": 8,
    "versiculo": 12,
-   "texto": "num só dia, em todas as províncias do rei Assuero: o dia treze do décimo segundo mês, o mês de adar.",
+   "texto": "num só dia, em todas as províncias do rei Assuero, o dia treze do décimo segundo mês, o mês de adar.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 13,
-   "texto": "Uma cópia do documento devia ser publicada como decreto em cada província, à vista de todos os povos, para que os judeus estivessem prontos para aquele dia, para se vingar dos seus inimigos.",
+   "texto": "Uma cópia do documento devia ser publicada como decreto em cada província, à vista de todos os povos, para que os judeus estivessem prontos para aquele dia e se vingassem dos seus inimigos.",
    "notas": [],
    "referencias": []
   },
@@ -974,7 +974,7 @@
   {
    "capitulo": 8,
    "versiculo": 17,
-   "texto": "Em cada província e em cada cidade, em todo lugar aonde chegavam a ordem do rei e o seu decreto, houve alegria e júbilo para os judeus, banquete e dia de festa. E muitos dos povos da terra se declaravam judeus, porque tinha caído sobre eles medo dos judeus.",
+   "texto": "Em cada província e em cada cidade, em todo lugar aonde chegavam a ordem do rei e o seu decreto, houve alegria e júbilo entre os judeus, com banquete e festa. E muitos dos povos da terra se declaravam judeus, porque o medo dos judeus tinha caído sobre eles.",
    "notas": [
     "Ou: se tornavam judeus"
    ],
@@ -983,28 +983,28 @@
   {
    "capitulo": 9,
    "versiculo": 1,
-   "texto": "No décimo segundo mês, o mês de adar, no dia treze, deviam ser cumpridos a ordem do rei e o seu decreto. Nesse dia, os inimigos dos judeus esperavam dominá-los, mas aconteceu o contrário: foram os judeus que dominaram os que os odiavam.",
+   "texto": "No dia treze do décimo segundo mês, o mês de adar, deviam ser cumpridos a ordem do rei e o seu decreto. Nesse dia, os inimigos dos judeus esperavam dominá-los, mas aconteceu o contrário, e foram os judeus que dominaram os que os odiavam.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 2,
-   "texto": "Os judeus se reuniram nas suas cidades, em todas as províncias do rei Assuero, para estender a mão contra os que procuravam o seu mal. Ninguém pôde resistir a eles, porque tinha caído sobre todos os povos medo dos judeus.",
+   "texto": "Os judeus se reuniram nas suas cidades, em todas as províncias do rei Assuero, para estender a mão contra os que procuravam o seu mal. Ninguém pôde lhes resistir, porque o medo deles tinha caído sobre todos os povos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 3,
-   "texto": "E todos os chefes das províncias, os sátrapas, os governadores e os administradores do rei apoiavam os judeus, porque tinha caído sobre eles medo de Mordecai.",
+   "texto": "E todos os chefes das províncias, os sátrapas, os governadores e os administradores do rei apoiavam os judeus, porque o medo de Mordecai tinha caído sobre eles.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 4,
-   "texto": "Pois Mordecai era grande no palácio do rei, e a sua fama corria por todas as províncias, porque esse homem, Mordecai, se tornava cada vez maior.",
+   "texto": "Mordecai era grande no palácio do rei, a sua fama corria por todas as províncias, e ele se tornava cada vez maior.",
    "notas": [],
    "referencias": []
   },
@@ -1053,35 +1053,35 @@
   {
    "capitulo": 9,
    "versiculo": 11,
-   "texto": "Naquele dia, o número dos que foram mortos na cidadela de Susã chegou ao rei.",
+   "texto": "Naquele dia, o rei foi informado do número dos que tinham sido mortos na cidadela de Susã",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 12,
-   "texto": "O rei disse à rainha Ester: “Na cidadela de Susã, os judeus mataram e exterminaram quinhentos homens e os dez filhos de Hamã. O que terão feito nas outras províncias do rei? Qual é o seu pedido? Ele lhe será dado. E qual é ainda o seu desejo? Será feito”.",
+   "texto": "e disse à rainha Ester: “Na cidadela de Susã, os judeus mataram e exterminaram quinhentos homens e os dez filhos de Hamã. O que terão feito nas outras províncias do rei? Qual é o seu pedido? Ele lhe será dado. E qual é ainda o seu desejo? Será feito”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 13,
-   "texto": "Ester respondeu: “Se parecer bem ao rei, que se conceda aos judeus que estão em Susã fazer também amanhã conforme o decreto de hoje. E que os dez filhos de Hamã sejam pendurados na forca”.",
+   "texto": "Ester respondeu: “Se parecer bem ao rei, que os judeus de Susã possam fazer também amanhã conforme o decreto de hoje. E que os dez filhos de Hamã sejam pendurados na forca”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 14,
-   "texto": "O rei mandou que assim se fizesse. O decreto foi publicado em Susã, e penduraram os dez filhos de Hamã.",
+   "texto": "O rei mandou que assim se fizesse. O decreto foi publicado em Susã, e os dez filhos de Hamã foram pendurados.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 15,
-   "texto": "Os judeus que estavam em Susã se reuniram também no dia catorze do mês de adar e mataram em Susã trezentos homens. Mas não estenderam a mão para o saque.",
+   "texto": "Os judeus de Susã se reuniram também no dia catorze do mês de adar e mataram ali trezentos homens. Mas não estenderam a mão para o saque.",
    "notas": [],
    "referencias": []
   },
@@ -1102,14 +1102,14 @@
   {
    "capitulo": 9,
    "versiculo": 18,
-   "texto": "Mas os judeus que estavam em Susã se reuniram nos dias treze e catorze. No dia quinze, descansaram e fizeram dele um dia de banquete e de alegria.",
+   "texto": "Já os judeus de Susã, que se reuniram nos dias treze e catorze, descansaram no dia quinze e fizeram dele um dia de banquete e de alegria.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 19,
-   "texto": "Por isso, os judeus das aldeias, que moram em povoados sem muralhas, fazem do dia catorze do mês de adar um dia de alegria, de banquete e de festa, em que trocam porções de comida.",
+   "texto": "Por isso, os judeus das aldeias, que moram em povoados sem muralhas, celebram o dia catorze do mês de adar com alegria, banquete e festa, e trocam porções de comida.",
    "notas": [],
    "referencias": []
   },
@@ -1123,28 +1123,28 @@
   {
    "capitulo": 9,
    "versiculo": 21,
-   "texto": "para estabelecer que todos os anos eles celebrassem o dia catorze e o dia quinze do mês de adar,",
+   "texto": "para estabelecer que todos os anos eles celebrassem os dias catorze e quinze do mês de adar,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 22,
-   "texto": "como os dias em que os judeus tiveram descanso dos seus inimigos e o mês que para eles se transformou de tristeza em alegria e de luto em dia de festa. Deviam fazer deles dias de banquete e de alegria, de trocar porções de comida e de dar presentes aos pobres.",
+   "texto": "como os dias em que os judeus tiveram descanso dos seus inimigos, no mês que para eles se transformou de tristeza em alegria e de luto em festa. Deviam ser dias de banquete e de alegria, de trocar porções de comida e de dar presentes aos pobres.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 23,
-   "texto": "Os judeus aceitaram o que tinham começado a fazer e o que Mordecai lhes tinha escrito.",
+   "texto": "Eles aceitaram o que já tinham começado a fazer e o que Mordecai lhes tinha escrito,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 24,
-   "texto": "Porque Hamã, filho de Hamedata, o agagita, inimigo de todos os judeus, tinha tramado exterminar os judeus e tinha lançado o pur, isto é, a sorte, para esmagá-los e exterminá-los.",
+   "texto": "porque Hamã, filho de Hamedata, o agagita, inimigo de todos os judeus, tinha tramado o extermínio deles e lançado o pur, isto é, a sorte, para esmagá-los e acabar com eles.",
    "notas": [
     "O verbo hebraico, hamam, lembra o nome de Hamã."
    ],
@@ -1153,7 +1153,7 @@
   {
    "capitulo": 9,
    "versiculo": 25,
-   "texto": "Mas, quando Ester chegou à presença do rei, ele ordenou por carta que o plano mau que Hamã tinha tramado contra os judeus voltasse sobre a cabeça dele, e que ele e os seus filhos fossem pendurados na forca.",
+   "texto": "Mas, quando Ester chegou à presença do rei, ele ordenou por carta que voltasse sobre a cabeça de Hamã o plano mau que ele tinha tramado contra os judeus, e que ele e os seus filhos fossem pendurados na forca.",
    "notas": [
     "Hebr.: ela. Outros entendem: quando isso, isto é, o plano."
    ],
@@ -1162,7 +1162,7 @@
   {
    "capitulo": 9,
    "versiculo": 26,
-   "texto": "Por isso, esses dias foram chamados de Purim, do nome pur. Por causa de todas as palavras daquela carta, do que tinham visto a esse respeito e do que lhes tinha acontecido,",
+   "texto": "É por isso que esses dias foram chamados de Purim, do nome pur. Por causa de tudo o que dizia aquela carta, do que tinham visto a esse respeito e do que lhes tinha acontecido,",
    "notas": [],
    "referencias": []
   },
@@ -1227,7 +1227,7 @@
   {
    "capitulo": 10,
    "versiculo": 3,
-   "texto": "Porque o judeu Mordecai era o segundo depois do rei Assuero, grande entre os judeus e querido pela multidão dos seus irmãos. Ele buscava o bem do seu povo e falava de paz a toda a sua gente.",
+   "texto": "O judeu Mordecai era o segundo depois do rei Assuero, grande entre os judeus e querido pela multidão dos seus irmãos. Ele buscava o bem do seu povo e falava de paz a toda a sua gente.",
    "notas": [
     "Hebr.: descendência. Pode ser a de Mordecai ou a do povo."
    ],

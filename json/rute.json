@@ -1,6 +1,6 @@
 {
  "traducao": "Tradução Pública",
- "versao": "0.2",
+ "versao": "0.3",
  "licenca": "CC0 1.0",
  "idioma": "pt-BR",
  "livro": "Rute",
@@ -9,7 +9,7 @@
   {
    "capitulo": 1,
    "versiculo": 1,
-   "texto": "Na época em que os juízes governavam, houve fome na terra. E um homem de Belém de Judá foi viver como estrangeiro nos campos de Moabe, ele, a mulher e os dois filhos.",
+   "texto": "Na época em que os juízes governavam, houve fome na terra, e um homem de Belém de Judá foi viver como estrangeiro nos campos de Moabe com a mulher e os dois filhos.",
    "notas": [
     "Líderes que governaram Israel antes dos reis."
    ],
@@ -18,7 +18,7 @@
   {
    "capitulo": 1,
    "versiculo": 2,
-   "texto": "O homem se chamava Elimeleque; a mulher, Noemi; e os dois filhos, Malom e Quiliom. Eram efrateus, de Belém de Judá. Chegaram aos campos de Moabe e ficaram ali.",
+   "texto": "Ele se chamava Elimeleque; a mulher, Noemi; e os filhos, Malom e Quiliom. Eram efrateus, de Belém de Judá. Chegaram aos campos de Moabe e ficaram ali.",
    "notas": [],
    "referencias": []
   },
@@ -32,42 +32,42 @@
   {
    "capitulo": 1,
    "versiculo": 4,
-   "texto": "Eles se casaram com mulheres moabitas: uma se chamava Orfa, e a outra, Rute. Moraram ali uns dez anos.",
+   "texto": "Eles se casaram com mulheres moabitas, uma chamada Orfa e a outra, Rute, e moraram ali uns dez anos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 5,
-   "texto": "Morreram também os dois, Malom e Quiliom, e a mulher ficou sem os dois filhos e sem o marido.",
+   "texto": "Morreram também Malom e Quiliom, e Noemi ficou sem os dois filhos e sem o marido.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 6,
-   "texto": "Noemi se levantou com as noras para voltar dos campos de Moabe, porque tinha ouvido dizer ali que o SENHOR havia cuidado do seu povo e lhe dado pão.",
+   "texto": "Noemi se levantou com as noras para voltar dos campos de Moabe, porque ali tinha ouvido dizer que o SENHOR havia cuidado do seu povo e lhe dado pão.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 7,
-   "texto": "Saiu do lugar onde estava, e as duas noras com ela, e seguiram pelo caminho, para voltar à terra de Judá.",
+   "texto": "Saiu com as duas noras do lugar onde estava, e seguiram pelo caminho de volta para a terra de Judá.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 8,
-   "texto": "Noemi disse às duas noras: “Vão, voltem cada uma para a casa da sua mãe. Que o SENHOR trate vocês com amor leal, como vocês trataram os mortos e a mim.",
+   "texto": "Noemi disse às noras: “Vão, voltem cada uma para a casa da sua mãe. Que o SENHOR trate vocês com amor leal, como vocês trataram os mortos e a mim.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 9,
-   "texto": "Que o SENHOR conceda que vocês encontrem descanso, cada uma na casa de um marido”. E as beijou. Elas choraram alto",
+   "texto": "Que o SENHOR conceda a cada uma de vocês encontrar descanso na casa de um marido”. Então as beijou. Elas choraram alto",
    "notas": [
     "A segurança de um lar. A ideia volta em 3:1."
    ],
@@ -76,28 +76,28 @@
   {
    "capitulo": 1,
    "versiculo": 10,
-   "texto": "e lhe disseram: “É com a senhora que vamos voltar, para o seu povo”.",
+   "texto": "e lhe disseram: “Não, nós vamos voltar com a senhora para o seu povo”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 11,
-   "texto": "Noemi respondeu: “Voltem, minhas filhas. Por que vocês iriam comigo? Por acaso ainda tenho no ventre filhos que possam ser maridos de vocês?",
+   "texto": "Noemi respondeu: “Voltem, minhas filhas. Por que vocês iriam comigo? Por acaso ainda tenho no ventre filhos que possam ser seus maridos?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 12,
-   "texto": "Voltem, minhas filhas, vão, porque estou velha demais para ter marido. Mesmo que eu dissesse que tenho esperança, que esta noite eu tivesse um marido e desse à luz filhos,",
+   "texto": "Voltem, minhas filhas, vão! Estou velha demais para ter marido. Mesmo que eu dissesse que tenho esperança, e até tivesse um marido esta noite e desse à luz filhos,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 13,
-   "texto": "vocês esperariam até eles crescerem? Por causa deles, ficariam presas, sem se casar? Não, minhas filhas! A minha amargura é muito maior que a de vocês, porque a mão do SENHOR se levantou contra mim”.",
+   "texto": "vocês esperariam até eles crescerem? Ficariam presas por causa deles, sem se casar? Não, minhas filhas! A minha amargura é muito maior que a de vocês, porque a mão do SENHOR se levantou contra mim”.",
    "notas": [
     "Ou: Por causa de vocês, a minha amargura é muito grande"
    ],
@@ -113,21 +113,21 @@
   {
    "capitulo": 1,
    "versiculo": 15,
-   "texto": "Noemi disse: “Veja, a sua cunhada voltou para o povo dela e para os deuses dela. Volte, siga a sua cunhada”.",
+   "texto": "Noemi disse: “Veja, a sua cunhada voltou para o povo e para os deuses dela. Volte, vá atrás dela”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 16,
-   "texto": "Mas Rute respondeu: “Não insista comigo para que eu a deixe e volte atrás. Porque aonde a senhora for, eu irei, e onde a senhora dormir, eu dormirei. O seu povo é o meu povo, e o seu Deus é o meu Deus.",
+   "texto": "Mas Rute respondeu: “Não insista comigo para que eu a deixe e volte. Aonde a senhora for, eu irei, e onde a senhora dormir, eu dormirei. O seu povo é o meu povo, e o seu Deus é o meu Deus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 17,
-   "texto": "Onde a senhora morrer, eu morrerei, e ali serei enterrada. Que o SENHOR me castigue, e com todo o rigor, se alguma coisa, a não ser a morte, me separar da senhora!”.",
+   "texto": "Onde a senhora morrer, eu morrerei, e ali serei enterrada. Que o SENHOR me castigue com todo o rigor se alguma coisa, a não ser a morte, me separar da senhora!”",
    "notas": [
     "Hebr.: assim me faça o SENHOR, e ainda mais, fórmula de juramento."
    ],
@@ -143,14 +143,14 @@
   {
    "capitulo": 1,
    "versiculo": 19,
-   "texto": "As duas seguiram até Belém. Quando chegaram, a cidade toda se agitou por causa delas, e as mulheres diziam: “Esta é Noemi?”.",
+   "texto": "As duas seguiram até Belém. Quando chegaram, a cidade toda se agitou por causa delas, e as mulheres diziam: “Esta é Noemi?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 20,
-   "texto": "Ela lhes respondeu: “Não me chamem de Noemi; chamem-me de Mara, porque o Todo-Poderoso me causou grande amargura.",
+   "texto": "“Não me chamem de Noemi”, respondeu ela, “mas de Mara, porque foi grande a amargura que o Todo-Poderoso me causou.",
    "notas": [
     "Noemi lembra “agradável”; Mara quer dizer “amarga”.",
     "Hebr.: Shaddai, nome antigo de Deus, de sentido incerto."
@@ -160,7 +160,7 @@
   {
    "capitulo": 1,
    "versiculo": 21,
-   "texto": "Eu parti cheia, mas o SENHOR me fez voltar vazia. Por que me chamam de Noemi, se o SENHOR testemunhou contra mim e o Todo-Poderoso me fez mal?”.",
+   "texto": "Eu parti cheia, mas o SENHOR me fez voltar vazia. Por que me chamam de Noemi, se o SENHOR testemunhou contra mim e o Todo-Poderoso me fez mal?”",
    "notas": [
     "Ou: me humilhou"
    ],
@@ -169,14 +169,14 @@
   {
    "capitulo": 1,
    "versiculo": 22,
-   "texto": "Assim voltou Noemi, e com ela a nora, Rute, a moabita, que voltou dos campos de Moabe. Elas chegaram a Belém no começo da colheita da cevada.",
+   "texto": "Assim voltou Noemi, e com ela voltou dos campos de Moabe a nora, Rute, a moabita. Elas chegaram a Belém no começo da colheita da cevada.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 1,
-   "texto": "Noemi tinha um parente por parte do marido, um homem de grande valor, do clã de Elimeleque. O nome dele era Boaz.",
+   "texto": "Noemi tinha um parente por parte do marido, um homem de grande valor, do clã de Elimeleque, chamado Boaz.",
    "notas": [
     "A expressão indica também riqueza e influência. Em 3:11, uma parecida se aplica a Rute."
    ],
@@ -185,7 +185,7 @@
   {
    "capitulo": 2,
    "versiculo": 2,
-   "texto": "Rute, a moabita, disse a Noemi: “Deixe-me ir ao campo catar espigas atrás de alguém que me mostre favor”. Noemi respondeu: “Vá, minha filha”.",
+   "texto": "Rute, a moabita, disse a Noemi: “Deixe-me ir ao campo catar espigas atrás de alguém que me mostre favor”. “Vá, minha filha”, respondeu Noemi.",
    "notas": [
     "A lei mandava deixar para os pobres e os estrangeiros o que sobrava da colheita. Ver Levítico 23:22."
    ],
@@ -194,35 +194,35 @@
   {
    "capitulo": 2,
    "versiculo": 3,
-   "texto": "Rute foi, entrou no campo e catou espigas atrás dos ceifeiros. Por acaso, foi parar no pedaço de campo de Boaz, que era do clã de Elimeleque.",
+   "texto": "Rute foi e catou espigas no campo, atrás dos ceifeiros. Por acaso, foi parar na parte que pertencia a Boaz, do clã de Elimeleque.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 4,
-   "texto": "Nisso, Boaz chegou de Belém e disse aos ceifeiros: “Que o SENHOR esteja com vocês!”. Eles responderam: “Que o SENHOR o abençoe!”.",
+   "texto": "Nisso, Boaz chegou de Belém e disse aos ceifeiros: “Que o SENHOR esteja com vocês!” Eles responderam: “Que o SENHOR o abençoe!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 5,
-   "texto": "Boaz perguntou ao rapaz encarregado dos ceifeiros: “De quem é essa moça?”.",
+   "texto": "Boaz perguntou ao rapaz encarregado dos ceifeiros: “De quem é essa moça?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 6,
-   "texto": "O rapaz encarregado dos ceifeiros respondeu: “É uma moça moabita, a que voltou com Noemi dos campos de Moabe.",
+   "texto": "O rapaz respondeu: “É a moça moabita que voltou com Noemi dos campos de Moabe.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 7,
-   "texto": "Ela disse: ‘Deixe-me catar e juntar espigas entre os feixes, atrás dos ceifeiros’. Ela veio e está aqui desde cedo até agora; só se sentou um pouco no abrigo”.",
+   "texto": "Ela pediu: ‘Deixe-me catar e juntar espigas entre os feixes, atrás dos ceifeiros’. Veio e está aqui desde cedo até agora. Só se sentou um pouco no abrigo”.",
    "notas": [
     "Hebraico incerto no fim do versículo. Ao pé da letra, na casa."
    ],
@@ -240,14 +240,14 @@
   {
    "capitulo": 2,
    "versiculo": 9,
-   "texto": "Preste atenção no campo em que os rapazes estiverem colhendo e vá atrás das moças. Já dei ordem aos rapazes para que não toquem em você. Quando tiver sede, vá até os jarros e beba da água que os rapazes tirarem”.",
+   "texto": "Preste atenção no campo em que estiverem colhendo e vá atrás delas. Já dei ordem aos rapazes para que não toquem em você. Quando tiver sede, vá até os jarros e beba da água que eles tirarem”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 10,
-   "texto": "Rute se prostrou com o rosto em terra e lhe disse: “Por que o senhor me mostra favor e repara em mim, se eu sou uma estrangeira?”.",
+   "texto": "Rute se prostrou com o rosto em terra e lhe perguntou: “Por que o senhor me mostra favor e repara em mim, se eu sou uma estrangeira?”",
    "notas": [
     "Em hebraico, reparar e estrangeira têm som parecido."
    ],
@@ -256,14 +256,14 @@
   {
    "capitulo": 2,
    "versiculo": 11,
-   "texto": "Boaz respondeu: “Contaram-me tudo o que você fez pela sua sogra depois da morte do seu marido: como deixou o seu pai, a sua mãe e a terra em que nasceu e foi para um povo que antes não conhecia.",
+   "texto": "Boaz respondeu: “Contaram-me tudo o que você fez pela sua sogra desde a morte do seu marido, e que deixou pai, mãe e a terra em que nasceu para ir a um povo que antes não conhecia.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 12,
-   "texto": "Que o SENHOR lhe retribua o que você fez, e que seja completa a sua recompensa da parte do SENHOR, o Deus de Israel, sob cujas asas você veio buscar refúgio”.",
+   "texto": "Que o SENHOR, o Deus de Israel, sob cujas asas você veio buscar refúgio, lhe retribua o que você fez e lhe dê uma recompensa completa”.",
    "notas": [],
    "referencias": []
   },
@@ -277,28 +277,28 @@
   {
    "capitulo": 2,
    "versiculo": 14,
-   "texto": "Na hora de comer, Boaz lhe disse: “Venha cá, coma do pão e molhe o seu bocado no vinagre”. Ela se sentou ao lado dos ceifeiros, e ele lhe ofereceu grãos torrados. Ela comeu, ficou satisfeita, e ainda sobrou.",
+   "texto": "Na hora de comer, Boaz lhe disse: “Venha cá, coma do pão e molhe o seu bocado no vinagre”. Ela se sentou ao lado dos ceifeiros, e ele lhe ofereceu grãos torrados. Rute comeu até ficar satisfeita, e ainda sobrou.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 15,
-   "texto": "Quando ela se levantou para catar espigas, Boaz deu esta ordem aos seus rapazes: “Deixem que ela cate até entre os feixes e não a humilhem.",
+   "texto": "Quando ela se levantou para catar espigas, Boaz ordenou aos seus rapazes: “Deixem que ela cate até entre os feixes e não a humilhem.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 16,
-   "texto": "Até puxem dos molhos algumas espigas para ela e deixem ali, para que ela as cate. E não a repreendam”.",
+   "texto": "Tirem até algumas espigas dos molhos e deixem para ela catar. E não a repreendam”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 17,
-   "texto": "Rute catou espigas no campo até o anoitecer. Depois debulhou o que tinha catado, e deu cerca de um efa de cevada.",
+   "texto": "Rute catou espigas no campo até o anoitecer. Depois debulhou o que tinha juntado, e deu cerca de um efa de cevada.",
    "notas": [
     "Mais ou menos 22 litros."
    ],
@@ -307,21 +307,21 @@
   {
    "capitulo": 2,
    "versiculo": 18,
-   "texto": "Carregou tudo e foi para a cidade, e a sogra viu o que ela tinha catado. Rute tirou o que havia sobrado da sua refeição e deu à sogra.",
+   "texto": "Carregou tudo para a cidade, e a sogra viu o que ela tinha catado. Rute tirou também o que havia sobrado da sua refeição e lhe deu.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 19,
-   "texto": "A sogra lhe perguntou: “Onde você catou espigas hoje? Onde trabalhou? Bendito seja quem reparou em você!”. Rute contou à sogra com quem tinha trabalhado: “O nome do homem com quem trabalhei hoje é Boaz”.",
+   "texto": "“Onde você catou espigas hoje?”, perguntou a sogra. “Onde trabalhou? Bendito seja quem reparou em você!” Rute lhe contou com quem tinha trabalhado: “O homem com quem trabalhei hoje se chama Boaz”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 20,
-   "texto": "Noemi disse à nora: “Bendito seja ele pelo SENHOR, que não deixou de mostrar o seu amor leal aos vivos e aos mortos!”. E acrescentou: “Esse homem é nosso parente próximo; é um dos nossos resgatadores”.",
+   "texto": "Noemi disse à nora: “Bendito seja ele pelo SENHOR, que não deixou de mostrar o seu amor leal aos vivos e aos mortos!” E acrescentou: “Esse homem é nosso parente próximo, um dos nossos resgatadores”.",
    "notas": [
     "No hebraico, o amor leal pode ser do SENHOR ou de Boaz.",
     "O resgatador era o parente próximo que devia socorrer a família, por exemplo comprando de volta a terra vendida. Ver Levítico 25:25."
@@ -331,35 +331,35 @@
   {
    "capitulo": 2,
    "versiculo": 21,
-   "texto": "Rute, a moabita, disse: “Ele até me falou: ‘Fique junto dos meus rapazes até eles terminarem toda a minha colheita’”.",
+   "texto": "Rute, a moabita, disse: “Ele até me disse que ficasse junto dos rapazes dele até terminarem toda a colheita”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 22,
-   "texto": "Noemi disse a Rute, sua nora: “É bom, minha filha, que você saia com as moças dele, para que não a maltratem em outro campo”.",
+   "texto": "“É bom, minha filha, que você saia com as moças dele”, disse Noemi à nora, “para que não a maltratem em outro campo”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 23,
-   "texto": "Assim Rute ficou junto das moças de Boaz, catando espigas, até o fim da colheita da cevada e da colheita do trigo. E morava com a sogra.",
+   "texto": "Assim Rute ficou junto das moças de Boaz, catando espigas, até o fim das colheitas da cevada e do trigo. E morava com a sogra.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 1,
-   "texto": "Noemi, a sogra, disse a Rute: “Minha filha, não devo procurar para você um descanso, para que você viva bem?",
+   "texto": "Noemi, a sogra, disse a Rute: “Minha filha, não devo procurar para você um descanso em que viva bem?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 2,
-   "texto": "Agora, Boaz, com cujas moças você esteve, não é nosso parente? Veja, esta noite ele vai limpar a cevada na eira.",
+   "texto": "Ora, Boaz não é nosso parente? Foi com as moças dele que você esteve. Esta noite ele vai limpar a cevada na eira.",
    "notas": [
     "Terreno aberto e plano onde se separava o grão da palha."
    ],
@@ -368,14 +368,14 @@
   {
    "capitulo": 3,
    "versiculo": 3,
-   "texto": "Tome banho, passe óleo no corpo, vista a sua roupa e desça à eira. Mas não deixe o homem perceber você até ele acabar de comer e beber.",
+   "texto": "Tome banho, passe óleo no corpo, vista a sua roupa e desça à eira, mas não deixe o homem perceber você até ele acabar de comer e beber.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 4,
-   "texto": "Quando ele se deitar, veja bem o lugar. Então vá, descubra os pés dele e se deite. Ele lhe dirá o que fazer”.",
+   "texto": "Quando ele se deitar, repare no lugar. Depois vá, descubra os pés dele e se deite. Ele lhe dirá o que fazer”.",
    "notas": [
     "Hebr.: o lugar dos pés."
    ],
@@ -384,7 +384,7 @@
   {
    "capitulo": 3,
    "versiculo": 5,
-   "texto": "Rute respondeu: “Farei tudo o que a senhora me diz”.",
+   "texto": "“Farei tudo o que a senhora me diz”, respondeu Rute.",
    "notas": [],
    "referencias": []
   },
@@ -398,7 +398,7 @@
   {
    "capitulo": 3,
    "versiculo": 7,
-   "texto": "Boaz comeu e bebeu, ficou de coração alegre e foi se deitar ao lado do monte de grãos. Ela chegou em silêncio, descobriu os pés dele e se deitou.",
+   "texto": "Boaz comeu, bebeu e, de coração alegre, foi se deitar ao lado do monte de grãos. Rute chegou em silêncio, descobriu os pés dele e se deitou.",
    "notas": [],
    "referencias": []
   },
@@ -424,7 +424,7 @@
   {
    "capitulo": 3,
    "versiculo": 10,
-   "texto": "Ele disse: “Bendita seja você pelo SENHOR, minha filha! Este seu último gesto de amor leal é ainda melhor que o primeiro, pois você não foi atrás dos jovens, pobres ou ricos.",
+   "texto": "“Bendita seja você pelo SENHOR, minha filha!”, disse ele. “Este seu último gesto de amor leal é ainda melhor que o primeiro, pois você não foi atrás dos jovens, pobres ou ricos.",
    "notas": [],
    "referencias": []
   },
@@ -440,28 +440,28 @@
   {
    "capitulo": 3,
    "versiculo": 12,
-   "texto": "É verdade que eu sou resgatador, mas há um resgatador mais próximo do que eu.",
+   "texto": "É verdade que sou resgatador, mas há outro mais próximo do que eu.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 13,
-   "texto": "Durma aqui esta noite. De manhã, se ele a resgatar, muito bem, que resgate. Mas, se não quiser resgatá-la, eu mesmo a resgatarei, tão certo como o SENHOR vive! Fique deitada até de manhã”.",
+   "texto": "Durma aqui esta noite. De manhã, se ele a resgatar, muito bem, que resgate. Mas, se não quiser, eu mesmo a resgatarei, tão certo como o SENHOR vive! Fique deitada até de manhã”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 14,
-   "texto": "Ela ficou deitada aos pés dele até de manhã e se levantou antes de clarear o bastante para uma pessoa reconhecer a outra. Ele disse: “Que ninguém saiba que a mulher veio à eira”.",
+   "texto": "Ela ficou deitada aos pés dele até de manhã e se levantou antes que uma pessoa pudesse reconhecer a outra. Boaz disse: “Que ninguém saiba que a mulher veio à eira”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 15,
-   "texto": "Disse também: “Estenda o xale que você está usando e segure firme”. Ela segurou, e ele mediu seis medidas de cevada e as pôs sobre ela. Depois ele foi para a cidade.",
+   "texto": "Disse também: “Estenda o xale que está usando e segure firme”. Ela segurou, e ele mediu seis medidas de cevada e as pôs sobre ela. Depois ele foi para a cidade.",
    "notas": [
     "O hebraico não diz qual era a medida.",
     "Alguns manuscritos hebraicos e traduções antigas: ela foi para a cidade."
@@ -471,7 +471,7 @@
   {
    "capitulo": 3,
    "versiculo": 16,
-   "texto": "Rute foi até a sogra, que perguntou: “Quem é você, minha filha?”. Ela lhe contou tudo o que o homem tinha feito por ela",
+   "texto": "Rute foi até a sogra, que perguntou: “Quem é você, minha filha?” Ela lhe contou tudo o que o homem tinha feito por ela",
    "notas": [
     "A mesma pergunta de 3:9. Aqui talvez queira dizer Como você está, minha filha?"
    ],
@@ -487,14 +487,14 @@
   {
    "capitulo": 3,
    "versiculo": 18,
-   "texto": "Noemi disse: “Fique aqui, minha filha, até saber como isso vai terminar. Porque o homem não vai sossegar enquanto não resolver o assunto hoje”.",
+   "texto": "“Fique aqui, minha filha, até saber como isso vai terminar”, disse Noemi. “Esse homem não vai sossegar enquanto não resolver o assunto hoje”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 1,
-   "texto": "Boaz subiu à porta da cidade e se sentou ali. Nisso, passou o resgatador de quem ele tinha falado. Boaz disse: “Venha cá, fulano de tal, sente-se aqui”. Ele veio e se sentou.",
+   "texto": "Boaz subiu à porta da cidade e se sentou ali. Nisso, passou o resgatador de quem ele tinha falado. “Venha cá, fulano de tal, sente-se aqui”, disse Boaz. O homem foi e se sentou.",
    "notas": [
     "O livro não diz o nome dele."
    ],
@@ -510,7 +510,7 @@
   {
    "capitulo": 4,
    "versiculo": 3,
-   "texto": "Então disse ao resgatador: “Noemi, que voltou dos campos de Moabe, está vendendo o pedaço de campo que era do nosso irmão Elimeleque.",
+   "texto": "Então disse ao resgatador: “Noemi, que voltou dos campos de Moabe, está vendendo a parte do campo que era do nosso irmão Elimeleque.",
    "notas": [
     "Hebr.: vendeu. O resto da conversa mostra que o negócio ainda vai ser feito."
    ],
@@ -519,7 +519,7 @@
   {
    "capitulo": 4,
    "versiculo": 4,
-   "texto": "E eu pensei em avisar você e lhe dizer: adquira-o diante dos que estão sentados aqui e diante dos anciãos do meu povo. Se você vai resgatar, resgate; mas, se não vai, diga-me, para que eu saiba. Porque não há ninguém antes de você com direito de resgatar, e eu venho depois de você”. Ele respondeu: “Eu resgato”.",
+   "texto": "Pensei em avisar você e lhe dizer que adquira essa parte diante dos que estão sentados aqui e dos anciãos do meu povo. Se você vai resgatar, resgate. Mas, se não vai, diga-me, para que eu saiba, porque ninguém tem esse direito antes de você, e eu venho depois”. “Eu resgato”, respondeu ele.",
    "notas": [
     "Leitura de muitos manuscritos hebraicos e das traduções antigas. O Códice de Leningrado traz se ele não vai."
    ],
@@ -537,7 +537,7 @@
   {
    "capitulo": 4,
    "versiculo": 6,
-   "texto": "O resgatador respondeu: “Não posso resgatar para mim, para não arruinar a minha própria herança. Fique você com o meu direito de resgate, porque eu não posso resgatar”.",
+   "texto": "O resgatador respondeu: “Não posso fazer esse resgate para mim sem arruinar a minha própria herança. Fique você com o meu direito, porque eu não posso resgatar”.",
    "notas": [],
    "referencias": []
   },
@@ -558,21 +558,21 @@
   {
    "capitulo": 4,
    "versiculo": 9,
-   "texto": "Boaz disse aos anciãos e a todo o povo: “Hoje vocês são testemunhas de que adquiri de Noemi tudo o que era de Elimeleque e tudo o que era de Quiliom e de Malom.",
+   "texto": "Boaz disse aos anciãos e a todo o povo: “Hoje vocês são testemunhas de que adquiri de Noemi tudo o que era de Elimeleque, de Quiliom e de Malom.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 10,
-   "texto": "Também adquiri Rute, a moabita, viúva de Malom, para ser minha mulher, para restaurar o nome do morto na herança dele e para que esse nome não seja eliminado do meio dos seus irmãos nem da porta da sua cidade. Hoje vocês são testemunhas”.",
+   "texto": "Também adquiri Rute, a moabita, viúva de Malom, para ser minha mulher, para restaurar o nome do morto na herança dele e não deixar que esse nome seja eliminado do meio dos seus irmãos nem da porta da sua cidade. Hoje vocês são testemunhas”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 11,
-   "texto": "Todo o povo que estava na porta e os anciãos responderam: “Somos testemunhas! Que o SENHOR faça a mulher que entra na sua casa ser como Raquel e Lia, as duas que construíram a casa de Israel. Que você mostre o seu valor em Efrata e tenha um nome em Belém.",
+   "texto": "Todo o povo que estava na porta e os anciãos responderam: “Somos testemunhas! Que o SENHOR faça a mulher que entra na sua casa ser como Raquel e Lia, que juntas construíram a casa de Israel. Que você mostre o seu valor em Efrata e tenha um nome em Belém.",
    "notas": [
     "Ou: prospere"
    ],
@@ -590,7 +590,7 @@
   {
    "capitulo": 4,
    "versiculo": 13,
-   "texto": "Boaz recebeu Rute, e ela se tornou sua mulher. Ele se uniu a ela, o SENHOR permitiu que ela engravidasse, e ela deu à luz um filho.",
+   "texto": "Boaz recebeu Rute como sua mulher e se uniu a ela. O SENHOR permitiu que ela engravidasse, e Rute deu à luz um filho.",
    "notas": [],
    "referencias": []
   },
@@ -606,7 +606,7 @@
   {
    "capitulo": 4,
    "versiculo": 15,
-   "texto": "Ele fará você voltar à vida e a sustentará na velhice, pois quem o deu à luz foi a sua nora, que ama você e que é melhor para você do que sete filhos”.",
+   "texto": "Ele fará você voltar à vida e a sustentará na velhice, pois nasceu da sua nora, que ama você e é melhor para você do que sete filhos”.",
    "notas": [],
    "referencias": []
   },
@@ -622,7 +622,7 @@
   {
    "capitulo": 4,
    "versiculo": 17,
-   "texto": "As vizinhas lhe deram nome. Disseram: “Nasceu um filho para Noemi!”. E o chamaram de Obede. Ele foi o pai de Jessé, pai de Davi.",
+   "texto": "As vizinhas lhe deram nome. Disseram: “Nasceu um filho para Noemi!” E o chamaram de Obede. Ele foi o pai de Jessé, pai de Davi.",
    "notas": [],
    "referencias": []
   },
