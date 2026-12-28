@@ -1,4 +1,4 @@
-<p align="center"><a href="https://claude.ai/artifact/1buCtwp8snwUML93HfFqKq"><img src="docs/imagens/capa.jpg" alt="Tradução Pública: pintura a óleo em tons de azul, com uma cidade branca no alto do monte, um rio e oliveiras" width="100%"></a></p>
+<p align="center"><a href="https://claude.ai/artifact/1buCtwp8snwUML93HfFqKq"><img src="docs/imagens/capa.jpg" alt="Tradução Pública: pintura a óleo em tons de azul, com o mar aberto em duas paredes de água, Moisés com a vara erguida e o povo caminhando para a luz" width="100%"></a></p>
 
 <p align="center"><img src="identidade/logo/simbolo.svg" alt="Logo: um livro aberto e o sol, dentro de um azulejo azul" width="96"></p>
 

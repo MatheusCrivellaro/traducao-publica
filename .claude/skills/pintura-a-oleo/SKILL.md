@@ -9,11 +9,13 @@ O quadro é feito de milhares de pinceladas. Cada uma tem cerdas, carga de tinta
 
 ```sh
 pip install numpy pillow numba
-python3 exemplos/capa.py dia capa.png        # ou: noite
+python3 exemplos/mar.py capa.png             # a capa: o mar aberto (Êxodo 14)
+python3 exemplos/mar_celular.py celular.png  # a mesma cena em pé, para celular
+python3 exemplos/capa.py dia cidade.png      # a cidade no monte; ou: noite
 python3 exemplos/azulejos.py pasta/          # faixa que se repete e vinheta de capítulo
 ```
 
-Um terceiro número muda o tamanho: `capa.py dia teste.png .6` serve de estudo rápido. A mesma semente dá sempre o mesmo quadro.
+Um terceiro número muda o tamanho: `mar.py teste.png .3` serve de estudo rápido. A mesma semente dá sempre o mesmo quadro.
 
 ## Como pintar
 
@@ -33,6 +35,14 @@ Um terceiro número muda o tamanho: `capa.py dia teste.png .6` serve de estudo r
 | `Tela.placa` | Encher uma forma com espátula, sem passar da borda |
 | `mistura` | Misturar pigmentos sem clarear como luz |
 | `nuvem`, `curva`, `mascara`, `borra` | Ruído, curvas suaves, recortes, desfoque |
+
+## O motor novo: `oleo.py` e `cena3d.py`
+
+A capa usa o motor novo; a cidade e os azulejos usam só `tinta.py`.
+
+- **`oleo.py`:** o pincel entra redondo e falha no fim, cada cerda tem a própria cor e arrasta a tinta molhada. As pinceladas são longas e curvas.
+- **`cena3d.py`:** uma maquete simples que dá perspectiva, sombra e reflexo. Serve só de guia; o que se vê é tinta.
+- **Plano aberto:** gente pequena, resolvida em poucas pinceladas, sem rosto nem dedos. Figura grande fica com cara de boneco 3D.
 
 ## O que deixa natural
 
