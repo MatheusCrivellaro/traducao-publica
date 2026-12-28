@@ -1,6 +1,6 @@
 {
  "traducao": "Tradução Pública",
- "versao": "0.1",
+ "versao": "0.2",
  "licenca": "CC0 1.0",
  "idioma": "pt-BR",
  "livro": "Naum",
@@ -37,28 +37,28 @@
   {
    "capitulo": 1,
    "versiculo": 4,
-   "texto": "Ele repreende o mar e o faz secar, deixa secos todos os rios. Murcham Basã e o Carmelo, murcha a flor do Líbano.",
+   "texto": "Ele repreende o mar e o faz secar, deixa sem água todos os rios. Basã e o Carmelo murcham, e murcha a flor do Líbano.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 5,
-   "texto": "Os montes tremem diante dele, e as colinas derretem. A terra se levanta diante dele, o mundo e todos os que nele moram.",
+   "texto": "Diante dele os montes tremem e as colinas derretem. Na sua presença a terra se levanta, o mundo e todos os que nele moram.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 6,
-   "texto": "Diante da sua indignação, quem ficará de pé? Quem resistirá ao ardor da sua ira? O seu furor se derrama como fogo, e as rochas se despedaçam diante dele.",
+   "texto": "Quem ficará de pé diante da sua indignação? Quem resistirá ao ardor da sua ira? O seu furor se derrama como fogo, e as rochas se despedaçam diante dele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 7,
-   "texto": "O SENHOR é bom, é uma defesa no dia da angústia; ele conhece os que nele se refugiam.",
+   "texto": "O SENHOR é bom, é defesa no dia da angústia e conhece quem nele se refugia.",
    "notas": [],
    "referencias": []
   },
@@ -75,7 +75,7 @@
   {
    "capitulo": 1,
    "versiculo": 9,
-   "texto": "O que vocês planejam contra o SENHOR? É ele quem dará fim; a angústia não se levantará duas vezes.",
+   "texto": "O que vocês planejam contra o SENHOR? Ele mesmo dará um fim completo; a angústia não se levantará uma segunda vez.",
    "notas": [],
    "referencias": []
   },
@@ -91,7 +91,7 @@
   {
    "capitulo": 1,
    "versiculo": 11,
-   "texto": "De você, Nínive, saiu aquele que planeja o mal contra o SENHOR, o conselheiro perverso.",
+   "texto": "Foi de você, Nínive, que saiu aquele que planeja o mal contra o SENHOR, o conselheiro perverso.",
    "notas": [
     "O nome não está no hebraico, que traz você no feminino, como para uma cidade."
    ],
@@ -100,7 +100,7 @@
   {
    "capitulo": 1,
    "versiculo": 12,
-   "texto": "Assim diz o SENHOR: “Mesmo que estejam intactos e sejam muitos, ainda assim serão cortados e passarão. Eu afligi você, mas não a afligirei mais.",
+   "texto": "Assim diz o SENHOR: “Mesmo intactos e numerosos, eles serão cortados e passarão. Eu afligi você, mas não a afligirei mais.",
    "notas": [
     "Judá, nomeada no versículo 15."
    ],
@@ -116,7 +116,7 @@
   {
    "capitulo": 1,
    "versiculo": 14,
-   "texto": "Contra você, rei da Assíria, o SENHOR deu esta ordem: “O seu nome não terá mais descendência. Da casa dos seus deuses eliminarei a imagem esculpida e a imagem de metal. Prepararei a sua sepultura, porque você não vale nada”.",
+   "texto": "Contra você, rei da Assíria, o SENHOR deu esta ordem: “O seu nome não terá mais descendência. Da casa dos seus deuses eliminarei a imagem esculpida e a de metal. Prepararei a sua sepultura, porque você não vale nada”.",
    "notas": [
     "O título não está no hebraico, que traz você no masculino; o rei é nomeado em 3:18."
    ],
@@ -125,7 +125,7 @@
   {
    "capitulo": 1,
    "versiculo": 15,
-   "texto": "Vejam sobre os montes os pés do mensageiro de boas notícias, que faz ouvir a paz! Celebre as suas festas, Judá, cumpra os seus votos, porque o perverso nunca mais passará por você: foi totalmente eliminado.",
+   "texto": "Vejam sobre os montes os pés do mensageiro de boas notícias, que faz ouvir a paz! Celebre as suas festas, Judá, cumpra os seus votos, porque o perverso nunca mais passará por você; ele foi totalmente eliminado.",
    "notas": [
     "No hebraico, este versículo é 2:1, e os do capítulo 2 têm um número a mais."
    ],
@@ -136,7 +136,7 @@
   {
    "capitulo": 2,
    "versiculo": 1,
-   "texto": "O destruidor avança contra você, Nínive! Guarde a fortaleza, vigie o caminho, firme a cintura, reúna muita força!",
+   "texto": "O destruidor avança contra você, Nínive! Guarde a fortaleza, vigie o caminho, firme o corpo, reúna todas as suas forças!",
    "notas": [
     "Ou: Aquele que dispersa",
     "O nome só aparece no hebraico no versículo 8."
@@ -146,7 +146,7 @@
   {
    "capitulo": 2,
    "versiculo": 2,
-   "texto": "Pois o SENHOR restaura o orgulho de Jacó, como o orgulho de Israel, porque saqueadores os saquearam e destruíram os ramos das suas videiras.",
+   "texto": "Pois o SENHOR restaura o orgulho de Jacó, como o de Israel, porque saqueadores os saquearam e destruíram os ramos das suas videiras.",
    "notas": [],
    "referencias": []
   },
@@ -170,7 +170,7 @@
   {
    "capitulo": 2,
    "versiculo": 5,
-   "texto": "Ele chama os seus oficiais; eles tropeçam na sua marcha. Correm para a muralha da cidade, e o abrigo de assalto está armado.",
+   "texto": "Ele chama os seus oficiais, que tropeçam na marcha. Correm para a muralha da cidade, e o abrigo de assalto está armado.",
    "notas": [
     "Cobertura que protegia os soldados junto à muralha."
    ],
@@ -186,7 +186,7 @@
   {
    "capitulo": 2,
    "versiculo": 7,
-   "texto": "Está decidido: ela é despida e levada embora. As suas servas gemem como pombas e batem no peito.",
+   "texto": "Está decidido! Ela é despida e levada embora. As suas servas gemem como pombas, batendo no peito.",
    "notas": [
     "Hebraico incerto. Pode ser também o nome ou o título de uma rainha."
    ],
@@ -204,7 +204,7 @@
   {
    "capitulo": 2,
    "versiculo": 9,
-   "texto": "Saqueiem a prata! Saqueiem o ouro! Os tesouros não têm fim; há riqueza de todo tipo de objeto precioso.",
+   "texto": "Saqueiem a prata! Saqueiem o ouro! Os tesouros não têm fim; há fartura de todo tipo de objeto precioso.",
    "notas": [],
    "referencias": []
   },
@@ -229,7 +229,7 @@
   {
    "capitulo": 2,
    "versiculo": 12,
-   "texto": "O leão despedaçava a presa para os seus filhotes, estrangulava-a para as suas leoas; enchia de presas as suas cavernas, e de carne despedaçada, as suas tocas.",
+   "texto": "O leão despedaçava a presa para os filhotes e a estrangulava para as leoas; enchia de presas as suas cavernas e de carne despedaçada as suas tocas.",
    "notas": [],
    "referencias": []
   },
@@ -259,14 +259,14 @@
   {
    "capitulo": 3,
    "versiculo": 3,
-   "texto": "cavaleiros que avançam, brilho de espadas, relampejar de lanças, multidão de mortos, montes de corpos, cadáveres sem fim: tropeçam nos cadáveres!",
+   "texto": "cavaleiros que avançam, brilho de espadas, relampejar de lanças, multidão de mortos, montes de corpos, cadáveres sem fim, e tropeçam nos cadáveres!",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 4,
-   "texto": "É por causa das muitas prostituições da prostituta, de bela aparência, mestra em feitiçarias, que vende nações com as suas prostituições e povos com as suas feitiçarias.",
+   "texto": "Tudo por causa das muitas prostituições da prostituta de bela aparência, mestra em feitiçarias, que vende nações com as suas prostituições e povos com as suas feitiçarias.",
    "notas": [],
    "referencias": []
   },
@@ -296,7 +296,7 @@
   {
    "capitulo": 3,
    "versiculo": 8,
-   "texto": "Você é melhor do que Tebas, que ficava entre os canais do Nilo, cercada de águas, que tinha o mar por baluarte e fazia do mar a sua muralha?",
+   "texto": "Você é melhor do que Tebas, que ficava entre os canais do Nilo, cercada de águas, com o mar por baluarte e o mar por muralha?",
    "notas": [
     "Hebr.: Nô-Amom, grande cidade do Egito, tomada pela Assíria em 663 a.C.",
     "O Nilo, largo como um mar."
@@ -331,14 +331,14 @@
   {
    "capitulo": 3,
    "versiculo": 12,
-   "texto": "Todas as suas fortalezas são figueiras com os primeiros figos: se são sacudidas, os figos caem na boca de quem os come.",
+   "texto": "Todas as suas fortalezas são figueiras com os primeiros figos; basta sacudi-las, e eles caem na boca de quem os come.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 13,
-   "texto": "Veja o seu povo no meio de você: são mulheres! As portas da sua terra estão escancaradas para os seus inimigos; o fogo devorou as suas trancas.",
+   "texto": "Veja, os do seu povo, no meio de você, são mulheres! As portas da sua terra estão escancaradas para os seus inimigos; o fogo devorou as suas trancas.",
    "notas": [
     "Para o antigo Oriente, imagem de tropas sem força para lutar."
    ],
@@ -363,14 +363,14 @@
   {
    "capitulo": 3,
    "versiculo": 16,
-   "texto": "Você fez os seus comerciantes mais numerosos do que as estrelas do céu; o gafanhoto novo solta a casca e voa.",
+   "texto": "Você multiplicou os seus comerciantes mais do que as estrelas do céu; o gafanhoto novo solta a casca e voa.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 17,
-   "texto": "Os seus guardas são como o gafanhoto, os seus oficiais, como um enxame de gafanhotos que pousam nos muros em dia de frio: o sol nasce, eles fogem voando, e ninguém sabe em que lugar estão.",
+   "texto": "Os seus guardas são como o gafanhoto, os seus oficiais, como um enxame que pousa nos muros em dia de frio; quando o sol nasce, eles fogem voando, e ninguém sabe onde estão.",
    "notas": [],
    "referencias": []
   },
@@ -384,7 +384,7 @@
   {
    "capitulo": 3,
    "versiculo": 19,
-   "texto": "Não há alívio para a sua fratura, a sua ferida não tem cura. Todos os que ouvem notícias suas batem palmas por sua causa. Pois sobre quem não passou, sem parar, a sua maldade?",
+   "texto": "Não há alívio para a sua fratura, a sua ferida não tem cura. Todos os que ouvem falar de você batem palmas por sua causa, pois quem não sofreu, sem parar, a sua maldade?",
    "notas": [],
    "referencias": []
   }

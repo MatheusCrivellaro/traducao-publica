@@ -99,12 +99,12 @@ amos 30-AMO Amós Amos 0.3
 obadias 31-OBA Obadias Obad 0.2
 jonas 32-JON Jonas Jonah 0.5
 miqueias 33-MIC Miqueias Mic 0.2
-naum 34-NAM Naum Nah 0.1
-habacuque 35-HAB Habacuque Hab 0.1
-sofonias 36-ZEP Sofonias Zeph 0.2
-ageu 37-HAG Ageu Hag 0.1
-zacarias 38-ZEC Zacarias Zech 0.1
-malaquias 39-MAL Malaquias Mal 0.1
+naum 34-NAM Naum Nah 0.2
+habacuque 35-HAB Habacuque Hab 0.2
+sofonias 36-ZEP Sofonias Zeph 0.3
+ageu 37-HAG Ageu Hag 0.2
+zacarias 38-ZEC Zacarias Zech 0.2
+malaquias 39-MAL Malaquias Mal 0.2
 """
 ANTIGO = {}
 for _n, _linha in enumerate(_ANTIGO.split("\n")[1:-1], 1):

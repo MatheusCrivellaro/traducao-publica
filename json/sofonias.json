@@ -1,6 +1,6 @@
 {
  "traducao": "Tradução Pública",
- "versao": "0.2",
+ "versao": "0.3",
  "licenca": "CC0 1.0",
  "idioma": "pt-BR",
  "livro": "Sofonias",
@@ -41,7 +41,7 @@
   {
    "capitulo": 1,
    "versiculo": 5,
-   "texto": "os que se prostram nos terraços diante do exército do céu, os que se prostram e juram ao SENHOR, mas juram pelo rei deles,",
+   "texto": "os que se prostram nos terraços diante do exército do céu, os que se prostram e juram ao SENHOR, mas juram também pelo rei deles,",
    "notas": [
     "Os astros.",
     "Provavelmente um deus. Com outras vogais, como em algumas traduções antigas: por Milcom, o deus dos amonitas."
@@ -51,21 +51,21 @@
   {
    "capitulo": 1,
    "versiculo": 6,
-   "texto": "os que deixaram de seguir o SENHOR e os que não procuraram o SENHOR nem o buscaram”.",
+   "texto": "os que deixaram de seguir o SENHOR e os que não o procuraram nem o buscaram”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 7,
-   "texto": "Silêncio diante do Soberano SENHOR, pois o dia do SENHOR está perto! De fato, o SENHOR preparou um sacrifício, consagrou os seus convidados.",
+   "texto": "Silêncio diante do Soberano SENHOR, pois o dia do SENHOR está perto! De fato, o SENHOR preparou um sacrifício e consagrou os seus convidados.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 8,
-   "texto": "“No dia do sacrifício do SENHOR, castigarei os príncipes e os filhos do rei e todos os que vestem roupa estrangeira.",
+   "texto": "“No dia do sacrifício do SENHOR, castigarei os príncipes, os filhos do rei e todos os que vestem roupa estrangeira.",
    "notas": [],
    "referencias": []
   },
@@ -149,9 +149,9 @@
   {
    "capitulo": 1,
    "versiculo": 18,
-   "texto": "Nem a sua prata nem o seu ouro poderão livrá-las no dia da fúria do SENHOR. No fogo do seu zelo, toda a terra será devorada, pois ele destruirá por completo, sim, de modo terrível, todos os moradores da terra.",
+   "texto": "Nem a sua prata nem o seu ouro poderão livrá-las no dia da fúria do SENHOR. No fogo do seu zelo, toda a terra será devorada, pois ele dará um fim completo, um fim terrível, a todos os moradores da terra.",
    "notas": [
-    "Ou: de repente"
+    "Ou: um fim repentino"
    ],
    "referencias": []
   },
@@ -167,7 +167,7 @@
   {
    "capitulo": 2,
    "versiculo": 2,
-   "texto": "antes que o decreto se cumpra — o dia passa como palha —, antes que venha sobre vocês o ardor da ira do SENHOR, antes que venha sobre vocês o dia da ira do SENHOR.",
+   "texto": "antes que o decreto se cumpra (o dia passa como palha), antes que venha sobre vocês o ardor da ira do SENHOR, antes que venha sobre vocês o dia da ira do SENHOR.",
    "notas": [
     "Hebr.: antes de o decreto nascer. O hebraico das duas primeiras linhas é difícil."
    ],
@@ -176,7 +176,7 @@
   {
    "capitulo": 2,
    "versiculo": 3,
-   "texto": "Procurem o SENHOR, todos os humildes da terra, que cumprem as normas dele. Procurem a justiça, procurem a humildade; talvez vocês fiquem escondidos no dia da ira do SENHOR.",
+   "texto": "Procurem o SENHOR, todos vocês, humildes da terra, que cumprem as normas dele. Procurem a justiça, procurem a humildade; talvez vocês fiquem escondidos no dia da ira do SENHOR.",
    "notas": [],
    "referencias": []
   },
@@ -192,7 +192,7 @@
   {
    "capitulo": 2,
    "versiculo": 5,
-   "texto": "Ai dos moradores da região do litoral, nação dos queretitas! A palavra do SENHOR é contra vocês, Canaã, terra dos filisteus: “Eu destruirei você, e não restará morador”.",
+   "texto": "Ai dos moradores do litoral, nação dos queretitas! A palavra do SENHOR é contra vocês, Canaã, terra dos filisteus: “Eu destruirei você, e não restará morador”.",
    "notas": [
     "Grupo ligado aos filisteus, talvez vindo de Creta."
    ],
@@ -210,35 +210,35 @@
   {
    "capitulo": 2,
    "versiculo": 7,
-   "texto": "A região será do resto da casa de Judá; ali eles pastarão e à noite repousarão nas casas de Ascalom, pois o SENHOR, o Deus deles, lhes dará atenção e mudará a sorte deles.",
+   "texto": "Ela pertencerá ao resto da casa de Judá; ali eles pastarão e à noite repousarão nas casas de Ascalom, pois o SENHOR, o Deus deles, lhes dará atenção e mudará a sorte deles.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 8,
-   "texto": "“Ouvi os insultos de Moabe e as ofensas dos amonitas, que insultaram o meu povo e se engrandeceram contra o território dele.",
+   "texto": "“Ouvi os insultos de Moabe e as ofensas dos amonitas, que insultaram o meu povo e com arrogância se levantaram contra o território dele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 9,
-   "texto": "Por isso, tão certo como eu vivo”, declara o SENHOR dos Exércitos, o Deus de Israel, “Moabe será como Sodoma, e os amonitas, como Gomorra: lugar de urtigas, poço de sal e desolação para sempre. O resto do meu povo os saqueará, e os que sobrarem da minha nação os receberão por herança”.",
+   "texto": "Por isso, tão certo como eu vivo”, declara o SENHOR dos Exércitos, o Deus de Israel, “Moabe será como Sodoma, e os amonitas, como Gomorra, lugar de urtigas, poço de sal e desolação para sempre. O resto do meu povo os saqueará, e os que sobrarem da minha nação os receberão por herança”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 10,
-   "texto": "É isto que eles terão pelo seu orgulho, porque insultaram o povo do SENHOR dos Exércitos e se engrandeceram contra ele.",
+   "texto": "É isso que receberão em troca do seu orgulho, porque insultaram o povo do SENHOR dos Exércitos e com arrogância se levantaram contra ele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 11,
-   "texto": "O SENHOR será terrível contra eles, pois fará definhar todos os deuses da terra; e diante dele se prostrarão, todas as ilhas das nações, cada uma no seu lugar.",
+   "texto": "O SENHOR será terrível contra eles, pois fará definhar todos os deuses da terra. Todas as ilhas das nações se prostrarão diante dele, cada uma no seu lugar.",
    "notas": [
     "Terras distantes, à beira do mar."
    ],
@@ -283,7 +283,7 @@
   {
    "capitulo": 3,
    "versiculo": 1,
-   "texto": "Ai da cidade rebelde e impura, a cidade opressora!",
+   "texto": "Ai da cidade rebelde e impura, da cidade opressora!",
    "notas": [
     "Jerusalém."
    ],
@@ -315,14 +315,14 @@
   {
    "capitulo": 3,
    "versiculo": 5,
-   "texto": "O SENHOR é justo no meio dela; ele não comete injustiça. Manhã após manhã, ele traz à luz o seu julgamento, sem falta; mas o injusto não conhece a vergonha.",
+   "texto": "O SENHOR é justo no meio dela e não comete injustiça. Manhã após manhã, sem falta, ele traz à luz o seu julgamento, mas o injusto não conhece a vergonha.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 6,
-   "texto": "“Eliminei nações, as suas torres estão desoladas; deixei em ruínas as suas ruas, e ninguém passa por elas. As suas cidades foram destruídas, sem ninguém, sem um morador.",
+   "texto": "“Eliminei nações, as suas torres estão desoladas; deixei as suas ruas em ruínas, sem ninguém que passe por elas. As suas cidades foram destruídas, não há ninguém, nem um morador.",
    "notas": [],
    "referencias": []
   },
@@ -339,7 +339,7 @@
   {
    "capitulo": 3,
    "versiculo": 8,
-   "texto": "Por isso, esperem por mim”, declara o SENHOR, “pelo dia em que eu me levantar para tomar a presa. Pois a minha decisão é reunir nações, ajuntar reinos, para derramar sobre eles a minha indignação, todo o ardor da minha ira; porque no fogo do meu zelo toda a terra será devorada.",
+   "texto": "Por isso, esperem por mim”, declara o SENHOR, “pelo dia em que eu me levantar para tomar a presa. Pois a minha decisão é reunir nações, ajuntar reinos, para derramar sobre eles a minha indignação, todo o ardor da minha ira, porque no fogo do meu zelo toda a terra será devorada.",
    "notas": [
     "Com outras vogais, como em algumas traduções antigas: para ser testemunha."
    ],
@@ -348,7 +348,7 @@
   {
    "capitulo": 3,
    "versiculo": 9,
-   "texto": "Pois então mudarei os lábios dos povos em lábios purificados, para que todos invoquem o nome do SENHOR e o sirvam lado a lado.",
+   "texto": "Então purificarei os lábios dos povos, para que todos invoquem o nome do SENHOR e o sirvam lado a lado.",
    "notas": [
     "Hebr.: com um só ombro."
    ],
@@ -410,7 +410,7 @@
   {
    "capitulo": 3,
    "versiculo": 17,
-   "texto": "O SENHOR, o seu Deus, está no meio de você, guerreiro que salva. Ele terá em você prazer e alegria, no seu amor ficará em silêncio, exultará por você com gritos de alegria”.",
+   "texto": "O SENHOR, o seu Deus, está no meio de você, guerreiro que salva. Ele terá em você prazer e alegria, no seu amor ficará em silêncio e exultará por você com cantos de júbilo”.",
    "notas": [
     "Algumas traduções antigas trazem ele a renovará no seu amor."
    ],
@@ -428,7 +428,7 @@
   {
    "capitulo": 3,
    "versiculo": 19,
-   "texto": "Veja: naquele tempo, vou agir contra todos os que oprimem você. Salvarei os que mancam e ajuntarei os que foram expulsos; farei deles louvor e fama em toda a terra onde passaram vergonha.",
+   "texto": "Veja, naquele tempo vou agir contra todos os que oprimem você. Salvarei os que mancam e ajuntarei os que foram expulsos; eu lhes darei louvor e fama em toda a terra onde passaram vergonha.",
    "notas": [
     "Hebr.: a que manca e a que foi expulsa, como ovelhas; imagem do povo no exílio."
    ],
@@ -437,7 +437,7 @@
   {
    "capitulo": 3,
    "versiculo": 20,
-   "texto": "Naquele tempo, eu trarei vocês; naquele tempo, eu os ajuntarei. Pois farei de vocês fama e louvor entre todos os povos da terra, quando eu mudar a sorte de vocês diante dos seus olhos”, diz o SENHOR.",
+   "texto": "Naquele tempo, eu trarei vocês, naquele tempo, eu os ajuntarei, porque lhes darei fama e louvor entre todos os povos da terra, quando eu mudar a sorte de vocês diante dos seus olhos”, diz o SENHOR.",
    "notas": [],
    "referencias": []
   }

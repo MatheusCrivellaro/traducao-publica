@@ -1,6 +1,6 @@
 {
  "traducao": "Tradução Pública",
- "versao": "0.1",
+ "versao": "0.2",
  "licenca": "CC0 1.0",
  "idioma": "pt-BR",
  "livro": "Malaquias",
@@ -26,7 +26,7 @@
   {
    "capitulo": 1,
    "versiculo": 3,
-   "texto": "mas odiei Esaú. Fiz dos montes dele um lugar desolado e dei a sua herança aos chacais do deserto”.",
+   "texto": "mas odiei Esaú. Transformei os montes dele num lugar desolado e dei a sua herança aos chacais do deserto”.",
    "notas": [],
    "referencias": [
     "Romanos 9:13"
@@ -35,7 +35,7 @@
   {
    "capitulo": 1,
    "versiculo": 4,
-   "texto": "Se Edom disser: “Fomos arrasados, mas vamos reconstruir as ruínas”, assim diz o SENHOR dos Exércitos: “Eles construirão, e eu derrubarei. Serão chamados Território da Maldade e Povo com quem o SENHOR está irado para sempre.",
+   "texto": "Se Edom disser: “Fomos arrasados, mas vamos reconstruir as ruínas”, assim diz o SENHOR dos Exércitos: “Eles construirão, mas eu derrubarei. Serão chamados Território da Maldade e Povo com quem o SENHOR está irado para sempre.",
    "notas": [
     "O povo que descende de Esaú."
    ],
@@ -44,7 +44,7 @@
   {
    "capitulo": 1,
    "versiculo": 5,
-   "texto": "Os olhos de vocês verão isso, e vocês dirão: ‘Grande é o SENHOR, além do território de Israel!’”.",
+   "texto": "Vocês verão isso com os seus próprios olhos e dirão: ‘Grande é o SENHOR, além do território de Israel!’”",
    "notas": [
     "Ou: Grande é o SENHOR sobre o território de Israel!"
    ],
@@ -60,14 +60,14 @@
   {
    "capitulo": 1,
    "versiculo": 7,
-   "texto": "Vocês apresentam pão contaminado sobre o meu altar. E perguntam: ‘Em que te contaminamos?’. Quando dizem que a mesa do SENHOR é desprezível.",
+   "texto": "Vocês apresentam pão contaminado sobre o meu altar e perguntam: ‘Em que te contaminamos?’ Em dizer que a mesa do SENHOR é desprezível.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 8,
-   "texto": "Quando vocês trazem um animal cego para o sacrifício, não há mal nisso? Quando trazem um animal manco ou doente, não há mal nisso? Ofereça isso ao seu governador! Ele aceitará você? Ele o receberá bem?”, diz o SENHOR dos Exércitos.",
+   "texto": "Quando vocês trazem um animal cego para o sacrifício, não há mal nisso? E quando trazem um manco ou doente, não há mal nisso? Ofereça isso ao seu governador! Ele aceitará você? Ele o receberá bem?”, diz o SENHOR dos Exércitos.",
    "notas": [],
    "referencias": [
     "Deuteronômio 15:21"
@@ -99,21 +99,21 @@
   {
    "capitulo": 1,
    "versiculo": 12,
-   "texto": "“Mas vocês o profanam quando dizem: ‘A mesa do Senhor está contaminada, e o que vem dela, a sua comida, é desprezível’.",
+   "texto": "“Mas vocês o profanam quando dizem: ‘A mesa do Senhor está contaminada, e a comida que vem dela é desprezível’.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 13,
-   "texto": "Vocês dizem: ‘Que cansaço!’, e bufam com desprezo”, diz o SENHOR dos Exércitos. “Trazem o animal roubado, o manco e o doente, e é essa a oferta que trazem. Devo aceitá-la das mãos de vocês?”, diz o SENHOR.",
+   "texto": "Vocês dizem: ‘Que cansaço!’, e bufam com desprezo”, diz o SENHOR dos Exércitos. “Trazem o animal roubado, o manco e o doente, e é essa a oferta que apresentam. Devo aceitá-la das mãos de vocês?”, diz o SENHOR.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 14,
-   "texto": "“Maldito seja o trapaceiro que tem no rebanho um macho, faz um voto e sacrifica ao Senhor um animal com defeito! Porque eu sou um grande rei”, diz o SENHOR dos Exércitos, “e o meu nome é temido entre as nações.",
+   "texto": "“Maldito seja o trapaceiro que tem no rebanho um macho, faz um voto e sacrifica ao Senhor um animal com defeito, porque eu sou um grande rei”, diz o SENHOR dos Exércitos, “e o meu nome é temido entre as nações.",
    "notas": [],
    "referencias": []
   },
@@ -127,14 +127,14 @@
   {
    "capitulo": 2,
    "versiculo": 2,
-   "texto": "Se não ouvirem e não levarem a sério dar honra ao meu nome”, diz o SENHOR dos Exércitos, “mandarei contra vocês a maldição e amaldiçoarei as bênçãos de vocês. De fato, já as amaldiçoei, porque vocês não levam isso a sério.",
+   "texto": "Se não ouvirem e não se importarem em dar honra ao meu nome”, diz o SENHOR dos Exércitos, “mandarei contra vocês a maldição e amaldiçoarei as suas bênçãos. De fato, já as amaldiçoei, porque vocês não se importam com isso.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 3,
-   "texto": "Por causa de vocês, vou repreender a sua descendência e espalhar esterco no rosto de vocês, o esterco das suas festas; e vocês serão levados embora com ele.",
+   "texto": "Por causa de vocês, vou repreender a sua descendência e espalhar esterco no rosto de vocês, o esterco das suas festas, e vocês serão levados embora com ele.",
    "notas": [
     "Ou: a semente, isto é, a colheita.",
     "O que ficava nas entranhas dos animais sacrificados e era jogado fora."
@@ -144,7 +144,7 @@
   {
    "capitulo": 2,
    "versiculo": 4,
-   "texto": "Então saberão que mandei esta ordem a vocês para que a minha aliança com Levi continue”, diz o SENHOR dos Exércitos.",
+   "texto": "Então saberão que lhes mandei esta ordem para que a minha aliança com Levi continue”, diz o SENHOR dos Exércitos.",
    "notas": [],
    "referencias": []
   },
@@ -160,14 +160,14 @@
   {
    "capitulo": 2,
    "versiculo": 6,
-   "texto": "Na sua boca havia instrução verdadeira, e nos seus lábios não se achou injustiça. Ele andou comigo em paz e retidão e fez muitos voltarem da culpa.",
+   "texto": "Na sua boca havia instrução verdadeira, e nos seus lábios não se achou injustiça. Ele andou comigo em paz e retidão e fez muitos se afastarem da culpa.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 7,
-   "texto": "Porque os lábios do sacerdote devem guardar o conhecimento, e da sua boca se procura a instrução, pois ele é o mensageiro do SENHOR dos Exércitos.",
+   "texto": "Pois os lábios do sacerdote devem guardar o conhecimento, e é da sua boca que se busca a instrução, porque ele é o mensageiro do SENHOR dos Exércitos.",
    "notas": [],
    "referencias": []
   },
@@ -214,14 +214,14 @@
   {
    "capitulo": 2,
    "versiculo": 13,
-   "texto": "E há uma segunda coisa que vocês fazem: cobrem de lágrimas o altar do SENHOR, com choro e gemidos, porque ele não olha mais para a oferta nem a aceita com agrado das mãos de vocês.",
+   "texto": "Há uma segunda coisa que vocês fazem. Cobrem de lágrimas o altar do SENHOR, com choro e gemidos, porque ele não olha mais para a oferta nem a aceita com agrado das mãos de vocês.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 14,
-   "texto": "Vocês perguntam: “Por quê?”. Porque o SENHOR foi testemunha entre você e a mulher da sua juventude, que você traiu, embora ela fosse a sua companheira e a mulher da sua aliança.",
+   "texto": "“Por quê?”, vocês perguntam. Porque o SENHOR foi testemunha entre você e a mulher da sua juventude, que você traiu, embora ela fosse a sua companheira e a mulher da sua aliança.",
    "notas": [],
    "referencias": []
   },
@@ -246,14 +246,14 @@
   {
    "capitulo": 2,
    "versiculo": 17,
-   "texto": "Vocês cansaram o SENHOR com as suas palavras. E perguntam: “Em que o cansamos?”. Quando dizem: “Todo aquele que faz o mal é bom aos olhos do SENHOR, e é dessa gente que ele se agrada”, ou então: “Onde está o Deus da justiça?”.",
+   "texto": "Vocês cansaram o SENHOR com as suas palavras e perguntam: “Em que o cansamos?” Em dizer: “Todo aquele que faz o mal é bom aos olhos do SENHOR, e é dessa gente que ele se agrada”, ou então: “Onde está o Deus da justiça?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 1,
-   "texto": "“Vejam: eu envio o meu mensageiro, que preparará o caminho diante de mim. De repente, virá ao seu templo o Senhor que vocês procuram; e o mensageiro da aliança, em quem vocês têm prazer, vejam, ele vem”, diz o SENHOR dos Exércitos.",
+   "texto": "“Vejam, eu envio o meu mensageiro, que preparará o caminho diante de mim. De repente, virá ao seu templo o Senhor que vocês procuram; e vejam, ele vem, o mensageiro da aliança, em quem vocês têm prazer”, diz o SENHOR dos Exércitos.",
    "notas": [],
    "referencias": [
     "Mateus 11:10; Marcos 1:2"
@@ -262,14 +262,14 @@
   {
    "capitulo": 3,
    "versiculo": 2,
-   "texto": "Mas quem suportará o dia da sua vinda? Quem ficará de pé quando ele aparecer? Porque ele é como o fogo de quem refina metais e como o sabão de quem lava roupas.",
+   "texto": "Mas quem suportará o dia da sua vinda? Quem ficará de pé quando ele aparecer? Pois ele é como o fogo de quem refina metais e como o sabão de quem lava roupas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 3,
-   "texto": "Ele se sentará como quem refina e purifica a prata; purificará os filhos de Levi e os refinará como o ouro e a prata, e eles apresentarão ao SENHOR ofertas com justiça.",
+   "texto": "Ele se sentará como quem refina e purifica a prata. Purificará os filhos de Levi e os refinará como o ouro e a prata, e eles apresentarão ao SENHOR ofertas com justiça.",
    "notas": [],
    "referencias": []
   },
@@ -313,7 +313,7 @@
   {
    "capitulo": 3,
    "versiculo": 9,
-   "texto": "Vocês estão debaixo de maldição, e é a mim que estão roubando, a nação inteira.",
+   "texto": "Vocês estão debaixo de maldição, e é a mim que roubam, vocês, a nação inteira.",
    "notas": [],
    "referencias": []
   },
@@ -387,7 +387,7 @@
   {
    "capitulo": 4,
    "versiculo": 1,
-   "texto": "Pois vem o dia, ardente como um forno. Todos os arrogantes e todos os que praticam a maldade serão palha, e o dia que vem os queimará”, diz o SENHOR dos Exércitos, “e não deixará deles nem raiz nem ramo.",
+   "texto": "Pois vem o dia, ardente como um forno. Todos os arrogantes e todos os que praticam a maldade serão palha, e esse dia os queimará”, diz o SENHOR dos Exércitos, “sem lhes deixar raiz nem ramo.",
    "notas": [
     "No hebraico, os versículos 4:1-6 são 3:19-24."
    ],
@@ -405,7 +405,7 @@
   {
    "capitulo": 4,
    "versiculo": 3,
-   "texto": "Vocês pisarão os ímpios, porque eles serão cinza debaixo da sola dos pés de vocês, no dia que estou preparando”, diz o SENHOR dos Exércitos.",
+   "texto": "Vocês pisarão os ímpios, pois eles serão cinza debaixo da sola dos seus pés, no dia que estou preparando”, diz o SENHOR dos Exércitos.",
    "notas": [],
    "referencias": []
   },
@@ -419,7 +419,7 @@
   {
    "capitulo": 4,
    "versiculo": 5,
-   "texto": "Vejam: eu envio a vocês o profeta Elias, antes que venha o dia do SENHOR, o dia grande e terrível.",
+   "texto": "Vejam, eu envio a vocês o profeta Elias, antes que venha o dia do SENHOR, o dia grande e terrível.",
    "notas": [],
    "referencias": [
     "Mateus 17:11"
@@ -428,7 +428,7 @@
   {
    "capitulo": 4,
    "versiculo": 6,
-   "texto": "Ele fará o coração dos pais voltar aos filhos, e o coração dos filhos voltar aos pais, para que eu não venha e fira a terra, condenando-a à destruição”.",
+   "texto": "Ele fará o coração dos pais voltar aos filhos, e o dos filhos, aos pais, para que eu não venha e fira a terra, condenando-a à destruição”.",
    "notas": [],
    "referencias": [
     "Lucas 1:17"
