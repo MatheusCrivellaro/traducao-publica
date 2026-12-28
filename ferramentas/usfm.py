@@ -82,7 +82,7 @@ rute 08-RUT Rute Ruth 0.1
 2cronicas 14-2CH 2_Crônicas 2Chr -
 esdras 15-EZR Esdras Ezra -
 neemias 16-NEH Neemias Neh -
-ester 17-EST Ester Esth -
+ester 17-EST Ester Esth 0.1
 jo 18-JOB Jó Job -
 salmos 19-PSA Salmos Ps -
 proverbios 20-PRO Provérbios Prov -

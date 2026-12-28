@@ -111,3 +111,4 @@ O método foi testado em livros de estilos e épocas diferentes. Jonas, Isaías 
 | **1 Reis** | Fórmula fixa no hebraico, fórmula fixa em português. Descrição de construção é testada de ouvido: a medida diz do que é, e o objeto desconhecido ganha nota na primeira vez. "Carro de guerra" na primeira menção de cada cena |
 | **2 Samuel** | Nota sobre manuscrito ou tradução antiga só entra se o material conferido a sustenta. Onde 2 Samuel 22 e o Salmo 18 têm verbos diferentes, o português também tem |
 | **2 Reis** | Ano de reinado: ordinal até dez, cardinal daí em diante. "Servo do senhor", dito a uma pessoa, soa como "servo do SENHOR": usar "seu servo". "Eis" que marca surpresa vira "de repente" ou "ali" |
+| **Ester** | Linguagem de decreto repete de propósito: a lista de verbos não é resumida. Palavra estrangeira que o próprio texto explica (*pur*) fica como está |
