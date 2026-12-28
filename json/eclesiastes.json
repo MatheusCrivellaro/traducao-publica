@@ -1,6 +1,6 @@
 {
  "traducao": "Tradução Pública",
- "versao": "0.3",
+ "versao": "0.4",
  "licenca": "CC0 1.0",
  "idioma": "pt-BR",
  "livro": "Eclesiastes",
@@ -372,7 +372,7 @@
   {
    "capitulo": 3,
    "versiculo": 6,
-   "texto": "tempo de buscar e tempo de perder, tempo de guardar e tempo de jogar fora;",
+   "texto": "tempo de procurar e tempo de perder, tempo de guardar e tempo de jogar fora;",
    "notas": [],
    "referencias": []
   },
@@ -1029,7 +1029,7 @@
   {
    "capitulo": 7,
    "versiculo": 25,
-   "texto": "Mudei de rumo, eu e o meu coração, para conhecer, investigar e buscar a sabedoria e a razão das coisas, e para saber que a impiedade é tolice e que a insensatez é loucura.",
+   "texto": "Mudei de rumo, eu e o meu coração, para conhecer, investigar e procurar a sabedoria e a razão das coisas, e para saber que a impiedade é tolice e que a insensatez é loucura.",
    "notas": [],
    "referencias": []
   },
@@ -1050,14 +1050,14 @@
   {
    "capitulo": 7,
    "versiculo": 28,
-   "texto": "que ainda busco e não encontrei: um homem entre mil eu encontrei, mas uma mulher entre todas elas não encontrei.",
+   "texto": "que ainda procuro e não encontrei: um homem entre mil eu encontrei, mas uma mulher entre todas elas não encontrei.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 29,
-   "texto": "Veja, só isto encontrei: Deus fez o ser humano reto, mas as pessoas buscaram muitas invenções”.",
+   "texto": "Veja, só isto encontrei: Deus fez o ser humano reto, mas as pessoas procuraram muitas invenções”.",
    "notas": [
     "Ou: planos, cálculos. A palavra hebraica é quase a mesma de razão das coisas em 7:25 e 7:27."
    ],
@@ -1189,7 +1189,7 @@
   {
    "capitulo": 8,
    "versiculo": 17,
-   "texto": "E vi toda a obra de Deus: ninguém pode descobrir a obra que se faz debaixo do sol. Por mais que alguém trabalhe para buscá-la, não a descobre. E, mesmo que o sábio diga que a conhece, não pode descobri-la.",
+   "texto": "E vi toda a obra de Deus: ninguém pode descobrir a obra que se faz debaixo do sol. Por mais que alguém trabalhe para procurá-la, não a descobre. E, mesmo que o sábio diga que a conhece, não pode descobri-la.",
    "notas": [],
    "referencias": []
   },
@@ -1613,7 +1613,7 @@
   {
    "capitulo": 12,
    "versiculo": 10,
-   "texto": "O Mestre buscou encontrar palavras que dessem prazer, e o que está escrito é reto: são palavras de verdade.",
+   "texto": "O Mestre procurou encontrar palavras que dessem prazer, e o que está escrito é reto: são palavras de verdade.",
    "notas": [],
    "referencias": []
   },
