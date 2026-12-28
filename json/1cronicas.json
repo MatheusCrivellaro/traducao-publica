@@ -1,6 +1,6 @@
 {
  "traducao": "Tradução Pública",
- "versao": "0.1",
+ "versao": "0.2",
  "licenca": "CC0 1.0",
  "idioma": "pt-BR",
  "livro": "1 Crônicas",
@@ -145,7 +145,7 @@
   {
    "capitulo": 1,
    "versiculo": 19,
-   "texto": "A Éber nasceram dois filhos. O nome de um era Pelegue, porque nos dias dele a terra foi dividida. O nome do irmão dele era Joctã.",
+   "texto": "A Éber nasceram dois filhos. Um se chamava Pelegue, porque nos dias dele a terra foi dividida, e o irmão dele se chamava Joctã.",
    "notas": [
     "Em hebraico, Pelegue soa como dividir."
    ],
@@ -242,7 +242,7 @@
   {
    "capitulo": 1,
    "versiculo": 32,
-   "texto": "Os filhos de Quetura, concubina de Abraão: ela deu à luz Zinrã, Jocsã, Medã, Midiã, Isbaque e Suá. Os filhos de Jocsã: Sabá e Dedã.",
+   "texto": "Os filhos que Quetura, concubina de Abraão, deu à luz: Zinrã, Jocsã, Medã, Midiã, Isbaque e Suá. Os filhos de Jocsã: Sabá e Dedã.",
    "notas": [],
    "referencias": [
     "Gênesis 25:1-4"
@@ -440,7 +440,7 @@
   {
    "capitulo": 2,
    "versiculo": 4,
-   "texto": "Tamar, nora de Judá, lhe deu Perez e Zerá. Ao todo, os filhos de Judá eram cinco.",
+   "texto": "Tamar, nora de Judá, lhe deu Perez e Zerá. Ao todo, Judá teve cinco filhos.",
    "notas": [],
    "referencias": []
   },
@@ -454,7 +454,7 @@
   {
    "capitulo": 2,
    "versiculo": 6,
-   "texto": "Os filhos de Zerá: Zinri, Etã, Hemã, Calcol e Dara. Ao todo, eram cinco.",
+   "texto": "Os filhos de Zerá: Zinri, Etã, Hemã, Calcol e Dara, cinco ao todo.",
    "notas": [],
    "referencias": []
   },
@@ -532,14 +532,14 @@
   {
    "capitulo": 2,
    "versiculo": 16,
-   "texto": "As irmãs deles eram Zeruia e Abigail. Os filhos de Zeruia eram três: Abisai, Joabe e Asael.",
+   "texto": "As irmãs deles eram Zeruia e Abigail. Os filhos de Zeruia: Abisai, Joabe e Asael, três ao todo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 17,
-   "texto": "Abigail deu à luz Amasa. O pai de Amasa era Jéter, o ismaelita.",
+   "texto": "Abigail deu à luz Amasa, cujo pai era Jéter, o ismaelita.",
    "notas": [],
    "referencias": []
   },
@@ -569,7 +569,7 @@
   {
    "capitulo": 2,
    "versiculo": 21,
-   "texto": "Depois, Esrom se uniu à filha de Maquir, pai de Gileade. Ele tinha sessenta anos quando se casou com ela, e ela lhe deu Segube.",
+   "texto": "Depois, Esrom se uniu à filha de Maquir, pai de Gileade. Tinha sessenta anos quando se casou com ela, que lhe deu Segube.",
    "notas": [],
    "referencias": []
   },
@@ -592,7 +592,7 @@
   {
    "capitulo": 2,
    "versiculo": 24,
-   "texto": "Depois que Esrom morreu em Calebe-Efrata, Abias, mulher de Esrom, lhe deu Asur, pai de Tecoa.",
+   "texto": "Depois que Esrom morreu em Calebe-Efrata, a mulher dele, Abias, lhe deu Asur, pai de Tecoa.",
    "notas": [
     "Nestas listas, “pai” de uma cidade é o seu fundador ou chefe. No começo do versículo, a Septuaginta traz: Depois que Esrom morreu, Calebe foi a Efrata."
    ],
@@ -629,7 +629,7 @@
   {
    "capitulo": 2,
    "versiculo": 29,
-   "texto": "A mulher de Abisur se chamava Abiail, e ela lhe deu Abã e Molide.",
+   "texto": "A mulher de Abisur se chamava Abiail e lhe deu Abã e Molide.",
    "notas": [],
    "referencias": []
   },
@@ -664,14 +664,14 @@
   {
    "capitulo": 2,
    "versiculo": 34,
-   "texto": "Sesã não teve filhos, só filhas. Ele tinha um escravo egípcio chamado Jará.",
+   "texto": "Sesã não teve filhos, só filhas. Tinha um escravo egípcio chamado Jará,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 35,
-   "texto": "Sesã deu a sua filha por mulher a Jará, seu escravo, e ela lhe deu Atai.",
+   "texto": "a quem deu a filha em casamento, e ela teve com ele Atai.",
    "notas": [],
    "referencias": []
   },
@@ -769,7 +769,7 @@
   {
    "capitulo": 2,
    "versiculo": 49,
-   "texto": "Ela também deu à luz Saafe, pai de Madmana, e Seva, pai de Macbena e pai de Gibeá. A filha de Calebe era Acsa.",
+   "texto": "Ela também deu à luz Saafe, pai de Madmana, e Seva, pai de Macbena e de Gibeá. A filha de Calebe era Acsa.",
    "notas": [],
    "referencias": []
   },
@@ -820,7 +820,7 @@
   {
    "capitulo": 3,
    "versiculo": 1,
-   "texto": "Estes são os filhos de Davi que lhe nasceram em Hebrom: o primogênito, Amnom, filho de Ainoã, de Jezreel; o segundo, Daniel, filho de Abigail, do Carmelo;",
+   "texto": "Estes são os filhos de Davi nascidos em Hebrom: o primogênito, Amnom, filho de Ainoã, de Jezreel; o segundo, Daniel, filho de Abigail, do Carmelo;",
    "notas": [
     "Em 2 Samuel 3:3, Quileabe."
    ],
@@ -884,7 +884,7 @@
   {
    "capitulo": 3,
    "versiculo": 9,
-   "texto": "Todos esses eram filhos de Davi, sem contar os filhos das concubinas. Tamar era irmã deles.",
+   "texto": "Todos esses eram filhos de Davi, sem contar os das concubinas. Tamar era irmã deles.",
    "notas": [],
    "referencias": []
   },
@@ -1062,7 +1062,7 @@
   {
    "capitulo": 4,
    "versiculo": 9,
-   "texto": "Jabez foi mais honrado que os seus irmãos. A sua mãe lhe deu o nome de Jabez porque disse: “Eu o dei à luz com dor”.",
+   "texto": "Jabez foi mais honrado que os seus irmãos. A mãe lhe deu o nome de Jabez, dizendo: “Eu o dei à luz com dor”.",
    "notas": [
     "Em hebraico, Jabez (Yabets) lembra dor (otseb)."
    ],
@@ -1071,7 +1071,7 @@
   {
    "capitulo": 4,
    "versiculo": 10,
-   "texto": "Jabez clamou ao Deus de Israel: “Que tu me abençoes de verdade e aumentes o meu território! Que a tua mão esteja comigo e me guardes do mal, para que eu não sofra dor!”. E Deus lhe concedeu o que ele tinha pedido.",
+   "texto": "Jabez clamou ao Deus de Israel: “Abençoa-me de verdade e aumenta o meu território! Que a tua mão esteja comigo! Guarda-me do mal, para que eu não sofra dor!” E Deus lhe concedeu o que ele tinha pedido.",
    "notas": [],
    "referencias": []
   },
@@ -1168,7 +1168,7 @@
   {
    "capitulo": 4,
    "versiculo": 23,
-   "texto": "Eles eram os oleiros que moravam em Netaim e Gedera. Moravam ali com o rei, a serviço dele.",
+   "texto": "Eles eram os oleiros que moravam em Netaim e Gedera, onde viviam com o rei, a serviço dele.",
    "notas": [
     "Ou: entre plantações e cercados"
    ],
@@ -1200,7 +1200,7 @@
   {
    "capitulo": 4,
    "versiculo": 27,
-   "texto": "Simei teve dezesseis filhos e seis filhas, mas os irmãos dele não tiveram muitos filhos, e o clã inteiro não cresceu tanto quanto os descendentes de Judá.",
+   "texto": "Simei teve dezesseis filhos e seis filhas, mas os seus irmãos não tiveram muitos, e o clã inteiro não cresceu tanto quanto os descendentes de Judá.",
    "notas": [],
    "referencias": []
   },
@@ -1272,14 +1272,14 @@
   {
    "capitulo": 4,
    "versiculo": 37,
-   "texto": "e Ziza, filho de Sifi, filho de Alom, filho de Jedaías, filho de Sinri, filho de Semaías:",
+   "texto": "e Ziza, filho de Sifi, filho de Alom, filho de Jedaías, filho de Sinri, filho de Semaías.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 38,
-   "texto": "esses, citados por nome, eram líderes nos seus clãs. As suas famílias cresceram muito,",
+   "texto": "Esses, citados por nome, eram líderes nos seus clãs. As suas famílias cresceram muito,",
    "notas": [],
    "referencias": []
   },
@@ -1307,21 +1307,21 @@
   {
    "capitulo": 4,
    "versiculo": 42,
-   "texto": "Outros deles, quinhentos homens dos descendentes de Simeão, foram para os montes de Seir. À frente deles iam Pelatias, Nearias, Refaías e Uziel, filhos de Isi.",
+   "texto": "Quinhentos deles, descendentes de Simeão, foram para os montes de Seir, tendo à frente Pelatias, Nearias, Refaías e Uziel, filhos de Isi.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 43,
-   "texto": "Eles mataram o resto dos amalequitas que tinham escapado e moram ali até hoje.",
+   "texto": "Mataram o resto dos amalequitas, que tinham escapado, e ali moram até hoje.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 1,
-   "texto": "Quanto aos filhos de Rúben, o primogênito de Israel: ele era o primogênito, mas, quando profanou a cama do seu pai, o seu direito de primogênito foi dado aos filhos de José, filho de Israel, e Rúben não está registrado na genealogia como primogênito.",
+   "texto": "Quanto aos filhos de Rúben, o primogênito de Israel: ele nasceu primeiro, mas, quando profanou a cama do pai, o seu direito de primogênito foi dado aos filhos de José, filho de Israel, e Rúben não está registrado na genealogia como primogênito.",
    "notas": [],
    "referencias": [
     "Gênesis 35:22; 49:3-4"
@@ -1372,21 +1372,21 @@
   {
    "capitulo": 5,
    "versiculo": 8,
-   "texto": "e Belá, filho de Azaz, filho de Sema, filho de Joel. Belá morava em Aroer e até Nebo e Baal-Meom.",
+   "texto": "e Belá, filho de Azaz, filho de Sema, filho de Joel. Belá morava em Aroer, até Nebo e Baal-Meom,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 9,
-   "texto": "Para o leste, ele morava até a entrada do deserto que começa no rio Eufrates, porque os rebanhos deles tinham aumentado na terra de Gileade.",
+   "texto": "e, para o leste, até a entrada do deserto que começa no rio Eufrates, porque os rebanhos deles tinham aumentado na terra de Gileade.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 10,
-   "texto": "Nos dias de Saul, eles fizeram guerra contra os hagaritas, que caíram nas suas mãos. E moraram nas tendas dos hagaritas em toda a região a leste de Gileade.",
+   "texto": "Nos dias de Saul, fizeram guerra contra os hagaritas, que caíram nas suas mãos, e moraram nas tendas deles em toda a região a leste de Gileade.",
    "notas": [],
    "referencias": []
   },
@@ -1435,14 +1435,14 @@
   {
    "capitulo": 5,
    "versiculo": 17,
-   "texto": "Todos eles foram registrados nas genealogias nos dias de Jotão, rei de Judá, e nos dias de Jeroboão, rei de Israel.",
+   "texto": "Todos eles foram registrados nas genealogias nos dias de Jotão, rei de Judá, e de Jeroboão, rei de Israel.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 18,
-   "texto": "Os descendentes de Rúben, os gaditas e a metade da tribo de Manassés tinham homens de valor, que levavam escudo e espada, usavam o arco e eram treinados para a guerra: quarenta e quatro mil, setecentos e sessenta, prontos para sair com o exército.",
+   "texto": "Os descendentes de Rúben, os gaditas e a metade da tribo de Manassés tinham quarenta e quatro mil, setecentos e sessenta homens de valor, que levavam escudo e espada, usavam o arco, eram treinados para a guerra e estavam prontos para sair com o exército.",
    "notas": [],
    "referencias": []
   },
@@ -1456,7 +1456,7 @@
   {
    "capitulo": 5,
    "versiculo": 20,
-   "texto": "Receberam ajuda contra eles, e os hagaritas e todos os que estavam com eles foram entregues nas suas mãos. Porque, na batalha, eles clamaram a Deus, e ele atendeu à sua súplica, porque confiaram nele.",
+   "texto": "Receberam ajuda contra eles, e os hagaritas e todos os seus aliados foram entregues nas suas mãos. É que, na batalha, eles clamaram a Deus, que atendeu à sua súplica porque confiaram nele.",
    "notas": [],
    "referencias": []
   },
@@ -1609,7 +1609,7 @@
   {
    "capitulo": 6,
    "versiculo": 15,
-   "texto": "Jeozadaque foi levado quando o SENHOR, por meio de Nabucodonosor, levou Judá e Jerusalém para o exílio.",
+   "texto": "Jeozadaque partiu quando o SENHOR, por meio de Nabucodonosor, levou Judá e Jerusalém para o exílio.",
    "notas": [],
    "referencias": []
   },
@@ -1732,7 +1732,7 @@
   {
    "capitulo": 6,
    "versiculo": 32,
-   "texto": "Eles serviam com o canto diante do tabernáculo, a tenda do encontro, até que Salomão construiu a casa do SENHOR em Jerusalém. Cumpriam o seu serviço conforme as suas normas.",
+   "texto": "Eles serviam com o canto diante do tabernáculo, a tenda do encontro, até que Salomão construiu a casa do SENHOR em Jerusalém, e cumpriam o seu serviço conforme as normas.",
    "notas": [],
    "referencias": []
   },
@@ -1781,7 +1781,7 @@
   {
    "capitulo": 6,
    "versiculo": 39,
-   "texto": "À direita de Hemã ficava o seu irmão Asafe: Asafe, filho de Berequias, filho de Simeia,",
+   "texto": "À direita de Hemã ficava o seu irmão Asafe, filho de Berequias, filho de Simeia,",
    "notas": [],
    "referencias": []
   },
@@ -1844,7 +1844,7 @@
   {
    "capitulo": 6,
    "versiculo": 48,
-   "texto": "Os irmãos deles, os levitas, foram dados para todo o serviço do tabernáculo da casa de Deus.",
+   "texto": "Os irmãos deles, os levitas, foram destinados a todo o serviço do tabernáculo da casa de Deus.",
    "notas": [],
    "referencias": []
   },
@@ -1909,7 +1909,7 @@
   {
    "capitulo": 6,
    "versiculo": 57,
-   "texto": "Aos descendentes de Arão deram as cidades de refúgio: Hebrom; Libna com os seus campos de pasto; Jatir; Estemoa com os seus campos de pasto;",
+   "texto": "Aos descendentes de Arão deram as cidades de refúgio: Hebrom; Libna, com os seus campos de pasto; Jatir; e também Estemoa,",
    "notas": [
     "Em Josué 21:13, só Hebrom, nesta parte da lista, é cidade de refúgio."
    ],
@@ -1918,7 +1918,7 @@
   {
    "capitulo": 6,
    "versiculo": 58,
-   "texto": "Hilém com os seus campos de pasto; Debir com os seus campos de pasto;",
+   "texto": "Hilém, Debir,",
    "notas": [
     "Leitura de outros manuscritos hebraicos. O Códice de Leningrado traz Hilez."
    ],
@@ -1927,14 +1927,14 @@
   {
    "capitulo": 6,
    "versiculo": 59,
-   "texto": "Asã com os seus campos de pasto; e Bete-Semes com os seus campos de pasto.",
+   "texto": "Asã e Bete-Semes, cada uma com os seus campos de pasto.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 60,
-   "texto": "Da tribo de Benjamim: Geba com os seus campos de pasto; Alemete com os seus campos de pasto; e Anatote com os seus campos de pasto. Todas as cidades deles, segundo os seus clãs, eram treze.",
+   "texto": "Da tribo de Benjamim: Geba, Alemete e Anatote, cada uma com os seus campos de pasto. Todas as cidades deles, segundo os seus clãs, eram treze.",
    "notas": [
     "A lista traz onze. As outras duas, Jutá e Gibeão, estão em Josué 21:16-17."
    ],
@@ -1943,7 +1943,7 @@
   {
    "capitulo": 6,
    "versiculo": 61,
-   "texto": "Aos outros descendentes de Coate couberam por sorteio dez cidades, do clã da tribo, da metade da tribo de Manassés.",
+   "texto": "Aos descendentes de Coate que restavam do clã da tribo couberam por sorteio dez cidades, da metade da tribo de Manassés.",
    "notas": [
     "Josué 21:5 inclui também as tribos de Efraim e de Dã."
    ],
@@ -1952,14 +1952,14 @@
   {
    "capitulo": 6,
    "versiculo": 62,
-   "texto": "Aos descendentes de Gérsom, segundo os seus clãs, couberam treze cidades, da tribo de Issacar, da tribo de Aser, da tribo de Naftali e da tribo de Manassés, em Basã.",
+   "texto": "Aos descendentes de Gérsom, segundo os seus clãs, couberam treze cidades, das tribos de Issacar, Aser, Naftali e Manassés, em Basã.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 63,
-   "texto": "Aos descendentes de Merari, segundo os seus clãs, couberam por sorteio doze cidades, da tribo de Rúben, da tribo de Gade e da tribo de Zebulom.",
+   "texto": "Aos descendentes de Merari, segundo os seus clãs, couberam por sorteio doze cidades, das tribos de Rúben, Gade e Zebulom.",
    "notas": [],
    "referencias": []
   },
@@ -1973,7 +1973,7 @@
   {
    "capitulo": 6,
    "versiculo": 65,
-   "texto": "Da tribo de Judá, da tribo de Simeão e da tribo de Benjamim, deram por sorteio essas cidades, citadas por nome.",
+   "texto": "Das tribos de Judá, Simeão e Benjamim deram por sorteio essas cidades, citadas por nome.",
    "notas": [],
    "referencias": []
   },
@@ -1987,105 +1987,105 @@
   {
    "capitulo": 6,
    "versiculo": 67,
-   "texto": "Deram a eles as cidades de refúgio: Siquém com os seus campos de pasto, na região montanhosa de Efraim; Gezer com os seus campos de pasto;",
+   "texto": "Deram a eles as cidades de refúgio: Siquém, na região montanhosa de Efraim, Gezer,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 68,
-   "texto": "Jocmeão com os seus campos de pasto; Bete-Horom com os seus campos de pasto;",
+   "texto": "Jocmeão, Bete-Horom,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 69,
-   "texto": "Aijalom com os seus campos de pasto; e Gate-Rimom com os seus campos de pasto.",
+   "texto": "Aijalom e Gate-Rimom, cada uma com os seus campos de pasto.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 70,
-   "texto": "Da metade da tribo de Manassés deram Aner com os seus campos de pasto; e Bileã com os seus campos de pasto. Essas foram para o clã dos outros descendentes de Coate.",
+   "texto": "Da metade da tribo de Manassés deram Aner e Bileã, cada uma com os seus campos de pasto. Essas foram para o clã dos outros descendentes de Coate.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 71,
-   "texto": "Aos descendentes de Gérsom deram, do clã da metade da tribo de Manassés, Golã, em Basã, com os seus campos de pasto; e Astarote com os seus campos de pasto.",
+   "texto": "Aos descendentes de Gérsom deram, do clã da metade da tribo de Manassés, Golã, em Basã, e Astarote, cada uma com os seus campos de pasto.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 72,
-   "texto": "Da tribo de Issacar: Quedes com os seus campos de pasto; Daberate com os seus campos de pasto;",
+   "texto": "Da tribo de Issacar: Quedes, Daberate,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 73,
-   "texto": "Ramote com os seus campos de pasto; e Aném com os seus campos de pasto.",
+   "texto": "Ramote e Aném, cada uma com os seus campos de pasto.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 74,
-   "texto": "Da tribo de Aser: Masal com os seus campos de pasto; Abdom com os seus campos de pasto;",
+   "texto": "Da tribo de Aser: Masal, Abdom,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 75,
-   "texto": "Hucoque com os seus campos de pasto; e Reobe com os seus campos de pasto.",
+   "texto": "Hucoque e Reobe, cada uma com os seus campos de pasto.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 76,
-   "texto": "Da tribo de Naftali: Quedes, na Galileia, com os seus campos de pasto; Hamom com os seus campos de pasto; e Quiriataim com os seus campos de pasto.",
+   "texto": "Da tribo de Naftali: Quedes, na Galileia, Hamom e Quiriataim, cada uma com os seus campos de pasto.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 77,
-   "texto": "Aos outros descendentes de Merari deram, da tribo de Zebulom, Rimono com os seus campos de pasto; e Tabor com os seus campos de pasto.",
+   "texto": "Aos outros descendentes de Merari deram, da tribo de Zebulom, Rimono e Tabor, cada uma com os seus campos de pasto.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 78,
-   "texto": "Do outro lado do Jordão, em frente a Jericó, a leste do Jordão, deram, da tribo de Rúben, Bezer, no deserto, com os seus campos de pasto; Jaza com os seus campos de pasto;",
+   "texto": "Do outro lado do Jordão, em frente a Jericó, a leste do rio, deram, da tribo de Rúben, Bezer, no deserto, Jaza,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 79,
-   "texto": "Quedemote com os seus campos de pasto; e Mefaate com os seus campos de pasto.",
+   "texto": "Quedemote e Mefaate, cada uma com os seus campos de pasto.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 80,
-   "texto": "Da tribo de Gade: Ramote, em Gileade, com os seus campos de pasto; Maanaim com os seus campos de pasto;",
+   "texto": "Da tribo de Gade: Ramote, em Gileade, Maanaim,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 81,
-   "texto": "Hesbom com os seus campos de pasto; e Jazer com os seus campos de pasto.",
+   "texto": "Hesbom e Jazer, cada uma com os seus campos de pasto.",
    "notas": [],
    "referencias": []
   },
@@ -2202,7 +2202,7 @@
   {
    "capitulo": 7,
    "versiculo": 15,
-   "texto": "Maquir tomou mulher para Hupim e Supim. A irmã dele se chamava Maacá. O segundo se chamava Zelofeade, e Zelofeade teve filhas.",
+   "texto": "Maquir tomou mulher para Hupim e Supim. A irmã dele se chamava Maacá. O segundo se chamava Zelofeade, que teve filhas.",
    "notas": [
     "Hebraico incerto. Outros entendem que Maquir se casou com uma mulher da família de Hupim e Supim."
    ],
@@ -2211,7 +2211,7 @@
   {
    "capitulo": 7,
    "versiculo": 16,
-   "texto": "Maacá, mulher de Maquir, deu à luz um filho e lhe deu o nome de Peres. O irmão de Peres se chamava Seres, e os filhos de Seres foram Ulão e Requém.",
+   "texto": "Maacá, mulher de Maquir, teve um filho e lhe deu o nome de Peres. O irmão dele se chamava Seres, e os filhos de Seres foram Ulão e Requém.",
    "notas": [],
    "referencias": []
   },
@@ -2248,7 +2248,7 @@
   {
    "capitulo": 7,
    "versiculo": 21,
-   "texto": "Zabade, seu filho; Sutela, seu filho; e também Ezer e Eleade. Os homens de Gate, nascidos naquela terra, mataram Ezer e Eleade, porque eles tinham descido para tomar os rebanhos daqueles homens.",
+   "texto": "Zabade, seu filho; Sutela, seu filho; e também Ezer e Eleade. Os homens de Gate, nascidos naquela terra, mataram Ezer e Eleade, porque os dois tinham descido para lhes tomar os rebanhos.",
    "notas": [],
    "referencias": []
   },
@@ -2262,7 +2262,7 @@
   {
    "capitulo": 7,
    "versiculo": 23,
-   "texto": "Depois Efraim se uniu à sua mulher, e ela engravidou e deu à luz um filho. Efraim lhe deu o nome de Berias, porque a desgraça tinha estado em sua casa.",
+   "texto": "Depois Efraim se uniu à sua mulher, que engravidou e teve um filho. Ele lhe deu o nome de Berias, porque a desgraça tinha estado em sua casa.",
    "notas": [
     "Em hebraico, Berias (Beriá) soa como na desgraça (beraá)."
    ],
@@ -2308,7 +2308,7 @@
   {
    "capitulo": 7,
    "versiculo": 29,
-   "texto": "Nas mãos dos descendentes de Manassés estavam Bete-Seã e os seus povoados, Taanaque e os seus povoados, Megido e os seus povoados, Dor e os seus povoados. Nessas cidades moravam os descendentes de José, filho de Israel.",
+   "texto": "Nas mãos dos descendentes de Manassés estavam Bete-Seã, Taanaque, Megido e Dor, cada uma com os seus povoados. Nessas cidades moravam os descendentes de José, filho de Israel.",
    "notas": [],
    "referencias": []
   },
@@ -2587,7 +2587,7 @@
   {
    "capitulo": 8,
    "versiculo": 28,
-   "texto": "Esses eram chefes de família, chefes segundo as suas gerações. Eles moravam em Jerusalém.",
+   "texto": "Esses eram chefes de família, chefes segundo as suas gerações, e moravam em Jerusalém.",
    "notas": [],
    "referencias": []
   },
@@ -2619,7 +2619,7 @@
   {
    "capitulo": 8,
    "versiculo": 32,
-   "texto": "Miclote gerou Simeia. Eles também moravam em Jerusalém, em frente aos seus irmãos, junto com os seus irmãos.",
+   "texto": "Miclote gerou Simeia. Eles também moravam em Jerusalém com os seus irmãos, em frente a eles.",
    "notas": [],
    "referencias": []
   },
@@ -2665,7 +2665,7 @@
   {
    "capitulo": 8,
    "versiculo": 38,
-   "texto": "Azel teve seis filhos, e estes são os seus nomes: Azricão, Bocru, Ismael, Searias, Obadias e Hanã. Todos esses eram filhos de Azel.",
+   "texto": "Azel teve seis filhos, que se chamavam Azricão, Bocru, Ismael, Searias, Obadias e Hanã. Todos esses eram filhos de Azel.",
    "notas": [],
    "referencias": []
   },
@@ -2679,28 +2679,28 @@
   {
    "capitulo": 8,
    "versiculo": 40,
-   "texto": "Os filhos de Ulão foram guerreiros valentes, que usavam o arco. Tiveram muitos filhos e netos: cento e cinquenta. Todos esses eram descendentes de Benjamim.",
+   "texto": "Os filhos de Ulão foram guerreiros valentes, que usavam o arco. Tiveram muitos filhos e netos, cento e cinquenta ao todo. Todos esses eram descendentes de Benjamim.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 1,
-   "texto": "Todo o Israel foi registrado nas genealogias, e elas estão escritas no livro dos reis de Israel. E Judá foi levado para o exílio na Babilônia por causa da sua infidelidade.",
+   "texto": "Todo o Israel foi registrado nas genealogias, que estão escritas no livro dos reis de Israel. E Judá foi levado para o exílio na Babilônia por causa da sua infidelidade.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 2,
-   "texto": "Os primeiros que moraram nas suas propriedades, nas suas cidades, foram israelitas, sacerdotes, levitas e servos do templo.",
+   "texto": "Os primeiros a morar nas suas propriedades, nas suas cidades, foram israelitas, sacerdotes, levitas e servos do templo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 3,
-   "texto": "Em Jerusalém moravam alguns dos descendentes de Judá, dos descendentes de Benjamim e dos descendentes de Efraim e de Manassés:",
+   "texto": "Em Jerusalém moravam alguns dos descendentes de Judá, de Benjamim, de Efraim e de Manassés:",
    "notas": [],
    "referencias": [
     "Neemias 11:4-19"
@@ -2774,7 +2774,7 @@
   {
    "capitulo": 9,
    "versiculo": 13,
-   "texto": "e os irmãos deles, chefes das suas famílias: mil setecentos e sessenta, homens capazes para o trabalho do serviço da casa de Deus.",
+   "texto": "e os irmãos deles, chefes das suas famílias: mil setecentos e sessenta, homens capazes de fazer o serviço da casa de Deus.",
    "notas": [],
    "referencias": []
   },
@@ -2816,7 +2816,7 @@
   {
    "capitulo": 9,
    "versiculo": 19,
-   "texto": "Salum, filho de Coré, filho de Ebiasafe, filho de Corá, e os seus irmãos da mesma família, os coraítas, eram responsáveis pelo trabalho do serviço, como guardas das portas da tenda. Os seus antepassados tinham sido responsáveis pelo acampamento do SENHOR, como guardas da entrada.",
+   "texto": "Salum, filho de Coré, filho de Ebiasafe, filho de Corá, e os seus irmãos da mesma família, os coraítas, estavam encarregados de fazer o serviço, como guardas das portas da tenda. Os seus antepassados tinham sido responsáveis pelo acampamento do SENHOR, como guardas da entrada.",
    "notas": [],
    "referencias": []
   },
@@ -2837,7 +2837,7 @@
   {
    "capitulo": 9,
    "versiculo": 22,
-   "texto": "Todos os escolhidos para porteiros das entradas eram duzentos e doze. Eles foram registrados nas genealogias nos seus povoados. Davi e Samuel, o vidente, os tinham estabelecido no seu cargo de confiança.",
+   "texto": "Os escolhidos para porteiros das entradas eram, ao todo, duzentos e doze, registrados nas genealogias nos seus povoados. Davi e Samuel, o vidente, os tinham estabelecido no seu cargo de confiança.",
    "notas": [],
    "referencias": []
   },
@@ -2872,7 +2872,7 @@
   {
    "capitulo": 9,
    "versiculo": 27,
-   "texto": "Passavam a noite em volta da casa de Deus, porque era deles o dever da guarda, e também eram responsáveis por abrir a casa todas as manhãs.",
+   "texto": "Passavam a noite em volta da casa de Deus, porque era deles o dever da guarda, e também eram responsáveis por abri-la todas as manhãs.",
    "notas": [],
    "referencias": []
   },
@@ -2923,7 +2923,7 @@
   {
    "capitulo": 9,
    "versiculo": 34,
-   "texto": "Esses eram chefes de família dos levitas, chefes segundo as suas gerações. Eles moravam em Jerusalém.",
+   "texto": "Esses eram chefes de família dos levitas, chefes segundo as suas gerações, e moravam em Jerusalém.",
    "notas": [],
    "referencias": []
   },
@@ -2953,7 +2953,7 @@
   {
    "capitulo": 9,
    "versiculo": 38,
-   "texto": "Miclote gerou Simeã. Eles também moravam em Jerusalém, em frente aos seus irmãos, junto com os seus irmãos.",
+   "texto": "Miclote gerou Simeã. Eles também moravam em Jerusalém com os seus irmãos, em frente a eles.",
    "notas": [],
    "referencias": []
   },
@@ -2997,21 +2997,21 @@
   {
    "capitulo": 9,
    "versiculo": 44,
-   "texto": "Azel teve seis filhos, e estes são os seus nomes: Azricão, Bocru, Ismael, Searias, Obadias e Hanã. Esses eram os filhos de Azel.",
+   "texto": "Azel teve seis filhos, que se chamavam Azricão, Bocru, Ismael, Searias, Obadias e Hanã. Esses eram os filhos de Azel.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 1,
-   "texto": "Os filisteus lutaram contra Israel. Os homens de Israel fugiram dos filisteus, e muitos caíram mortos no monte Gilboa.",
+   "texto": "Os filisteus lutaram contra Israel. Os homens de Israel fugiram deles, e muitos caíram mortos no monte Gilboa.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 2,
-   "texto": "Os filisteus perseguiram de perto Saul e os seus filhos e mataram Jônatas, Abinadabe e Malquisua, filhos de Saul.",
+   "texto": "Os filisteus perseguiram de perto Saul e os seus filhos e mataram Jônatas, Abinadabe e Malquisua, filhos dele.",
    "notas": [],
    "referencias": []
   },
@@ -3027,14 +3027,14 @@
   {
    "capitulo": 10,
    "versiculo": 4,
-   "texto": "Saul disse ao seu escudeiro: “Tire a sua espada e me atravesse com ela, para que esses incircuncisos não venham fazer de mim o que quiserem”. Mas o escudeiro não quis, porque estava com muito medo. Então Saul pegou a espada e se deixou cair sobre ela.",
+   "texto": "Ele disse ao seu escudeiro: “Tire a sua espada e me atravesse com ela, para que esses incircuncisos não venham fazer de mim o que quiserem”. Mas o escudeiro não quis, porque estava com muito medo. Então Saul pegou a espada e se deixou cair sobre ela.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 5,
-   "texto": "Quando o escudeiro viu que Saul estava morto, também se deixou cair sobre a espada e morreu.",
+   "texto": "Quando viu que Saul estava morto, o escudeiro também se deixou cair sobre a espada e morreu.",
    "notas": [],
    "referencias": []
   },
@@ -3048,7 +3048,7 @@
   {
    "capitulo": 10,
    "versiculo": 7,
-   "texto": "Todos os israelitas que estavam no vale viram que os homens de Israel tinham fugido e que Saul e os seus filhos estavam mortos. Então abandonaram as suas cidades e fugiram, e os filisteus vieram e moraram nelas.",
+   "texto": "Todos os israelitas que estavam no vale viram que os homens de Israel tinham fugido e que Saul e os seus filhos estavam mortos. Então abandonaram as cidades e fugiram, e os filisteus vieram e moraram nelas.",
    "notas": [],
    "referencias": []
   },
@@ -3078,14 +3078,14 @@
   {
    "capitulo": 10,
    "versiculo": 11,
-   "texto": "Todos os de Jabes-Gileade ouviram tudo o que os filisteus tinham feito com Saul.",
+   "texto": "Quando todos os de Jabes-Gileade ouviram tudo o que os filisteus tinham feito com Saul,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 12,
-   "texto": "Todos os homens de valor se levantaram, pegaram o corpo de Saul e os corpos dos seus filhos e os levaram para Jabes. Enterraram os ossos deles debaixo do terebinto, em Jabes, e jejuaram sete dias.",
+   "texto": "todos os homens de valor se levantaram, recolheram os corpos de Saul e dos seus filhos e os trouxeram a Jabes. Enterraram os ossos debaixo do terebinto, em Jabes, e jejuaram sete dias.",
    "notas": [],
    "referencias": [
     "1 Samuel 31:1-13"
@@ -3094,7 +3094,7 @@
   {
    "capitulo": 10,
    "versiculo": 13,
-   "texto": "Saul morreu por causa da sua infidelidade. Ele foi infiel ao SENHOR, porque não guardou a palavra do SENHOR, e até consultou o espírito de um morto para buscar resposta,",
+   "texto": "Saul morreu por causa da infidelidade que cometeu contra o SENHOR, porque não guardou a palavra dele e até consultou o espírito de um morto para buscar resposta,",
    "notas": [],
    "referencias": [
     "1 Samuel 13:13-14; 15:22-26; 28:7-19"
@@ -3117,14 +3117,14 @@
   {
    "capitulo": 11,
    "versiculo": 2,
-   "texto": "Há muito tempo, mesmo quando Saul era rei, era o senhor que conduzia Israel na ida e na volta. E o SENHOR, seu Deus, lhe disse: ‘Você pastoreará o meu povo Israel e será líder sobre o meu povo Israel’”.",
+   "texto": "Há muito tempo, mesmo quando Saul era rei, já era o senhor que conduzia Israel na ida e na volta. E o SENHOR, seu Deus, lhe disse: ‘Você pastoreará o meu povo Israel e será líder sobre o meu povo Israel’”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 3,
-   "texto": "Todos os anciãos de Israel foram até o rei, em Hebrom. Davi fez com eles uma aliança em Hebrom, diante do SENHOR, e eles ungiram Davi como rei sobre Israel, conforme a palavra do SENHOR por meio de Samuel.",
+   "texto": "Quando todos os anciãos de Israel foram até o rei, em Hebrom, Davi fez com eles ali uma aliança, diante do SENHOR, e eles o ungiram como rei sobre Israel, conforme a palavra do SENHOR por meio de Samuel.",
    "notas": [],
    "referencias": [
     "2 Samuel 5:1-3"
@@ -3147,14 +3147,14 @@
   {
    "capitulo": 11,
    "versiculo": 6,
-   "texto": "Davi disse: “Quem for o primeiro a derrotar os jebuseus será chefe e comandante”. Joabe, filho de Zeruia, foi o primeiro a subir e se tornou chefe.",
+   "texto": "Davi disse: “Quem for o primeiro a derrotar os jebuseus será chefe e comandante”. O primeiro a subir foi Joabe, filho de Zeruia, que se tornou chefe.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 7,
-   "texto": "Davi ficou morando na fortaleza; por isso a chamaram Cidade de Davi.",
+   "texto": "Davi ficou morando na fortaleza, e por isso a chamaram Cidade de Davi.",
    "notas": [],
    "referencias": []
   },
@@ -3209,42 +3209,42 @@
   {
    "capitulo": 11,
    "versiculo": 14,
-   "texto": "Mas eles tomaram posição no meio daquele pedaço de campo, o defenderam e feriram os filisteus. E o SENHOR salvou Israel com uma grande vitória.",
+   "texto": "Mas eles tomaram posição no meio daquele campo, defenderam-no e feriram os filisteus. E o SENHOR salvou Israel com uma grande vitória.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 15,
-   "texto": "Três dos trinta chefes desceram à rocha, até Davi, na caverna de Adulão, enquanto o exército dos filisteus estava acampado no vale de Refaim.",
+   "texto": "Três dos trinta chefes desceram à rocha e foram até Davi, na caverna de Adulão, enquanto o exército dos filisteus estava acampado no vale de Refaim.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 16,
-   "texto": "Davi estava então na fortaleza, e havia uma guarnição dos filisteus em Belém.",
+   "texto": "Davi estava então na fortaleza, e os filisteus tinham uma guarnição em Belém.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 17,
-   "texto": "Davi teve um desejo e disse: “Quem me dera beber água do poço que está junto à porta de Belém!”.",
+   "texto": "Ele teve um desejo e disse: “Quem me dera beber água do poço que está junto à porta de Belém!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 18,
-   "texto": "Os três atravessaram o acampamento dos filisteus, tiraram água do poço que está junto à porta de Belém e a levaram a Davi. Mas Davi não quis bebê-la e a derramou para o SENHOR.",
+   "texto": "Os três atravessaram o acampamento dos filisteus, tiraram água daquele poço e a levaram a Davi. Mas ele não quis bebê-la e a derramou para o SENHOR.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 19,
-   "texto": "Ele disse: “Longe de mim, diante do meu Deus, fazer isso! Vou beber o sangue destes homens, a própria vida deles? Pois foi arriscando a vida que trouxeram esta água”. E não quis bebê-la. Foi isso que fizeram os três valentes.",
+   "texto": "Ele disse: “Longe de mim, diante do meu Deus, fazer isso! Vou beber o sangue destes homens, a própria vida deles? Foi arriscando a vida que trouxeram esta água!” E não quis bebê-la. Foi isso que fizeram os três valentes.",
    "notas": [],
    "referencias": []
   },
@@ -3269,7 +3269,7 @@
   {
    "capitulo": 11,
    "versiculo": 22,
-   "texto": "Benaia, filho de Joiada, era filho de um homem de valor, de grandes feitos, de Cabzeel. Ele matou os dois Ariel de Moabe. Também desceu e matou um leão dentro de um poço, num dia de neve.",
+   "texto": "Benaia, filho de Joiada, era filho de um homem de valor, de grandes feitos, de Cabzeel. Ele matou os dois Ariel de Moabe. Também desceu a um poço, num dia de neve, e lá dentro matou um leão.",
    "notas": [
     "O sentido de Ariel aqui é incerto. Alguns entendem dois heróis."
    ],
@@ -3278,7 +3278,7 @@
   {
    "capitulo": 11,
    "versiculo": 23,
-   "texto": "E matou o egípcio, homem de grande estatura, de cinco côvados. O egípcio tinha na mão uma lança como o eixo do tear dos tecelões. Benaia desceu contra ele com uma vara, arrancou a lança da mão do egípcio e o matou com a própria lança dele.",
+   "texto": "E matou o egípcio, homem de grande estatura, de cinco côvados, que tinha na mão uma lança como o eixo do tear dos tecelões. Benaia desceu contra ele com uma vara, arrancou-lhe a lança e com ela o matou.",
    "notas": [
     "Cerca de dois metros e vinte."
    ],
@@ -3589,7 +3589,7 @@
   {
    "capitulo": 12,
    "versiculo": 19,
-   "texto": "De Manassés, alguns passaram para o lado de Davi, quando ele foi com os filisteus à batalha contra Saul. Mas eles não ajudaram os filisteus, porque os governantes dos filisteus, depois de se aconselharem, mandaram Davi embora. Disseram: “Ele passará para o lado de Saul, seu senhor, e isso custará a nossa cabeça”.",
+   "texto": "De Manassés, alguns passaram para o lado de Davi quando ele foi com os filisteus à batalha contra Saul. Mas não ajudaram os filisteus, porque os governantes destes, depois de se aconselharem, mandaram Davi embora, dizendo: “Ele passará para o lado de Saul, seu senhor, e isso custará a nossa cabeça”.",
    "notas": [],
    "referencias": [
     "1 Samuel 29:1-11"
@@ -3614,7 +3614,7 @@
   {
    "capitulo": 12,
    "versiculo": 22,
-   "texto": "Pois, dia após dia, chegava gente até Davi para ajudá-lo, até que se formou um grande acampamento, como um acampamento de Deus.",
+   "texto": "De fato, dia após dia chegava gente até Davi para ajudá-lo, até que se formou um grande acampamento, como um acampamento de Deus.",
    "notas": [
     "Ou: um acampamento imenso"
    ],
@@ -3630,21 +3630,21 @@
   {
    "capitulo": 12,
    "versiculo": 24,
-   "texto": "de Judá, que levavam escudo e lança: seis mil e oitocentos homens armados para a guerra;",
+   "texto": "de Judá, seis mil e oitocentos homens armados para a guerra, que levavam escudo e lança;",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 25,
-   "texto": "de Simeão, guerreiros valentes no exército: sete mil e cem;",
+   "texto": "de Simeão, sete mil e cem guerreiros valentes no exército;",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 26,
-   "texto": "de Levi: quatro mil e seiscentos;",
+   "texto": "de Levi, quatro mil e seiscentos;",
    "notas": [],
    "referencias": []
   },
@@ -3665,35 +3665,35 @@
   {
    "capitulo": 12,
    "versiculo": 29,
-   "texto": "de Benjamim, parentes de Saul: três mil, e até então a maior parte deles se mantinha fiel à casa de Saul;",
+   "texto": "de Benjamim, três mil parentes de Saul, e até então a maior parte deles se mantinha fiel à casa de Saul;",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 30,
-   "texto": "de Efraim: vinte mil e oitocentos, guerreiros valentes, homens famosos nas suas famílias;",
+   "texto": "de Efraim, vinte mil e oitocentos guerreiros valentes, homens famosos nas suas famílias;",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 31,
-   "texto": "da meia tribo de Manassés: dezoito mil, designados pelos nomes para ir fazer Davi rei;",
+   "texto": "da meia tribo de Manassés, dezoito mil, designados pelos nomes para ir fazer Davi rei;",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 32,
-   "texto": "de Issacar, homens que entendiam os tempos e sabiam o que Israel devia fazer: duzentos chefes, e todos os seus parentes às ordens deles;",
+   "texto": "de Issacar, duzentos chefes, homens que entendiam os tempos e sabiam o que Israel devia fazer, e todos os seus parentes às ordens deles;",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 33,
-   "texto": "de Zebulom, aptos para a guerra, prontos para a batalha com todo tipo de armas: cinquenta mil, para formar as fileiras sem coração dividido;",
+   "texto": "de Zebulom, cinquenta mil, aptos para a guerra, prontos para a batalha com todo tipo de armas, para formar as fileiras sem coração dividido;",
    "notas": [
     "Hebr.: sem coração e coração."
    ],
@@ -3702,35 +3702,35 @@
   {
    "capitulo": 12,
    "versiculo": 34,
-   "texto": "de Naftali: mil comandantes, e com eles trinta e sete mil homens com escudo e lança;",
+   "texto": "de Naftali, mil comandantes, e com eles trinta e sete mil homens com escudo e lança;",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 35,
-   "texto": "de Dã, prontos para a batalha: vinte e oito mil e seiscentos;",
+   "texto": "de Dã, vinte e oito mil e seiscentos, prontos para a batalha;",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 36,
-   "texto": "de Aser, aptos para a guerra, prontos para a batalha: quarenta mil;",
+   "texto": "de Aser, quarenta mil, aptos para a guerra, prontos para a batalha;",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 37,
-   "texto": "e do outro lado do Jordão, dos rubenitas, dos gaditas e da meia tribo de Manassés, com todo tipo de armas de guerra: cento e vinte mil.",
+   "texto": "e, do outro lado do Jordão, dos rubenitas, dos gaditas e da meia tribo de Manassés, cento e vinte mil, com todo tipo de armas de guerra.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 38,
-   "texto": "Todos esses homens de guerra, que formavam as fileiras, foram a Hebrom de coração inteiro para fazer Davi rei sobre todo o Israel. E todo o resto de Israel também tinha um só coração para fazer Davi rei.",
+   "texto": "Todos esses homens de guerra, que formavam as fileiras, foram a Hebrom de coração inteiro para fazer Davi rei sobre todo o Israel. E todo o resto de Israel também tinha um só coração para fazê-lo rei.",
    "notas": [],
    "referencias": []
   },
@@ -3758,7 +3758,7 @@
   {
    "capitulo": 13,
    "versiculo": 2,
-   "texto": "E disse a toda a assembleia de Israel: “Se parece bem a vocês, e se isso vem do SENHOR, nosso Deus, vamos enviar mensageiros por toda parte aos nossos irmãos que ficaram em todas as terras de Israel. Vamos enviá-los também aos sacerdotes e aos levitas que estão com eles, nas suas cidades com campos de pasto, para que se reúnam a nós.",
+   "texto": "E disse a toda a assembleia de Israel: “Se vocês acharem bom, e se isso vem do SENHOR, nosso Deus, vamos mandar mensageiros por toda parte, aos nossos irmãos que ficaram em todas as terras de Israel e também aos sacerdotes e levitas que estão com eles, nas suas cidades com campos de pasto, para que se reúnam a nós.",
    "notas": [],
    "referencias": []
   },
@@ -3774,7 +3774,7 @@
   {
    "capitulo": 13,
    "versiculo": 4,
-   "texto": "Toda a assembleia disse que se fizesse assim, porque isso pareceu certo aos olhos de todo o povo.",
+   "texto": "Toda a assembleia disse que se fizesse assim, porque isso pareceu certo a todo o povo.",
    "notas": [],
    "referencias": []
   },
@@ -3813,21 +3813,21 @@
   {
    "capitulo": 13,
    "versiculo": 9,
-   "texto": "Quando chegaram à eira de Quidom, Uzá estendeu a mão para segurar a arca, porque os bois tropeçaram.",
+   "texto": "Quando chegaram à eira de Quidom, Uzá estendeu a mão para segurar a arca, porque os bois tinham tropeçado.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 10,
-   "texto": "A ira do SENHOR se acendeu contra Uzá, e ele o feriu por ter estendido a mão sobre a arca. E Uzá morreu ali, diante de Deus.",
+   "texto": "A ira do SENHOR se acendeu contra Uzá, e ele o feriu por ter estendido a mão sobre a arca. Uzá morreu ali, diante de Deus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 11,
-   "texto": "Davi ficou irado, porque o SENHOR tinha irrompido contra Uzá. E aquele lugar é chamado Perez-Uzá até o dia de hoje.",
+   "texto": "Davi ficou irado, porque o SENHOR tinha irrompido contra Uzá. E até o dia de hoje aquele lugar é chamado Perez-Uzá.",
    "notas": [
     "O nome significa “irrupção contra Uzá”."
    ],
@@ -3836,14 +3836,14 @@
   {
    "capitulo": 13,
    "versiculo": 12,
-   "texto": "Naquele dia, Davi teve medo de Deus e disse: “Como vou trazer até mim a arca de Deus?”.",
+   "texto": "Naquele dia, Davi teve medo de Deus e disse: “Como vou trazer até mim a arca de Deus?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 13,
-   "texto": "E não levou a arca para junto de si, para a Cidade de Davi. Mandou desviá-la para a casa de Obede-Edom, de Gate.",
+   "texto": "Não a levou para junto de si, na Cidade de Davi, e mandou desviá-la para a casa de Obede-Edom, de Gate.",
    "notas": [],
    "referencias": []
   },
@@ -3859,14 +3859,14 @@
   {
    "capitulo": 14,
    "versiculo": 1,
-   "texto": "Hirão, rei de Tiro, enviou mensageiros a Davi, com madeira de cedro, pedreiros e carpinteiros, para construírem uma casa para ele.",
+   "texto": "Hirão, rei de Tiro, enviou mensageiros a Davi, com madeira de cedro, pedreiros e carpinteiros, para lhe construírem uma casa.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 2,
-   "texto": "Então Davi soube que o SENHOR o tinha firmado como rei sobre Israel, porque o seu reino tinha sido muito exaltado por causa do seu povo Israel.",
+   "texto": "Então Davi soube que o SENHOR o tinha firmado como rei sobre Israel, porque o seu reino tinha sido muito exaltado por causa de Israel, o seu povo.",
    "notas": [],
    "referencias": []
   },
@@ -3910,7 +3910,7 @@
   {
    "capitulo": 14,
    "versiculo": 8,
-   "texto": "Quando os filisteus souberam que Davi tinha sido ungido rei sobre todo o Israel, todos eles subiram para procurar Davi. Davi soube disso e saiu ao encontro deles.",
+   "texto": "Quando os filisteus souberam que Davi tinha sido ungido rei sobre todo o Israel, subiram todos à procura dele. Davi soube disso e saiu ao encontro deles.",
    "notas": [],
    "referencias": []
   },
@@ -3924,14 +3924,14 @@
   {
    "capitulo": 14,
    "versiculo": 10,
-   "texto": "Davi consultou a Deus: “Devo subir contra os filisteus? Tu os entregarás nas minhas mãos?”. O SENHOR lhe respondeu: “Suba, e eu os entregarei nas suas mãos”.",
+   "texto": "Davi consultou a Deus: “Devo subir contra os filisteus? Tu os entregarás nas minhas mãos?” O SENHOR lhe respondeu: “Suba, e eu os entregarei nas suas mãos”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 11,
-   "texto": "Eles subiram a Baal-Perazim, e ali Davi derrotou os filisteus. E disse: “Deus irrompeu contra os meus inimigos pela minha mão, como águas que irrompem”. Por isso deram àquele lugar o nome de Baal-Perazim.",
+   "texto": "Eles subiram a Baal-Perazim, e ali Davi derrotou os filisteus. E disse: “Como águas que irrompem, Deus irrompeu contra os meus inimigos pela minha mão”. Por isso deram àquele lugar o nome de Baal-Perazim.",
    "notas": [
     "O nome significa “senhor das irrupções”. Ver também 13:11."
    ],
@@ -3940,21 +3940,21 @@
   {
    "capitulo": 14,
    "versiculo": 12,
-   "texto": "Os filisteus abandonaram ali os seus deuses, que, por ordem de Davi, foram queimados no fogo.",
+   "texto": "Os filisteus abandonaram ali os seus deuses, que Davi mandou queimar no fogo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 13,
-   "texto": "Os filisteus invadiram o vale de novo.",
+   "texto": "Os filisteus voltaram a invadir o vale.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 14,
-   "texto": "Davi consultou a Deus de novo, e Deus lhe respondeu: “Não suba atrás deles. Dê a volta por longe e ataque-os em frente às balsameiras.",
+   "texto": "Davi consultou a Deus outra vez, e ele lhe respondeu: “Não suba atrás deles. Dê a volta por longe e ataque-os em frente às balsameiras.",
    "notas": [
     "Árvore ou arbusto que não sabemos identificar com certeza."
    ],
@@ -3963,7 +3963,7 @@
   {
    "capitulo": 14,
    "versiculo": 15,
-   "texto": "Quando você ouvir um som de marcha nas copas das balsameiras, saia à batalha, porque Deus terá saído à sua frente para ferir o acampamento dos filisteus”.",
+   "texto": "Quando ouvir um som de marcha nas copas delas, saia à batalha, porque Deus terá saído à sua frente para ferir o acampamento dos filisteus”.",
    "notas": [],
    "referencias": []
   },
@@ -3993,7 +3993,7 @@
   {
    "capitulo": 15,
    "versiculo": 2,
-   "texto": "Então Davi disse: “Ninguém deve carregar a arca de Deus, a não ser os levitas, porque o SENHOR os escolheu para carregarem a arca do SENHOR e para o servirem para sempre”.",
+   "texto": "Então Davi disse: “Ninguém deve carregar a arca de Deus, a não ser os levitas, porque foi a eles que o SENHOR escolheu para carregá-la e para servi-lo para sempre”.",
    "notas": [],
    "referencias": []
   },
@@ -4007,49 +4007,49 @@
   {
    "capitulo": 15,
    "versiculo": 4,
-   "texto": "Davi reuniu os descendentes de Arão e os levitas:",
+   "texto": "Reuniu também os descendentes de Arão e os levitas:",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 5,
-   "texto": "dos descendentes de Coate: Uriel, o chefe, e os seus parentes, cento e vinte;",
+   "texto": "dos descendentes de Coate, Uriel, o chefe, com cento e vinte parentes;",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 6,
-   "texto": "dos descendentes de Merari: Asaías, o chefe, e os seus parentes, duzentos e vinte;",
+   "texto": "dos descendentes de Merari, Asaías, o chefe, com duzentos e vinte parentes;",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 7,
-   "texto": "dos descendentes de Gérson: Joel, o chefe, e os seus parentes, cento e trinta;",
+   "texto": "dos descendentes de Gérson, Joel, o chefe, com cento e trinta parentes;",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 8,
-   "texto": "dos descendentes de Elisafã: Semaías, o chefe, e os seus parentes, duzentos;",
+   "texto": "dos descendentes de Elisafã, Semaías, o chefe, com duzentos parentes;",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 9,
-   "texto": "dos descendentes de Hebrom: Eliel, o chefe, e os seus parentes, oitenta;",
+   "texto": "dos descendentes de Hebrom, Eliel, o chefe, com oitenta parentes;",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 10,
-   "texto": "dos descendentes de Uziel: Aminadabe, o chefe, e os seus parentes, cento e doze.",
+   "texto": "dos descendentes de Uziel, Aminadabe, o chefe, com cento e doze parentes.",
    "notas": [],
    "referencias": []
   },
@@ -4070,7 +4070,7 @@
   {
    "capitulo": 15,
    "versiculo": 13,
-   "texto": "Porque, da primeira vez, vocês não estavam lá, o SENHOR, nosso Deus, irrompeu contra nós, pois não o buscamos da forma determinada”.",
+   "texto": "Foi por vocês não estarem lá da primeira vez que o SENHOR, nosso Deus, irrompeu contra nós, porque não o buscamos segundo a norma”.",
    "notas": [],
    "referencias": []
   },
@@ -4139,7 +4139,7 @@
   {
    "capitulo": 15,
    "versiculo": 22,
-   "texto": "Quenanias, chefe dos levitas no canto, dirigia o canto, porque entendia disso.",
+   "texto": "Quenanias, chefe dos levitas no canto, era quem o dirigia, porque entendia disso.",
    "notas": [
     "A palavra traduzida por “canto” também pode ser o transporte da arca. Também no versículo 27."
    ],
@@ -4201,21 +4201,21 @@
   {
    "capitulo": 16,
    "versiculo": 1,
-   "texto": "Levaram a arca de Deus e a puseram no meio da tenda que Davi tinha armado para ela. E ofereceram holocaustos e sacrifícios de comunhão diante de Deus.",
+   "texto": "Levaram a arca de Deus e a puseram no meio da tenda que Davi tinha armado para ela, e ofereceram holocaustos e sacrifícios de comunhão diante de Deus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 2,
-   "texto": "Quando acabou de oferecer os holocaustos e os sacrifícios de comunhão, Davi abençoou o povo em nome do SENHOR",
+   "texto": "Quando acabou de oferecê-los, Davi abençoou o povo em nome do SENHOR",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 3,
-   "texto": "e repartiu a todos os israelitas, homens e mulheres, um pão para cada um, um bolo de tâmaras e um bolo de uvas passas.",
+   "texto": "e repartiu com todos os israelitas, homens e mulheres, um pão, um bolo de tâmaras e um bolo de uvas passas para cada pessoa.",
    "notas": [
     "Sentido incerto."
    ],
@@ -4465,21 +4465,21 @@
   {
    "capitulo": 16,
    "versiculo": 37,
-   "texto": "Davi deixou ali, diante da arca da aliança do SENHOR, Asafe e os seus parentes, para servirem sempre diante da arca, conforme o dever de cada dia.",
+   "texto": "Davi deixou ali, diante da arca da aliança do SENHOR, Asafe e os seus parentes, para servirem sempre diante dela, conforme o dever de cada dia.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 38,
-   "texto": "Deixou também Obede-Edom e os seus parentes, sessenta e oito homens. Obede-Edom, filho de Jedutum, e Hosa eram porteiros.",
+   "texto": "Deixou também Obede-Edom e os seus parentes, sessenta e oito homens, e, como porteiros, Obede-Edom, filho de Jedutum, e Hosa.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 39,
-   "texto": "O sacerdote Zadoque e os sacerdotes parentes dele, Davi os deixou diante do tabernáculo do SENHOR, no lugar alto que havia em Gibeão,",
+   "texto": "Quanto ao sacerdote Zadoque e aos sacerdotes parentes dele, Davi os deixou diante do tabernáculo do SENHOR, no lugar alto que havia em Gibeão,",
    "notas": [],
    "referencias": []
   },
@@ -4516,7 +4516,7 @@
   {
    "capitulo": 17,
    "versiculo": 1,
-   "texto": "Quando já morava em sua casa, Davi disse ao profeta Natã: “Veja, eu moro numa casa de cedro, e a arca da aliança do SENHOR está debaixo de cortinas de tenda”.",
+   "texto": "Quando já morava em sua casa, Davi disse ao profeta Natã: “Veja, eu moro numa casa de cedro, enquanto a arca da aliança do SENHOR está debaixo de cortinas de tenda”.",
    "notas": [],
    "referencias": []
   },
@@ -4544,35 +4544,35 @@
   {
    "capitulo": 17,
    "versiculo": 5,
-   "texto": "Porque não morei em casa alguma desde o dia em que fiz Israel subir, até o dia de hoje. Eu ia de tenda em tenda, de tabernáculo em tabernáculo.",
+   "texto": "Porque não morei em casa alguma desde o dia em que fiz Israel subir até o dia de hoje. Eu andava de tenda em tenda, de tabernáculo em tabernáculo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 6,
-   "texto": "Em todos os lugares por onde andei com todo o Israel, por acaso falei uma palavra a algum dos juízes de Israel que mandei pastorear o meu povo? Por acaso perguntei: Por que vocês não construíram para mim uma casa de cedro?’",
+   "texto": "Em todos os lugares por onde andei com todo o Israel, por acaso perguntei a algum dos juízes de Israel que mandei pastorear o meu povo: Por que vocês não construíram para mim uma casa de cedro?’",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 7,
-   "texto": "Agora, diga assim ao meu servo Davi: ‘Assim diz o SENHOR dos Exércitos: Eu tirei você das pastagens, de trás das ovelhas, para ser líder sobre o meu povo Israel.",
+   "texto": "Agora, diga ao meu servo Davi: ‘Assim diz o SENHOR dos Exércitos: Eu tirei você das pastagens, de trás das ovelhas, para ser líder sobre o meu povo Israel.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 8,
-   "texto": "Estive com você em todo lugar aonde você foi e eliminei de diante de você todos os seus inimigos. Farei para você um nome como o nome dos grandes da terra.",
+   "texto": "Estive com você em todo lugar aonde foi e eliminei da sua frente todos os seus inimigos. Farei para você um nome como o dos grandes da terra.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 9,
-   "texto": "Prepararei um lugar para o meu povo Israel e o plantarei, para que more no seu lugar e não seja mais perturbado. Os malfeitores não voltarão a consumi-lo, como no princípio",
+   "texto": "Prepararei um lugar para o meu povo Israel e ali o plantarei, para que more no que é seu e não seja mais perturbado. Os malfeitores não voltarão a consumi-lo, como no princípio",
    "notas": [],
    "referencias": []
   },
@@ -4620,7 +4620,7 @@
   {
    "capitulo": 17,
    "versiculo": 15,
-   "texto": "Natã falou a Davi conforme todas essas palavras e conforme toda essa visão.",
+   "texto": "Natã contou a Davi todas essas palavras e toda essa visão.",
    "notas": [],
    "referencias": []
   },
@@ -4634,7 +4634,7 @@
   {
    "capitulo": 17,
    "versiculo": 17,
-   "texto": "E isso foi pouco aos teus olhos, ó Deus: falaste sobre a casa do teu servo para um futuro distante. Tu me olhaste como a um homem de alta posição, SENHOR Deus.",
+   "texto": "E isso ainda foi pouco aos teus olhos, ó Deus, e também falaste sobre a casa do teu servo para um futuro distante. Tu me olhaste como a um homem de alta posição, SENHOR Deus.",
    "notas": [
     "Hebraico incerto nesta frase."
    ],
@@ -4643,42 +4643,42 @@
   {
    "capitulo": 17,
    "versiculo": 18,
-   "texto": "O que mais Davi pode te dizer sobre a honra que deste ao teu servo? Tu conheces o teu servo.",
+   "texto": "O que mais Davi pode te dizer sobre a honra que lhe deste, se tu conheces o teu servo?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 19,
-   "texto": "SENHOR, por causa do teu servo e segundo o teu coração, fizeste toda esta coisa grandiosa, para dar a conhecer todas as coisas grandiosas.",
+   "texto": "SENHOR, por causa do teu servo e segundo o teu coração, fizeste tudo isto, que é tão grandioso, para dar a conhecer todas as coisas grandiosas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 20,
-   "texto": "SENHOR, não há ninguém como tu, e não há Deus além de ti, conforme tudo o que ouvimos com os nossos ouvidos.",
+   "texto": "SENHOR, não há ninguém como tu, nem há Deus além de ti, conforme tudo o que ouvimos com os nossos ouvidos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 21,
-   "texto": "E quem é como o teu povo Israel, nação única na terra, que Deus foi libertar para ser o seu povo? Deste a ti mesmo um nome, com feitos grandiosos e temíveis, expulsando nações de diante do teu povo, que libertaste do Egito.",
+   "texto": "E quem é como Israel, o teu povo, nação única na terra, que Deus foi libertar para ser o seu povo? Deste a ti mesmo um nome, com feitos grandiosos e temíveis, expulsando nações de diante do teu povo, que libertaste do Egito.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 22,
-   "texto": "Fizeste do teu povo Israel o teu povo para sempre, e tu, SENHOR, te tornaste o Deus deles.",
+   "texto": "Fizeste de Israel o teu povo para sempre, e tu, SENHOR, te tornaste o Deus deles.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 23,
-   "texto": "Agora, SENHOR, que fique confirmada para sempre a palavra que disseste sobre o teu servo e sobre a casa dele, e faze como disseste.",
+   "texto": "Agora, SENHOR, que fique confirmada para sempre a palavra que disseste sobre o teu servo e a casa dele, e faze como prometeste.",
    "notas": [],
    "referencias": []
   },
@@ -4722,7 +4722,7 @@
   {
    "capitulo": 18,
    "versiculo": 2,
-   "texto": "Derrotou os moabitas, que se tornaram servos de Davi e lhe pagavam tributo.",
+   "texto": "Derrotou também os moabitas, que se tornaram seus servos e lhe pagavam tributo.",
    "notas": [],
    "referencias": []
   },
@@ -4736,7 +4736,7 @@
   {
    "capitulo": 18,
    "versiculo": 4,
-   "texto": "Davi tomou dele mil carros de guerra, sete mil cavaleiros e vinte mil homens a pé. Cortou os tendões das pernas de todos os cavalos dos carros de guerra, mas poupou os de cem carros.",
+   "texto": "Tomou dele mil carros de guerra, sete mil cavaleiros e vinte mil homens a pé. Cortou os tendões das pernas de todos os cavalos dos carros de guerra, mas poupou os de cem carros.",
    "notas": [
     "2 Samuel 8:4 traz mil e setecentos cavaleiros e vinte mil homens a pé."
    ],
@@ -4752,7 +4752,7 @@
   {
    "capitulo": 18,
    "versiculo": 6,
-   "texto": "Davi pôs guarnições em Arã de Damasco, e os arameus se tornaram servos de Davi e lhe pagavam tributo. E o SENHOR dava vitória a Davi em todo lugar aonde ele ia.",
+   "texto": "Pôs guarnições em Arã de Damasco, e os arameus se tornaram seus servos e lhe pagavam tributo. E o SENHOR dava vitória a Davi em todo lugar aonde ele ia.",
    "notas": [
     "Leitura de traduções antigas e de 2 Samuel 8:6. A palavra falta no hebraico."
    ],
@@ -4768,7 +4768,7 @@
   {
    "capitulo": 18,
    "versiculo": 8,
-   "texto": "E de Tibate e de Cum, cidades de Hadadezer, Davi tomou bronze em grande quantidade. Com ele Salomão fez o Mar de bronze, as colunas e os utensílios de bronze.",
+   "texto": "E de Tibate e de Cum, cidades de Hadadezer, tomou bronze em grande quantidade, com o qual Salomão fez o Mar de bronze, as colunas e os utensílios de bronze.",
    "notas": [
     "Um grande tanque de água. Ver 1 Reis 7:23-26."
    ],
@@ -4784,14 +4784,14 @@
   {
    "capitulo": 18,
    "versiculo": 10,
-   "texto": "e enviou Hadorão, seu filho, ao rei Davi, para saudá-lo e felicitá-lo por ter lutado contra Hadadezer e o ter derrotado, porque Hadadezer estava sempre em guerra com Toú. Enviou também todo tipo de objetos de ouro, de prata e de bronze.",
+   "texto": "e enviou seu filho Hadorão ao rei Davi, para saudá-lo e felicitá-lo por ter lutado contra Hadadezer e o ter derrotado, porque Hadadezer estava sempre em guerra com Toú. Enviou também todo tipo de objetos de ouro, de prata e de bronze,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 11,
-   "texto": "O rei Davi consagrou também esses objetos ao SENHOR, com a prata e o ouro que tinha levado de todas as nações: de Edom, de Moabe, dos amonitas, dos filisteus e dos amalequitas.",
+   "texto": "e o rei Davi também os consagrou ao SENHOR, com a prata e o ouro que tinha levado de todas as nações: de Edom, de Moabe, dos amonitas, dos filisteus e dos amalequitas.",
    "notas": [],
    "referencias": []
   },
@@ -4855,21 +4855,21 @@
   {
    "capitulo": 19,
    "versiculo": 2,
-   "texto": "Davi disse: “Vou mostrar lealdade a Hanum, filho de Naás, porque o pai dele me mostrou lealdade”. E Davi enviou mensageiros para consolá-lo pela morte do pai. Quando os servos de Davi chegaram à terra dos amonitas, até Hanum, para consolá-lo,",
+   "texto": "Davi disse: “Vou mostrar lealdade a Hanum, filho de Naás, porque o pai dele me mostrou lealdade”. E enviou mensageiros para consolá-lo pela morte do pai. Quando os servos de Davi chegaram à terra dos amonitas, até Hanum, para consolá-lo,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 3,
-   "texto": "os chefes dos amonitas disseram a Hanum: “O senhor acha que Davi está honrando o seu pai ao lhe enviar consoladores? Não foi para examinar, destruir e espionar a terra que os servos dele vieram até o senhor?”.",
+   "texto": "os chefes daquele povo disseram a Hanum: “O senhor acha que Davi está honrando o seu pai ao lhe enviar consoladores? Não foi para examinar, destruir e espionar a terra que os servos dele vieram até o senhor?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 4,
-   "texto": "Então Hanum prendeu os servos de Davi, raspou a barba deles, cortou as roupas deles pelo meio, até os quadris, e os mandou embora.",
+   "texto": "Então Hanum prendeu os servos de Davi, raspou a barba deles, cortou-lhes as roupas pelo meio, até os quadris, e os mandou embora.",
    "notas": [],
    "referencias": []
   },
@@ -4883,7 +4883,7 @@
   {
    "capitulo": 19,
    "versiculo": 6,
-   "texto": "Os amonitas viram que tinham se tornado odiosos para Davi. Hanum e os amonitas enviaram mil talentos de prata para contratar carros de guerra e cavaleiros de Arã-Naaraim, de Arã-Maacá e de Zobá.",
+   "texto": "Quando os amonitas viram que tinham se tornado odiosos para Davi, eles e Hanum enviaram mil talentos de prata para contratar carros de guerra e cavaleiros de Arã-Naaraim, de Arã-Maacá e de Zobá.",
    "notas": [
     "Cerca de trinta e quatro toneladas.",
     "A Mesopotâmia."
@@ -4914,14 +4914,14 @@
   {
    "capitulo": 19,
    "versiculo": 10,
-   "texto": "Joabe viu que tinha uma frente de batalha adiante e outra atrás. Escolheu alguns dentre todos os melhores homens de Israel e os pôs em ordem de batalha contra os arameus.",
+   "texto": "Joabe viu que teria de lutar pela frente e pela retaguarda. Escolheu alguns dentre os melhores homens de Israel e os pôs em posição contra os arameus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 11,
-   "texto": "O resto do povo ele entregou a Abisai, seu irmão, e eles se puseram em ordem de batalha contra os amonitas.",
+   "texto": "O resto do povo ele entregou a Abisai, seu irmão, e eles se puseram em posição contra os amonitas.",
    "notas": [],
    "referencias": []
   },
@@ -4942,21 +4942,21 @@
   {
    "capitulo": 19,
    "versiculo": 14,
-   "texto": "Joabe e o povo que estava com ele avançaram para lutar contra os arameus, e estes fugiram dele.",
+   "texto": "Joabe e o povo que estava com ele avançaram para lutar contra os arameus, que fugiram dele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 15,
-   "texto": "Quando os amonitas viram que os arameus tinham fugido, também fugiram de Abisai, irmão de Joabe, e entraram na cidade. E Joabe voltou para Jerusalém.",
+   "texto": "Quando os amonitas viram isso, também fugiram de Abisai, irmão de Joabe, e entraram na cidade. E Joabe voltou para Jerusalém.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 16,
-   "texto": "Os arameus viram que tinham sido derrotados diante de Israel e enviaram mensageiros para trazer os arameus que estavam do outro lado do Rio. Sofaque, comandante do exército de Hadadezer, ia à frente deles.",
+   "texto": "Os arameus, vendo-se derrotados por Israel, enviaram mensageiros e mandaram vir os que estavam do outro lado do Rio, tendo à frente Sofaque, comandante do exército de Hadadezer.",
    "notas": [
     "O Eufrates."
    ],
@@ -4965,14 +4965,14 @@
   {
    "capitulo": 19,
    "versiculo": 17,
-   "texto": "Contaram isso a Davi, e ele reuniu todo o Israel, atravessou o Jordão, chegou até os arameus e tomou posição contra eles. Davi se pôs em ordem de batalha contra os arameus, e eles lutaram contra ele.",
+   "texto": "Quando contaram isso a Davi, ele reuniu todo o Israel, atravessou o Jordão, chegou até os arameus e tomou posição contra eles. Davi se pôs em ordem de batalha, e eles lutaram contra ele,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 18,
-   "texto": "Mas os arameus fugiram de Israel, e Davi matou sete mil condutores de carros de guerra e quarenta mil homens a pé. Matou também Sofaque, o comandante do exército.",
+   "texto": "mas fugiram de Israel, e Davi matou sete mil condutores de carros de guerra e quarenta mil homens a pé. Matou também Sofaque, o comandante do exército.",
    "notas": [
     "2 Samuel 10:18 traz setecentos condutores de carros e quarenta mil cavaleiros."
    ],
@@ -4981,7 +4981,7 @@
   {
    "capitulo": 19,
    "versiculo": 19,
-   "texto": "Os servos de Hadadezer viram que tinham sido derrotados diante de Israel. Fizeram a paz com Davi e passaram a servi-lo. E os arameus não quiseram mais salvar os amonitas.",
+   "texto": "Quando os servos de Hadadezer se viram derrotados por Israel, fizeram a paz com Davi e passaram a servi-lo. E os arameus não quiseram mais salvar os amonitas.",
    "notas": [],
    "referencias": [
     "2 Samuel 10:1-19"
@@ -4999,7 +4999,7 @@
   {
    "capitulo": 20,
    "versiculo": 2,
-   "texto": "Davi tirou a coroa da cabeça do rei deles. Viu que ela pesava um talento de ouro e tinha uma pedra preciosa. E foi posta na cabeça de Davi. Ele levou da cidade um despojo muito grande.",
+   "texto": "Davi tirou a coroa da cabeça do rei deles e viu que ela pesava um talento de ouro e tinha uma pedra preciosa. Ela foi posta na cabeça de Davi, que levou da cidade um despojo muito grande.",
    "notas": [
     "Ou, com as mesmas consoantes: de Milcom, o deus dos amonitas.",
     "Cerca de trinta e quatro quilos."
@@ -5009,9 +5009,9 @@
   {
    "capitulo": 20,
    "versiculo": 3,
-   "texto": "Também fez sair o povo que estava nela e o cortou com serras, com picaretas de ferro e com outras serras. Assim fez Davi com todas as cidades dos amonitas. Depois Davi e todo o povo voltaram para Jerusalém.",
+   "texto": "Também fez sair os moradores e os cortou com serras, com picaretas de ferro e com outras serras. Assim fez com todas as cidades dos amonitas. Depois Davi e todo o povo voltaram para Jerusalém.",
    "notas": [
-    "2 Samuel 12:31, com um verbo quase igual, traz o pôs para trabalhar com serras. Alguns entendem assim também aqui."
+    "2 Samuel 12:31, com um verbo quase igual, traz os pôs para trabalhar com serras. Alguns entendem assim também aqui."
    ],
    "referencias": [
     "2 Samuel 12:26-31"
@@ -5054,7 +5054,7 @@
   {
    "capitulo": 20,
    "versiculo": 8,
-   "texto": "Esses eram descendentes de Rafa, em Gate, e caíram pela mão de Davi e pela mão dos seus servos.",
+   "texto": "Esses eram descendentes de Rafa, em Gate, e caíram pela mão de Davi e dos seus servos.",
    "notas": [],
    "referencias": [
     "2 Samuel 21:18-22"
@@ -5072,28 +5072,28 @@
   {
    "capitulo": 21,
    "versiculo": 2,
-   "texto": "Davi disse a Joabe e aos chefes do povo: “Vão, contem Israel, de Berseba a Dã, e tragam-me o resultado, para que eu saiba quantos eles são”.",
+   "texto": "Davi disse a Joabe e aos chefes do povo: “Vão, contem Israel, de Berseba a Dã, e tragam-me o resultado, para que eu saiba quantos são”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 3,
-   "texto": "Joabe respondeu: “Que o SENHOR multiplique o povo dele cem vezes mais! Ó rei, meu senhor, não são todos eles servos do meu senhor? Por que o meu senhor procura fazer isso? Por que trazer essa culpa sobre Israel?”.",
+   "texto": "Joabe respondeu: “Que o SENHOR multiplique o povo dele cem vezes mais! Ó rei, meu senhor, não são todos eles servos seus? Por que o meu senhor quer fazer isso? Por que trazer essa culpa sobre Israel?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 4,
-   "texto": "Mas a palavra do rei prevaleceu contra Joabe. Joabe saiu, percorreu todo o Israel e chegou a Jerusalém.",
+   "texto": "Mas a palavra do rei prevaleceu contra Joabe, que saiu, percorreu todo o Israel e chegou a Jerusalém.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 5,
-   "texto": "Joabe deu a Davi o número do recenseamento do povo: em todo o Israel havia um milhão e cem mil homens que puxavam da espada, e em Judá, quatrocentos e setenta mil homens que puxavam da espada.",
+   "texto": "Joabe deu a Davi o resultado do recenseamento do povo: em todo o Israel havia um milhão e cem mil homens que puxavam da espada, e em Judá, quatrocentos e setenta mil.",
    "notas": [
     "Em 2 Samuel 24:9, oitocentos mil em Israel e quinhentos mil em Judá."
    ],
@@ -5116,7 +5116,7 @@
   {
    "capitulo": 21,
    "versiculo": 8,
-   "texto": "Davi disse a Deus: “Pequei muito quando fiz isso. Agora, por favor, tira a culpa deste teu servo, porque agi com muita tolice”.",
+   "texto": "Davi disse a Deus: “Pequei muito no que fiz. Agora, por favor, tira a culpa deste teu servo, porque agi com muita tolice”.",
    "notas": [],
    "referencias": []
   },
@@ -5151,21 +5151,21 @@
   {
    "capitulo": 21,
    "versiculo": 13,
-   "texto": "Davi respondeu a Gade: “Estou em grande aflição. Que eu caia na mão do SENHOR, porque é muito grande a sua compaixão, mas que eu não caia na mão dos homens”.",
+   "texto": "Davi respondeu: “Estou em grande aflição. Que eu caia na mão do SENHOR, porque é muito grande a sua compaixão, mas que eu não caia na mão dos homens”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 14,
-   "texto": "O SENHOR enviou a peste sobre Israel, e caíram setenta mil homens de Israel.",
+   "texto": "O SENHOR enviou a peste sobre Israel, e caíram mortos setenta mil israelitas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 15,
-   "texto": "Deus enviou um anjo a Jerusalém para destruí-la. Mas, quando ele a destruía, o SENHOR viu, se arrependeu do mal e disse ao anjo que destruía: “Basta! Agora recolha a mão”. O anjo do SENHOR estava de pé junto à eira de Ornã, o jebuseu.",
+   "texto": "Deus enviou um anjo a Jerusalém para destruí-la. Mas, durante a destruição, o SENHOR viu, se arrependeu do mal e disse ao anjo que destruía: “Basta! Agora recolha a mão”. O anjo do SENHOR estava de pé junto à eira de Ornã, o jebuseu.",
    "notas": [
     "Em 2 Samuel 24, ele se chama Araúna."
    ],
@@ -5183,7 +5183,7 @@
   {
    "capitulo": 21,
    "versiculo": 17,
-   "texto": "Davi disse a Deus: “Não fui eu que mandei contar o povo? Fui eu que pequei, fui eu que fiz o mal! Mas estas ovelhas, o que fizeram? SENHOR, meu Deus, que a tua mão venha contra mim e contra a casa de meu pai, mas que não haja praga contra o teu povo!”.",
+   "texto": "Davi disse a Deus: “Não fui eu que mandei contar o povo? Fui eu que pequei, fui eu que fiz o mal! Mas estas ovelhas, o que fizeram? SENHOR, meu Deus, que a tua mão venha contra mim e contra a casa de meu pai, mas que não haja praga contra o teu povo!”",
    "notas": [],
    "referencias": []
   },
@@ -5204,35 +5204,35 @@
   {
    "capitulo": 21,
    "versiculo": 20,
-   "texto": "Ornã se virou e viu o anjo, e os quatro filhos que estavam com ele se esconderam. Ornã estava debulhando trigo.",
+   "texto": "Ornã, que estava debulhando trigo, se virou e viu o anjo, e os quatro filhos que estavam com ele se esconderam.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 21,
-   "texto": "Davi chegou até Ornã. Ornã olhou, viu Davi, saiu da eira e se prostrou diante dele com o rosto em terra.",
+   "texto": "Davi chegou até Ornã, que olhou e, ao vê-lo, saiu da eira e se prostrou diante dele com o rosto em terra.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 22,
-   "texto": "Davi disse a Ornã: “Dê-me o lugar da eira, para eu construir nele um altar ao SENHOR. Dê-me esse lugar pelo preço inteiro, para que a praga pare de atingir o povo”.",
+   "texto": "Davi lhe disse: “Dê-me o lugar da eira, para eu construir nele um altar ao SENHOR. Dê-me esse lugar pelo preço inteiro, para que a praga pare de atingir o povo”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 23,
-   "texto": "Ornã respondeu a Davi: “Que o rei, meu senhor, o tome e faça o que for bom aos seus olhos. Veja, eu dou os bois para os holocaustos, as pranchas de debulhar para a lenha e o trigo para a oferta de cereal. Dou tudo”.",
+   "texto": "Ornã respondeu: “Que o rei, meu senhor, o tome e faça o que for bom aos seus olhos. Veja, eu dou os bois para os holocaustos, as pranchas de debulhar para a lenha e o trigo para a oferta de cereal. Dou tudo”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 24,
-   "texto": "Mas o rei Davi disse a Ornã: “Não! Vou comprar pelo preço inteiro, porque não tomarei o que é seu para dar ao SENHOR, nem oferecerei um holocausto que não me custe nada”.",
+   "texto": "Mas o rei Davi lhe disse: “Não! Vou comprar pelo preço inteiro, porque não tomarei o que é seu para dar ao SENHOR, nem oferecerei um holocausto que não me custe nada”.",
    "notas": [],
    "referencias": []
   },
@@ -5299,21 +5299,21 @@
   {
    "capitulo": 22,
    "versiculo": 3,
-   "texto": "Davi preparou ferro em grande quantidade, para os pregos das portas e para os grampos, e bronze em tão grande quantidade que não se podia pesar,",
+   "texto": "Davi preparou ferro em grande quantidade, para os pregos das portas e para os grampos, tanto bronze que não se podia pesar",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 4,
-   "texto": "e madeira de cedro sem conta, porque os sidônios e os tírios tinham trazido a Davi madeira de cedro em grande quantidade.",
+   "texto": "e madeira de cedro sem conta, porque os sidônios e os tírios lhe tinham trazido cedro em abundância.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 5,
-   "texto": "Davi disse: “Meu filho Salomão é jovem e sem experiência, e a casa que se vai construir para o SENHOR deve ser muito grandiosa, com fama e esplendor em todas as terras. Vou preparar material para ela”. E Davi preparou material em grande quantidade antes da sua morte.",
+   "texto": "Davi disse: “Meu filho Salomão é jovem e sem experiência, e a casa que se vai construir para o SENHOR deve ser muito grandiosa, com fama e esplendor em todas as terras. Vou preparar material para ela”. E, antes de morrer, ele o preparou em grande quantidade.",
    "notas": [],
    "referencias": []
   },
@@ -5327,7 +5327,7 @@
   {
    "capitulo": 22,
    "versiculo": 7,
-   "texto": "Davi disse a Salomão: “Meu filho, eu tinha no coração construir uma casa para o nome do SENHOR, meu Deus.",
+   "texto": "“Meu filho”, disse-lhe Davi, “eu tinha no coração construir uma casa para o nome do SENHOR, meu Deus.",
    "notas": [],
    "referencias": []
   },
@@ -5341,7 +5341,7 @@
   {
    "capitulo": 22,
    "versiculo": 9,
-   "texto": "Veja, um filho vai nascer para você. Ele será um homem de descanso, e eu darei a ele descanso de todos os seus inimigos ao redor. Pois Salomão será o nome dele, e darei paz e tranquilidade a Israel nos dias dele.",
+   "texto": "Veja, um filho vai nascer para você. Será um homem de descanso, e de todos os seus inimigos ao redor eu lhe darei descanso. É que Salomão será o nome dele, e darei a Israel, nos dias dele, paz e tranquilidade.",
    "notas": [
     "O nome soa como shalom, “paz”."
    ],
@@ -5350,7 +5350,7 @@
   {
    "capitulo": 22,
    "versiculo": 10,
-   "texto": "Ele construirá uma casa para o meu nome. Ele será filho para mim, e eu serei pai para ele, e firmarei para sempre o trono do reino dele sobre Israel’.",
+   "texto": "Ele construirá uma casa para o meu nome. Será filho para mim, e eu serei pai para ele, e firmarei para sempre o trono do reino dele sobre Israel’.",
    "notas": [],
    "referencias": [
     "2 Samuel 7:13-14"
@@ -5359,7 +5359,7 @@
   {
    "capitulo": 22,
    "versiculo": 11,
-   "texto": "Agora, meu filho, que o SENHOR esteja com você, para que você tenha êxito e construa a casa do SENHOR, o seu Deus, como ele falou a seu respeito.",
+   "texto": "Agora, meu filho, que o SENHOR esteja com você, para que tenha êxito e construa a casa do SENHOR, o seu Deus, como ele falou a seu respeito.",
    "notas": [],
    "referencias": []
   },
@@ -5380,7 +5380,7 @@
   {
    "capitulo": 22,
    "versiculo": 14,
-   "texto": "Veja, em meio à minha aflição preparei para a casa do SENHOR cem mil talentos de ouro, um milhão de talentos de prata e bronze e ferro que não se podem pesar, porque a quantidade é grande. Preparei também madeira e pedras, e você acrescentará mais.",
+   "texto": "Veja, em meio à minha aflição preparei para a casa do SENHOR cem mil talentos de ouro, um milhão de talentos de prata e tanto bronze e ferro que não se podem pesar. Preparei também madeira e pedras, e você acrescentará mais.",
    "notas": [
     "Ou: Com grande esforço",
     "Um talento pesava cerca de 34 quilos."
@@ -5390,7 +5390,7 @@
   {
    "capitulo": 22,
    "versiculo": 15,
-   "texto": "Com você há trabalhadores em grande quantidade: cortadores de pedra, artesãos da pedra e da madeira e todo tipo de gente hábil em qualquer trabalho.",
+   "texto": "Com você há muitos trabalhadores: cortadores de pedra, artesãos da pedra e da madeira e todo tipo de gente hábil em qualquer trabalho.",
    "notas": [],
    "referencias": []
   },
@@ -5411,7 +5411,7 @@
   {
    "capitulo": 22,
    "versiculo": 18,
-   "texto": "“O SENHOR, o Deus de vocês, não está com vocês? Ele não lhes deu descanso por todos os lados? Pois entregou nas minhas mãos os moradores da terra, e a terra foi dominada diante do SENHOR e diante do povo dele.",
+   "texto": "“O SENHOR, o Deus de vocês, não está com vocês? Ele não lhes deu descanso por todos os lados? Entregou nas minhas mãos os moradores da terra, e a terra foi dominada diante do SENHOR e do povo dele.",
    "notas": [],
    "referencias": []
   },
@@ -5425,7 +5425,7 @@
   {
    "capitulo": 23,
    "versiculo": 1,
-   "texto": "Davi estava velho e satisfeito com a vida, e fez Salomão, seu filho, rei sobre Israel.",
+   "texto": "Já velho e satisfeito com a vida, Davi fez de seu filho Salomão rei sobre Israel.",
    "notas": [],
    "referencias": []
   },
@@ -5439,7 +5439,7 @@
   {
    "capitulo": 23,
    "versiculo": 3,
-   "texto": "Foram contados os levitas de trinta anos para cima, e o número dos homens, um por um, foi de trinta e oito mil.",
+   "texto": "Foram contados os levitas de trinta anos para cima, e os homens, um por um, somaram trinta e oito mil.",
    "notas": [],
    "referencias": []
   },
@@ -5492,7 +5492,7 @@
   {
    "capitulo": 23,
    "versiculo": 10,
-   "texto": "Os filhos de Simei foram Jaate, Zina, Jeús e Berias. Esses foram os filhos de Simei, quatro ao todo.",
+   "texto": "Os filhos de Simei foram Jaate, Zina, Jeús e Berias, quatro ao todo.",
    "notas": [
     "No versículo 11, Ziza."
    ],
@@ -5580,7 +5580,7 @@
   {
    "capitulo": 23,
    "versiculo": 22,
-   "texto": "Eleazar morreu e não teve filhos, só filhas. Os filhos de Quis, parentes delas, se casaram com elas.",
+   "texto": "Eleazar morreu sem deixar filhos, só filhas, com quem se casaram os filhos de Quis, parentes delas.",
    "notas": [],
    "referencias": []
   },
@@ -5594,14 +5594,14 @@
   {
    "capitulo": 23,
    "versiculo": 24,
-   "texto": "Esses foram os filhos de Levi, segundo as suas famílias, os chefes das famílias, conforme foram contados, pelo número dos nomes, um por um. Eles faziam o trabalho do serviço da casa do SENHOR, de vinte anos para cima.",
+   "texto": "Esses foram os filhos de Levi, segundo as suas famílias, os chefes das famílias, conforme foram contados, pelo número dos nomes, um por um. Eram eles que faziam o serviço da casa do SENHOR, de vinte anos para cima.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 23,
    "versiculo": 25,
-   "texto": "Porque Davi tinha dito: “O SENHOR, o Deus de Israel, deu descanso ao seu povo e mora em Jerusalém para sempre.",
+   "texto": "É que Davi tinha dito: “O SENHOR, o Deus de Israel, deu descanso ao seu povo e mora em Jerusalém para sempre.",
    "notas": [],
    "referencias": []
   },
@@ -5615,14 +5615,14 @@
   {
    "capitulo": 23,
    "versiculo": 27,
-   "texto": "Pois, segundo as últimas palavras de Davi, foram contados os levitas de vinte anos para cima.",
+   "texto": "Segundo as últimas palavras de Davi, foram contados os levitas de vinte anos para cima.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 23,
    "versiculo": 28,
-   "texto": "O lugar deles era ao lado dos descendentes de Arão, no serviço da casa do SENHOR: cuidavam dos pátios, das salas, da purificação de todas as coisas santas e do trabalho do serviço da casa de Deus,",
+   "texto": "O lugar deles era ao lado dos descendentes de Arão, no serviço da casa do SENHOR. Cuidavam dos pátios, das salas, da purificação de todas as coisas santas e do trabalho no serviço da casa de Deus,",
    "notas": [],
    "referencias": []
   },
@@ -5664,7 +5664,7 @@
   {
    "capitulo": 24,
    "versiculo": 2,
-   "texto": "Mas Nadabe e Abiú morreram antes do pai deles e não tinham filhos. Eleazar e Itamar serviram como sacerdotes.",
+   "texto": "Mas Nadabe e Abiú morreram antes do pai e não tinham filhos, e foram Eleazar e Itamar que serviram como sacerdotes.",
    "notas": [],
    "referencias": []
   },
@@ -5678,14 +5678,14 @@
   {
    "capitulo": 24,
    "versiculo": 4,
-   "texto": "Viu-se que havia mais chefes entre os descendentes de Eleazar do que entre os descendentes de Itamar, e a divisão foi esta: dos descendentes de Eleazar, dezesseis chefes de família; dos descendentes de Itamar, oito, segundo as suas famílias.",
+   "texto": "Viu-se que os descendentes de Eleazar tinham mais chefes do que os de Itamar, e a divisão foi esta: dezesseis chefes de família dos descendentes de Eleazar e oito dos de Itamar, segundo as suas famílias.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 24,
    "versiculo": 5,
-   "texto": "Uns e outros foram divididos por sorteio, porque havia chefes do santuário e chefes a serviço de Deus tanto entre os descendentes de Eleazar como entre os descendentes de Itamar.",
+   "texto": "Uns e outros foram divididos por sorteio, porque havia chefes do santuário e chefes a serviço de Deus tanto entre os descendentes de Eleazar como entre os de Itamar.",
    "notas": [],
    "referencias": []
   },
@@ -5889,14 +5889,14 @@
   {
    "capitulo": 25,
    "versiculo": 2,
-   "texto": "dos filhos de Asafe: Zacur, José, Netanias e Asarela. Os filhos de Asafe estavam sob a direção de Asafe, que profetizava sob as ordens do rei.",
+   "texto": "dos filhos de Asafe: Zacur, José, Netanias e Asarela, que estavam sob a direção de Asafe. Ele profetizava sob as ordens do rei.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 25,
    "versiculo": 3,
-   "texto": "De Jedutum, os filhos de Jedutum: Gedalias, Zeri, Jesaías, Simei, Hasabias e Matitias, seis ao todo, sob a direção de Jedutum, pai deles, que profetizava com a lira, agradecendo ao SENHOR e louvando-o.",
+   "texto": "De Jedutum, os seus filhos: Gedalias, Zeri, Jesaías, Simei, Hasabias e Matitias, seis ao todo, sob a direção de Jedutum, pai deles, que profetizava com a lira, agradecendo ao SENHOR e louvando-o.",
    "notas": [
     "Leitura da Septuaginta. O hebraico traz seis, mas só cinco nomes, sem Simei, que aparece no versículo 17."
    ],
@@ -5905,7 +5905,7 @@
   {
    "capitulo": 25,
    "versiculo": 4,
-   "texto": "De Hemã, os filhos de Hemã: Buquias, Matanias, Uziel, Sebuel, Jerimote, Hananias, Hanani, Eliata, Gidalti, Romanti-Ézer, Josbecasa, Maloti, Hotir e Maaziote.",
+   "texto": "De Hemã, os seus filhos: Buquias, Matanias, Uziel, Sebuel, Jerimote, Hananias, Hanani, Eliata, Gidalti, Romanti-Ézer, Josbecasa, Maloti, Hotir e Maaziote.",
    "notas": [],
    "referencias": []
   },
@@ -6198,7 +6198,7 @@
   {
    "capitulo": 26,
    "versiculo": 14,
-   "texto": "A sorte para o leste caiu para Selemias. Tiraram a sorte para Zacarias, seu filho, conselheiro de bom senso, e a sorte dele saiu para o norte.",
+   "texto": "A sorte para o leste caiu para Selemias. Depois sortearam para Zacarias, seu filho, conselheiro de bom senso, e a ele coube o norte.",
    "notas": [
     "Outra forma do nome Meselemias."
    ],
@@ -6253,7 +6253,7 @@
   {
    "capitulo": 26,
    "versiculo": 21,
-   "texto": "Os descendentes de Ladã, gersonitas pela linha de Ladã e chefes das famílias de Ladã, o gersonita, eram os de Jeieli.",
+   "texto": "Os descendentes de Ladã, gersonitas por essa linha e chefes das famílias de Ladã, o gersonita, eram os de Jeieli.",
    "notas": [],
    "referencias": []
   },
@@ -6288,7 +6288,7 @@
   {
    "capitulo": 26,
    "versiculo": 26,
-   "texto": "Esse Selomite e os seus parentes eram encarregados de todos os tesouros das coisas consagradas, aquelas que tinham sido consagradas pelo rei Davi, pelos chefes das famílias, pelos chefes de mil e de cem e pelos comandantes do exército.",
+   "texto": "Esse Selomite e os seus parentes eram encarregados de todos os tesouros das coisas consagradas pelo rei Davi, pelos chefes das famílias, pelos chefes de mil e de cem e pelos comandantes do exército.",
    "notas": [
     "O hebraico escreve aqui Selomote, outra forma do nome."
    ],
@@ -6304,7 +6304,7 @@
   {
    "capitulo": 26,
    "versiculo": 28,
-   "texto": "Tudo o que tinham consagrado Samuel, o vidente, Saul, filho de Quis, Abner, filho de Ner, e Joabe, filho de Zeruia, tudo o que alguém consagrava, ficava aos cuidados de Selomite e dos seus parentes.",
+   "texto": "Tudo o que Samuel, o vidente, Saul, filho de Quis, Abner, filho de Ner, e Joabe, filho de Zeruia, tinham consagrado, tudo o que alguém consagrava, ficava aos cuidados de Selomite e dos seus parentes.",
    "notas": [],
    "referencias": []
   },
@@ -6325,14 +6325,14 @@
   {
    "capitulo": 26,
    "versiculo": 31,
-   "texto": "Dos hebronitas, Jerias era o chefe. No ano quarenta do reinado de Davi, os hebronitas foram pesquisados segundo as suas genealogias e famílias, e se acharam entre eles guerreiros valentes em Jazer de Gileade.",
+   "texto": "Dos hebronitas, Jerias era o chefe. No ano quarenta do reinado de Davi, eles foram pesquisados segundo as suas genealogias e famílias, e se acharam entre eles guerreiros valentes em Jazer de Gileade.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 26,
    "versiculo": 32,
-   "texto": "Os parentes de Jerias, homens de valor, eram dois mil e setecentos chefes de família. O rei Davi os encarregou dos rubenitas, dos gaditas e da meia tribo dos manassitas, para todos os assuntos de Deus e os assuntos do rei.",
+   "texto": "Os parentes de Jerias, homens de valor, eram dois mil e setecentos chefes de família. O rei Davi os encarregou dos rubenitas, dos gaditas e da meia tribo dos manassitas, para todos os assuntos de Deus e do rei.",
    "notas": [],
    "referencias": []
   },
@@ -6374,7 +6374,7 @@
   {
    "capitulo": 27,
    "versiculo": 6,
-   "texto": "Esse Benaia era valente entre os trinta e estava à frente dos trinta. Do seu grupo fazia parte Amizabade, seu filho.",
+   "texto": "Esse Benaia era valente entre os trinta e estava à frente deles. Do seu grupo fazia parte Amizabade, seu filho.",
    "notas": [],
    "referencias": []
   },
@@ -6581,7 +6581,7 @@
   {
    "capitulo": 28,
    "versiculo": 1,
-   "texto": "Davi reuniu em Jerusalém todos os chefes de Israel: os chefes das tribos, os chefes dos grupos que serviam ao rei, os chefes de mil, os chefes de cem e os administradores de todos os bens e rebanhos do rei e dos seus filhos, com os oficiais da corte, os valentes e todos os homens de grande valor.",
+   "texto": "Davi reuniu em Jerusalém todos os chefes de Israel: os das tribos, os dos grupos que serviam ao rei, os de mil e os de cem, e os administradores de todos os bens e rebanhos do rei e dos seus filhos, com os oficiais da corte, os valentes e todos os homens de grande valor.",
    "notas": [],
    "referencias": []
   },
@@ -6602,21 +6602,21 @@
   {
    "capitulo": 28,
    "versiculo": 4,
-   "texto": "O SENHOR, o Deus de Israel, me escolheu dentre toda a família de meu pai para ser rei sobre Israel para sempre. Porque escolheu Judá como líder, e na casa de Judá, a casa de meu pai, e entre os filhos de meu pai se agradou de mim, para me fazer rei sobre todo o Israel.",
+   "texto": "O SENHOR, o Deus de Israel, me escolheu dentre toda a família de meu pai para ser rei sobre Israel para sempre, porque escolheu Judá como líder e, na casa de Judá, a família de meu pai. E, entre os filhos de meu pai, se agradou de mim, para me fazer rei sobre todo o Israel.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 28,
    "versiculo": 5,
-   "texto": "E, dentre todos os meus filhos, porque o SENHOR me deu muitos filhos, ele escolheu Salomão, meu filho, para se sentar no trono do reino do SENHOR sobre Israel.",
+   "texto": "Dentre todos os muitos filhos que o SENHOR me deu, ele escolheu meu filho Salomão para se sentar no trono do reino do SENHOR sobre Israel.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 28,
    "versiculo": 6,
-   "texto": "Ele me disse: ‘Salomão, seu filho, é ele que construirá a minha casa e os meus pátios, porque o escolhi para ser filho para mim, e eu serei pai para ele.",
+   "texto": "Ele me disse: ‘É Salomão, seu filho, que construirá a minha casa e os meus pátios, porque o escolhi para ser filho para mim, e eu serei pai para ele.",
    "notas": [],
    "referencias": []
   },
@@ -6646,14 +6646,14 @@
   {
    "capitulo": 28,
    "versiculo": 10,
-   "texto": "Veja, agora: o SENHOR escolheu você para construir uma casa como santuário. Seja forte e trabalhe”.",
+   "texto": "Veja, agora, que o SENHOR escolheu você para construir uma casa como santuário. Seja forte e trabalhe”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 28,
    "versiculo": 11,
-   "texto": "Davi entregou a Salomão, seu filho, o modelo do pórtico do templo, dos seus edifícios, das suas salas do tesouro, das suas salas de cima, das suas salas internas e do lugar da tampa da arca.",
+   "texto": "Davi entregou a Salomão, seu filho, o modelo do pórtico do templo, dos edifícios, das salas do tesouro, das salas de cima, das salas internas e do lugar da tampa da arca.",
    "notas": [],
    "referencias": []
   },
@@ -6669,21 +6669,21 @@
   {
    "capitulo": 28,
    "versiculo": 13,
-   "texto": "para os grupos dos sacerdotes e dos levitas, para todo o trabalho do serviço da casa do SENHOR e para todos os utensílios do serviço da casa do SENHOR.",
+   "texto": "para os grupos dos sacerdotes e dos levitas e para todo o trabalho e todos os utensílios do serviço da casa do SENHOR.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 28,
    "versiculo": 14,
-   "texto": "Indicou o peso do ouro para todos os utensílios de ouro de cada serviço, e o peso da prata para todos os utensílios de prata de cada serviço;",
+   "texto": "Indicou o peso do ouro para todos os utensílios de ouro e o da prata para todos os de prata, conforme cada serviço;",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 28,
    "versiculo": 15,
-   "texto": "o peso para os candelabros de ouro e as suas lâmpadas, conforme o peso de cada candelabro e das suas lâmpadas; e para os candelabros de prata, conforme o peso de cada candelabro e das suas lâmpadas, segundo o uso de cada candelabro;",
+   "texto": "o peso do ouro para cada candelabro de ouro e as suas lâmpadas, e o da prata para cada candelabro de prata e as suas lâmpadas, segundo o uso de cada um;",
    "notas": [],
    "referencias": []
   },
@@ -6697,7 +6697,7 @@
   {
    "capitulo": 28,
    "versiculo": 17,
-   "texto": "o ouro puro para os garfos, as tigelas e as jarras; o peso para cada uma das taças de ouro e o peso para cada uma das taças de prata;",
+   "texto": "o ouro puro para os garfos, as tigelas e as jarras; o peso de cada uma das taças de ouro e de cada uma das taças de prata;",
    "notas": [],
    "referencias": []
   },
@@ -6723,7 +6723,7 @@
   {
    "capitulo": 28,
    "versiculo": 20,
-   "texto": "E Davi disse a Salomão, seu filho: “Seja forte e corajoso, e trabalhe. Não tenha medo nem se apavore, porque o SENHOR Deus, o meu Deus, está com você. Ele não o deixará nem o abandonará, até que esteja terminado todo o trabalho do serviço da casa do SENHOR.",
+   "texto": "E Davi disse a Salomão, seu filho: “Seja forte e corajoso, e trabalhe. Não tenha medo nem se apavore, porque o SENHOR Deus, o meu Deus, está com você. Ele não o deixará nem o abandonará, até que esteja terminada toda a obra para o serviço da casa do SENHOR.",
    "notas": [],
    "referencias": []
   },
@@ -6744,14 +6744,14 @@
   {
    "capitulo": 29,
    "versiculo": 2,
-   "texto": "Com toda a minha força preparei para a casa do meu Deus ouro para o que é de ouro, prata para o que é de prata, bronze para o que é de bronze, ferro para o que é de ferro e madeira para o que é de madeira; pedras de ônix e pedras de engaste, pedras escuras e pedras coloridas, todo tipo de pedra preciosa e mármore em grande quantidade.",
+   "texto": "Com toda a minha força preparei para a casa do meu Deus ouro para o que é de ouro, prata para o que é de prata, bronze para o que é de bronze, ferro para o que é de ferro e madeira para o que é de madeira; pedras de ônix e de engaste, pedras escuras e coloridas, todo tipo de pedra preciosa e mármore em grande quantidade.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 29,
    "versiculo": 3,
-   "texto": "E ainda, por amor à casa do meu Deus, dou para a casa do meu Deus o tesouro que tenho, de ouro e de prata, além de tudo o que preparei para a casa santa:",
+   "texto": "E ainda, por amor à casa do meu Deus, dou para ela o tesouro que tenho, de ouro e de prata, além de tudo o que preparei para a casa santa:",
    "notas": [],
    "referencias": []
   },
@@ -6767,7 +6767,7 @@
   {
    "capitulo": 29,
    "versiculo": 5,
-   "texto": "ouro para o que é de ouro e prata para o que é de prata, e para todo trabalho feito pelas mãos dos artesãos. E quem vai ofertar hoje, de livre vontade, consagrando-se ao SENHOR?”.",
+   "texto": "ouro para o que é de ouro e prata para o que é de prata, e para todo trabalho feito pelas mãos dos artesãos. E quem vai ofertar hoje, de livre vontade, consagrando-se ao SENHOR?”",
    "notas": [
     "Hebr.: enchendo a mão, expressão usada na consagração dos sacerdotes."
    ],
@@ -6799,14 +6799,14 @@
   {
    "capitulo": 29,
    "versiculo": 9,
-   "texto": "O povo se alegrou por ofertar de livre vontade, porque era de coração inteiro que ofertavam ao SENHOR. O rei Davi também sentiu uma grande alegria.",
+   "texto": "O povo se alegrou com essas ofertas voluntárias, porque era de coração inteiro que as fazia ao SENHOR. O rei Davi também sentiu uma grande alegria.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 29,
    "versiculo": 10,
-   "texto": "Davi bendisse o SENHOR diante dos olhos de toda a assembleia. Davi disse: “Bendito és tu, SENHOR, Deus de Israel, nosso pai, de eternidade a eternidade!",
+   "texto": "Davi bendisse o SENHOR diante de toda a assembleia, dizendo: “Bendito és tu, SENHOR, Deus de Israel, nosso pai, de eternidade a eternidade!",
    "notas": [],
    "referencias": []
   },
@@ -6841,7 +6841,7 @@
   {
    "capitulo": 29,
    "versiculo": 15,
-   "texto": "Pois diante de ti somos estrangeiros residentes e hóspedes, como todos os nossos antepassados. Os nossos dias na terra são como a sombra, e não há esperança.",
+   "texto": "Diante de ti somos estrangeiros residentes e hóspedes, como todos os nossos antepassados. Os nossos dias na terra são como a sombra, e não há esperança.",
    "notas": [],
    "referencias": []
   },
@@ -6878,21 +6878,21 @@
   {
    "capitulo": 29,
    "versiculo": 20,
-   "texto": "Davi disse a toda a assembleia: “Bendigam o SENHOR, o Deus de vocês!”. E toda a assembleia bendisse o SENHOR, o Deus dos seus antepassados. Eles se inclinaram e se prostraram diante do SENHOR e diante do rei.",
+   "texto": "Davi disse a toda a assembleia: “Bendigam o SENHOR, o Deus de vocês!” E toda a assembleia bendisse o SENHOR, o Deus dos seus antepassados, e todos se inclinaram e se prostraram diante do SENHOR e do rei.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 29,
    "versiculo": 21,
-   "texto": "No dia seguinte, eles ofereceram sacrifícios ao SENHOR e queimaram holocaustos ao SENHOR: mil novilhos, mil carneiros e mil cordeiros, com as suas ofertas de bebida, e sacrifícios em grande quantidade, em favor de todo o Israel.",
+   "texto": "No dia seguinte, ofereceram sacrifícios e holocaustos ao SENHOR: mil novilhos, mil carneiros e mil cordeiros, com as suas ofertas de bebida, e sacrifícios em grande quantidade, em favor de todo o Israel.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 29,
    "versiculo": 22,
-   "texto": "Naquele dia, comeram e beberam diante do SENHOR com grande alegria. Pela segunda vez fizeram Salomão, filho de Davi, rei. Eles o ungiram para o SENHOR como líder, e ungiram Zadoque como sacerdote.",
+   "texto": "Naquele dia, com grande alegria, comeram e beberam diante do SENHOR. Fizeram Salomão, filho de Davi, rei pela segunda vez. Ungiram-no para o SENHOR como líder e ungiram Zadoque como sacerdote.",
    "notas": [],
    "referencias": []
   },
@@ -6927,7 +6927,7 @@
   {
    "capitulo": 29,
    "versiculo": 27,
-   "texto": "O tempo que reinou sobre Israel foi de quarenta anos: em Hebrom reinou sete anos, e em Jerusalém reinou trinta e três anos.",
+   "texto": "O tempo que reinou sobre Israel foi de quarenta anos: sete em Hebrom e trinta e três em Jerusalém.",
    "notas": [],
    "referencias": []
   },
@@ -6943,7 +6943,7 @@
   {
    "capitulo": 29,
    "versiculo": 29,
-   "texto": "Os atos do rei Davi, dos primeiros aos últimos, estão escritos nas palavras de Samuel, o vidente, nas palavras do profeta Natã e nas palavras de Gade, o vidente,",
+   "texto": "Os atos do rei Davi, dos primeiros aos últimos, estão escritos nas palavras de Samuel, o vidente, do profeta Natã e de Gade, o vidente,",
    "notas": [],
    "referencias": []
   },

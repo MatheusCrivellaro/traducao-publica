@@ -1,4 +1,4 @@
-\id 1CH Tradução Pública, português do Brasil, versão 0.1, CC0 1.0
+\id 1CH Tradução Pública, português do Brasil, versão 0.2, CC0 1.0
 \usfm 3.0
 \ide UTF-8
 \h 1 Crônicas
@@ -31,7 +31,7 @@
 \p
 \v 17 Os filhos de Sem: Elão, Assur, Arfaxade, Lude, Arã, Uz, Hul, Géter e Meseque.\f + \fr 1.17 \ft Em Gênesis 10:23, os quatro últimos são filhos de Arã.\f*
 \v 18 Arfaxade gerou Selá, e Selá gerou Éber.
-\v 19 A Éber nasceram dois filhos. O nome de um era Pelegue,\f + \fr 1.19 \ft Em hebraico, \fqa Pelegue \ft soa como \fqa dividir\ft .\f* porque nos dias dele a terra foi dividida. O nome do irmão dele era Joctã.
+\v 19 A Éber nasceram dois filhos. Um se chamava Pelegue,\f + \fr 1.19 \ft Em hebraico, \fqa Pelegue \ft soa como \fqa dividir\ft .\f* porque nos dias dele a terra foi dividida, e o irmão dele se chamava Joctã.
 \v 20 Joctã gerou Almodá, Selefe, Hazar-Mavé, Jerá,
 \v 21 Hadorão, Uzal, Dicla,
 \v 22 Ebal, Abimael, Sabá,
@@ -49,7 +49,7 @@
 \v 30 Misma, Dumá, Massá, Hadade, Temá,
 \v 31 Jetur, Nafis e Quedemá. São esses os filhos de Ismael.
 \p
-\v 32 Os filhos de Quetura, concubina de Abraão: ela deu à luz Zinrã, Jocsã, Medã, Midiã, Isbaque e Suá. Os filhos de Jocsã: Sabá e Dedã.\x - \xo 1.32 \xt Gênesis 25:1-4\x*
+\v 32 Os filhos que Quetura, concubina de Abraão, deu à luz: Zinrã, Jocsã, Medã, Midiã, Isbaque e Suá. Os filhos de Jocsã: Sabá e Dedã.\x - \xo 1.32 \xt Gênesis 25:1-4\x*
 \v 33 Os filhos de Midiã: Efá, Efer, Hanoque, Abida e Elda. Todos esses foram descendentes de Quetura.
 \p
 \v 34 Abraão gerou Isaque. Os filhos de Isaque: Esaú e Israel.
@@ -87,10 +87,10 @@
 \s1 De Judá a Davi
 \p
 \v 3 Os filhos de Judá: Er, Onã e Selá. Os três lhe nasceram da filha de Suá, a cananeia. Er, o primogênito de Judá, era mau aos olhos do SENHOR, que o matou.\x - \xo 2.3 \xt Gênesis 38:1-30\x*
-\v 4 Tamar, nora de Judá, lhe deu Perez e Zerá. Ao todo, os filhos de Judá eram cinco.
+\v 4 Tamar, nora de Judá, lhe deu Perez e Zerá. Ao todo, Judá teve cinco filhos.
 \p
 \v 5 Os filhos de Perez: Esrom e Hamul.
-\v 6 Os filhos de Zerá: Zinri, Etã, Hemã, Calcol e Dara. Ao todo, eram cinco.
+\v 6 Os filhos de Zerá: Zinri, Etã, Hemã, Calcol e Dara, cinco ao todo.
 \v 7 Os filhos de Carmi: Acar,\f + \fr 2.7 \ft O \fqa Acã \ft de Josué 7. Em hebraico, \fqa Acar \ft soa como \fqa trazer desgraça\ft .\f* que trouxe desgraça a Israel quando foi infiel com o que estava condenado à destruição.
 \v 8 Os filhos de Etã: Azarias.
 \p
@@ -101,33 +101,33 @@
 \v 13 Jessé gerou Eliabe, seu primogênito; Abinadabe, o segundo; Simeia, o terceiro;\x - \xo 2.13 \xt 1 Samuel 16:6-13\x*
 \v 14 Netanel, o quarto; Radai, o quinto;
 \v 15 Ozém, o sexto; Davi, o sétimo.
-\v 16 As irmãs deles eram Zeruia e Abigail. Os filhos de Zeruia eram três: Abisai, Joabe e Asael.
-\v 17 Abigail deu à luz Amasa. O pai de Amasa era Jéter, o ismaelita.
+\v 16 As irmãs deles eram Zeruia e Abigail. Os filhos de Zeruia: Abisai, Joabe e Asael, três ao todo.
+\v 17 Abigail deu à luz Amasa, cujo pai era Jéter, o ismaelita.
 \s1 Os descendentes de Calebe, filho de Esrom
 \p
 \v 18 Calebe, filho de Esrom, teve filhos com Azuba, sua mulher, e com Jeriote.\f + \fr 2.18 \ft Hebraico incerto. Pode ser também que Jeriote seja filha de Calebe e Azuba.\f* Estes são os filhos dela: Jeser, Sobabe e Ardom.
 \v 19 Azuba morreu, e Calebe se casou com Efrata, que lhe deu Hur.
 \v 20 Hur gerou Uri, e Uri gerou Bezalel.
 \p
-\v 21 Depois, Esrom se uniu à filha de Maquir, pai de Gileade. Ele tinha sessenta anos quando se casou com ela, e ela lhe deu Segube.
+\v 21 Depois, Esrom se uniu à filha de Maquir, pai de Gileade. Tinha sessenta anos quando se casou com ela, que lhe deu Segube.
 \v 22 Segube gerou Jair, que teve vinte e três cidades na terra de Gileade.
 \v 23 Mas Gesur e Arã tomaram deles Havote-Jair,\f + \fr 2.23 \ft Quer dizer “povoados de Jair”.\f* e também Quenate e os seus povoados: sessenta cidades. Todos esses eram descendentes de Maquir, pai de Gileade.
 \p
-\v 24 Depois que Esrom morreu em Calebe-Efrata, Abias, mulher de Esrom, lhe deu Asur, pai de Tecoa.\f + \fr 2.24 \ft Nestas listas, “pai” de uma cidade é o seu fundador ou chefe. No começo do versículo, a Septuaginta traz: \fqa Depois que Esrom morreu, Calebe foi a Efrata\ft .\f*
+\v 24 Depois que Esrom morreu em Calebe-Efrata, a mulher dele, Abias, lhe deu Asur, pai de Tecoa.\f + \fr 2.24 \ft Nestas listas, “pai” de uma cidade é o seu fundador ou chefe. No começo do versículo, a Septuaginta traz: \fqa Depois que Esrom morreu, Calebe foi a Efrata\ft .\f*
 \s1 Os descendentes de Jerameel
 \p
 \v 25 Os filhos de Jerameel, primogênito de Esrom: Rão, o primogênito, Buna, Orém, Ozém e Aías.
 \v 26 Jerameel teve outra mulher, chamada Atara, que foi a mãe de Onão.
 \v 27 Os filhos de Rão, primogênito de Jerameel: Maaz, Jamim e Equer.
 \v 28 Os filhos de Onão: Samai e Jada. Os filhos de Samai: Nadabe e Abisur.
-\v 29 A mulher de Abisur se chamava Abiail, e ela lhe deu Abã e Molide.
+\v 29 A mulher de Abisur se chamava Abiail e lhe deu Abã e Molide.
 \v 30 Os filhos de Nadabe: Selede e Apaim. Selede morreu sem filhos.
 \v 31 Os filhos de Apaim: Isi. Os filhos de Isi: Sesã. Os filhos de Sesã: Alai.
 \v 32 Os filhos de Jada, irmão de Samai: Jéter e Jônatas. Jéter morreu sem filhos.
 \v 33 Os filhos de Jônatas: Pelete e Zaza. Esses eram os descendentes de Jerameel.
 \p
-\v 34 Sesã não teve filhos, só filhas. Ele tinha um escravo egípcio chamado Jará.
-\v 35 Sesã deu a sua filha por mulher a Jará, seu escravo, e ela lhe deu Atai.
+\v 34 Sesã não teve filhos, só filhas. Tinha um escravo egípcio chamado Jará,
+\v 35 a quem deu a filha em casamento, e ela teve com ele Atai.
 \v 36 Atai gerou Natã; Natã gerou Zabade;
 \v 37 Zabade gerou Eflal; Eflal gerou Obede;
 \v 38 Obede gerou Jeú; Jeú gerou Azarias;
@@ -143,7 +143,7 @@
 \v 46 Efá, concubina de Calebe, deu à luz Harã, Moza e Gazez. Harã gerou Gazez.
 \v 47 Os filhos de Jadai: Regém, Jotão, Gesã, Pelete, Efá e Saafe.
 \v 48 Maacá, concubina de Calebe, deu à luz Seber e Tiraná.
-\v 49 Ela também deu à luz Saafe, pai de Madmana, e Seva, pai de Macbena e pai de Gibeá. A filha de Calebe era Acsa.
+\v 49 Ela também deu à luz Saafe, pai de Madmana, e Seva, pai de Macbena e de Gibeá. A filha de Calebe era Acsa.
 \v 50 Esses eram os descendentes de Calebe.
 \p Os filhos de Hur, primogênito de Efrata:\f + \fr 2.50 \ft Hebr.: \fqa filho de Hur\ft . Ou: \fqa Esses eram os descendentes de Calebe, filho de Hur, primogênito de Efrata:\f* Sobal, pai de Quiriate-Jearim;
 \v 51 Salma, pai de Belém; e Harefe, pai de Bete-Gader.
@@ -154,7 +154,7 @@
 \c 3
 \s1 Os filhos de Davi
 \p
-\v 1 Estes são os filhos de Davi que lhe nasceram em Hebrom:\x - \xo 3.1 \xt 2 Samuel 3:2-5\x* o primogênito, Amnom, filho de Ainoã, de Jezreel; o segundo, Daniel,\f + \fr 3.1 \ft Em 2 Samuel 3:3, \fqa Quileabe\ft .\f* filho de Abigail, do Carmelo;
+\v 1 Estes são os filhos de Davi nascidos em Hebrom:\x - \xo 3.1 \xt 2 Samuel 3:2-5\x* o primogênito, Amnom, filho de Ainoã, de Jezreel; o segundo, Daniel,\f + \fr 3.1 \ft Em 2 Samuel 3:3, \fqa Quileabe\ft .\f* filho de Abigail, do Carmelo;
 \v 2 o terceiro, Absalão, filho de Maacá, filha de Talmai, rei de Gesur; o quarto, Adonias, filho de Hagite;
 \v 3 o quinto, Sefatias, filho de Abital; o sexto, Itreão, filho de Eglá, mulher de Davi.
 \v 4 Esses seis lhe nasceram em Hebrom, onde ele reinou sete anos e seis meses. Em Jerusalém, reinou trinta e três anos.
@@ -163,7 +163,7 @@
 \v 6 e também Ibar, Elisama, Elifelete,
 \v 7 Nogá, Nefegue, Jafia,
 \v 8 Elisama, Eliada e Elifelete: nove.
-\v 9 Todos esses eram filhos de Davi, sem contar os filhos das concubinas. Tamar era irmã deles.
+\v 9 Todos esses eram filhos de Davi, sem contar os das concubinas. Tamar era irmã deles.
 \s1 Os reis de Judá
 \p
 \v 10 O filho de Salomão foi Roboão; Abias, seu filho; Asa, seu filho; Josafá, seu filho;
@@ -197,8 +197,8 @@
 \v 8 Coz gerou Anube, Hazobeba e os clãs de Aarel, filho de Harum.
 \s1 A oração de Jabez
 \p
-\v 9 Jabez foi mais honrado que os seus irmãos. A sua mãe lhe deu o nome de Jabez\f + \fr 4.9 \ft Em hebraico, \fqa Jabez \ft (\fqa Yabets\ft ) lembra \fqa dor \ft (\fqa otseb\ft ).\f* porque disse: “Eu o dei à luz com dor”.
-\v 10 Jabez clamou ao Deus de Israel: “Que tu me abençoes de verdade e aumentes o meu território! Que a tua mão esteja comigo e me guardes do mal, para que eu não sofra dor!”. E Deus lhe concedeu o que ele tinha pedido.
+\v 9 Jabez foi mais honrado que os seus irmãos. A mãe lhe deu o nome de Jabez,\f + \fr 4.9 \ft Em hebraico, \fqa Jabez \ft (\fqa Yabets\ft ) lembra \fqa dor \ft (\fqa otseb\ft ).\f* dizendo: “Eu o dei à luz com dor”.
+\v 10 Jabez clamou ao Deus de Israel: “Abençoa-me de verdade e aumenta o meu território! Que a tua mão esteja comigo! Guarda-me do mal, para que eu não sofra dor!” E Deus lhe concedeu o que ele tinha pedido.
 \s1 Outros clãs de Judá
 \p
 \v 11 Quelube, irmão de Suá, gerou Meir, que foi pai de Estom.
@@ -215,13 +215,13 @@
 \p
 \v 21 Os filhos de Selá, filho de Judá: Er, pai de Leca; Lada, pai de Maressa; os clãs da casa em que se trabalhava o linho fino, em Bete-Asbeia;
 \v 22 Joquim; os homens de Cozeba; Joás e Sarafe, que dominaram Moabe; e Jasubi-Leém.\f + \fr 4.22 \ft Com outras vogais: \fqa e voltaram para Leém\ft , isto é, Belém.\f* Esses registros são antigos.
-\v 23 Eles eram os oleiros que moravam em Netaim e Gedera.\f + \fr 4.23 \ft Ou: \fqa entre plantações e cercados\f* Moravam ali com o rei, a serviço dele.
+\v 23 Eles eram os oleiros que moravam em Netaim e Gedera,\f + \fr 4.23 \ft Ou: \fqa entre plantações e cercados\f* onde viviam com o rei, a serviço dele.
 \s1 Os descendentes de Simeão
 \p
 \v 24 Os filhos de Simeão: Nemuel, Jamim, Jaribe, Zerá e Saul;\x - \xo 4.24 \xt Gênesis 46:10; Números 26:12-14\x*
 \v 25 Salum, seu filho; Mibsão, seu filho; Misma, seu filho.
 \v 26 Os filhos de Misma: Hamuel, seu filho; Zacur, seu filho; Simei, seu filho.
-\v 27 Simei teve dezesseis filhos e seis filhas, mas os irmãos dele não tiveram muitos filhos, e o clã inteiro não cresceu tanto quanto os descendentes de Judá.
+\v 27 Simei teve dezesseis filhos e seis filhas, mas os seus irmãos não tiveram muitos, e o clã inteiro não cresceu tanto quanto os descendentes de Judá.
 \p
 \v 28 Eles moravam em Berseba, Molada, Hazar-Sual,\x - \xo 4.28 \xt Josué 19:1-8\x*
 \v 29 Bila, Ezém, Tolade,
@@ -233,17 +233,17 @@
 \v 34 Mesobabe; Janleque; Josa, filho de Amazias;
 \v 35 Joel; Jeú, filho de Josibias, filho de Seraías, filho de Asiel;
 \v 36 Elioenai; Jaacobá; Jesoaías; Asaías; Adiel; Jesimiel; Benaia;
-\v 37 e Ziza, filho de Sifi, filho de Alom, filho de Jedaías, filho de Sinri, filho de Semaías:
-\v 38 esses, citados por nome, eram líderes nos seus clãs. As suas famílias cresceram muito,
+\v 37 e Ziza, filho de Sifi, filho de Alom, filho de Jedaías, filho de Sinri, filho de Semaías.
+\v 38 Esses, citados por nome, eram líderes nos seus clãs. As suas famílias cresceram muito,
 \v 39 e eles foram até a entrada de Gedor, até o leste do vale, à procura de pasto para os seus rebanhos.
 \v 40 Encontraram pasto rico e bom, e a terra era ampla, tranquila e segura, porque os que moravam ali antes eram descendentes de Cam.
 \v 41 Esses que estão registrados por nome foram para lá nos dias de Ezequias, rei de Judá. Atacaram as tendas daquela gente e os meunitas que se achavam ali, e os condenaram à destruição, e assim é até hoje. E ficaram morando no lugar deles, porque ali havia pasto para os seus rebanhos.
-\v 42 Outros deles, quinhentos homens dos descendentes de Simeão, foram para os montes de Seir. À frente deles iam Pelatias, Nearias, Refaías e Uziel, filhos de Isi.
-\v 43 Eles mataram o resto dos amalequitas que tinham escapado e moram ali até hoje.
+\v 42 Quinhentos deles, descendentes de Simeão, foram para os montes de Seir, tendo à frente Pelatias, Nearias, Refaías e Uziel, filhos de Isi.
+\v 43 Mataram o resto dos amalequitas, que tinham escapado, e ali moram até hoje.
 \c 5
 \s1 Os descendentes de Rúben
 \p
-\v 1 Quanto aos filhos de Rúben, o primogênito de Israel: ele era o primogênito, mas, quando profanou a cama do seu pai, o seu direito de primogênito foi dado aos filhos de José, filho de Israel, e Rúben não está registrado na genealogia como primogênito.\x - \xo 5.1 \xt Gênesis 35:22; 49:3-4\x*
+\v 1 Quanto aos filhos de Rúben, o primogênito de Israel: ele nasceu primeiro, mas, quando profanou a cama do pai, o seu direito de primogênito foi dado aos filhos de José, filho de Israel, e Rúben não está registrado na genealogia como primogênito.\x - \xo 5.1 \xt Gênesis 35:22; 49:3-4\x*
 \v 2 É verdade que Judá se tornou o mais forte entre os seus irmãos, e dele veio um líder, mas o direito de primogênito ficou com José.
 \v 3 Os filhos de Rúben, o primogênito de Israel: Hanoque, Palu, Hezrom e Carmi.
 \p
@@ -251,9 +251,9 @@
 \v 5 Mica, seu filho; Reaías, seu filho; Baal, seu filho;
 \v 6 e Beera, seu filho, que Tiglate-Pileser, rei da Assíria, levou para o exílio. Beera era líder dos rubenitas.
 \v 7 Os irmãos dele, por clãs, como foram registrados nas genealogias, segundo as suas gerações: Jeiel, o chefe; Zacarias;
-\v 8 e Belá, filho de Azaz, filho de Sema, filho de Joel. Belá morava em Aroer e até Nebo e Baal-Meom.
-\v 9 Para o leste, ele morava até a entrada do deserto que começa no rio Eufrates, porque os rebanhos deles tinham aumentado na terra de Gileade.
-\v 10 Nos dias de Saul, eles fizeram guerra contra os hagaritas, que caíram nas suas mãos. E moraram nas tendas dos hagaritas em toda a região a leste de Gileade.
+\v 8 e Belá, filho de Azaz, filho de Sema, filho de Joel. Belá morava em Aroer, até Nebo e Baal-Meom,
+\v 9 e, para o leste, até a entrada do deserto que começa no rio Eufrates, porque os rebanhos deles tinham aumentado na terra de Gileade.
+\v 10 Nos dias de Saul, fizeram guerra contra os hagaritas, que caíram nas suas mãos, e moraram nas tendas deles em toda a região a leste de Gileade.
 \s1 Os descendentes de Gade
 \p
 \v 11 Os descendentes de Gade moravam em frente a eles, na terra de Basã, até Salcá.
@@ -262,12 +262,12 @@
 \v 14 Esses são os filhos de Abiail, filho de Huri, filho de Jaroa, filho de Gileade, filho de Micael, filho de Jesisai, filho de Jado, filho de Buz.
 \v 15 Aí, filho de Abdiel, filho de Guni, era o chefe da família deles.
 \v 16 Eles moravam em Gileade, em Basã e nos seus povoados, e em todos os campos de pasto de Sarona, até os seus limites.
-\v 17 Todos eles foram registrados nas genealogias nos dias de Jotão, rei de Judá, e nos dias de Jeroboão, rei de Israel.
+\v 17 Todos eles foram registrados nas genealogias nos dias de Jotão, rei de Judá, e de Jeroboão, rei de Israel.
 \s1 A guerra das tribos do leste
 \p
-\v 18 Os descendentes de Rúben, os gaditas e a metade da tribo de Manassés tinham homens de valor, que levavam escudo e espada, usavam o arco e eram treinados para a guerra: quarenta e quatro mil, setecentos e sessenta, prontos para sair com o exército.
+\v 18 Os descendentes de Rúben, os gaditas e a metade da tribo de Manassés tinham quarenta e quatro mil, setecentos e sessenta homens de valor, que levavam escudo e espada, usavam o arco, eram treinados para a guerra e estavam prontos para sair com o exército.
 \v 19 Eles fizeram guerra contra os hagaritas, contra Jetur, Nafis e Nodabe.
-\v 20 Receberam ajuda contra eles, e os hagaritas e todos os que estavam com eles foram entregues nas suas mãos. Porque, na batalha, eles clamaram a Deus, e ele atendeu à sua súplica, porque confiaram nele.
+\v 20 Receberam ajuda contra eles, e os hagaritas e todos os seus aliados foram entregues nas suas mãos. É que, na batalha, eles clamaram a Deus, que atendeu à sua súplica porque confiaram nele.
 \v 21 Levaram os rebanhos dos hagaritas: cinquenta mil camelos, duzentas e cinquenta mil ovelhas e dois mil jumentos, e também cem mil pessoas.
 \v 22 Muitos caíram mortos, porque a guerra era de Deus. E eles moraram no lugar dos hagaritas até o exílio.
 \s1 A metade da tribo de Manassés
@@ -294,7 +294,7 @@
 \v 12 Aitube gerou Zadoque; Zadoque gerou Salum;
 \v 13 Salum gerou Hilquias; Hilquias gerou Azarias;
 \v 14 Azarias gerou Seraías; Seraías gerou Jeozadaque.
-\v 15 Jeozadaque foi levado quando o SENHOR, por meio de Nabucodonosor, levou Judá e Jerusalém para o exílio.
+\v 15 Jeozadaque partiu quando o SENHOR, por meio de Nabucodonosor, levou Judá e Jerusalém para o exílio.
 \s1 Os clãs de Levi
 \p
 \v 16 Os filhos de Levi: Gérsom,\f + \fr 6.16 \ft O mesmo \fqa Gérson \ft do versículo 1.\f* Coate e Merari.
@@ -318,7 +318,7 @@
 \s1 Os cantores da casa do SENHOR
 \p
 \v 31 Estes são os que Davi encarregou do canto na casa do SENHOR, depois que a arca encontrou descanso.
-\v 32 Eles serviam com o canto diante do tabernáculo, a tenda do encontro, até que Salomão construiu a casa do SENHOR em Jerusalém. Cumpriam o seu serviço conforme as suas normas.
+\v 32 Eles serviam com o canto diante do tabernáculo, a tenda do encontro, até que Salomão construiu a casa do SENHOR em Jerusalém, e cumpriam o seu serviço conforme as normas.
 \v 33 Estes são os que serviam, com os seus filhos.
 \p Dos coatitas: Hemã, o cantor, filho de Joel, filho de Samuel,
 \v 34 filho de Elcana, filho de Jeroão, filho de Eliel, filho de Toá,
@@ -327,7 +327,7 @@
 \v 37 filho de Taate, filho de Assir, filho de Ebiasafe, filho de Corá,
 \v 38 filho de Izar, filho de Coate, filho de Levi, filho de Israel.
 \p
-\v 39 À direita de Hemã ficava o seu irmão Asafe: Asafe, filho de Berequias, filho de Simeia,
+\v 39 À direita de Hemã ficava o seu irmão Asafe, filho de Berequias, filho de Simeia,
 \v 40 filho de Micael, filho de Baaseias, filho de Malquias,
 \v 41 filho de Etni, filho de Zerá, filho de Adaías,
 \v 42 filho de Etã, filho de Zima, filho de Simei,
@@ -338,7 +338,7 @@
 \v 46 filho de Anzi, filho de Bani, filho de Semer,
 \v 47 filho de Mali, filho de Musi, filho de Merari, filho de Levi.
 \p
-\v 48 Os irmãos deles, os levitas, foram dados para todo o serviço do tabernáculo da casa de Deus.
+\v 48 Os irmãos deles, os levitas, foram destinados a todo o serviço do tabernáculo da casa de Deus.
 \s1 Os descendentes de Arão
 \p
 \v 49 Arão e os seus filhos queimavam as ofertas no altar do holocausto e o incenso no altar do incenso. Cuidavam de todo o trabalho do Lugar Santíssimo e faziam expiação por Israel, conforme tudo o que Moisés, servo de Deus, tinha ordenado.
@@ -351,35 +351,35 @@
 \v 54 Estes são os lugares onde moravam, segundo os seus acampamentos, no seu território. Aos descendentes de Arão, do clã dos coatitas, porque o sorteio foi para eles,\x - \xo 6.54 \xt Josué 21:4-39\x*
 \v 55 deram Hebrom, na terra de Judá, com os campos de pasto em volta dela.
 \v 56 Mas os campos da cidade e os seus povoados eles deram a Calebe, filho de Jefoné.
-\v 57 Aos descendentes de Arão deram as cidades de refúgio:\f + \fr 6.57 \ft Em Josué 21:13, só Hebrom, nesta parte da lista, é cidade de refúgio.\f* Hebrom; Libna com os seus campos de pasto; Jatir; Estemoa com os seus campos de pasto;
-\v 58 Hilém\f + \fr 6.58 \ft Leitura de outros manuscritos hebraicos. O Códice de Leningrado traz \fqa Hilez\ft .\f* com os seus campos de pasto; Debir com os seus campos de pasto;
-\v 59 Asã com os seus campos de pasto; e Bete-Semes com os seus campos de pasto.
-\v 60 Da tribo de Benjamim: Geba com os seus campos de pasto; Alemete com os seus campos de pasto; e Anatote com os seus campos de pasto. Todas as cidades deles, segundo os seus clãs, eram treze.\f + \fr 6.60 \ft A lista traz onze. As outras duas, Jutá e Gibeão, estão em Josué 21:16-17.\f*
+\v 57 Aos descendentes de Arão deram as cidades de refúgio:\f + \fr 6.57 \ft Em Josué 21:13, só Hebrom, nesta parte da lista, é cidade de refúgio.\f* Hebrom; Libna, com os seus campos de pasto; Jatir; e também Estemoa,
+\v 58 Hilém,\f + \fr 6.58 \ft Leitura de outros manuscritos hebraicos. O Códice de Leningrado traz \fqa Hilez\ft .\f* Debir,
+\v 59 Asã e Bete-Semes, cada uma com os seus campos de pasto.
+\v 60 Da tribo de Benjamim: Geba, Alemete e Anatote, cada uma com os seus campos de pasto. Todas as cidades deles, segundo os seus clãs, eram treze.\f + \fr 6.60 \ft A lista traz onze. As outras duas, Jutá e Gibeão, estão em Josué 21:16-17.\f*
 \p
-\v 61 Aos outros descendentes de Coate couberam por sorteio dez cidades, do clã da tribo, da metade da tribo de Manassés.\f + \fr 6.61 \ft Josué 21:5 inclui também as tribos de Efraim e de Dã.\f*
-\v 62 Aos descendentes de Gérsom, segundo os seus clãs, couberam treze cidades, da tribo de Issacar, da tribo de Aser, da tribo de Naftali e da tribo de Manassés, em Basã.
-\v 63 Aos descendentes de Merari, segundo os seus clãs, couberam por sorteio doze cidades, da tribo de Rúben, da tribo de Gade e da tribo de Zebulom.
+\v 61 Aos descendentes de Coate que restavam do clã da tribo couberam por sorteio dez cidades, da metade da tribo de Manassés.\f + \fr 6.61 \ft Josué 21:5 inclui também as tribos de Efraim e de Dã.\f*
+\v 62 Aos descendentes de Gérsom, segundo os seus clãs, couberam treze cidades, das tribos de Issacar, Aser, Naftali e Manassés, em Basã.
+\v 63 Aos descendentes de Merari, segundo os seus clãs, couberam por sorteio doze cidades, das tribos de Rúben, Gade e Zebulom.
 \v 64 Os israelitas deram aos levitas essas cidades com os seus campos de pasto.
-\v 65 Da tribo de Judá, da tribo de Simeão e da tribo de Benjamim, deram por sorteio essas cidades, citadas por nome.
+\v 65 Das tribos de Judá, Simeão e Benjamim deram por sorteio essas cidades, citadas por nome.
 \p
 \v 66 Alguns dos clãs dos descendentes de Coate receberam como território cidades da tribo de Efraim.
-\v 67 Deram a eles as cidades de refúgio: Siquém com os seus campos de pasto, na região montanhosa de Efraim; Gezer com os seus campos de pasto;
-\v 68 Jocmeão com os seus campos de pasto; Bete-Horom com os seus campos de pasto;
-\v 69 Aijalom com os seus campos de pasto; e Gate-Rimom com os seus campos de pasto.
-\v 70 Da metade da tribo de Manassés deram Aner com os seus campos de pasto; e Bileã com os seus campos de pasto. Essas foram para o clã dos outros descendentes de Coate.
+\v 67 Deram a eles as cidades de refúgio: Siquém, na região montanhosa de Efraim, Gezer,
+\v 68 Jocmeão, Bete-Horom,
+\v 69 Aijalom e Gate-Rimom, cada uma com os seus campos de pasto.
+\v 70 Da metade da tribo de Manassés deram Aner e Bileã, cada uma com os seus campos de pasto. Essas foram para o clã dos outros descendentes de Coate.
 \p
-\v 71 Aos descendentes de Gérsom deram, do clã da metade da tribo de Manassés, Golã, em Basã, com os seus campos de pasto; e Astarote com os seus campos de pasto.
-\v 72 Da tribo de Issacar: Quedes com os seus campos de pasto; Daberate com os seus campos de pasto;
-\v 73 Ramote com os seus campos de pasto; e Aném com os seus campos de pasto.
-\v 74 Da tribo de Aser: Masal com os seus campos de pasto; Abdom com os seus campos de pasto;
-\v 75 Hucoque com os seus campos de pasto; e Reobe com os seus campos de pasto.
-\v 76 Da tribo de Naftali: Quedes, na Galileia, com os seus campos de pasto; Hamom com os seus campos de pasto; e Quiriataim com os seus campos de pasto.
+\v 71 Aos descendentes de Gérsom deram, do clã da metade da tribo de Manassés, Golã, em Basã, e Astarote, cada uma com os seus campos de pasto.
+\v 72 Da tribo de Issacar: Quedes, Daberate,
+\v 73 Ramote e Aném, cada uma com os seus campos de pasto.
+\v 74 Da tribo de Aser: Masal, Abdom,
+\v 75 Hucoque e Reobe, cada uma com os seus campos de pasto.
+\v 76 Da tribo de Naftali: Quedes, na Galileia, Hamom e Quiriataim, cada uma com os seus campos de pasto.
 \p
-\v 77 Aos outros descendentes de Merari deram, da tribo de Zebulom, Rimono com os seus campos de pasto; e Tabor com os seus campos de pasto.
-\v 78 Do outro lado do Jordão, em frente a Jericó, a leste do Jordão, deram, da tribo de Rúben, Bezer, no deserto, com os seus campos de pasto; Jaza com os seus campos de pasto;
-\v 79 Quedemote com os seus campos de pasto; e Mefaate com os seus campos de pasto.
-\v 80 Da tribo de Gade: Ramote, em Gileade, com os seus campos de pasto; Maanaim com os seus campos de pasto;
-\v 81 Hesbom com os seus campos de pasto; e Jazer com os seus campos de pasto.
+\v 77 Aos outros descendentes de Merari deram, da tribo de Zebulom, Rimono e Tabor, cada uma com os seus campos de pasto.
+\v 78 Do outro lado do Jordão, em frente a Jericó, a leste do rio, deram, da tribo de Rúben, Bezer, no deserto, Jaza,
+\v 79 Quedemote e Mefaate, cada uma com os seus campos de pasto.
+\v 80 Da tribo de Gade: Ramote, em Gileade, Maanaim,
+\v 81 Hesbom e Jazer, cada uma com os seus campos de pasto.
 \c 7
 \s1 Os descendentes de Issacar
 \p
@@ -402,24 +402,24 @@
 \s1 Os descendentes de Manassés
 \p
 \v 14 Os filhos de Manassés: Asriel, filho da sua concubina arameia. Ela também deu à luz Maquir, pai de Gileade.\x - \xo 7.14 \xt Números 26:29-34\x*
-\v 15 Maquir tomou mulher para Hupim e Supim.\f + \fr 7.15 \ft Hebraico incerto. Outros entendem que Maquir se casou com uma mulher da família de Hupim e Supim.\f* A irmã dele se chamava Maacá. O segundo se chamava Zelofeade, e Zelofeade teve filhas.
-\v 16 Maacá, mulher de Maquir, deu à luz um filho e lhe deu o nome de Peres. O irmão de Peres se chamava Seres, e os filhos de Seres foram Ulão e Requém.
+\v 15 Maquir tomou mulher para Hupim e Supim.\f + \fr 7.15 \ft Hebraico incerto. Outros entendem que Maquir se casou com uma mulher da família de Hupim e Supim.\f* A irmã dele se chamava Maacá. O segundo se chamava Zelofeade, que teve filhas.
+\v 16 Maacá, mulher de Maquir, teve um filho e lhe deu o nome de Peres. O irmão dele se chamava Seres, e os filhos de Seres foram Ulão e Requém.
 \v 17 Os filhos de Ulão: Bedã. Esses são os descendentes de Gileade, filho de Maquir, filho de Manassés.
 \v 18 A irmã de Gileade, Hamolequete, deu à luz Isode, Abiezer e Macla.
 \v 19 Os filhos de Semida foram Aiã, Siquém, Liqui e Anião.
 \s1 Os descendentes de Efraim
 \p
 \v 20 Os filhos de Efraim: Sutela; Berede, seu filho; Taate, seu filho; Eleada, seu filho; Taate, seu filho;\x - \xo 7.20 \xt Números 26:35-37\x*
-\v 21 Zabade, seu filho; Sutela, seu filho; e também Ezer e Eleade. Os homens de Gate, nascidos naquela terra, mataram Ezer e Eleade, porque eles tinham descido para tomar os rebanhos daqueles homens.
+\v 21 Zabade, seu filho; Sutela, seu filho; e também Ezer e Eleade. Os homens de Gate, nascidos naquela terra, mataram Ezer e Eleade, porque os dois tinham descido para lhes tomar os rebanhos.
 \v 22 Efraim, o pai deles, os chorou por muitos dias, e os seus irmãos foram consolá-lo.
-\v 23 Depois Efraim se uniu à sua mulher, e ela engravidou e deu à luz um filho. Efraim lhe deu o nome de Berias, porque a desgraça tinha estado em sua casa.\f + \fr 7.23 \ft Em hebraico, \fqa Berias \ft (\fqa Beriá\ft ) soa como \fqa na desgraça \ft (\fqa beraá\ft ).\f*
+\v 23 Depois Efraim se uniu à sua mulher, que engravidou e teve um filho. Ele lhe deu o nome de Berias, porque a desgraça tinha estado em sua casa.\f + \fr 7.23 \ft Em hebraico, \fqa Berias \ft (\fqa Beriá\ft ) soa como \fqa na desgraça \ft (\fqa beraá\ft ).\f*
 \v 24 A filha dele foi Seerá, que construiu Bete-Horom de Baixo e Bete-Horom de Cima, e também Uzém-Seerá.
 \v 25 Refa, seu filho; Resefe; Tela, seu filho; Taã, seu filho;
 \v 26 Ladã, seu filho; Amiúde, seu filho; Elisama, seu filho;
 \v 27 Num, seu filho; Josué, seu filho.
 \p
 \v 28 As suas propriedades e os lugares onde moravam eram Betel e os seus povoados; a leste, Naarã; a oeste, Gezer e os seus povoados; e Siquém e os seus povoados, até Aiá\f + \fr 7.28 \ft Outros manuscritos hebraicos trazem \fqa Gaza\ft .\f* e os seus povoados.
-\v 29 Nas mãos dos descendentes de Manassés estavam Bete-Seã e os seus povoados, Taanaque e os seus povoados, Megido e os seus povoados, Dor e os seus povoados. Nessas cidades moravam os descendentes de José, filho de Israel.
+\v 29 Nas mãos dos descendentes de Manassés estavam Bete-Seã, Taanaque, Megido e Dor, cada uma com os seus povoados. Nessas cidades moravam os descendentes de José, filho de Israel.
 \s1 Os descendentes de Aser
 \p
 \v 30 Os filhos de Aser: Imna, Isvá, Isvi e Berias, e Sera, irmã deles.\x - \xo 7.30 \xt Gênesis 46:17; Números 26:44-47\x*
@@ -471,29 +471,29 @@
 \v 26 Sanserai, Searias, Atalias,
 \v 27 Jaaresias, Elias e Zicri eram filhos de Jeroão.
 \p
-\v 28 Esses eram chefes de família, chefes segundo as suas gerações. Eles moravam em Jerusalém.
+\v 28 Esses eram chefes de família, chefes segundo as suas gerações, e moravam em Jerusalém.
 \s1 A família de Saul
 \p
 \v 29 Em Gibeão morava o pai de Gibeão,\f + \fr 8.29 \ft O nome dele, \fqa Jeiel\ft , está em 9:35.\f* e a sua mulher se chamava Maacá.\x - \xo 8.29 \xt 1 Crônicas 9:35-44\x*
 \v 30 O seu filho primogênito era Abdom, e depois Zur, Quis, Baal, Nadabe,
 \v 31 Gedor, Aiô e Zequer.
-\v 32 Miclote gerou Simeia. Eles também moravam em Jerusalém, em frente aos seus irmãos, junto com os seus irmãos.
+\v 32 Miclote gerou Simeia. Eles também moravam em Jerusalém com os seus irmãos, em frente a eles.
 \p
 \v 33 Ner gerou Quis; Quis gerou Saul; Saul gerou Jônatas, Malquisua, Abinadabe e Esbaal.\f + \fr 8.33 \ft O \fqa Isbosete \ft de 2 Samuel 2:8.\f*
 \v 34 O filho de Jônatas foi Meribe-Baal,\f + \fr 8.34 \ft O \fqa Mefibosete \ft de 2 Samuel 4:4.\f* e Meribe-Baal gerou Mica.
 \v 35 Os filhos de Mica: Pitom, Meleque, Tareá e Acaz.
 \v 36 Acaz gerou Jeoada; Jeoada gerou Alemete, Azmavete e Zinri; Zinri gerou Moza;
 \v 37 Moza gerou Bineá; Rafa, seu filho; Eleasa, seu filho; Azel, seu filho.
-\v 38 Azel teve seis filhos, e estes são os seus nomes: Azricão, Bocru, Ismael, Searias, Obadias e Hanã. Todos esses eram filhos de Azel.
+\v 38 Azel teve seis filhos, que se chamavam Azricão, Bocru, Ismael, Searias, Obadias e Hanã. Todos esses eram filhos de Azel.
 \v 39 Os filhos de Eseque, seu irmão: Ulão, seu primogênito; Jeús, o segundo; e Elifelete, o terceiro.
-\v 40 Os filhos de Ulão foram guerreiros valentes, que usavam o arco. Tiveram muitos filhos e netos: cento e cinquenta. Todos esses eram descendentes de Benjamim.
+\v 40 Os filhos de Ulão foram guerreiros valentes, que usavam o arco. Tiveram muitos filhos e netos, cento e cinquenta ao todo. Todos esses eram descendentes de Benjamim.
 \c 9
 \s1 Os moradores de Jerusalém
 \p
-\v 1 Todo o Israel foi registrado nas genealogias, e elas estão escritas no livro dos reis de Israel. E Judá foi levado para o exílio na Babilônia por causa da sua infidelidade.
+\v 1 Todo o Israel foi registrado nas genealogias, que estão escritas no livro dos reis de Israel. E Judá foi levado para o exílio na Babilônia por causa da sua infidelidade.
 \p
-\v 2 Os primeiros que moraram nas suas propriedades, nas suas cidades, foram israelitas, sacerdotes, levitas e servos do templo.
-\v 3 Em Jerusalém moravam alguns dos descendentes de Judá, dos descendentes de Benjamim e dos descendentes de Efraim e de Manassés:\x - \xo 9.3 \xt Neemias 11:4-19\x*
+\v 2 Os primeiros a morar nas suas propriedades, nas suas cidades, foram israelitas, sacerdotes, levitas e servos do templo.
+\v 3 Em Jerusalém moravam alguns dos descendentes de Judá, de Benjamim, de Efraim e de Manassés:\x - \xo 9.3 \xt Neemias 11:4-19\x*
 \p
 \v 4 Utai, filho de Amiúde, filho de Onri, filho de Inri, filho de Bani, dos descendentes de Perez, filho de Judá.
 \v 5 Dos selanitas:\f + \fr 9.5 \ft Descendentes de Selá, filho de Judá (Números 26:20). O hebraico traz \fqa silonitas\ft , isto é, de Siló.\f* Asaías, o primogênito, e os seus filhos.
@@ -506,7 +506,7 @@
 \v 10 Dos sacerdotes: Jedaías; Jeoiaribe; Jaquim;
 \v 11 Azarias, filho de Hilquias, filho de Mesulão, filho de Zadoque, filho de Meraiote, filho de Aitube, dirigente da casa de Deus;
 \v 12 Adaías, filho de Jeroão, filho de Pasur, filho de Malquias; Maasai, filho de Adiel, filho de Jazera, filho de Mesulão, filho de Mesilemite, filho de Imer;
-\v 13 e os irmãos deles, chefes das suas famílias: mil setecentos e sessenta, homens capazes para o trabalho do serviço da casa de Deus.
+\v 13 e os irmãos deles, chefes das suas famílias: mil setecentos e sessenta, homens capazes de fazer o serviço da casa de Deus.
 \p
 \v 14 Dos levitas: Semaías, filho de Hassube, filho de Azricão, filho de Hasabias, dos descendentes de Merari;
 \v 15 Baquebacar; Heres; Galal; Matanias, filho de Mica, filho de Zicri, filho de Asafe;
@@ -515,75 +515,75 @@
 \p
 \v 17 Os porteiros: Salum, Acube, Talmom, Aimã e os irmãos deles. Salum era o chefe
 \v 18 e, até agora, fica na porta do Rei, a leste. Eles eram os porteiros dos acampamentos dos levitas.
-\v 19 Salum, filho de Coré, filho de Ebiasafe, filho de Corá, e os seus irmãos da mesma família, os coraítas, eram responsáveis pelo trabalho do serviço, como guardas das portas da tenda. Os seus antepassados tinham sido responsáveis pelo acampamento do SENHOR, como guardas da entrada.
+\v 19 Salum, filho de Coré, filho de Ebiasafe, filho de Corá, e os seus irmãos da mesma família, os coraítas, estavam encarregados de fazer o serviço, como guardas das portas da tenda. Os seus antepassados tinham sido responsáveis pelo acampamento do SENHOR, como guardas da entrada.
 \v 20 Fineias, filho de Eleazar, tinha sido antes o dirigente deles, e o SENHOR estava com ele.
 \v 21 Zacarias, filho de Meselemias, era porteiro da entrada da tenda do encontro.
 \p
-\v 22 Todos os escolhidos para porteiros das entradas eram duzentos e doze. Eles foram registrados nas genealogias nos seus povoados. Davi e Samuel, o vidente, os tinham estabelecido no seu cargo de confiança.
+\v 22 Os escolhidos para porteiros das entradas eram, ao todo, duzentos e doze, registrados nas genealogias nos seus povoados. Davi e Samuel, o vidente, os tinham estabelecido no seu cargo de confiança.
 \v 23 Eles e os seus filhos cuidavam, em turnos, das portas da casa do SENHOR, a casa da tenda.
 \v 24 Os porteiros ficavam nos quatro lados: a leste, a oeste, ao norte e ao sul.
 \v 25 Os irmãos deles, que ficavam nos seus povoados, vinham de tempos em tempos servir com eles por sete dias,
 \v 26 porque os quatro chefes dos porteiros, que eram levitas, tinham um cargo de confiança e cuidavam das salas e dos tesouros da casa de Deus.
-\v 27 Passavam a noite em volta da casa de Deus, porque era deles o dever da guarda, e também eram responsáveis por abrir a casa todas as manhãs.
+\v 27 Passavam a noite em volta da casa de Deus, porque era deles o dever da guarda, e também eram responsáveis por abri-la todas as manhãs.
 \s1 As tarefas dos levitas
 \p
 \v 28 Alguns deles cuidavam dos utensílios do serviço e os contavam quando os traziam e quando os levavam.
 \v 29 Outros foram encarregados dos objetos, de todos os utensílios do santuário, da farinha fina, do vinho, do azeite, do incenso e das especiarias.
 \v 30 Alguns dos filhos dos sacerdotes preparavam a mistura das especiarias.
 \v 31 Matitias, um dos levitas, primogênito de Salum, o coraíta, tinha o cargo de confiança de fazer os pães assados na chapa.
-\v 32 Alguns dos coatitas, irmãos deles, cuidavam dos pães em fileiras\f + \fr 9.32 \ft Os pães da presença, postos em duas fileiras sobre a mesa (Levítico 24:5-8).\f*, para prepará-los a cada sábado.
+\v 32 Alguns dos coatitas, irmãos deles, cuidavam dos pães em fileiras,\f + \fr 9.32 \ft Os pães da presença, postos em duas fileiras sobre a mesa (Levítico 24:5-8).\f* para prepará-los a cada sábado.
 \p
 \v 33 Esses são os cantores, chefes de família dos levitas, que ficavam nas salas, livres de outras tarefas, porque de dia e de noite estavam no seu trabalho.
-\v 34 Esses eram chefes de família dos levitas, chefes segundo as suas gerações. Eles moravam em Jerusalém.
+\v 34 Esses eram chefes de família dos levitas, chefes segundo as suas gerações, e moravam em Jerusalém.
 \s1 A família de Saul
 \p
 \v 35 Em Gibeão morava o pai de Gibeão, Jeiel, e a sua mulher se chamava Maacá.\x - \xo 9.35 \xt 1 Crônicas 8:29-38\x*
 \v 36 O seu filho primogênito era Abdom, e depois Zur, Quis, Baal, Ner, Nadabe,
 \v 37 Gedor, Aiô, Zacarias e Miclote.
-\v 38 Miclote gerou Simeã. Eles também moravam em Jerusalém, em frente aos seus irmãos, junto com os seus irmãos.
+\v 38 Miclote gerou Simeã. Eles também moravam em Jerusalém com os seus irmãos, em frente a eles.
 \p
 \v 39 Ner gerou Quis; Quis gerou Saul; Saul gerou Jônatas, Malquisua, Abinadabe e Esbaal.
 \v 40 O filho de Jônatas foi Meribe-Baal, e Meribe-Baal gerou Mica.
 \v 41 Os filhos de Mica: Pitom, Meleque e Tareá.\f + \fr 9.41 \ft Em 8:35, também \fqa Acaz\ft .\f*
 \v 42 Acaz gerou Jaerá; Jaerá gerou Alemete, Azmavete e Zinri; Zinri gerou Moza;
 \v 43 Moza gerou Bineá; Refaías, seu filho; Eleasa, seu filho; Azel, seu filho.
-\v 44 Azel teve seis filhos, e estes são os seus nomes: Azricão, Bocru, Ismael, Searias, Obadias e Hanã. Esses eram os filhos de Azel.
+\v 44 Azel teve seis filhos, que se chamavam Azricão, Bocru, Ismael, Searias, Obadias e Hanã. Esses eram os filhos de Azel.
 \c 10
 \s1 A morte de Saul e dos seus filhos
 \p
-\v 1 Os filisteus lutaram contra Israel. Os homens de Israel fugiram dos filisteus, e muitos caíram mortos no monte Gilboa.
-\v 2 Os filisteus perseguiram de perto Saul e os seus filhos e mataram Jônatas, Abinadabe e Malquisua, filhos de Saul.
+\v 1 Os filisteus lutaram contra Israel. Os homens de Israel fugiram deles, e muitos caíram mortos no monte Gilboa.
+\v 2 Os filisteus perseguiram de perto Saul e os seus filhos e mataram Jônatas, Abinadabe e Malquisua, filhos dele.
 \v 3 A batalha ficou pesada contra Saul. Os arqueiros o alcançaram, e ele foi ferido por eles.\f + \fr 10.3 \ft Ou: \fqa e ele teve medo deles\f*
 \p
-\v 4 Saul disse ao seu escudeiro: “Tire a sua espada e me atravesse com ela, para que esses incircuncisos não venham fazer de mim o que quiserem”. Mas o escudeiro não quis, porque estava com muito medo. Então Saul pegou a espada e se deixou cair sobre ela.
-\v 5 Quando o escudeiro viu que Saul estava morto, também se deixou cair sobre a espada e morreu.
+\v 4 Ele disse ao seu escudeiro: “Tire a sua espada e me atravesse com ela, para que esses incircuncisos não venham fazer de mim o que quiserem”. Mas o escudeiro não quis, porque estava com muito medo. Então Saul pegou a espada e se deixou cair sobre ela.
+\v 5 Quando viu que Saul estava morto, o escudeiro também se deixou cair sobre a espada e morreu.
 \v 6 Assim morreram Saul e os seus três filhos; toda a sua casa morreu junta.
 \p
-\v 7 Todos os israelitas que estavam no vale viram que os homens de Israel tinham fugido e que Saul e os seus filhos estavam mortos. Então abandonaram as suas cidades e fugiram, e os filisteus vieram e moraram nelas.
+\v 7 Todos os israelitas que estavam no vale viram que os homens de Israel tinham fugido e que Saul e os seus filhos estavam mortos. Então abandonaram as cidades e fugiram, e os filisteus vieram e moraram nelas.
 \p
 \v 8 No dia seguinte, os filisteus foram despojar os mortos e encontraram Saul e os seus filhos caídos no monte Gilboa.
 \v 9 Despojaram Saul, levaram a cabeça e as armas dele e enviaram mensageiros por toda a terra dos filisteus, para dar a boa notícia aos seus ídolos e ao povo.
 \v 10 Puseram as armas no templo dos seus deuses e pregaram o crânio no templo de Dagom.\f + \fr 10.10 \ft 1 Samuel 31:10 fala do templo das Astarotes e do corpo preso no muro de Bete-Seã.\f*
 \p
-\v 11 Todos os de Jabes-Gileade ouviram tudo o que os filisteus tinham feito com Saul.
-\v 12 Todos os homens de valor se levantaram, pegaram o corpo de Saul e os corpos dos seus filhos e os levaram para Jabes. Enterraram os ossos deles debaixo do terebinto, em Jabes, e jejuaram sete dias.\x - \xo 10.12 \xt 1 Samuel 31:1-13\x*
+\v 11 Quando todos os de Jabes-Gileade ouviram tudo o que os filisteus tinham feito com Saul,
+\v 12 todos os homens de valor se levantaram, recolheram os corpos de Saul e dos seus filhos e os trouxeram a Jabes. Enterraram os ossos debaixo do terebinto, em Jabes, e jejuaram sete dias.\x - \xo 10.12 \xt 1 Samuel 31:1-13\x*
 \p
-\v 13 Saul morreu por causa da sua infidelidade. Ele foi infiel ao SENHOR, porque não guardou a palavra do SENHOR, e até consultou o espírito de um morto para buscar resposta,\x - \xo 10.13 \xt 1 Samuel 13:13-14; 15:22-26; 28:7-19\x*
+\v 13 Saul morreu por causa da infidelidade que cometeu contra o SENHOR, porque não guardou a palavra dele e até consultou o espírito de um morto para buscar resposta,\x - \xo 10.13 \xt 1 Samuel 13:13-14; 15:22-26; 28:7-19\x*
 \v 14 mas não buscou o SENHOR, que o fez morrer e passou o reino a Davi, filho de Jessé.
 \c 11
 \s1 Davi é ungido rei de todo o Israel
 \p
 \v 1 Todo o Israel se reuniu com Davi, em Hebrom, e disse: “Nós somos seu osso e sua carne.
-\v 2 Há muito tempo, mesmo quando Saul era rei, era o senhor que conduzia Israel na ida e na volta. E o SENHOR, seu Deus, lhe disse: ‘Você pastoreará o meu povo Israel e será líder sobre o meu povo Israel’”.
+\v 2 Há muito tempo, mesmo quando Saul era rei, já era o senhor que conduzia Israel na ida e na volta. E o SENHOR, seu Deus, lhe disse: ‘Você pastoreará o meu povo Israel e será líder sobre o meu povo Israel’”.
 \p
-\v 3 Todos os anciãos de Israel foram até o rei, em Hebrom. Davi fez com eles uma aliança em Hebrom, diante do SENHOR, e eles ungiram Davi como rei sobre Israel, conforme a palavra do SENHOR por meio de Samuel.\x - \xo 11.3 \xt 2 Samuel 5:1-3\x*
+\v 3 Quando todos os anciãos de Israel foram até o rei, em Hebrom, Davi fez com eles ali uma aliança, diante do SENHOR, e eles o ungiram como rei sobre Israel, conforme a palavra do SENHOR por meio de Samuel.\x - \xo 11.3 \xt 2 Samuel 5:1-3\x*
 \s1 Davi toma Jerusalém
 \p
 \v 4 Davi e todo o Israel foram a Jerusalém, isto é, Jebus. Ali estavam os jebuseus, que moravam naquela terra.
 \v 5 Os moradores de Jebus disseram a Davi: “Você não entrará aqui”. Mas Davi tomou a fortaleza de Sião, que é a Cidade de Davi.
-\v 6 Davi disse: “Quem for o primeiro a derrotar os jebuseus será chefe e comandante”. Joabe, filho de Zeruia, foi o primeiro a subir e se tornou chefe.
+\v 6 Davi disse: “Quem for o primeiro a derrotar os jebuseus será chefe e comandante”. O primeiro a subir foi Joabe, filho de Zeruia, que se tornou chefe.
 \p
-\v 7 Davi ficou morando na fortaleza; por isso a chamaram Cidade de Davi.
+\v 7 Davi ficou morando na fortaleza, e por isso a chamaram Cidade de Davi.
 \v 8 Ele construiu a cidade ao redor, desde o Milo\f + \fr 11.8 \ft Provavelmente um aterro ou uma construção de apoio na encosta.\f* e em toda a volta, e Joabe restaurou o resto da cidade.
 \v 9 Davi ficava cada vez maior, e o SENHOR dos Exércitos estava com ele.\x - \xo 11.9 \xt 2 Samuel 5:6-10\x*
 \s1 Os valentes de Davi
@@ -593,19 +593,19 @@
 \p
 \v 12 Depois dele vinha Eleazar, filho de Dodô, o aoíta. Era um dos três valentes.
 \v 13 Ele estava com Davi em Pas-Damim, quando os filisteus se reuniram ali para a batalha. Havia ali um pedaço de campo cheio de cevada, e o povo fugiu dos filisteus.
-\v 14 Mas eles tomaram posição no meio daquele pedaço de campo, o defenderam e feriram os filisteus. E o SENHOR salvou Israel com uma grande vitória.
+\v 14 Mas eles tomaram posição no meio daquele campo, defenderam-no e feriram os filisteus. E o SENHOR salvou Israel com uma grande vitória.
 \p
-\v 15 Três dos trinta chefes desceram à rocha, até Davi, na caverna de Adulão, enquanto o exército dos filisteus estava acampado no vale de Refaim.
-\v 16 Davi estava então na fortaleza, e havia uma guarnição dos filisteus em Belém.
-\v 17 Davi teve um desejo e disse: “Quem me dera beber água do poço que está junto à porta de Belém!”.
-\v 18 Os três atravessaram o acampamento dos filisteus, tiraram água do poço que está junto à porta de Belém e a levaram a Davi. Mas Davi não quis bebê-la e a derramou para o SENHOR.
-\v 19 Ele disse: “Longe de mim, diante do meu Deus, fazer isso! Vou beber o sangue destes homens, a própria vida deles? Pois foi arriscando a vida que trouxeram esta água”. E não quis bebê-la. Foi isso que fizeram os três valentes.
+\v 15 Três dos trinta chefes desceram à rocha e foram até Davi, na caverna de Adulão, enquanto o exército dos filisteus estava acampado no vale de Refaim.
+\v 16 Davi estava então na fortaleza, e os filisteus tinham uma guarnição em Belém.
+\v 17 Ele teve um desejo e disse: “Quem me dera beber água do poço que está junto à porta de Belém!”
+\v 18 Os três atravessaram o acampamento dos filisteus, tiraram água daquele poço e a levaram a Davi. Mas ele não quis bebê-la e a derramou para o SENHOR.
+\v 19 Ele disse: “Longe de mim, diante do meu Deus, fazer isso! Vou beber o sangue destes homens, a própria vida deles? Foi arriscando a vida que trouxeram esta água!” E não quis bebê-la. Foi isso que fizeram os três valentes.
 \p
 \v 20 Abisai, irmão de Joabe, era chefe dos três.\f + \fr 11.20 \ft Parece ser outro grupo de três, diferente do anterior.\f* Ele brandiu a sua lança contra trezentos homens, que morreram, e tinha nome entre os três.
 \v 21 Dos três, era mais honrado do que os outros dois e se tornou o comandante deles, mas não chegou a ser um dos três primeiros.\f + \fr 11.21 \ft Hebr.: \fqa não chegou aos três\ft . Também no versículo 25. O sentido de “do que os outros dois” é incerto.\f*
 \p
-\v 22 Benaia, filho de Joiada, era filho de um homem de valor, de grandes feitos, de Cabzeel. Ele matou os dois Ariel de Moabe.\f + \fr 11.22 \ft O sentido de \fqa Ariel \ft aqui é incerto. Alguns entendem \fqa dois heróis\ft .\f* Também desceu e matou um leão dentro de um poço, num dia de neve.
-\v 23 E matou o egípcio, homem de grande estatura, de cinco côvados.\f + \fr 11.23 \ft Cerca de dois metros e vinte.\f* O egípcio tinha na mão uma lança como o eixo do tear dos tecelões. Benaia desceu contra ele com uma vara, arrancou a lança da mão do egípcio e o matou com a própria lança dele.
+\v 22 Benaia, filho de Joiada, era filho de um homem de valor, de grandes feitos, de Cabzeel. Ele matou os dois Ariel de Moabe.\f + \fr 11.22 \ft O sentido de \fqa Ariel \ft aqui é incerto. Alguns entendem \fqa dois heróis\ft .\f* Também desceu a um poço, num dia de neve, e lá dentro matou um leão.
+\v 23 E matou o egípcio, homem de grande estatura, de cinco côvados,\f + \fr 11.23 \ft Cerca de dois metros e vinte.\f* que tinha na mão uma lança como o eixo do tear dos tecelões. Benaia desceu contra ele com uma vara, arrancou-lhe a lança e com ela o matou.
 \v 24 Foi isso que fez Benaia, filho de Joiada, e ele tinha nome entre os três valentes.
 \v 25 Era mais honrado do que os trinta, mas não chegou a ser um dos três primeiros. E Davi o pôs no comando da sua guarda.
 \p
@@ -663,68 +663,68 @@
 \q2 porque o seu Deus o ajuda”.
 \p Davi os recebeu e os pôs entre os chefes do bando.
 \p
-\v 19 De Manassés, alguns passaram para o lado de Davi, quando ele foi com os filisteus à batalha contra Saul. Mas eles não ajudaram os filisteus, porque os governantes dos filisteus, depois de se aconselharem, mandaram Davi embora. Disseram: “Ele passará para o lado de Saul, seu senhor, e isso custará a nossa cabeça”.\x - \xo 12.19 \xt 1 Samuel 29:1-11\x*
+\v 19 De Manassés, alguns passaram para o lado de Davi quando ele foi com os filisteus à batalha contra Saul. Mas não ajudaram os filisteus, porque os governantes destes, depois de se aconselharem, mandaram Davi embora, dizendo: “Ele passará para o lado de Saul, seu senhor, e isso custará a nossa cabeça”.\x - \xo 12.19 \xt 1 Samuel 29:1-11\x*
 \v 20 Quando Davi ia para Ziclague, passaram para o lado dele estes de Manassés: Adna, Jozabade, Jediael, Micael, Jozabade, Eliú e Ziletai, chefes dos milhares de Manassés.
 \v 21 Eles ajudaram Davi contra o bando,\f + \fr 12.21 \ft Talvez os amalequitas que atacaram Ziclague (1 Samuel 30).\f* porque todos eram guerreiros valentes, e se tornaram comandantes no exército.
-\v 22 Pois, dia após dia, chegava gente até Davi para ajudá-lo, até que se formou um grande acampamento, como um acampamento de Deus.\f + \fr 12.22 \ft Ou: \fqa um acampamento imenso\f*
+\v 22 De fato, dia após dia chegava gente até Davi para ajudá-lo, até que se formou um grande acampamento, como um acampamento de Deus.\f + \fr 12.22 \ft Ou: \fqa um acampamento imenso\f*
 \s1 O exército que fez Davi rei em Hebrom
 \p
 \v 23 Estes são os totais dos homens armados para a guerra que foram até Davi, em Hebrom, para passar a ele o reino de Saul, segundo a ordem do SENHOR:
 \p
-\v 24 de Judá, que levavam escudo e lança: seis mil e oitocentos homens armados para a guerra;
+\v 24 de Judá, seis mil e oitocentos homens armados para a guerra, que levavam escudo e lança;
 \p
-\v 25 de Simeão, guerreiros valentes no exército: sete mil e cem;
+\v 25 de Simeão, sete mil e cem guerreiros valentes no exército;
 \p
-\v 26 de Levi: quatro mil e seiscentos;
+\v 26 de Levi, quatro mil e seiscentos;
 \v 27 e Joiada, líder dos descendentes de Arão, e com ele três mil e setecentos;
 \v 28 e Zadoque, jovem guerreiro valente, e a sua família, com vinte e dois comandantes;
 \p
-\v 29 de Benjamim, parentes de Saul: três mil, e até então a maior parte deles se mantinha fiel à casa de Saul;
+\v 29 de Benjamim, três mil parentes de Saul, e até então a maior parte deles se mantinha fiel à casa de Saul;
 \p
-\v 30 de Efraim: vinte mil e oitocentos, guerreiros valentes, homens famosos nas suas famílias;
+\v 30 de Efraim, vinte mil e oitocentos guerreiros valentes, homens famosos nas suas famílias;
 \p
-\v 31 da meia tribo de Manassés: dezoito mil, designados pelos nomes para ir fazer Davi rei;
+\v 31 da meia tribo de Manassés, dezoito mil, designados pelos nomes para ir fazer Davi rei;
 \p
-\v 32 de Issacar, homens que entendiam os tempos e sabiam o que Israel devia fazer: duzentos chefes, e todos os seus parentes às ordens deles;
+\v 32 de Issacar, duzentos chefes, homens que entendiam os tempos e sabiam o que Israel devia fazer, e todos os seus parentes às ordens deles;
 \p
-\v 33 de Zebulom, aptos para a guerra, prontos para a batalha com todo tipo de armas: cinquenta mil, para formar as fileiras sem coração dividido;\f + \fr 12.33 \ft Hebr.: \fqa sem coração e coração\ft .\f*
+\v 33 de Zebulom, cinquenta mil, aptos para a guerra, prontos para a batalha com todo tipo de armas, para formar as fileiras sem coração dividido;\f + \fr 12.33 \ft Hebr.: \fqa sem coração e coração\ft .\f*
 \p
-\v 34 de Naftali: mil comandantes, e com eles trinta e sete mil homens com escudo e lança;
+\v 34 de Naftali, mil comandantes, e com eles trinta e sete mil homens com escudo e lança;
 \p
-\v 35 de Dã, prontos para a batalha: vinte e oito mil e seiscentos;
+\v 35 de Dã, vinte e oito mil e seiscentos, prontos para a batalha;
 \p
-\v 36 de Aser, aptos para a guerra, prontos para a batalha: quarenta mil;
+\v 36 de Aser, quarenta mil, aptos para a guerra, prontos para a batalha;
 \p
-\v 37 e do outro lado do Jordão, dos rubenitas, dos gaditas e da meia tribo de Manassés, com todo tipo de armas de guerra: cento e vinte mil.
+\v 37 e, do outro lado do Jordão, dos rubenitas, dos gaditas e da meia tribo de Manassés, cento e vinte mil, com todo tipo de armas de guerra.
 \p
-\v 38 Todos esses homens de guerra, que formavam as fileiras, foram a Hebrom de coração inteiro para fazer Davi rei sobre todo o Israel. E todo o resto de Israel também tinha um só coração para fazer Davi rei.
+\v 38 Todos esses homens de guerra, que formavam as fileiras, foram a Hebrom de coração inteiro para fazer Davi rei sobre todo o Israel. E todo o resto de Israel também tinha um só coração para fazê-lo rei.
 \v 39 Ficaram ali três dias com Davi, comendo e bebendo, porque os seus parentes tinham feito os preparativos para eles.
 \v 40 Também os que moravam perto, até Issacar, Zebulom e Naftali, traziam alimento em jumentos, camelos, mulas e bois: comida de farinha, bolos de figos, bolos de uvas passas, vinho, azeite, bois e ovelhas em grande quantidade, porque havia alegria em Israel.
 \c 13
 \s1 Davi vai buscar a arca
 \p
 \v 1 Davi se aconselhou com os chefes de mil e de cem, com todos os líderes.
-\v 2 E disse a toda a assembleia de Israel: “Se parece bem a vocês, e se isso vem do SENHOR, nosso Deus, vamos enviar mensageiros por toda parte aos nossos irmãos que ficaram em todas as terras de Israel. Vamos enviá-los também aos sacerdotes e aos levitas que estão com eles, nas suas cidades com campos de pasto, para que se reúnam a nós.
+\v 2 E disse a toda a assembleia de Israel: “Se vocês acharem bom, e se isso vem do SENHOR, nosso Deus, vamos mandar mensageiros por toda parte, aos nossos irmãos que ficaram em todas as terras de Israel e também aos sacerdotes e levitas que estão com eles, nas suas cidades com campos de pasto, para que se reúnam a nós.
 \v 3 E vamos trazer de volta para nós a arca do nosso Deus, porque não a buscamos\f + \fr 13.3 \ft Ou: \fqa não o buscamos\f* nos dias de Saul”.
-\v 4 Toda a assembleia disse que se fizesse assim, porque isso pareceu certo aos olhos de todo o povo.
+\v 4 Toda a assembleia disse que se fizesse assim, porque isso pareceu certo a todo o povo.
 \p
 \v 5 Davi reuniu todo o Israel, desde o Sior do Egito até Lebo-Hamate,\f + \fr 13.5 \ft Os limites sul e norte da terra.\f* para trazer a arca de Deus de Quiriate-Jearim.
 \v 6 Davi e todo o Israel subiram a Baalá, isto é, a Quiriate-Jearim, de Judá, para levar de lá a arca de Deus. Sobre ela é invocado o nome do SENHOR, que tem o seu trono entre os querubins.\f + \fr 13.6 \ft Figuras aladas sobre a tampa da arca. Ver Êxodo 25:18-22.\f*
 \v 7 Puseram a arca de Deus numa carroça nova e a levaram da casa de Abinadabe. Uzá e Aiô guiavam a carroça.
 \v 8 Davi e todo o Israel festejavam diante de Deus com toda a força e com cânticos, com liras, harpas, tamborins, címbalos e trombetas.
 \p
-\v 9 Quando chegaram à eira de Quidom, Uzá estendeu a mão para segurar a arca, porque os bois tropeçaram.
-\v 10 A ira do SENHOR se acendeu contra Uzá, e ele o feriu por ter estendido a mão sobre a arca. E Uzá morreu ali, diante de Deus.
+\v 9 Quando chegaram à eira de Quidom, Uzá estendeu a mão para segurar a arca, porque os bois tinham tropeçado.
+\v 10 A ira do SENHOR se acendeu contra Uzá, e ele o feriu por ter estendido a mão sobre a arca. Uzá morreu ali, diante de Deus.
 \p
-\v 11 Davi ficou irado, porque o SENHOR tinha irrompido contra Uzá. E aquele lugar é chamado Perez-Uzá\f + \fr 13.11 \ft O nome significa “irrupção contra Uzá”.\f* até o dia de hoje.
-\v 12 Naquele dia, Davi teve medo de Deus e disse: “Como vou trazer até mim a arca de Deus?”.
-\v 13 E não levou a arca para junto de si, para a Cidade de Davi. Mandou desviá-la para a casa de Obede-Edom, de Gate.
+\v 11 Davi ficou irado, porque o SENHOR tinha irrompido contra Uzá. E até o dia de hoje aquele lugar é chamado Perez-Uzá.\f + \fr 13.11 \ft O nome significa “irrupção contra Uzá”.\f*
+\v 12 Naquele dia, Davi teve medo de Deus e disse: “Como vou trazer até mim a arca de Deus?”
+\v 13 Não a levou para junto de si, na Cidade de Davi, e mandou desviá-la para a casa de Obede-Edom, de Gate.
 \v 14 A arca de Deus ficou três meses com a família de Obede-Edom, na casa dele, e o SENHOR abençoou a casa de Obede-Edom e tudo o que era dele.\x - \xo 13.14 \xt 2 Samuel 6:1-11\x*
 \c 14
 \s1 O reino de Davi se firma
 \p
-\v 1 Hirão, rei de Tiro, enviou mensageiros a Davi, com madeira de cedro, pedreiros e carpinteiros, para construírem uma casa para ele.
-\v 2 Então Davi soube que o SENHOR o tinha firmado como rei sobre Israel, porque o seu reino tinha sido muito exaltado por causa do seu povo Israel.
+\v 1 Hirão, rei de Tiro, enviou mensageiros a Davi, com madeira de cedro, pedreiros e carpinteiros, para lhe construírem uma casa.
+\v 2 Então Davi soube que o SENHOR o tinha firmado como rei sobre Israel, porque o seu reino tinha sido muito exaltado por causa de Israel, o seu povo.
 \p
 \v 3 Em Jerusalém, Davi tomou mais mulheres e gerou mais filhos e filhas.
 \v 4 Estes são os nomes dos que lhe nasceram em Jerusalém: Samua, Sobabe, Natã, Salomão,
@@ -733,16 +733,16 @@
 \v 7 Elisama, Beeliada\f + \fr 14.7 \ft Em 2 Samuel 5:16, \fqa Eliada\ft .\f* e Elifelete.
 \s1 Davi derrota os filisteus
 \p
-\v 8 Quando os filisteus souberam que Davi tinha sido ungido rei sobre todo o Israel, todos eles subiram para procurar Davi. Davi soube disso e saiu ao encontro deles.
+\v 8 Quando os filisteus souberam que Davi tinha sido ungido rei sobre todo o Israel, subiram todos à procura dele. Davi soube disso e saiu ao encontro deles.
 \v 9 Os filisteus chegaram e invadiram o vale de Refaim.
-\v 10 Davi consultou a Deus: “Devo subir contra os filisteus? Tu os entregarás nas minhas mãos?”. O SENHOR lhe respondeu: “Suba, e eu os entregarei nas suas mãos”.
+\v 10 Davi consultou a Deus: “Devo subir contra os filisteus? Tu os entregarás nas minhas mãos?” O SENHOR lhe respondeu: “Suba, e eu os entregarei nas suas mãos”.
 \p
-\v 11 Eles subiram a Baal-Perazim, e ali Davi derrotou os filisteus. E disse: “Deus irrompeu contra os meus inimigos pela minha mão, como águas que irrompem”. Por isso deram àquele lugar o nome de Baal-Perazim.\f + \fr 14.11 \ft O nome significa “senhor das irrupções”. Ver também 13:11.\f*
-\v 12 Os filisteus abandonaram ali os seus deuses, que, por ordem de Davi, foram queimados no fogo.
+\v 11 Eles subiram a Baal-Perazim, e ali Davi derrotou os filisteus. E disse: “Como águas que irrompem, Deus irrompeu contra os meus inimigos pela minha mão”. Por isso deram àquele lugar o nome de Baal-Perazim.\f + \fr 14.11 \ft O nome significa “senhor das irrupções”. Ver também 13:11.\f*
+\v 12 Os filisteus abandonaram ali os seus deuses, que Davi mandou queimar no fogo.
 \p
-\v 13 Os filisteus invadiram o vale de novo.
-\v 14 Davi consultou a Deus de novo, e Deus lhe respondeu: “Não suba atrás deles. Dê a volta por longe e ataque-os em frente às balsameiras.\f + \fr 14.14 \ft Árvore ou arbusto que não sabemos identificar com certeza.\f*
-\v 15 Quando você ouvir um som de marcha nas copas das balsameiras, saia à batalha, porque Deus terá saído à sua frente para ferir o acampamento dos filisteus”.
+\v 13 Os filisteus voltaram a invadir o vale.
+\v 14 Davi consultou a Deus outra vez, e ele lhe respondeu: “Não suba atrás deles. Dê a volta por longe e ataque-os em frente às balsameiras.\f + \fr 14.14 \ft Árvore ou arbusto que não sabemos identificar com certeza.\f*
+\v 15 Quando ouvir um som de marcha nas copas delas, saia à batalha, porque Deus terá saído à sua frente para ferir o acampamento dos filisteus”.
 \v 16 Davi fez como Deus lhe tinha ordenado, e eles feriram o acampamento dos filisteus desde Gibeão até Gezer.\x - \xo 14.16 \xt 2 Samuel 5:11-25\x*
 \p
 \v 17 A fama de Davi se espalhou por todas as terras, e o SENHOR fez com que todas as nações tivessem medo dele.
@@ -750,25 +750,25 @@
 \s1 Os levitas se preparam para carregar a arca
 \p
 \v 1 Davi fez para si casas na Cidade de Davi, preparou um lugar para a arca de Deus e armou uma tenda para ela.
-\v 2 Então Davi disse: “Ninguém deve carregar a arca de Deus, a não ser os levitas, porque o SENHOR os escolheu para carregarem a arca do SENHOR e para o servirem para sempre”.
+\v 2 Então Davi disse: “Ninguém deve carregar a arca de Deus, a não ser os levitas, porque foi a eles que o SENHOR escolheu para carregá-la e para servi-lo para sempre”.
 \v 3 Davi reuniu todo o Israel em Jerusalém, para fazer subir a arca do SENHOR ao lugar que tinha preparado para ela.
-\v 4 Davi reuniu os descendentes de Arão e os levitas:
+\v 4 Reuniu também os descendentes de Arão e os levitas:
 \p
-\v 5 dos descendentes de Coate: Uriel, o chefe, e os seus parentes, cento e vinte;
+\v 5 dos descendentes de Coate, Uriel, o chefe, com cento e vinte parentes;
 \p
-\v 6 dos descendentes de Merari: Asaías, o chefe, e os seus parentes, duzentos e vinte;
+\v 6 dos descendentes de Merari, Asaías, o chefe, com duzentos e vinte parentes;
 \p
-\v 7 dos descendentes de Gérson: Joel, o chefe, e os seus parentes, cento e trinta;
+\v 7 dos descendentes de Gérson, Joel, o chefe, com cento e trinta parentes;
 \p
-\v 8 dos descendentes de Elisafã: Semaías, o chefe, e os seus parentes, duzentos;
+\v 8 dos descendentes de Elisafã, Semaías, o chefe, com duzentos parentes;
 \p
-\v 9 dos descendentes de Hebrom: Eliel, o chefe, e os seus parentes, oitenta;
+\v 9 dos descendentes de Hebrom, Eliel, o chefe, com oitenta parentes;
 \p
-\v 10 dos descendentes de Uziel: Aminadabe, o chefe, e os seus parentes, cento e doze.
+\v 10 dos descendentes de Uziel, Aminadabe, o chefe, com cento e doze parentes.
 \p
 \v 11 Davi chamou os sacerdotes Zadoque e Abiatar e os levitas Uriel, Asaías, Joel, Semaías, Eliel e Aminadabe
 \v 12 e lhes disse: “Vocês são os chefes das famílias dos levitas. Consagrem-se, vocês e os seus parentes, e façam subir a arca do SENHOR, o Deus de Israel, para o lugar que preparei para ela.
-\v 13 Porque, da primeira vez, vocês não estavam lá, o SENHOR, nosso Deus, irrompeu contra nós, pois não o buscamos da forma determinada”.
+\v 13 Foi por vocês não estarem lá da primeira vez que o SENHOR, nosso Deus, irrompeu contra nós, porque não o buscamos segundo a norma”.
 \v 14 Os sacerdotes e os levitas se consagraram para fazer subir a arca do SENHOR, o Deus de Israel.
 \v 15 Os levitas carregaram a arca de Deus nos ombros, com as varas, como Moisés tinha ordenado, conforme a palavra do SENHOR.
 \p
@@ -779,7 +779,7 @@
 \v 19 Os cantores Hemã, Asafe e Etã faziam soar címbalos de bronze.
 \v 20 Zacarias, Aziel, Semiramote, Jeiel, Uni, Eliabe, Maaseias e Benaia tocavam harpas em alamote.\f + \fr 15.20 \ft Termo musical, talvez um tom agudo. \fqa Alamote \ft quer dizer “moças”.\f*
 \v 21 Matitias, Elifeleu, Micneias, Obede-Edom, Jeiel e Azazias tocavam liras em oitava,\f + \fr 15.21 \ft Termo musical de sentido incerto.\f* para dirigir a música.
-\v 22 Quenanias, chefe dos levitas no canto, dirigia o canto, porque entendia disso.\f + \fr 15.22 \ft A palavra traduzida por “canto” também pode ser o transporte da arca. Também no versículo 27.\f*
+\v 22 Quenanias, chefe dos levitas no canto, era quem o dirigia, porque entendia disso.\f + \fr 15.22 \ft A palavra traduzida por “canto” também pode ser o transporte da arca. Também no versículo 27.\f*
 \v 23 Berequias e Elcana eram porteiros da arca.
 \v 24 Os sacerdotes Sebanias, Josafá, Netanel, Amasai, Zacarias, Benaia e Eliézer tocavam as trombetas diante da arca de Deus. Obede-Edom e Jeías eram porteiros da arca.
 \s1 A arca chega a Jerusalém
@@ -792,9 +792,9 @@
 \v 29 Quando a arca da aliança do SENHOR estava entrando na Cidade de Davi, Mical, filha de Saul, olhava pela janela. Ela viu o rei Davi dançando e festejando e o desprezou no coração.\x - \xo 15.29 \xt 2 Samuel 6:12-16\x*
 \c 16
 \p
-\v 1 Levaram a arca de Deus e a puseram no meio da tenda que Davi tinha armado para ela. E ofereceram holocaustos e sacrifícios de comunhão diante de Deus.
-\v 2 Quando acabou de oferecer os holocaustos e os sacrifícios de comunhão, Davi abençoou o povo em nome do SENHOR
-\v 3 e repartiu a todos os israelitas, homens e mulheres, um pão para cada um, um bolo de tâmaras\f + \fr 16.3 \ft Sentido incerto.\f* e um bolo de uvas passas.\x - \xo 16.3 \xt 2 Samuel 6:17-19\x*
+\v 1 Levaram a arca de Deus e a puseram no meio da tenda que Davi tinha armado para ela, e ofereceram holocaustos e sacrifícios de comunhão diante de Deus.
+\v 2 Quando acabou de oferecê-los, Davi abençoou o povo em nome do SENHOR
+\v 3 e repartiu com todos os israelitas, homens e mulheres, um pão, um bolo de tâmaras\f + \fr 16.3 \ft Sentido incerto.\f* e um bolo de uvas passas para cada pessoa.\x - \xo 16.3 \xt 2 Samuel 6:17-19\x*
 \p
 \v 4 Davi pôs alguns dos levitas diante da arca do SENHOR como ministros, para invocar o SENHOR, o Deus de Israel, agradecer a ele e louvá-lo.
 \v 5 Asafe era o chefe, e Zacarias, o segundo; depois vinham Jeiel, Semiramote, Jeiel, Matitias, Eliabe, Benaia, Obede-Edom e Jeiel. Eles tocavam harpas e liras, e Asafe fazia soar os címbalos.
@@ -901,10 +901,10 @@
 \p Todo o povo disse: “Amém!” e louvou o SENHOR.
 \s1 O serviço diante da arca e em Gibeão
 \p
-\v 37 Davi deixou ali, diante da arca da aliança do SENHOR, Asafe e os seus parentes, para servirem sempre diante da arca, conforme o dever de cada dia.
-\v 38 Deixou também Obede-Edom e os seus parentes, sessenta e oito homens. Obede-Edom, filho de Jedutum, e Hosa eram porteiros.
+\v 37 Davi deixou ali, diante da arca da aliança do SENHOR, Asafe e os seus parentes, para servirem sempre diante dela, conforme o dever de cada dia.
+\v 38 Deixou também Obede-Edom e os seus parentes, sessenta e oito homens, e, como porteiros, Obede-Edom, filho de Jedutum, e Hosa.
 \p
-\v 39 O sacerdote Zadoque e os sacerdotes parentes dele, Davi os deixou diante do tabernáculo do SENHOR, no lugar alto que havia em Gibeão,
+\v 39 Quanto ao sacerdote Zadoque e aos sacerdotes parentes dele, Davi os deixou diante do tabernáculo do SENHOR, no lugar alto que havia em Gibeão,
 \v 40 para oferecerem sempre holocaustos ao SENHOR sobre o altar do holocausto, de manhã e à tarde, conforme tudo o que está escrito na lei que o SENHOR ordenou a Israel.
 \v 41 Com eles estavam Hemã, Jedutum e os outros escolhidos, designados pelos nomes para agradecer ao SENHOR, porque o seu amor leal dura para sempre.
 \v 42 Hemã e Jedutum tinham consigo trombetas e címbalos para tocar, e os instrumentos para os cânticos de Deus. Os filhos de Jedutum cuidavam da porta.
@@ -913,18 +913,18 @@
 \c 17
 \s1 A promessa de Deus a Davi
 \p
-\v 1 Quando já morava em sua casa, Davi disse ao profeta Natã: “Veja, eu moro numa casa de cedro, e a arca da aliança do SENHOR está debaixo de cortinas de tenda”.
+\v 1 Quando já morava em sua casa, Davi disse ao profeta Natã: “Veja, eu moro numa casa de cedro, enquanto a arca da aliança do SENHOR está debaixo de cortinas de tenda”.
 \p
 \v 2 Natã respondeu a Davi: “Faça tudo o que está no seu coração, porque Deus está com o senhor”.
 \p
 \v 3 Mas, naquela noite, a palavra de Deus veio a Natã:
 \v 4 “Vá e diga ao meu servo Davi: ‘Assim diz o SENHOR: Não é você que vai construir a casa para eu morar.
-\v 5 Porque não morei em casa alguma desde o dia em que fiz Israel subir, até o dia de hoje. Eu ia de tenda em tenda, de tabernáculo em tabernáculo.
-\v 6 Em todos os lugares por onde andei com todo o Israel, por acaso falei uma palavra a algum dos juízes de Israel que mandei pastorear o meu povo? Por acaso perguntei: Por que vocês não construíram para mim uma casa de cedro?’
+\v 5 Porque não morei em casa alguma desde o dia em que fiz Israel subir até o dia de hoje. Eu andava de tenda em tenda, de tabernáculo em tabernáculo.
+\v 6 Em todos os lugares por onde andei com todo o Israel, por acaso perguntei a algum dos juízes de Israel que mandei pastorear o meu povo: Por que vocês não construíram para mim uma casa de cedro?’
 \p
-\v 7 Agora, diga assim ao meu servo Davi: ‘Assim diz o SENHOR dos Exércitos: Eu tirei você das pastagens, de trás das ovelhas, para ser líder sobre o meu povo Israel.
-\v 8 Estive com você em todo lugar aonde você foi e eliminei de diante de você todos os seus inimigos. Farei para você um nome como o nome dos grandes da terra.
-\v 9 Prepararei um lugar para o meu povo Israel e o plantarei, para que more no seu lugar e não seja mais perturbado. Os malfeitores não voltarão a consumi-lo, como no princípio
+\v 7 Agora, diga ao meu servo Davi: ‘Assim diz o SENHOR dos Exércitos: Eu tirei você das pastagens, de trás das ovelhas, para ser líder sobre o meu povo Israel.
+\v 8 Estive com você em todo lugar aonde foi e eliminei da sua frente todos os seus inimigos. Farei para você um nome como o dos grandes da terra.
+\v 9 Prepararei um lugar para o meu povo Israel e ali o plantarei, para que more no que é seu e não seja mais perturbado. Os malfeitores não voltarão a consumi-lo, como no princípio
 \v 10 e desde os dias em que pus juízes sobre o meu povo Israel. Subjugarei todos os seus inimigos.
 \p E anuncio a você que o SENHOR lhe construirá uma casa.\f + \fr 17.10 \ft “Casa” é aqui a família de reis que virá de Davi. No versículo 4, era o templo, e no versículo 1, o palácio.\f*
 \v 11 Quando os seus dias se completarem e você for para junto dos seus pais, levantarei depois de você um descendente\f + \fr 17.11 \ft Hebr.: \fqa a sua semente\ft , que pode ser um só filho ou todos os descendentes.\f* seu, um dos seus filhos, e firmarei o reino dele.
@@ -932,18 +932,18 @@
 \v 13 Eu serei pai para ele, e ele será filho para mim.\x - \xo 17.13 \xt Hebreus 1:5\x* Não afastarei dele o meu amor leal, como o afastei daquele que veio antes de você.
 \v 14 Eu o estabelecerei na minha casa e no meu reino para sempre, e o trono dele ficará firme para sempre’”.
 \p
-\v 15 Natã falou a Davi conforme todas essas palavras e conforme toda essa visão.
+\v 15 Natã contou a Davi todas essas palavras e toda essa visão.
 \s1 A oração de Davi
 \p
 \v 16 Então o rei Davi entrou, se sentou diante do SENHOR e disse: “Quem sou eu, SENHOR Deus, e quem é a minha casa, para me teres trazido até aqui?
-\v 17 E isso foi pouco aos teus olhos, ó Deus: falaste sobre a casa do teu servo para um futuro distante. Tu me olhaste como a um homem de alta posição, SENHOR Deus.\f + \fr 17.17 \ft Hebraico incerto nesta frase.\f*
-\v 18 O que mais Davi pode te dizer sobre a honra que deste ao teu servo? Tu conheces o teu servo.
-\v 19 SENHOR, por causa do teu servo e segundo o teu coração, fizeste toda esta coisa grandiosa, para dar a conhecer todas as coisas grandiosas.
-\v 20 SENHOR, não há ninguém como tu, e não há Deus além de ti, conforme tudo o que ouvimos com os nossos ouvidos.
-\v 21 E quem é como o teu povo Israel, nação única na terra, que Deus foi libertar para ser o seu povo? Deste a ti mesmo um nome, com feitos grandiosos e temíveis, expulsando nações de diante do teu povo, que libertaste do Egito.
-\v 22 Fizeste do teu povo Israel o teu povo para sempre, e tu, SENHOR, te tornaste o Deus deles.
+\v 17 E isso ainda foi pouco aos teus olhos, ó Deus, e também falaste sobre a casa do teu servo para um futuro distante. Tu me olhaste como a um homem de alta posição, SENHOR Deus.\f + \fr 17.17 \ft Hebraico incerto nesta frase.\f*
+\v 18 O que mais Davi pode te dizer sobre a honra que lhe deste, se tu conheces o teu servo?
+\v 19 SENHOR, por causa do teu servo e segundo o teu coração, fizeste tudo isto, que é tão grandioso, para dar a conhecer todas as coisas grandiosas.
+\v 20 SENHOR, não há ninguém como tu, nem há Deus além de ti, conforme tudo o que ouvimos com os nossos ouvidos.
+\v 21 E quem é como Israel, o teu povo, nação única na terra, que Deus foi libertar para ser o seu povo? Deste a ti mesmo um nome, com feitos grandiosos e temíveis, expulsando nações de diante do teu povo, que libertaste do Egito.
+\v 22 Fizeste de Israel o teu povo para sempre, e tu, SENHOR, te tornaste o Deus deles.
 \p
-\v 23 Agora, SENHOR, que fique confirmada para sempre a palavra que disseste sobre o teu servo e sobre a casa dele, e faze como disseste.
+\v 23 Agora, SENHOR, que fique confirmada para sempre a palavra que disseste sobre o teu servo e a casa dele, e faze como prometeste.
 \v 24 Que ela fique confirmada, e que o teu nome seja grande para sempre, e se diga: ‘O SENHOR dos Exércitos, o Deus de Israel, é Deus para Israel’. E a casa do teu servo Davi ficará firme diante de ti.
 \v 25 Porque tu, meu Deus, revelaste ao teu servo que construirás uma casa para ele. Por isso o teu servo encontrou coragem para orar diante de ti.
 \v 26 Agora, SENHOR, tu és Deus, e prometeste este bem ao teu servo.
@@ -953,20 +953,20 @@
 \p
 \v 1 Depois disso, Davi derrotou os filisteus, os subjugou e tomou das mãos deles Gate e os seus povoados.
 \p
-\v 2 Derrotou os moabitas, que se tornaram servos de Davi e lhe pagavam tributo.
+\v 2 Derrotou também os moabitas, que se tornaram seus servos e lhe pagavam tributo.
 \p
 \v 3 Davi derrotou Hadadezer, rei de Zobá, na direção de Hamate, quando ele ia estabelecer o seu poder junto ao rio Eufrates.
-\v 4 Davi tomou dele mil carros de guerra, sete mil cavaleiros e vinte mil homens a pé.\f + \fr 18.4 \ft 2 Samuel 8:4 traz mil e setecentos cavaleiros e vinte mil homens a pé.\f* Cortou os tendões das pernas de todos os cavalos dos carros de guerra, mas poupou os de cem carros.
+\v 4 Tomou dele mil carros de guerra, sete mil cavaleiros e vinte mil homens a pé.\f + \fr 18.4 \ft 2 Samuel 8:4 traz mil e setecentos cavaleiros e vinte mil homens a pé.\f* Cortou os tendões das pernas de todos os cavalos dos carros de guerra, mas poupou os de cem carros.
 \p
 \v 5 Os arameus de Damasco vieram ajudar Hadadezer, rei de Zobá, e Davi matou vinte e dois mil deles.
-\v 6 Davi pôs guarnições\f + \fr 18.6 \ft Leitura de traduções antigas e de 2 Samuel 8:6. A palavra falta no hebraico.\f* em Arã de Damasco, e os arameus se tornaram servos de Davi e lhe pagavam tributo. E o SENHOR dava vitória a Davi em todo lugar aonde ele ia.
+\v 6 Pôs guarnições\f + \fr 18.6 \ft Leitura de traduções antigas e de 2 Samuel 8:6. A palavra falta no hebraico.\f* em Arã de Damasco, e os arameus se tornaram seus servos e lhe pagavam tributo. E o SENHOR dava vitória a Davi em todo lugar aonde ele ia.
 \p
 \v 7 Davi tomou os escudos de ouro que os servos de Hadadezer levavam e os trouxe para Jerusalém.
-\v 8 E de Tibate e de Cum, cidades de Hadadezer, Davi tomou bronze em grande quantidade. Com ele Salomão fez o Mar\f + \fr 18.8 \ft Um grande tanque de água. Ver 1 Reis 7:23-26.\f* de bronze, as colunas e os utensílios de bronze.
+\v 8 E de Tibate e de Cum, cidades de Hadadezer, tomou bronze em grande quantidade, com o qual Salomão fez o Mar\f + \fr 18.8 \ft Um grande tanque de água. Ver 1 Reis 7:23-26.\f* de bronze, as colunas e os utensílios de bronze.
 \p
 \v 9 Toú, rei de Hamate, soube que Davi tinha derrotado todo o exército de Hadadezer, rei de Zobá,
-\v 10 e enviou Hadorão, seu filho, ao rei Davi, para saudá-lo e felicitá-lo por ter lutado contra Hadadezer e o ter derrotado, porque Hadadezer estava sempre em guerra com Toú. Enviou também todo tipo de objetos de ouro, de prata e de bronze.
-\v 11 O rei Davi consagrou também esses objetos ao SENHOR, com a prata e o ouro que tinha levado de todas as nações: de Edom, de Moabe, dos amonitas, dos filisteus e dos amalequitas.
+\v 10 e enviou seu filho Hadorão ao rei Davi, para saudá-lo e felicitá-lo por ter lutado contra Hadadezer e o ter derrotado, porque Hadadezer estava sempre em guerra com Toú. Enviou também todo tipo de objetos de ouro, de prata e de bronze,
+\v 11 e o rei Davi também os consagrou ao SENHOR, com a prata e o ouro que tinha levado de todas as nações: de Edom, de Moabe, dos amonitas, dos filisteus e dos amalequitas.
 \p
 \v 12 Abisai, filho de Zeruia, matou dezoito mil edomitas no vale do Sal.\f + \fr 18.12 \ft Em 2 Samuel 8:13, a vitória é de Davi, sobre os arameus.\f*
 \v 13 Ele pôs guarnições em Edom, e todos os edomitas se tornaram servos de Davi. E o SENHOR dava vitória a Davi em todo lugar aonde ele ia.
@@ -980,39 +980,39 @@
 \s1 Os amonitas humilham os servos de Davi
 \p
 \v 1 Depois disso, Naás, rei dos amonitas, morreu, e o seu filho reinou no lugar dele.
-\v 2 Davi disse: “Vou mostrar lealdade a Hanum, filho de Naás, porque o pai dele me mostrou lealdade”. E Davi enviou mensageiros para consolá-lo pela morte do pai.
+\v 2 Davi disse: “Vou mostrar lealdade a Hanum, filho de Naás, porque o pai dele me mostrou lealdade”. E enviou mensageiros para consolá-lo pela morte do pai.
 \p Quando os servos de Davi chegaram à terra dos amonitas, até Hanum, para consolá-lo,
-\v 3 os chefes dos amonitas disseram a Hanum: “O senhor acha que Davi está honrando o seu pai ao lhe enviar consoladores? Não foi para examinar, destruir e espionar a terra que os servos dele vieram até o senhor?”.
-\v 4 Então Hanum prendeu os servos de Davi, raspou a barba deles, cortou as roupas deles pelo meio, até os quadris, e os mandou embora.
+\v 3 os chefes daquele povo disseram a Hanum: “O senhor acha que Davi está honrando o seu pai ao lhe enviar consoladores? Não foi para examinar, destruir e espionar a terra que os servos dele vieram até o senhor?”
+\v 4 Então Hanum prendeu os servos de Davi, raspou a barba deles, cortou-lhes as roupas pelo meio, até os quadris, e os mandou embora.
 \p
 \v 5 Foram contar a Davi o que tinha acontecido com os homens, e ele mandou alguém ao encontro deles, porque estavam muito humilhados. O rei mandou dizer: “Fiquem em Jericó até a barba de vocês crescer e depois voltem”.
 \s1 A vitória sobre os amonitas e os arameus
 \p
-\v 6 Os amonitas viram que tinham se tornado odiosos para Davi. Hanum e os amonitas enviaram mil talentos\f + \fr 19.6 \ft Cerca de trinta e quatro toneladas.\f* de prata para contratar carros de guerra e cavaleiros de Arã-Naaraim,\f + \fr 19.6 \ft A Mesopotâmia.\f* de Arã-Maacá e de Zobá.
+\v 6 Quando os amonitas viram que tinham se tornado odiosos para Davi, eles e Hanum enviaram mil talentos\f + \fr 19.6 \ft Cerca de trinta e quatro toneladas.\f* de prata para contratar carros de guerra e cavaleiros de Arã-Naaraim,\f + \fr 19.6 \ft A Mesopotâmia.\f* de Arã-Maacá e de Zobá.
 \v 7 Contrataram trinta e dois mil carros de guerra e o rei de Maacá com o seu povo, que vieram e acamparam diante de Medeba. Os amonitas se reuniram, vindos das suas cidades, e foram para a batalha.
 \v 8 Davi soube disso e enviou Joabe com todo o exército, os valentes.
 \v 9 Os amonitas saíram e se puseram em ordem de batalha à entrada da cidade, enquanto os reis que tinham vindo ficaram à parte, em campo aberto.
 \p
-\v 10 Joabe viu que tinha uma frente de batalha adiante e outra atrás. Escolheu alguns dentre todos os melhores homens de Israel e os pôs em ordem de batalha contra os arameus.
-\v 11 O resto do povo ele entregou a Abisai, seu irmão, e eles se puseram em ordem de batalha contra os amonitas.
+\v 10 Joabe viu que teria de lutar pela frente e pela retaguarda. Escolheu alguns dentre os melhores homens de Israel e os pôs em posição contra os arameus.
+\v 11 O resto do povo ele entregou a Abisai, seu irmão, e eles se puseram em posição contra os amonitas.
 \v 12 Joabe disse: “Se os arameus forem mais fortes do que eu, você virá me salvar. E, se os amonitas forem mais fortes do que você, eu o salvarei.
 \v 13 Seja forte, e sejamos fortes pelo nosso povo e pelas cidades do nosso Deus. E que o SENHOR faça o que lhe parecer bem”.
 \p
-\v 14 Joabe e o povo que estava com ele avançaram para lutar contra os arameus, e estes fugiram dele.
-\v 15 Quando os amonitas viram que os arameus tinham fugido, também fugiram de Abisai, irmão de Joabe, e entraram na cidade. E Joabe voltou para Jerusalém.
+\v 14 Joabe e o povo que estava com ele avançaram para lutar contra os arameus, que fugiram dele.
+\v 15 Quando os amonitas viram isso, também fugiram de Abisai, irmão de Joabe, e entraram na cidade. E Joabe voltou para Jerusalém.
 \p
-\v 16 Os arameus viram que tinham sido derrotados diante de Israel e enviaram mensageiros para trazer os arameus que estavam do outro lado do Rio.\f + \fr 19.16 \ft O Eufrates.\f* Sofaque, comandante do exército de Hadadezer, ia à frente deles.
+\v 16 Os arameus, vendo-se derrotados por Israel, enviaram mensageiros e mandaram vir os que estavam do outro lado do Rio,\f + \fr 19.16 \ft O Eufrates.\f* tendo à frente Sofaque, comandante do exército de Hadadezer.
 \p
-\v 17 Contaram isso a Davi, e ele reuniu todo o Israel, atravessou o Jordão, chegou até os arameus e tomou posição contra eles. Davi se pôs em ordem de batalha contra os arameus, e eles lutaram contra ele.
-\v 18 Mas os arameus fugiram de Israel, e Davi matou sete mil condutores de carros de guerra e quarenta mil homens a pé.\f + \fr 19.18 \ft 2 Samuel 10:18 traz setecentos condutores de carros e quarenta mil cavaleiros.\f* Matou também Sofaque, o comandante do exército.
+\v 17 Quando contaram isso a Davi, ele reuniu todo o Israel, atravessou o Jordão, chegou até os arameus e tomou posição contra eles. Davi se pôs em ordem de batalha, e eles lutaram contra ele,
+\v 18 mas fugiram de Israel, e Davi matou sete mil condutores de carros de guerra e quarenta mil homens a pé.\f + \fr 19.18 \ft 2 Samuel 10:18 traz setecentos condutores de carros e quarenta mil cavaleiros.\f* Matou também Sofaque, o comandante do exército.
 \p
-\v 19 Os servos de Hadadezer viram que tinham sido derrotados diante de Israel. Fizeram a paz com Davi e passaram a servi-lo. E os arameus não quiseram mais salvar os amonitas.\x - \xo 19.19 \xt 2 Samuel 10:1-19\x*
+\v 19 Quando os servos de Hadadezer se viram derrotados por Israel, fizeram a paz com Davi e passaram a servi-lo. E os arameus não quiseram mais salvar os amonitas.\x - \xo 19.19 \xt 2 Samuel 10:1-19\x*
 \c 20
 \s1 A tomada de Rabá
 \p
 \v 1 Na virada do ano, na época em que os reis saem para a guerra, Joabe conduziu o exército, devastou a terra dos amonitas e foi cercar Rabá. Mas Davi ficou em Jerusalém. Joabe derrotou Rabá e a destruiu.\x - \xo 20.1 \xt 2 Samuel 11:1\x*
-\v 2 Davi tirou a coroa da cabeça do rei deles.\f + \fr 20.2 \ft Ou, com as mesmas consoantes: \fqa de Milcom\ft , o deus dos amonitas.\f* Viu que ela pesava um talento\f + \fr 20.2 \ft Cerca de trinta e quatro quilos.\f* de ouro e tinha uma pedra preciosa. E foi posta na cabeça de Davi. Ele levou da cidade um despojo muito grande.
-\v 3 Também fez sair o povo que estava nela e o cortou com serras, com picaretas de ferro e com outras serras.\f + \fr 20.3 \ft 2 Samuel 12:31, com um verbo quase igual, traz \fqa o pôs para trabalhar com serras\ft . Alguns entendem assim também aqui.\f* Assim fez Davi com todas as cidades dos amonitas. Depois Davi e todo o povo voltaram para Jerusalém.\x - \xo 20.3 \xt 2 Samuel 12:26-31\x*
+\v 2 Davi tirou a coroa da cabeça do rei deles\f + \fr 20.2 \ft Ou, com as mesmas consoantes: \fqa de Milcom\ft , o deus dos amonitas.\f* e viu que ela pesava um talento\f + \fr 20.2 \ft Cerca de trinta e quatro quilos.\f* de ouro e tinha uma pedra preciosa. Ela foi posta na cabeça de Davi, que levou da cidade um despojo muito grande.
+\v 3 Também fez sair os moradores e os cortou com serras, com picaretas de ferro e com outras serras.\f + \fr 20.3 \ft 2 Samuel 12:31, com um verbo quase igual, traz \fqa os pôs para trabalhar com serras\ft . Alguns entendem assim também aqui.\f* Assim fez com todas as cidades dos amonitas. Depois Davi e todo o povo voltaram para Jerusalém.\x - \xo 20.3 \xt 2 Samuel 12:26-31\x*
 \s1 Batalhas contra os gigantes filisteus
 \p
 \v 4 Depois disso, começou uma guerra em Gezer contra os filisteus. Foi então que Sibecai, o husatita, matou Sipai, um dos descendentes dos refains,\f + \fr 20.4 \ft Um povo de gigantes.\f* e os filisteus foram subjugados.
@@ -1022,21 +1022,21 @@
 \v 6 Houve de novo guerra em Gate. Havia ali um homem de grande estatura, com seis dedos em cada mão e em cada pé, vinte e quatro ao todo. Ele também era descendente de Rafa.\f + \fr 20.6 \ft Nome ligado aos refains.\f*
 \v 7 Quando ele insultou Israel, Jônatas, filho de Simeia, irmão de Davi, o matou.
 \p
-\v 8 Esses eram descendentes de Rafa, em Gate, e caíram pela mão de Davi e pela mão dos seus servos.\x - \xo 20.8 \xt 2 Samuel 21:18-22\x*
+\v 8 Esses eram descendentes de Rafa, em Gate, e caíram pela mão de Davi e dos seus servos.\x - \xo 20.8 \xt 2 Samuel 21:18-22\x*
 \c 21
 \s1 Davi conta o povo
 \p
 \v 1 Satanás\f + \fr 21.1 \ft Ou: \fqa Um adversário\ft . Em 2 Samuel 24:1, é o SENHOR, irado, quem incita Davi.\f* se levantou contra Israel e incitou Davi a contar Israel.
-\v 2 Davi disse a Joabe e aos chefes do povo: “Vão, contem Israel, de Berseba a Dã, e tragam-me o resultado, para que eu saiba quantos eles são”.
+\v 2 Davi disse a Joabe e aos chefes do povo: “Vão, contem Israel, de Berseba a Dã, e tragam-me o resultado, para que eu saiba quantos são”.
 \p
-\v 3 Joabe respondeu: “Que o SENHOR multiplique o povo dele cem vezes mais! Ó rei, meu senhor, não são todos eles servos do meu senhor? Por que o meu senhor procura fazer isso? Por que trazer essa culpa sobre Israel?”.
+\v 3 Joabe respondeu: “Que o SENHOR multiplique o povo dele cem vezes mais! Ó rei, meu senhor, não são todos eles servos seus? Por que o meu senhor quer fazer isso? Por que trazer essa culpa sobre Israel?”
 \p
-\v 4 Mas a palavra do rei prevaleceu contra Joabe. Joabe saiu, percorreu todo o Israel e chegou a Jerusalém.
-\v 5 Joabe deu a Davi o número do recenseamento do povo: em todo o Israel havia um milhão e cem mil homens que puxavam da espada, e em Judá, quatrocentos e setenta mil homens que puxavam da espada.\f + \fr 21.5 \ft Em 2 Samuel 24:9, oitocentos mil em Israel e quinhentos mil em Judá.\f*
+\v 4 Mas a palavra do rei prevaleceu contra Joabe, que saiu, percorreu todo o Israel e chegou a Jerusalém.
+\v 5 Joabe deu a Davi o resultado do recenseamento do povo: em todo o Israel havia um milhão e cem mil homens que puxavam da espada, e em Judá, quatrocentos e setenta mil.\f + \fr 21.5 \ft Em 2 Samuel 24:9, oitocentos mil em Israel e quinhentos mil em Judá.\f*
 \v 6 Mas não contou entre eles Levi e Benjamim, porque a palavra do rei era abominável para Joabe.
 \p
 \v 7 Isso foi mau aos olhos de Deus, e ele feriu Israel.
-\v 8 Davi disse a Deus: “Pequei muito quando fiz isso. Agora, por favor, tira a culpa deste teu servo, porque agi com muita tolice”.
+\v 8 Davi disse a Deus: “Pequei muito no que fiz. Agora, por favor, tira a culpa deste teu servo, porque agi com muita tolice”.
 \s1 A praga
 \p
 \v 9 O SENHOR falou a Gade, vidente de Davi:
@@ -1045,25 +1045,25 @@
 \v 11 Gade foi a Davi e lhe disse: “Assim diz o SENHOR: ‘Tome para si uma destas coisas:
 \v 12 ou três anos de fome; ou três meses de destruição diante dos seus adversários, com a espada dos seus inimigos alcançando você; ou três dias da espada do SENHOR, com a peste na terra e o anjo do SENHOR destruindo em todo o território de Israel’. Agora, veja que resposta devo levar a quem me enviou”.
 \p
-\v 13 Davi respondeu a Gade: “Estou em grande aflição. Que eu caia na mão do SENHOR, porque é muito grande a sua compaixão, mas que eu não caia na mão dos homens”.
+\v 13 Davi respondeu: “Estou em grande aflição. Que eu caia na mão do SENHOR, porque é muito grande a sua compaixão, mas que eu não caia na mão dos homens”.
 \p
-\v 14 O SENHOR enviou a peste sobre Israel, e caíram setenta mil homens de Israel.
-\v 15 Deus enviou um anjo a Jerusalém para destruí-la. Mas, quando ele a destruía, o SENHOR viu, se arrependeu do mal e disse ao anjo que destruía: “Basta! Agora recolha a mão”. O anjo do SENHOR estava de pé junto à eira de Ornã,\f + \fr 21.15 \ft Em 2 Samuel 24, ele se chama Araúna.\f* o jebuseu.
+\v 14 O SENHOR enviou a peste sobre Israel, e caíram mortos setenta mil israelitas.
+\v 15 Deus enviou um anjo a Jerusalém para destruí-la. Mas, durante a destruição, o SENHOR viu, se arrependeu do mal e disse ao anjo que destruía: “Basta! Agora recolha a mão”. O anjo do SENHOR estava de pé junto à eira de Ornã,\f + \fr 21.15 \ft Em 2 Samuel 24, ele se chama Araúna.\f* o jebuseu.
 \p
 \v 16 Davi olhou e viu o anjo do SENHOR de pé entre a terra e o céu, tendo na mão a espada desembainhada, estendida contra Jerusalém. Davi e os anciãos, cobertos de pano de saco,\f + \fr 21.16 \ft Tecido áspero, usado em sinal de luto ou de arrependimento.\f* caíram com o rosto em terra.
-\v 17 Davi disse a Deus: “Não fui eu que mandei contar o povo? Fui eu que pequei, fui eu que fiz o mal! Mas estas ovelhas, o que fizeram? SENHOR, meu Deus, que a tua mão venha contra mim e contra a casa de meu pai, mas que não haja praga contra o teu povo!”.
+\v 17 Davi disse a Deus: “Não fui eu que mandei contar o povo? Fui eu que pequei, fui eu que fiz o mal! Mas estas ovelhas, o que fizeram? SENHOR, meu Deus, que a tua mão venha contra mim e contra a casa de meu pai, mas que não haja praga contra o teu povo!”
 \s1 O altar na eira de Ornã
 \p
 \v 18 O anjo do SENHOR mandou Gade dizer a Davi que subisse para levantar um altar ao SENHOR na eira de Ornã, o jebuseu.
 \v 19 Davi subiu, conforme a palavra que Gade tinha falado em nome do SENHOR.
 \p
-\v 20 Ornã se virou e viu o anjo, e os quatro filhos que estavam com ele se esconderam. Ornã estava debulhando trigo.
-\v 21 Davi chegou até Ornã. Ornã olhou, viu Davi, saiu da eira e se prostrou diante dele com o rosto em terra.
-\v 22 Davi disse a Ornã: “Dê-me o lugar da eira, para eu construir nele um altar ao SENHOR. Dê-me esse lugar pelo preço inteiro, para que a praga pare de atingir o povo”.
+\v 20 Ornã, que estava debulhando trigo, se virou e viu o anjo, e os quatro filhos que estavam com ele se esconderam.
+\v 21 Davi chegou até Ornã, que olhou e, ao vê-lo, saiu da eira e se prostrou diante dele com o rosto em terra.
+\v 22 Davi lhe disse: “Dê-me o lugar da eira, para eu construir nele um altar ao SENHOR. Dê-me esse lugar pelo preço inteiro, para que a praga pare de atingir o povo”.
 \p
-\v 23 Ornã respondeu a Davi: “Que o rei, meu senhor, o tome e faça o que for bom aos seus olhos. Veja, eu dou os bois para os holocaustos, as pranchas de debulhar para a lenha e o trigo para a oferta de cereal. Dou tudo”.
+\v 23 Ornã respondeu: “Que o rei, meu senhor, o tome e faça o que for bom aos seus olhos. Veja, eu dou os bois para os holocaustos, as pranchas de debulhar para a lenha e o trigo para a oferta de cereal. Dou tudo”.
 \p
-\v 24 Mas o rei Davi disse a Ornã: “Não! Vou comprar pelo preço inteiro, porque não tomarei o que é seu para dar ao SENHOR, nem oferecerei um holocausto que não me custe nada”.
+\v 24 Mas o rei Davi lhe disse: “Não! Vou comprar pelo preço inteiro, porque não tomarei o que é seu para dar ao SENHOR, nem oferecerei um holocausto que não me custe nada”.
 \v 25 E Davi deu a Ornã, por aquele lugar, seiscentos siclos de ouro, bem pesados.\f + \fr 21.25 \ft Cerca de sete quilos. Em 2 Samuel 24:24, a eira e os bois custam cinquenta siclos de prata.\f*
 \v 26 Davi construiu ali um altar ao SENHOR e ofereceu holocaustos e sacrifícios de comunhão. Clamou ao SENHOR, que lhe respondeu com fogo do céu sobre o altar do holocausto.
 \v 27 O SENHOR falou ao anjo, e ele guardou a espada na bainha.\x - \xo 21.27 \xt 2 Samuel 24:1-25\x*
@@ -1077,35 +1077,35 @@
 \s1 Os preparativos para o templo
 \p
 \v 2 Davi mandou reunir os estrangeiros que moravam na terra de Israel e encarregou cortadores de pedra de talhar pedras lavradas para construir a casa de Deus.
-\v 3 Davi preparou ferro em grande quantidade, para os pregos das portas e para os grampos, e bronze em tão grande quantidade que não se podia pesar,
-\v 4 e madeira de cedro sem conta, porque os sidônios e os tírios tinham trazido a Davi madeira de cedro em grande quantidade.
+\v 3 Davi preparou ferro em grande quantidade, para os pregos das portas e para os grampos, tanto bronze que não se podia pesar
+\v 4 e madeira de cedro sem conta, porque os sidônios e os tírios lhe tinham trazido cedro em abundância.
 \p
-\v 5 Davi disse: “Meu filho Salomão é jovem e sem experiência, e a casa que se vai construir para o SENHOR deve ser muito grandiosa, com fama e esplendor em todas as terras. Vou preparar material para ela”. E Davi preparou material em grande quantidade antes da sua morte.
+\v 5 Davi disse: “Meu filho Salomão é jovem e sem experiência, e a casa que se vai construir para o SENHOR deve ser muito grandiosa, com fama e esplendor em todas as terras. Vou preparar material para ela”. E, antes de morrer, ele o preparou em grande quantidade.
 \s1 Davi encarrega Salomão da construção
 \p
 \v 6 Davi chamou Salomão, seu filho, e lhe ordenou que construísse uma casa para o SENHOR, o Deus de Israel.
-\v 7 Davi disse a Salomão: “Meu filho, eu tinha no coração construir uma casa para o nome do SENHOR, meu Deus.
+\v 7 “Meu filho”, disse-lhe Davi, “eu tinha no coração construir uma casa para o nome do SENHOR, meu Deus.
 \v 8 Mas a palavra do SENHOR veio a mim: ‘Você derramou muito sangue e fez grandes guerras. Você não construirá uma casa para o meu nome, porque derramou muito sangue na terra diante de mim.
-\v 9 Veja, um filho vai nascer para você. Ele será um homem de descanso, e eu darei a ele descanso de todos os seus inimigos ao redor. Pois Salomão\f + \fr 22.9 \ft O nome soa como \fqa shalom\ft , “paz”.\f* será o nome dele, e darei paz e tranquilidade a Israel nos dias dele.
-\v 10 Ele construirá uma casa para o meu nome. Ele será filho para mim, e eu serei pai para ele, e firmarei para sempre o trono do reino dele sobre Israel’.\x - \xo 22.10 \xt 2 Samuel 7:13-14\x*
+\v 9 Veja, um filho vai nascer para você. Será um homem de descanso, e de todos os seus inimigos ao redor eu lhe darei descanso. É que Salomão\f + \fr 22.9 \ft O nome soa como \fqa shalom\ft , “paz”.\f* será o nome dele, e darei a Israel, nos dias dele, paz e tranquilidade.
+\v 10 Ele construirá uma casa para o meu nome. Será filho para mim, e eu serei pai para ele, e firmarei para sempre o trono do reino dele sobre Israel’.\x - \xo 22.10 \xt 2 Samuel 7:13-14\x*
 \p
-\v 11 Agora, meu filho, que o SENHOR esteja com você, para que você tenha êxito e construa a casa do SENHOR, o seu Deus, como ele falou a seu respeito.
+\v 11 Agora, meu filho, que o SENHOR esteja com você, para que tenha êxito e construa a casa do SENHOR, o seu Deus, como ele falou a seu respeito.
 \v 12 Acima de tudo, que o SENHOR lhe dê bom senso e entendimento, quando o puser à frente de Israel, para que você guarde a lei do SENHOR, o seu Deus.
 \v 13 Então você terá êxito, se cuidar de cumprir os decretos e as normas que o SENHOR ordenou a Moisés para Israel. Seja forte e corajoso. Não tenha medo nem se apavore.
 \p
-\v 14 Veja, em meio à minha aflição\f + \fr 22.14 \ft Ou: \fqa Com grande esforço\f* preparei para a casa do SENHOR cem mil talentos de ouro, um milhão de talentos de prata\f + \fr 22.14 \ft Um talento pesava cerca de 34 quilos.\f* e bronze e ferro que não se podem pesar, porque a quantidade é grande. Preparei também madeira e pedras, e você acrescentará mais.
-\v 15 Com você há trabalhadores em grande quantidade: cortadores de pedra, artesãos da pedra e da madeira e todo tipo de gente hábil em qualquer trabalho.
+\v 14 Veja, em meio à minha aflição\f + \fr 22.14 \ft Ou: \fqa Com grande esforço\f* preparei para a casa do SENHOR cem mil talentos de ouro, um milhão de talentos de prata\f + \fr 22.14 \ft Um talento pesava cerca de 34 quilos.\f* e tanto bronze e ferro que não se podem pesar. Preparei também madeira e pedras, e você acrescentará mais.
+\v 15 Com você há muitos trabalhadores: cortadores de pedra, artesãos da pedra e da madeira e todo tipo de gente hábil em qualquer trabalho.
 \v 16 O ouro, a prata, o bronze e o ferro são sem conta. Levante-se e trabalhe, e que o SENHOR esteja com você”.
 \p
 \v 17 Davi ordenou a todos os chefes de Israel que ajudassem Salomão, seu filho:
-\v 18 “O SENHOR, o Deus de vocês, não está com vocês? Ele não lhes deu descanso por todos os lados? Pois entregou nas minhas mãos os moradores da terra, e a terra foi dominada diante do SENHOR e diante do povo dele.
+\v 18 “O SENHOR, o Deus de vocês, não está com vocês? Ele não lhes deu descanso por todos os lados? Entregou nas minhas mãos os moradores da terra, e a terra foi dominada diante do SENHOR e do povo dele.
 \v 19 Agora, disponham o coração e a alma para buscar o SENHOR, o Deus de vocês. Levantem-se e construam o santuário do SENHOR Deus, para levar a arca da aliança do SENHOR e os utensílios santos de Deus à casa que será construída para o nome do SENHOR”.
 \c 23
 \s1 Os levitas e as suas funções
 \p
-\v 1 Davi estava velho e satisfeito com a vida, e fez Salomão, seu filho, rei sobre Israel.
+\v 1 Já velho e satisfeito com a vida, Davi fez de seu filho Salomão rei sobre Israel.
 \v 2 Reuniu todos os chefes de Israel, os sacerdotes e os levitas.
-\v 3 Foram contados os levitas de trinta anos para cima, e o número dos homens, um por um, foi de trinta e oito mil.
+\v 3 Foram contados os levitas de trinta anos para cima, e os homens, um por um, somaram trinta e oito mil.
 \v 4 Davi disse:\f + \fr 23.4 \ft Estas palavras não estão no hebraico, mas a fala é de Davi, como mostra o fim do versículo 5.\f* “Destes, vinte e quatro mil dirigirão o trabalho da casa do SENHOR, seis mil serão oficiais e juízes,
 \v 5 quatro mil serão porteiros, e quatro mil louvarão o SENHOR com os instrumentos que fiz para o louvor”.
 \p
@@ -1114,7 +1114,7 @@
 \v 7 Dos gersonitas: Ladã e Simei.
 \v 8 Os filhos de Ladã foram Jeiel, o chefe, Zetã e Joel, três ao todo.
 \v 9 Os filhos de Simei\f + \fr 23.9 \ft Parece ser outro Simei, da família de Ladã, e não o dos versículos 7 e 10.\f* foram Selomite, Haziel e Harã, três ao todo. Esses foram os chefes das famílias de Ladã.
-\v 10 Os filhos de Simei foram Jaate, Zina,\f + \fr 23.10 \ft No versículo 11, \fqa Ziza\ft .\f* Jeús e Berias. Esses foram os filhos de Simei, quatro ao todo.
+\v 10 Os filhos de Simei foram Jaate, Zina,\f + \fr 23.10 \ft No versículo 11, \fqa Ziza\ft .\f* Jeús e Berias, quatro ao todo.
 \v 11 Jaate era o chefe, e Ziza, o segundo. Jeús e Berias não tiveram muitos filhos e formaram uma só família, com uma só função.
 \p
 \v 12 Os filhos de Coate foram Anrão, Izar, Hebrom e Uziel, quatro ao todo.
@@ -1128,15 +1128,15 @@
 \v 20 Dos filhos de Uziel, Mica era o chefe, e Issias, o segundo.
 \p
 \v 21 Os filhos de Merari foram Mali e Musi. Os filhos de Mali foram Eleazar e Quis.
-\v 22 Eleazar morreu e não teve filhos, só filhas. Os filhos de Quis, parentes delas, se casaram com elas.
+\v 22 Eleazar morreu sem deixar filhos, só filhas, com quem se casaram os filhos de Quis, parentes delas.
 \v 23 Os filhos de Musi foram Mali, Éder e Jeremote, três ao todo.
 \p
-\v 24 Esses foram os filhos de Levi, segundo as suas famílias, os chefes das famílias, conforme foram contados, pelo número dos nomes, um por um. Eles faziam o trabalho do serviço da casa do SENHOR, de vinte anos para cima.
-\v 25 Porque Davi tinha dito: “O SENHOR, o Deus de Israel, deu descanso ao seu povo e mora em Jerusalém para sempre.
+\v 24 Esses foram os filhos de Levi, segundo as suas famílias, os chefes das famílias, conforme foram contados, pelo número dos nomes, um por um. Eram eles que faziam o serviço da casa do SENHOR, de vinte anos para cima.
+\v 25 É que Davi tinha dito: “O SENHOR, o Deus de Israel, deu descanso ao seu povo e mora em Jerusalém para sempre.
 \v 26 Assim, também os levitas não têm mais de carregar o tabernáculo nem todos os utensílios do serviço dele”.
-\v 27 Pois, segundo as últimas palavras de Davi, foram contados os levitas de vinte anos para cima.
+\v 27 Segundo as últimas palavras de Davi, foram contados os levitas de vinte anos para cima.
 \p
-\v 28 O lugar deles era ao lado dos descendentes de Arão, no serviço da casa do SENHOR: cuidavam dos pátios, das salas, da purificação de todas as coisas santas e do trabalho do serviço da casa de Deus,
+\v 28 O lugar deles era ao lado dos descendentes de Arão, no serviço da casa do SENHOR. Cuidavam dos pátios, das salas, da purificação de todas as coisas santas e do trabalho no serviço da casa de Deus,
 \v 29 e também dos pães em fileiras, da farinha fina para a oferta de cereal, dos pães finos sem fermento, da oferta assada na chapa, da massa bem embebida e de todas as medidas de quantidade e de tamanho.
 \v 30 Deviam se apresentar toda manhã para agradecer ao SENHOR e louvá-lo, e do mesmo modo à tarde,
 \v 31 e em toda oferta de holocaustos ao SENHOR, nos sábados, nas luas novas e nas festas marcadas, no número fixado para eles pela norma, sempre diante do SENHOR.
@@ -1145,10 +1145,10 @@
 \s1 Os grupos dos sacerdotes
 \p
 \v 1 Estes eram os grupos dos descendentes de Arão. Os filhos de Arão foram Nadabe, Abiú, Eleazar e Itamar.
-\v 2 Mas Nadabe e Abiú morreram antes do pai deles e não tinham filhos. Eleazar e Itamar serviram como sacerdotes.
+\v 2 Mas Nadabe e Abiú morreram antes do pai e não tinham filhos, e foram Eleazar e Itamar que serviram como sacerdotes.
 \v 3 Davi, com Zadoque, dos descendentes de Eleazar, e Aimeleque, dos descendentes de Itamar, dividiu os sacerdotes segundo as suas funções no serviço.
-\v 4 Viu-se que havia mais chefes entre os descendentes de Eleazar do que entre os descendentes de Itamar, e a divisão foi esta: dos descendentes de Eleazar, dezesseis chefes de família; dos descendentes de Itamar, oito, segundo as suas famílias.
-\v 5 Uns e outros foram divididos por sorteio, porque havia chefes do santuário e chefes a serviço de Deus tanto entre os descendentes de Eleazar como entre os descendentes de Itamar.
+\v 4 Viu-se que os descendentes de Eleazar tinham mais chefes do que os de Itamar, e a divisão foi esta: dezesseis chefes de família dos descendentes de Eleazar e oito dos de Itamar, segundo as suas famílias.
+\v 5 Uns e outros foram divididos por sorteio, porque havia chefes do santuário e chefes a serviço de Deus tanto entre os descendentes de Eleazar como entre os de Itamar.
 \v 6 O escrivão Semaías, filho de Netanel, um levita, registrou os nomes na presença do rei, dos chefes, do sacerdote Zadoque, de Aimeleque, filho de Abiatar, e dos chefes das famílias dos sacerdotes e dos levitas. Uma família era sorteada para Eleazar e outra, para Itamar.\f + \fr 24.6 \ft Hebraico incerto na última frase.\f*
 \p
 \v 7 A primeira sorte saiu para Jeoiaribe; a segunda, para Jedaías;
@@ -1184,11 +1184,11 @@
 \p
 \v 1 Davi e os comandantes do exército separaram para o serviço os filhos de Asafe, de Hemã e de Jedutum, que profetizavam com liras, harpas e címbalos. Esta é a lista dos homens que faziam esse trabalho, conforme o seu serviço:
 \p
-\v 2 dos filhos de Asafe: Zacur, José, Netanias e Asarela. Os filhos de Asafe estavam sob a direção de Asafe, que profetizava sob as ordens do rei.
+\v 2 dos filhos de Asafe: Zacur, José, Netanias e Asarela, que estavam sob a direção de Asafe. Ele profetizava sob as ordens do rei.
 \p
-\v 3 De Jedutum, os filhos de Jedutum: Gedalias, Zeri, Jesaías, Simei,\f + \fr 25.3 \ft Leitura da Septuaginta. O hebraico traz \fqa seis\ft , mas só cinco nomes, sem Simei, que aparece no versículo 17.\f* Hasabias e Matitias, seis ao todo, sob a direção de Jedutum, pai deles, que profetizava com a lira, agradecendo ao SENHOR e louvando-o.
+\v 3 De Jedutum, os seus filhos: Gedalias, Zeri, Jesaías, Simei,\f + \fr 25.3 \ft Leitura da Septuaginta. O hebraico traz \fqa seis\ft , mas só cinco nomes, sem Simei, que aparece no versículo 17.\f* Hasabias e Matitias, seis ao todo, sob a direção de Jedutum, pai deles, que profetizava com a lira, agradecendo ao SENHOR e louvando-o.
 \p
-\v 4 De Hemã, os filhos de Hemã: Buquias, Matanias, Uziel, Sebuel, Jerimote, Hananias, Hanani, Eliata, Gidalti, Romanti-Ézer, Josbecasa, Maloti, Hotir e Maaziote.
+\v 4 De Hemã, os seus filhos: Buquias, Matanias, Uziel, Sebuel, Jerimote, Hananias, Hanani, Eliata, Gidalti, Romanti-Ézer, Josbecasa, Maloti, Hotir e Maaziote.
 \v 5 Todos esses eram filhos de Hemã, vidente do rei, conforme as palavras de Deus para lhe dar força.\f + \fr 25.5 \ft Hebr.: \fqa para levantar o chifre\ft , imagem de poder. O sentido da frase é incerto.\f* Deus deu a Hemã catorze filhos e três filhas.
 \p
 \v 6 Todos esses estavam sob a direção do pai deles para cantar na casa do SENHOR, com címbalos, harpas e liras, no serviço da casa de Deus. Asafe, Jedutum e Hemã estavam sob as ordens do rei.
@@ -1238,7 +1238,7 @@
 \p
 \v 12 Esses grupos dos porteiros, segundo os chefes dos homens, tinham os seus turnos, como os seus parentes, para servir na casa do SENHOR.
 \v 13 Tiraram a sorte para cada porta, tanto o menor como o maior, segundo as suas famílias.
-\v 14 A sorte para o leste caiu para Selemias.\f + \fr 26.14 \ft Outra forma do nome Meselemias.\f* Tiraram a sorte para Zacarias, seu filho, conselheiro de bom senso, e a sorte dele saiu para o norte.
+\v 14 A sorte para o leste caiu para Selemias.\f + \fr 26.14 \ft Outra forma do nome Meselemias.\f* Depois sortearam para Zacarias, seu filho, conselheiro de bom senso, e a ele coube o norte.
 \v 15 Para Obede-Edom saiu o sul, e para os filhos dele, os depósitos.
 \v 16 Para Supim e Hosa saiu o oeste, com a porta Salequete, junto à estrada que sobe. Os postos de guarda correspondiam uns aos outros:
 \v 17 a leste, seis levitas; ao norte, quatro por dia; ao sul, quatro por dia; nos depósitos, dois em cada um;
@@ -1247,22 +1247,22 @@
 \s1 Os encarregados dos tesouros e da administração
 \p
 \v 20 Dos levitas, Aías\f + \fr 26.20 \ft A Septuaginta traz, em lugar de \fqa Aías\ft , \fqa parentes deles\ft .\f* era encarregado dos tesouros da casa de Deus e dos tesouros das coisas consagradas.
-\v 21 Os descendentes de Ladã, gersonitas pela linha de Ladã e chefes das famílias de Ladã, o gersonita, eram os de Jeieli.
+\v 21 Os descendentes de Ladã, gersonitas por essa linha e chefes das famílias de Ladã, o gersonita, eram os de Jeieli.
 \v 22 Os filhos de Jeieli, Zetã e Joel, seu irmão, eram encarregados dos tesouros da casa do SENHOR.
 \p
 \v 23 Dos anramitas, dos izaritas, dos hebronitas e dos uzielitas:
 \v 24 Sebuel, filho de Gérsom, filho de Moisés, era o líder encarregado dos tesouros.
 \v 25 Os parentes dele, pela linha de Eliézer, eram Reabias, filho de Eliézer; Jesaías, filho de Reabias; Jorão, filho de Jesaías; Zicri, filho de Jorão; e Selomite, filho de Zicri.
-\v 26 Esse Selomite\f + \fr 26.26 \ft O hebraico escreve aqui \fqa Selomote\ft , outra forma do nome.\f* e os seus parentes eram encarregados de todos os tesouros das coisas consagradas, aquelas que tinham sido consagradas pelo rei Davi, pelos chefes das famílias, pelos chefes de mil e de cem e pelos comandantes do exército.
+\v 26 Esse Selomite\f + \fr 26.26 \ft O hebraico escreve aqui \fqa Selomote\ft , outra forma do nome.\f* e os seus parentes eram encarregados de todos os tesouros das coisas consagradas pelo rei Davi, pelos chefes das famílias, pelos chefes de mil e de cem e pelos comandantes do exército.
 \v 27 Eles as tinham consagrado, das guerras e dos despojos, para a manutenção da casa do SENHOR.
-\v 28 Tudo o que tinham consagrado Samuel, o vidente, Saul, filho de Quis, Abner, filho de Ner, e Joabe, filho de Zeruia, tudo o que alguém consagrava, ficava aos cuidados de Selomite e dos seus parentes.
+\v 28 Tudo o que Samuel, o vidente, Saul, filho de Quis, Abner, filho de Ner, e Joabe, filho de Zeruia, tinham consagrado, tudo o que alguém consagrava, ficava aos cuidados de Selomite e dos seus parentes.
 \p
 \v 29 Dos izaritas, Quenanias e os seus filhos faziam o trabalho externo em Israel, como oficiais e juízes.
 \p
 \v 30 Dos hebronitas, Hasabias e os seus parentes, homens de valor, mil e setecentos, eram encarregados da administração de Israel a oeste do Jordão, para todo o trabalho do SENHOR e para o serviço do rei.
 \p
-\v 31 Dos hebronitas, Jerias era o chefe. No ano quarenta do reinado de Davi, os hebronitas foram pesquisados segundo as suas genealogias e famílias, e se acharam entre eles guerreiros valentes em Jazer de Gileade.
-\v 32 Os parentes de Jerias, homens de valor, eram dois mil e setecentos chefes de família. O rei Davi os encarregou dos rubenitas, dos gaditas e da meia tribo dos manassitas, para todos os assuntos de Deus e os assuntos do rei.
+\v 31 Dos hebronitas, Jerias era o chefe. No ano quarenta do reinado de Davi, eles foram pesquisados segundo as suas genealogias e famílias, e se acharam entre eles guerreiros valentes em Jazer de Gileade.
+\v 32 Os parentes de Jerias, homens de valor, eram dois mil e setecentos chefes de família. O rei Davi os encarregou dos rubenitas, dos gaditas e da meia tribo dos manassitas, para todos os assuntos de Deus e do rei.
 \c 27
 \s1 Os grupos do exército
 \p
@@ -1274,7 +1274,7 @@
 \v 4 À frente do grupo do segundo mês estava Dodai, o aoíta, com o seu grupo, do qual Miclote era o líder. No grupo dele havia vinte e quatro mil homens.
 \p
 \v 5 O terceiro comandante do exército, no terceiro mês, era Benaia, filho do sacerdote Joiada, como chefe. No grupo dele havia vinte e quatro mil homens.
-\v 6 Esse Benaia era valente entre os trinta e estava à frente dos trinta. Do seu grupo fazia parte Amizabade, seu filho.
+\v 6 Esse Benaia era valente entre os trinta e estava à frente deles. Do seu grupo fazia parte Amizabade, seu filho.
 \p
 \v 7 O quarto, no quarto mês, era Asael, irmão de Joabe, e, depois dele, Zebadias, seu filho. No grupo dele havia vinte e quatro mil homens.
 \p
@@ -1321,73 +1321,73 @@
 \c 28
 \s1 Davi fala aos chefes de Israel
 \p
-\v 1 Davi reuniu em Jerusalém todos os chefes de Israel: os chefes das tribos, os chefes dos grupos que serviam ao rei, os chefes de mil, os chefes de cem e os administradores de todos os bens e rebanhos do rei e dos seus filhos, com os oficiais da corte, os valentes e todos os homens de grande valor.
+\v 1 Davi reuniu em Jerusalém todos os chefes de Israel: os das tribos, os dos grupos que serviam ao rei, os de mil e os de cem, e os administradores de todos os bens e rebanhos do rei e dos seus filhos, com os oficiais da corte, os valentes e todos os homens de grande valor.
 \v 2 O rei Davi se pôs de pé e disse: “Escutem-me, meus irmãos e meu povo! Eu tinha no coração construir uma casa de descanso para a arca da aliança do SENHOR e para o estrado dos pés do nosso Deus, e preparei o necessário para construí-la.
 \v 3 Mas Deus me disse: ‘Você não construirá uma casa para o meu nome, porque é homem de guerras e derramou sangue’.
 \p
-\v 4 O SENHOR, o Deus de Israel, me escolheu dentre toda a família de meu pai para ser rei sobre Israel para sempre. Porque escolheu Judá como líder, e na casa de Judá, a casa de meu pai, e entre os filhos de meu pai se agradou de mim, para me fazer rei sobre todo o Israel.
-\v 5 E, dentre todos os meus filhos, porque o SENHOR me deu muitos filhos, ele escolheu Salomão, meu filho, para se sentar no trono do reino do SENHOR sobre Israel.
-\v 6 Ele me disse: ‘Salomão, seu filho, é ele que construirá a minha casa e os meus pátios, porque o escolhi para ser filho para mim, e eu serei pai para ele.
+\v 4 O SENHOR, o Deus de Israel, me escolheu dentre toda a família de meu pai para ser rei sobre Israel para sempre, porque escolheu Judá como líder e, na casa de Judá, a família de meu pai. E, entre os filhos de meu pai, se agradou de mim, para me fazer rei sobre todo o Israel.
+\v 5 Dentre todos os muitos filhos que o SENHOR me deu, ele escolheu meu filho Salomão para se sentar no trono do reino do SENHOR sobre Israel.
+\v 6 Ele me disse: ‘É Salomão, seu filho, que construirá a minha casa e os meus pátios, porque o escolhi para ser filho para mim, e eu serei pai para ele.
 \v 7 Firmarei para sempre o reino dele, se ele for firme em cumprir os meus mandamentos e as minhas normas, como hoje’.
 \p
 \v 8 Agora, diante dos olhos de todo o Israel, a assembleia do SENHOR, e aos ouvidos do nosso Deus, eu digo: guardem e busquem todos os mandamentos do SENHOR, o Deus de vocês, para que tomem posse desta boa terra e a deixem como herança aos seus filhos depois de vocês, para sempre.
 \p
 \v 9 E você, meu filho Salomão, conheça o Deus de seu pai e sirva-o de coração inteiro e de boa vontade, porque o SENHOR sonda\f + \fr 28.9 \ft Hebr.: \fqa busca\ft , o mesmo verbo de “se você o buscar”.\f* todos os corações e entende todos os planos que eles formam. Se você o buscar, ele se deixará encontrar por você; mas, se o abandonar, ele o rejeitará para sempre.
-\v 10 Veja, agora: o SENHOR escolheu você para construir uma casa como santuário. Seja forte e trabalhe”.
+\v 10 Veja, agora, que o SENHOR escolheu você para construir uma casa como santuário. Seja forte e trabalhe”.
 \s1 O modelo do templo
 \p
-\v 11 Davi entregou a Salomão, seu filho, o modelo do pórtico do templo, dos seus edifícios, das suas salas do tesouro, das suas salas de cima, das suas salas internas e do lugar da tampa da arca.
+\v 11 Davi entregou a Salomão, seu filho, o modelo do pórtico do templo, dos edifícios, das salas do tesouro, das salas de cima, das salas internas e do lugar da tampa da arca.
 \v 12 Entregou o modelo de tudo o que tinha em mente\f + \fr 28.12 \ft Ou: \fqa tudo o que tinha recebido pelo Espírito\f* para os pátios da casa do SENHOR, para todas as salas ao redor, para os tesouros da casa de Deus e para os tesouros das coisas consagradas;
-\v 13 para os grupos dos sacerdotes e dos levitas, para todo o trabalho do serviço da casa do SENHOR e para todos os utensílios do serviço da casa do SENHOR.
-\v 14 Indicou o peso do ouro para todos os utensílios de ouro de cada serviço, e o peso da prata para todos os utensílios de prata de cada serviço;
-\v 15 o peso para os candelabros de ouro e as suas lâmpadas, conforme o peso de cada candelabro e das suas lâmpadas; e para os candelabros de prata, conforme o peso de cada candelabro e das suas lâmpadas, segundo o uso de cada candelabro;
+\v 13 para os grupos dos sacerdotes e dos levitas e para todo o trabalho e todos os utensílios do serviço da casa do SENHOR.
+\v 14 Indicou o peso do ouro para todos os utensílios de ouro e o da prata para todos os de prata, conforme cada serviço;
+\v 15 o peso do ouro para cada candelabro de ouro e as suas lâmpadas, e o da prata para cada candelabro de prata e as suas lâmpadas, segundo o uso de cada um;
 \v 16 o peso do ouro para cada uma das mesas dos pães em fileiras, e a prata para as mesas de prata;
-\v 17 o ouro puro para os garfos, as tigelas e as jarras; o peso para cada uma das taças de ouro e o peso para cada uma das taças de prata;
+\v 17 o ouro puro para os garfos, as tigelas e as jarras; o peso de cada uma das taças de ouro e de cada uma das taças de prata;
 \v 18 o peso do ouro refinado para o altar do incenso; e o ouro para o modelo do carro, os querubins\f + \fr 28.18 \ft Figuras aladas que, neste texto, formam o carro de Deus.\f* que estendem as asas e cobrem a arca da aliança do SENHOR.
 \p
 \v 19 Davi disse:\f + \fr 28.19 \ft Estas palavras não estão no hebraico, que passa à fala de Davi sem avisar.\f* “Tudo isto está num escrito da mão do SENHOR, que me fez entender todos os trabalhos do modelo”.\f + \fr 28.19 \ft Ou: \fqa está por escrito, pois a mão do SENHOR esteve sobre mim e me fez entender\f*
 \p
-\v 20 E Davi disse a Salomão, seu filho: “Seja forte e corajoso, e trabalhe. Não tenha medo nem se apavore, porque o SENHOR Deus, o meu Deus, está com você. Ele não o deixará nem o abandonará, até que esteja terminado todo o trabalho do serviço da casa do SENHOR.
+\v 20 E Davi disse a Salomão, seu filho: “Seja forte e corajoso, e trabalhe. Não tenha medo nem se apavore, porque o SENHOR Deus, o meu Deus, está com você. Ele não o deixará nem o abandonará, até que esteja terminada toda a obra para o serviço da casa do SENHOR.
 \v 21 Aqui estão os grupos dos sacerdotes e dos levitas para todo o serviço da casa de Deus. Com você, em todo o trabalho, estarão todos os que se oferecem com a sua habilidade para qualquer serviço, e os chefes e todo o povo estarão às suas ordens”.
 \c 29
 \s1 As ofertas para o templo
 \p
 \v 1 O rei Davi disse a toda a assembleia: “Meu filho Salomão, o único que Deus escolheu, é jovem e sem experiência, e o trabalho é grande, porque este palácio não é para um ser humano, mas para o SENHOR Deus.
-\v 2 Com toda a minha força preparei para a casa do meu Deus ouro para o que é de ouro, prata para o que é de prata, bronze para o que é de bronze, ferro para o que é de ferro e madeira para o que é de madeira; pedras de ônix e pedras de engaste, pedras escuras e pedras coloridas, todo tipo de pedra preciosa e mármore em grande quantidade.
-\v 3 E ainda, por amor à casa do meu Deus, dou para a casa do meu Deus o tesouro que tenho, de ouro e de prata, além de tudo o que preparei para a casa santa:
+\v 2 Com toda a minha força preparei para a casa do meu Deus ouro para o que é de ouro, prata para o que é de prata, bronze para o que é de bronze, ferro para o que é de ferro e madeira para o que é de madeira; pedras de ônix e de engaste, pedras escuras e coloridas, todo tipo de pedra preciosa e mármore em grande quantidade.
+\v 3 E ainda, por amor à casa do meu Deus, dou para ela o tesouro que tenho, de ouro e de prata, além de tudo o que preparei para a casa santa:
 \v 4 três mil talentos de ouro, do ouro de Ofir, e sete mil talentos de prata refinada,\f + \fr 29.4 \ft Cerca de cem toneladas de ouro e duzentas e quarenta de prata.\f* para revestir as paredes dos edifícios,
-\v 5 ouro para o que é de ouro e prata para o que é de prata, e para todo trabalho feito pelas mãos dos artesãos. E quem vai ofertar hoje, de livre vontade, consagrando-se\f + \fr 29.5 \ft Hebr.: \fqa enchendo a mão\ft , expressão usada na consagração dos sacerdotes.\f* ao SENHOR?”.
+\v 5 ouro para o que é de ouro e prata para o que é de prata, e para todo trabalho feito pelas mãos dos artesãos. E quem vai ofertar hoje, de livre vontade, consagrando-se\f + \fr 29.5 \ft Hebr.: \fqa enchendo a mão\ft , expressão usada na consagração dos sacerdotes.\f* ao SENHOR?”
 \p
 \v 6 Os chefes das famílias, os chefes das tribos de Israel, os chefes de mil e de cem e os administradores do trabalho do rei ofertaram de livre vontade.
 \v 7 Deram para o serviço da casa de Deus cinco mil talentos e dez mil dáricos\f + \fr 29.7 \ft Moedas de ouro persas, de pouco mais de oito gramas cada uma.\f* de ouro, dez mil talentos de prata, dezoito mil talentos de bronze e cem mil talentos de ferro.
 \v 8 Quem tinha pedras preciosas as deu ao tesouro da casa do SENHOR, aos cuidados de Jeiel, o gersonita.
-\v 9 O povo se alegrou por ofertar de livre vontade, porque era de coração inteiro que ofertavam ao SENHOR. O rei Davi também sentiu uma grande alegria.
+\v 9 O povo se alegrou com essas ofertas voluntárias, porque era de coração inteiro que as fazia ao SENHOR. O rei Davi também sentiu uma grande alegria.
 \s1 A oração de Davi
 \p
-\v 10 Davi bendisse o SENHOR diante dos olhos de toda a assembleia. Davi disse: “Bendito és tu, SENHOR, Deus de Israel, nosso pai, de eternidade a eternidade!
+\v 10 Davi bendisse o SENHOR diante de toda a assembleia, dizendo: “Bendito és tu, SENHOR, Deus de Israel, nosso pai, de eternidade a eternidade!
 \v 11 A ti, SENHOR, pertencem a grandeza, o poder, o esplendor, a vitória e a majestade, porque é teu tudo o que há nos céus e na terra. Teu, SENHOR, é o reino, e tu te elevas como cabeça acima de tudo.
 \v 12 A riqueza e a honra vêm de ti, e tu governas tudo. Na tua mão há força e poder, e está na tua mão engrandecer e fortalecer a todos.
 \v 13 Agora, nosso Deus, nós te agradecemos e louvamos o esplendor do teu nome.
 \p
 \v 14 Mas quem sou eu, e quem é o meu povo, para sermos capazes de ofertar assim, de livre vontade? Porque tudo vem de ti, e o que te demos veio da tua mão.
-\v 15 Pois diante de ti somos estrangeiros residentes e hóspedes, como todos os nossos antepassados. Os nossos dias na terra são como a sombra, e não há esperança.
+\v 15 Diante de ti somos estrangeiros residentes e hóspedes, como todos os nossos antepassados. Os nossos dias na terra são como a sombra, e não há esperança.
 \v 16 SENHOR, nosso Deus, toda esta abundância que preparamos para construir uma casa para ti, para o teu santo nome, vem da tua mão, e tudo é teu.
 \v 17 Eu sei, meu Deus, que tu pões à prova o coração e te agradas da retidão. Com retidão de coração, eu ofertei de livre vontade todas estas coisas. E agora vi com alegria o teu povo, que está aqui, ofertar a ti de livre vontade.
 \v 18 SENHOR, Deus de Abraão, de Isaque e de Israel, nossos antepassados, guarda isto para sempre nos planos que o coração do teu povo forma, e firma em ti o coração deles.
 \v 19 E a Salomão, meu filho, dá um coração inteiro, para guardar os teus mandamentos, os teus testemunhos e os teus decretos, para cumprir tudo isso e para construir o palácio que preparei”.\f + \fr 29.19 \ft Ou: \fqa para o qual fiz os preparativos\f*
 \p
-\v 20 Davi disse a toda a assembleia: “Bendigam o SENHOR, o Deus de vocês!”. E toda a assembleia bendisse o SENHOR, o Deus dos seus antepassados. Eles se inclinaram e se prostraram diante do SENHOR e diante do rei.
+\v 20 Davi disse a toda a assembleia: “Bendigam o SENHOR, o Deus de vocês!” E toda a assembleia bendisse o SENHOR, o Deus dos seus antepassados, e todos se inclinaram e se prostraram diante do SENHOR e do rei.
 \s1 Salomão se torna rei
 \p
-\v 21 No dia seguinte, eles ofereceram sacrifícios ao SENHOR e queimaram holocaustos ao SENHOR: mil novilhos, mil carneiros e mil cordeiros, com as suas ofertas de bebida, e sacrifícios em grande quantidade, em favor de todo o Israel.
-\v 22 Naquele dia, comeram e beberam diante do SENHOR com grande alegria. Pela segunda vez fizeram Salomão, filho de Davi, rei. Eles o ungiram para o SENHOR como líder, e ungiram Zadoque como sacerdote.
+\v 21 No dia seguinte, ofereceram sacrifícios e holocaustos ao SENHOR: mil novilhos, mil carneiros e mil cordeiros, com as suas ofertas de bebida, e sacrifícios em grande quantidade, em favor de todo o Israel.
+\v 22 Naquele dia, com grande alegria, comeram e beberam diante do SENHOR. Fizeram Salomão, filho de Davi, rei pela segunda vez. Ungiram-no para o SENHOR como líder e ungiram Zadoque como sacerdote.
 \v 23 Salomão se sentou no trono do SENHOR como rei, no lugar de Davi, seu pai. Ele teve êxito, e todo o Israel lhe obedecia.
 \v 24 Todos os chefes, os valentes e também todos os filhos do rei Davi se submeteram ao rei Salomão.
 \v 25 O SENHOR engrandeceu muito Salomão diante dos olhos de todo o Israel e lhe deu uma majestade real que nenhum rei antes dele tinha tido em Israel.
 \s1 A morte de Davi
 \p
 \v 26 Davi, filho de Jessé, reinou sobre todo o Israel.
-\v 27 O tempo que reinou sobre Israel foi de quarenta anos: em Hebrom reinou sete anos, e em Jerusalém reinou trinta e três anos.
+\v 27 O tempo que reinou sobre Israel foi de quarenta anos: sete em Hebrom e trinta e três em Jerusalém.
 \v 28 Morreu em boa velhice, satisfeito com a vida, com a riqueza e com a honra. Salomão, seu filho, reinou em seu lugar.\x - \xo 29.28 \xt 1 Reis 2:10-12\x*
-\v 29 Os atos do rei Davi, dos primeiros aos últimos, estão escritos nas palavras de Samuel, o vidente, nas palavras do profeta Natã e nas palavras de Gade, o vidente,
+\v 29 Os atos do rei Davi, dos primeiros aos últimos, estão escritos nas palavras de Samuel, o vidente, do profeta Natã e de Gade, o vidente,
 \v 30 com todo o seu reinado, os seus grandes feitos e os acontecimentos que passaram por ele, por Israel e por todos os reinos das terras.
