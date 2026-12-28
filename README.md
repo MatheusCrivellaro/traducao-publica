@@ -38,11 +38,11 @@ A Bíblia inteira, pronta para usar. Escolha o formato e clique:
 ## Como é o texto
 
 > **Salmo 23:1-3**<br>
-> O SENHOR é o meu pastor:<br>
-> &emsp;nada me falta.<br>
+> O SENHOR é o meu pastor,<br>
+> &emsp;e nada me falta.<br>
 > Ele me faz deitar em campos de relva verde<br>
 > &emsp;e me conduz a águas tranquilas.<br>
-> Devolve o meu fôlego<br>
+> Devolve-me as forças<br>
 > &emsp;e me guia por trilhas de justiça,<br>
 > &emsp;por causa do seu nome.
 
