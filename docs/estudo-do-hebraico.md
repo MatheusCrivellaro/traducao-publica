@@ -103,3 +103,4 @@ O método foi testado em livros de estilos e épocas diferentes. Jonas, Isaías 
 | **Gênesis** | Visitante ainda não reconhecido: "o senhor", com minúscula. "Unir-se a" fica só para a relação sexual. "Porque" e "por isso" só onde o hebraico dá a causa |
 | **Eclesiastes** (três voltas) | Palavra-guia que deixa a frase sem sentido dá lugar a outra, com nota. Frase retomada depois de vários versículos leva o nome, não o pronome. Verbo transitivo não fica sem objeto |
 | **Êxodo** | Ordem e cumprimento da ordem usam as mesmas palavras. Repetição que quer dizer "cada" vira "cada", sem contar peça por peça. Medida de mão e palmo distintas |
+| **Números** | Nota de medida diz de que quantidade fala. Causa e finalidade perdidas são o erro mais comum da lei: conferir כי e למען um a um |
