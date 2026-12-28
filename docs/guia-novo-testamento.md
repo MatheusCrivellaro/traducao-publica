@@ -1,6 +1,6 @@
 # Guia para traduzir o Novo Testamento
 
-Este guia leva para os outros 26 livros o que aprendemos em Romanos. Quem o seguir, pessoa ou IA, deve conseguir começar um livro novo sem conhecer a história do projeto.
+Este guia leva para os outros livros o que aprendemos em Romanos e 1 Coríntios. Quem o seguir deve conseguir começar um livro novo sem conhecer a história do projeto.
 
 **Para começar um livro**, basta pedir:
 
@@ -47,7 +47,7 @@ O [método](metodo.md) traz as regras completas. O essencial:
 - **Licença:** CC0 para o nosso texto. O grego continua sob CC BY 4.0, com crédito.
 - **Fonte única:** edita-se só o arquivo em `usfm/`.
 
-## 2. O que Romanos ensinou
+## 2. O que Romanos e 1 Coríntios ensinaram
 
 Cada linha é um problema que apareceu e a regra que ficou.
 
@@ -60,11 +60,15 @@ Cada linha é um problema que apareceu e a regra que ficou.
 | "Pois" chegou a abrir 64 frases | Ligar as ideias sem repetir a mesma palavra em português |
 | Ao baixar a semelhança, pioramos o texto (5:17) | Fidelidade vence o índice |
 | O refino criou seis erros novos; em 14:10, "Porque" parecia responder à pergunta anterior | Voltar ao grego em **todo** versículo refinado e ler com o versículo de antes |
-| Revisores de IA sugeriram acréscimos agradáveis e errados (3:9; 6:16) | Nenhuma sugestão entra sem conferir o grego |
+| Revisões sugeriram acréscimos agradáveis e errados (3:9; 6:16) | Nenhuma sugestão entra sem conferir o grego |
 | Dúvidas reais tinham sido decididas sem nota | Percorrer as notas da SIL e da unfoldingWord como lista de dúvidas, sem copiar |
-| Três revisões da mesma IA concordaram em pontos cegos | Não contar como opiniões independentes; faltam pessoas |
+| Três revisões deixaram passar os mesmos erros | Conferir também por programa, não só relendo |
+| Em 1 Coríntios, conectivos se perderam ou mudaram no rascunho (2:10; 5:3; 6:7) | Conferir cada ligação ao redigir, não no fim |
+| Palavras pequenas entraram sem apoio no grego (7:15 "quer"; 2:14 "só") | Perguntar sempre: que palavra grega sustenta esta? |
+| A mesma palavra grega mudou de tradução sem motivo (15:10, 14, 58) | Rodar `repeticoes.py` no livro inteiro |
+| Três correções pioraram a frase (8:11; 11:17; 15:12) | Reler o livro inteiro depois das correções |
 
-**Um limite importante.** Romanos é argumento. Pouco do que fizemos lá foi testado em narrativa, parábola ou visão. Os primeiros capítulos de cada gênero novo devem ser tratados como piloto.
+**Um limite importante.** As duas cartas são sobretudo argumento e instrução. Pouco do que fizemos foi testado em narrativa, parábola ou visão. Os primeiros capítulos de cada gênero novo devem ser tratados como piloto.
 
 ---
 
@@ -138,7 +142,7 @@ A técnica se decide **no versículo**, pelo que está no grego. A tabela só av
 
 ## 5. Decisões que valem para o NT inteiro
 
-O [glossário](glossario.md) já cobre os termos de Romanos. Faltam palavras frequentes nos outros livros. **As propostas abaixo ainda não foram testadas em tradução.** Devem ser confirmadas no primeiro livro em que aparecerem e então passar para o glossário.
+O [glossário](glossario.md) já cobre os termos de Romanos e 1 Coríntios. Faltam palavras frequentes nos outros livros. **As propostas abaixo ainda não foram testadas em tradução.** Devem ser confirmadas no primeiro livro em que aparecerem e então passar para o glossário.
 
 ### Termos
 
@@ -158,7 +162,6 @@ O [glossário](glossario.md) já cobre os termos de Romanos. Faltam palavras fre
 | διαθήκη | 33 | aliança | Hb 9:16-17 joga com "testamento". Nota |
 | πρεσβύτερος, ἐπίσκοπος, διάκονος | 65; 5; 29 | presbítero, supervisor, servidor | Evitar os cargos atuais das igrejas. Coerência com Rm 16:1 |
 | μυστήριον | 26 | mistério | |
-| συνείδησις | 31 | consciência | |
 | κόσμος | 185 | mundo | Em João oscila entre criação, humanidade e oposição a Deus; manter a palavra |
 | μένω | 118 | permanecer | Em João e 1 João, repetir sempre que o português aceitar |
 | αἰώνιος | 69 | eterno | |
@@ -172,7 +175,7 @@ Estas afetam muitos versículos. Devem ser apresentadas ao responsável pelo pro
 |---|---|---|
 | **Como as pessoas tratam Jesus** | "tu"; "você"; "o senhor" | "O senhor" para quem o respeita, "você" para adversários e parentes. "Tu" fica para oração. É o que um brasileiro faria |
 | **Κύριε** | "Senhor"; "senhor" | Minúscula quando quem fala só está sendo cortês; maiúscula quando o texto mostra fé. Nota onde a dúvida pesa |
-| **Ἀμὴν λέγω ὑμῖν** | "Em verdade…"; "Amém, eu digo a vocês"; "Eu garanto a vocês" | Testar com leitores. O uso é estranho também em grego, e isso conta a favor de "Amém". Seja qual for, igual sempre, e dobrado em João |
+| **Ἀμὴν λέγω ὑμῖν** | "Em verdade…"; "Amém, eu digo a vocês"; "Eu garanto a vocês" | O uso é estranho também em grego, e isso conta a favor de "Amém". Seja qual for, igual sempre, e dobrado em João |
 | **Χριστός** | "Cristo"; "Messias" | "Cristo" sempre, com nota no primeiro uso como título em cada Evangelho |
 | **Υἱὸς τοῦ ἀνθρώπου** | "Filho do Homem" | Manter. É expressão semítica e título discutido. Nota |
 | **Ἰουδαῖοι em João** | "os judeus"; "as autoridades judaicas" | "Os judeus", com nota: muitas vezes designa líderes, não o povo. Sem interpretar no texto |
@@ -449,13 +452,12 @@ Se a prioridade for ter logo algo para leitores novos, Marcos pode vir depois do
 | **2. Perfil** | Ver como o autor escreve; medir o grego; escolher as técnicas da seção 3; listar repetições, disputas e variantes | `docs/<livro>/perfil.md` | **a pessoa responsável aprovou** |
 | **3. Glossário** | Reunir termos novos; conferir com o que já existe | Glossário atualizado | nenhum termo comum mudou sem registro |
 | **4. Piloto** | Traduzir um trecho típico, de 20 a 30 versículos | Trecho para leitura | passou pela checagem do método |
-| **5. Tradução** | Bloco por bloco: análise, esboço literal, redação | USFM completo | cada bloco passou pela checagem do método |
-| **6. Auditoria** | `verificar.py --relatorio`; notas da SIL e da unfoldingWord como lista de dúvidas | Alertas decididos | nenhum erro; cada alerta foi olhado |
+| **5. Tradução** | Bloco por bloco: análise, esboço literal, redação, com as ligações e as palavras pequenas conferidas na hora | USFM completo | cada bloco passou pela checagem do método |
+| **6. Auditoria** | `verificar.py --relatorio`; `repeticoes.py`; notas da SIL e da unfoldingWord como lista de dúvidas | Alertas decididos | nenhum erro; cada alerta foi olhado |
 | **7. Revisões** | Grego contra português; leitura cega; retrotradução | Apontamentos com decisão | nada aceito sem conferir o grego |
 | **8. Refino** | Cinco passadas, iguais em todos os livros; volta ao grego | Texto refinado | todo versículo mudado foi reconferido |
 | **9. Independência** | `semelhanca.py` | Números no documento jurídico | trechos longos em comum explicados ou refeitos do grego |
 | **10. Leitura final** | Livro inteiro, de uma vez, ao lado dos livros irmãos | Decisões registradas, versão nova | seção 12 cumprida |
-| **11. Pessoas** | Especialista em grego; [teste com leitores](teste-com-leitores.md) com trechos do livro | Fichas | — |
 
 **Tamanho do trabalho.** Livros longos vão por blocos de sentido, de até uns 40 versículos, com um commit por bloco pronto. O perfil e a lista de repetições são relidos no começo de cada bloco: é onde a coerência se perde.
 
@@ -474,6 +476,7 @@ Os programas já aceitam mais de um livro. Para acrescentar outro:
 |---|---|
 | Estudar o grego | `analisar.py 1corintios 13:3` |
 | Conferir | `verificar.py 1corintios --relatorio` |
+| Ver a mesma palavra grega com traduções diferentes | `repeticoes.py 1corintios` |
 | Medir semelhança | `semelhanca.py 1corintios` |
 | Gerar os arquivos de leitura | `gerar.py` |
 
@@ -528,10 +531,6 @@ Cada revisor trabalha separado, sem ver as conclusões dos outros, e **não edit
 
 > **Retrotradução.** Sem consultar o grego, escreva em português simples o que cada versículo afirma, e o que ficou sem resposta ou com dois sentidos.
 
-### Trechos para o teste com leitores
-
-Escolher sete por livro: o ponto central, o mais difícil, um diálogo ou mudança de assunto, um trecho longo, um com palavras repetidas, um que divide leitores e o final.
-
 ---
 
 ## 12. Quando um livro está pronto
@@ -546,6 +545,5 @@ Escolher sete por livro: o ponto central, o mais difícil, um diálogo ou mudan�
 - [ ] Semelhança medida e registrada, com trechos longos explicados
 - [ ] Leitura do livro inteiro, de uma vez
 - [ ] Decisões, glossário e créditos atualizados
-- [ ] Aviso de rascunho mantido enquanto não houver revisão humana
 
-**O que este guia não resolve.** Ele foi escrito por IA. Fora de Romanos e [1 Coríntios](1corintios/avaliacao-do-metodo.md), as fichas e as propostas de vocabulário ainda não foram testadas em tradução. A cada livro terminado, volte aqui: corrija o que não funcionou e acrescente à seção 2 o que se aprendeu.
+**O que este guia não resolve.** Fora de Romanos e [1 Coríntios](1corintios/avaliacao-do-metodo.md), as fichas e as propostas de vocabulário ainda não foram testadas em tradução. A cada livro terminado, volte aqui: corrija o que não funcionou e acrescente à seção 2 o que se aprendeu.

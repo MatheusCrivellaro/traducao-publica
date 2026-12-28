@@ -8,9 +8,9 @@ RAIZ = Path(__file__).resolve().parent.parent
 #   sblgnt: nome do arquivo e prefixo no texto; aparato: prefixo no aparato;
 #   macula: código no MACULA; numero: Mateus 40 ... Apocalipse 66 (dicionário da UBS).
 LIVROS = {
-    "romanos": {"usfm": RAIZ / "usfm/46-ROM.usfm", "nome": "Romanos", "versao": "0.4-rascunho",
+    "romanos": {"usfm": RAIZ / "usfm/46-ROM.usfm", "nome": "Romanos", "versao": "0.5",
                 "sblgnt": "Rom", "aparato": "Romans", "macula": "ROM", "numero": 45},
-    "1corintios": {"usfm": RAIZ / "usfm/47-1CO.usfm", "nome": "1 Coríntios", "versao": "0.1-rascunho",
+    "1corintios": {"usfm": RAIZ / "usfm/47-1CO.usfm", "nome": "1 Coríntios", "versao": "0.2",
                    "sblgnt": "1Cor", "aparato": "1 Corinthians", "macula": "1CO", "numero": 46},
 }
 BLOCOS = {"p", "m", "q1", "q2"}

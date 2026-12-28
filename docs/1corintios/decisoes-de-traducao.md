@@ -50,3 +50,5 @@ Recusados, entre outros:
 - **15:27, nomear "Deus".** O grego não diz quem sujeitou; o v. 28 responde.
 - **15:29, "em favor dos mortos".** Escolheria um sentido no trecho mais incerto do livro.
 - **14, "em línguas" sempre no plural.** O grego alterna singular e plural, e a tradução acompanha.
+
+**Versão 0.2.** Em 15:14, "então é vazia a nossa proclamação": o ἄρα tinha ficado de fora.

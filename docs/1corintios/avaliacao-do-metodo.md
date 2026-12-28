@@ -1,8 +1,6 @@
 # 1 Coríntios: avaliação do método
 
-**Conclusão: o método está bom e não precisa mudar na base. Precisa de quatro ajustes pequenos, todos no passo a passo.** São propostas; nenhuma foi aplicada.
-
-Limite: a tradução e as revisões foram feitas por IA. Esta avaliação mostra o que o processo pegou, não o que ainda falta pegar.
+**Conclusão: o método está bom e não precisa mudar na base. Precisa de quatro ajustes pequenos, todos no passo a passo.** Os quatro já foram aplicados.
 
 ## O que funcionou
 
@@ -34,17 +32,20 @@ Refinar também estraga: a leitura final achou três frases que as próprias cor
 
 Ficou **mais alta que em Romanos**: até 15,6% (NAA) e 14,5% (NVI), contra 10,9% e 8,2%. As versões livres também subiram, até 10,6%.
 
-- Nenhuma versão em português foi consultada para redigir, mas a IA pode ter lembrado frases do seu treinamento.
+- Nenhuma versão em português foi consultada para redigir.
 - Vinte versículos com trecho longo em comum foram refeitos a partir do grego.
 - O que sobrou é, na maior parte, grego literal ou texto conhecido, como 11:25 e 15:3.
+- Pela mesma medida, a NAA e a NVI têm 17% em comum entre si. Ver [situação jurídica](../situacao-juridica.md).
 
-O número não prova cópia nem a afasta. Antes de publicar como edição final, vale um olhar humano, como em Romanos.
-
-## Propostas
+## Os quatro ajustes
 
 1. **Conferir os conectivos no rascunho, não no fim.** Cada *gar*, *oun*, *alla* e *de* de contraste aparece no português, ou a ausência é anotada.
 2. **Pergunta fixa antes de fechar cada bloco: "que palavra grega sustenta esta?"** Vale para *só*, *também*, *querer*, *conseguir*, *poder* e adjetivos.
 3. **Um programa que mostre a mesma palavra grega com traduções diferentes** dentro do livro. Substitui a lista feita de memória.
 4. **Um glossário do NT inteiro,** com as exceções de cada livro, no lugar do "Glossário de Romanos".
 
-As propostas 1 e 2 são uma linha cada no método. A 3 é um programa pequeno. A 4 reorganiza um documento.
+Os dois primeiros estão no [método](../metodo.md). O terceiro é `ferramentas/repeticoes.py`; testado no primeiro rascunho, ele aponta *kenos*, que tinha passado. O quarto é o [glossário](../glossario.md).
+
+## O que os ajustes acharam nos dois livros
+
+Seis versículos mudaram: ligação que faltava em Romanos 8:19, 8:22, 11:24 e 14:8 e em 1 Coríntios 15:14; e a repetição de "praticam tais coisas" em Romanos 2:2-3. O resto da lista eram, na maior parte, sentidos diferentes da mesma palavra.

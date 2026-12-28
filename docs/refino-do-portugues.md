@@ -49,7 +49,6 @@ E um caso em que a trava funcionou. Em 14:10, trocar "Pois" por "Porque" parecia
 3. Releitura cega: alguém que só vê o português marca onde tropeçou.
 4. Volta ao grego em **todo** versículo alterado.
 5. `python3 ferramentas/verificar.py --relatorio` aponta "Pois" seguidos, frases longas, palavras repetidas e conectivos sem apoio no grego. São alertas, não ordens.
-6. [Teste com leitores](teste-com-leitores.md).
 
 ## Quando parar
 

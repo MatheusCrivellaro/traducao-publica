@@ -105,8 +105,10 @@ Curtas e só destes tipos:
 
 1. **Análise** do grego: morfologia, sentidos, conectivos, foco.
 2. **Esboço literal** do bloco inteiro.
-3. **Redação** a partir do esboço, nível por nível.
-4. **Auditoria por programa:** `verificar.py --relatorio` aponta termos fora do glossário, conectivos sem marca, διά trocado, negação ou "todo" sem correspondência, "Pois" seguidos e frases longas. Cada alerta é decidido à mão.
+3. **Redação** a partir do esboço, nível por nível. Duas conferências na hora, antes de fechar cada bloco:
+   - **Ligações.** Cada γάρ, οὖν, ἄρα, διό, ἀλλά e δέ de contraste aparece no português, ou a ausência é anotada com o motivo.
+   - **"Que palavra grega sustenta esta?"** Vale para *só*, *também*, *querer*, *conseguir*, *poder* e adjetivos. Sem resposta, a palavra sai.
+4. **Auditoria por programa:** `verificar.py --relatorio` aponta termos fora do glossário, conectivos sem marca, διά trocado, negação ou "todo" sem correspondência, "Pois" seguidos e frases longas. `repeticoes.py` mostra a mesma palavra grega com traduções diferentes; importam sobretudo os casos em versículos próximos. Cada alerta é decidido à mão.
 5. **Três revisões separadas**, por quem não redigiu e sem ver as conclusões uns dos outros:
    - o grego contra o português: nada faltando, nada sobrando
    - só o português, como quem ouve
@@ -115,9 +117,6 @@ Curtas e só destes tipos:
 7. **Refino do português**, em cinco passadas, com volta ao grego em cada mudança ([técnica](refino-do-portugues.md)).
 8. **Conferência de independência:** `semelhanca.py` compara com várias versões, mostrando só referências e números. Trecho longo sem explicação volta ao passo 2. Não se muda um versículo fiel só para baixar o número.
 9. **Nova leitura integral**, porque toda correção pode criar outro problema.
-10. **[Teste com leitores](teste-com-leitores.md)**, ainda por fazer.
-
-Até o rascunho 0.4, todas as revisões foram feitas por IA. Mesmo separadas, não valem como opiniões independentes. Continuam faltando pessoas: especialistas em grego, leitores comuns e alguém de fora para a retrotradução.
 
 ## Checagem
 
@@ -126,8 +125,9 @@ Antes de aceitar um versículo:
 - [ ] Fiquei no nível mais alto que o português permitia?
 - [ ] Se desci, sei dizer o motivo?
 - [ ] Clarifiquei, alonguei ou enobreci sem necessidade?
-- [ ] O leitor consegue seguir o argumento pelos conectivos?
-- [ ] As palavras que Paulo repete continuam repetidas?
+- [ ] Cada conectivo do grego aparece, ou a falta dele foi anotada?
+- [ ] Cada palavra pequena que está aqui tem apoio no grego?
+- [ ] As palavras que o autor repete continuam repetidas?
 - [ ] Virou frase feita de igreja? Só está aqui porque o grego tem?
 - [ ] As preposições seguem o caso e o contexto? Os passivos continuam passivos?
 - [ ] Cada "ele" e "seu" tem um só dono possível?

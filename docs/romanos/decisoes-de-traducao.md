@@ -55,6 +55,11 @@ Só as passagens em que havia escolha difícil. O nível indicado é o do [méto
 - **Mandamentos** (7:7; 13:9) em português atual: "Não cobice". O futuro grego tem força de ordem, e "não cobiçarás" destoaria do tratamento por "você".
 - **"Lembranças"** no cap. 16: é o que um brasileiro escreve numa carta. O grego repete o verbo "saudar"; repetimos a palavra.
 
+## O que mudou na versão 0.5
+
+- **2:3:** "os que praticam tais coisas", igual ao v. 2, como no grego.
+- **8:19, 8:22, 11:24, 14:8:** o γάρ, que estava implícito, agora aparece.
+
 ## O que mudou na revisão 0.4
 
 Duas frentes: achados da [pesquisa ampliada](../estudo-dos-metodos.md) e o [refino do português](../refino-do-portugues.md).

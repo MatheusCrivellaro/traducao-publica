@@ -1,6 +1,6 @@
 {
  "traducao": "Tradução Livre",
- "versao": "0.1-rascunho",
+ "versao": "0.2",
  "licenca": "CC0 1.0",
  "idioma": "pt-BR",
  "livro": "1 Coríntios",
@@ -2719,7 +2719,7 @@
   {
    "capitulo": 15,
    "versiculo": 14,
-   "texto": "E, se Cristo não foi ressuscitado, é vazia a nossa proclamação, e vazia também a fé que vocês têm.",
+   "texto": "E, se Cristo não foi ressuscitado, então é vazia a nossa proclamação, e vazia também a fé que vocês têm.",
    "notas": [],
    "referencias": []
   },

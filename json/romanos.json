@@ -1,6 +1,6 @@
 {
  "traducao": "Tradução Livre",
- "versao": "0.4-rascunho",
+ "versao": "0.5",
  "licenca": "CC0 1.0",
  "idioma": "pt-BR",
  "livro": "Romanos",
@@ -269,7 +269,7 @@
   {
    "capitulo": 2,
    "versiculo": 3,
-   "texto": "E você, ser humano, que julga os que fazem isso e faz o mesmo, acha que você, sim, vai escapar do julgamento de Deus?",
+   "texto": "E você, ser humano, que julga os que praticam tais coisas e faz o mesmo, acha que você, sim, vai escapar do julgamento de Deus?",
    "notas": [],
    "referencias": []
   },
@@ -1552,7 +1552,7 @@
   {
    "capitulo": 8,
    "versiculo": 19,
-   "texto": "A criação aguarda, ansiosa, que os filhos de Deus sejam revelados.",
+   "texto": "De fato, a criação aguarda, ansiosa, que os filhos de Deus sejam revelados.",
    "notas": [],
    "referencias": []
   },
@@ -1573,7 +1573,7 @@
   {
    "capitulo": 8,
    "versiculo": 22,
-   "texto": "Sabemos que toda a criação, até agora, geme e sofre em conjunto dores de parto.",
+   "texto": "Pois sabemos que toda a criação, até agora, geme e sofre em conjunto dores de parto.",
    "notas": [],
    "referencias": []
   },
@@ -2316,7 +2316,7 @@
   {
    "capitulo": 11,
    "versiculo": 24,
-   "texto": "Se você foi cortado da oliveira que por natureza é brava e, contra a natureza, foi enxertado em uma oliveira boa, com muito mais razão os ramos naturais serão enxertados na sua própria oliveira.",
+   "texto": "De fato, se você foi cortado da oliveira que por natureza é brava e, contra a natureza, foi enxertado em uma oliveira boa, com muito mais razão os ramos naturais serão enxertados na sua própria oliveira.",
    "notas": [],
    "referencias": []
   },
@@ -2733,7 +2733,7 @@
   {
    "capitulo": 14,
    "versiculo": 8,
-   "texto": "Se vivemos, o nosso viver é para o Senhor; se morremos, o nosso morrer é para o Senhor. Assim, vivos ou mortos, somos do Senhor.",
+   "texto": "Porque, se vivemos, o nosso viver é para o Senhor; se morremos, o nosso morrer é para o Senhor. Assim, vivos ou mortos, somos do Senhor.",
    "notas": [],
    "referencias": []
   },

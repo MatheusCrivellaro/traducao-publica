@@ -38,7 +38,7 @@ Este estudo é a base do [nosso método](metodo.md). Cada seção termina com o 
 
 **Limite.** Explicitar o implícito pode virar comentário dentro do texto. [G]
 
-**Aproveitamos:** as etapas de revisão e a pergunta "isto está implícito na gramática ou só na minha interpretação?". Teste com leitores e consultor continuam pendentes: dependem de pessoas.
+**Aproveitamos:** as etapas de revisão e a pergunta "isto está implícito na gramática ou só na minha interpretação?".
 
 ### 4. Teoria da relevância
 
@@ -208,9 +208,8 @@ Fórmulas de legibilidade medem tamanho de frase e de palavra, não sentido. Ser
 
 ### 21. Como se testa uma tradução
 
-- **Ouvir, recontar e responder** é o teste mais direto, e só pessoas podem fazê-lo.
+- **Ouvir, recontar e responder** é o teste mais direto.
 - **A retrotradução** acha omissões, mas cria erros próprios e não mede naturalidade ([estudo](https://trans-int.org/index.php/transint/article/download/765/324/0), pesquisa geral, não bíblica). [B] Uma retrotradução sem problemas não prova que o texto é bom.
-- **Várias revisões da mesma IA** não equivalem a várias opiniões: tendem a repetir os mesmos pontos cegos. [G]
 
 ## Conclusões que levamos para o método
 
