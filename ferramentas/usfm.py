@@ -91,7 +91,7 @@ cantico 22-SNG Cântico_dos_Cânticos Song 0.1
 isaias 23-ISA Isaías Isa 0.4
 jeremias 24-JER Jeremias Jer 0.1
 lamentacoes 25-LAM Lamentações Lam 0.1
-ezequiel 26-EZK Ezequiel Ezek -
+ezequiel 26-EZK Ezequiel Ezek 0.1
 daniel 27-DAN Daniel Dan 0.2
 oseias 28-HOS Oseias Hos 0.1
 joel 29-JOL Joel Joel 0.1

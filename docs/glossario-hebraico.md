@@ -69,6 +69,7 @@ Cada **sentido** tem uma tradução preferida. "Também" mostra onde o contexto 
 | אָמָה; שִׁפְחָה | serva; criada | escrava (na lei) | Manter diferentes quando a mesma pessoa usa as duas |
 | מִשְׁפָּחָה | clã | família | |
 | בֵּית אָב | família, casa paterna | | |
+| דַּל; אֶבְיוֹן; עָנִי | pobre; necessitado; aflito | דל: fraco (Sl 41:1; 72:13; 82:3-4); עני: pobre (nas leis e nos pares) | Manter diferentes quando vêm juntos |
 | חַיִל | valor, riqueza, exército | "homem de valor", "mulher de valor"; "guerreiro valente" | |
 
 ## Culto
@@ -108,6 +109,7 @@ Cada **sentido** tem uma tradução preferida. "Também" mostra onde o contexto 
 | שָׁוְא | falso, inútil | em vão | |
 | עוֹלָם | para sempre, eterno | tempos antigos | |
 | תְּשׁוּבָה, שׁוב | voltar | voltar atrás (Deus, decisão), deixar (o mau caminho), converter-se, "de novo" | "Voltar" é o verbo dos profetas para mudar de vida |
+| בחן; חקר | pôr à prova; sondar | | |
 | חָכְמָה; בִּינָה, תְּבוּנָה | sabedoria; entendimento | habilidade | |
 | כְּסִיל, אֱוִיל, נָבָל, פֶּתִי | tolo, insensato, infame, ingênuo | | Manter diferentes em Provérbios |
 | מוּסָר | disciplina | correção | |

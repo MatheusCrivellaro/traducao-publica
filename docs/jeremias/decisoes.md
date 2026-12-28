@@ -13,7 +13,7 @@
 | רעה | mal, no anúncio de Deus; desgraça, na hora do sofrimento |
 | בחן; חקר | pôr à prova; sondar |
 | קללה; אלה | maldição; com אלה na mesma lista, insulto |
-| שממה; שמה | deserta, desolação; motivo de espanto |
+| שממה; שמה | deserta; desolação, motivo de espanto |
 | שרים | príncipes (de Judá); chefes, comandantes (da Babilônia) |
 | פקד | castigar; cuidar, dar atenção |
 | השכם ודבר | sem parar |
@@ -23,7 +23,7 @@
 
 | Lugar | Escolha | Razão |
 |---|---|---|
-| 1:11-12 | amendoeira e "estou vigiando" | O jogo de sons vai em nota |
+| 1:11-12 | amendoeira e "eu vigio" | O jogo de sons vai em nota |
 | 12:9; 25:38 | hebraico tradicional | A Septuaginta traz outra leitura; nota |
 | 18:11 | "Deixe cada um o seu mau caminho" | A mesma frase de 25:5; 35:15; 36:3, 7 |
 | 20:7 | "seduzir" | Imagem forte do profeta |

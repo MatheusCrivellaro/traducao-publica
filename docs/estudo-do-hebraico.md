@@ -125,4 +125,5 @@ O método foi testado em livros de estilos e épocas diferentes. Jonas, Isaías 
 | **Joel, Obadias, Sofonias** | Oráculo sem fórmula fica sem aspas; com "declara o SENHOR" ou "o SENHOR falou", leva aspas |
 | **Miqueias, Naum, Habacuque** | Quando o hebraico só diz "você" ou "ele", o nome entra se o ouvinte se perderia, com nota. *Mishpat* sozinho pode ser "justiça" quando "praticar o direito" soaria como advocacia |
 | **Jeremias** | Mensagem longa dentro de outra fala fica sem aspas próprias. A ligação inicial de uma frase repetida pode variar com o contexto; o resto fica igual. Terra e povo "estão de luto" com a mesma palavra |
+| **Ezequiel** | Fala de terceiro nível fica sem aspas sempre que dá para entender. As aspas fecham onde muda o "eu". Largura de parede é "espessura" |
 | **Ageu, Zacarias, Malaquias** | Nas visões e nas discussões, as aspas e o nome dizem quem fala. "O SENHOR me enviou" é do enviado, e as aspas de Deus fecham antes |
