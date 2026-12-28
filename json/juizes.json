@@ -1,6 +1,6 @@
 {
  "traducao": "Tradução Pública",
- "versao": "0.2",
+ "versao": "0.3",
  "licenca": "CC0 1.0",
  "idioma": "pt-BR",
  "livro": "Juízes",
@@ -9,7 +9,7 @@
   {
    "capitulo": 1,
    "versiculo": 1,
-   "texto": "Depois da morte de Josué, os israelitas consultaram o SENHOR: “Quem de nós subirá primeiro contra os cananeus, para lutar contra eles?”.",
+   "texto": "Depois da morte de Josué, os israelitas consultaram o SENHOR: “Quem de nós será o primeiro a subir para lutar contra os cananeus?”",
    "notas": [],
    "referencias": []
   },
@@ -23,7 +23,7 @@
   {
    "capitulo": 1,
    "versiculo": 3,
-   "texto": "Judá disse a Simeão, seu irmão: “Suba comigo ao território que me coube por sorte, e lutaremos contra os cananeus. Eu também irei com você ao território que lhe coube”. E Simeão foi com ele.",
+   "texto": "Judá disse a Simeão, seu irmão: “Suba comigo ao território que me coube por sorte, e lutaremos contra os cananeus. Eu também irei com você ao que lhe coube”. E Simeão foi com ele.",
    "notas": [],
    "referencias": []
   },
@@ -53,7 +53,7 @@
   {
    "capitulo": 1,
    "versiculo": 7,
-   "texto": "Então Adoni-Bezeque disse: “Setenta reis, com os polegares das mãos e os dedões dos pés cortados, catavam restos debaixo da minha mesa. Como eu fiz, assim Deus me pagou”. Eles o levaram para Jerusalém, e ali ele morreu.",
+   "texto": "Então ele disse: “Setenta reis, com os polegares das mãos e os dedões dos pés cortados, catavam restos debaixo da minha mesa. Como eu fiz, assim Deus me pagou”. Eles o levaram para Jerusalém, onde ele morreu.",
    "notas": [],
    "referencias": []
   },
@@ -67,7 +67,7 @@
   {
    "capitulo": 1,
    "versiculo": 9,
-   "texto": "Depois desceram para lutar contra os cananeus que moravam na região montanhosa, no Neguebe e na Sefelá.",
+   "texto": "Depois desceram para lutar contra os cananeus da região montanhosa, do Neguebe e da Sefelá.",
    "notas": [
     "A região seca do sul.",
     "As colinas baixas entre os montes e a costa."
@@ -77,7 +77,7 @@
   {
    "capitulo": 1,
    "versiculo": 10,
-   "texto": "Judá avançou contra os cananeus que moravam em Hebrom, que antes se chamava Quiriate-Arba, e derrotou Sesai, Aimã e Talmai.",
+   "texto": "Judá avançou contra os cananeus de Hebrom, que antes se chamava Quiriate-Arba, e derrotou Sesai, Aimã e Talmai.",
    "notas": [],
    "referencias": []
   },
@@ -105,7 +105,7 @@
   {
    "capitulo": 1,
    "versiculo": 14,
-   "texto": "Quando ela chegou, insistiu com o marido para que pedisse ao pai dela o campo. Ela desceu do jumento, e Calebe lhe perguntou: “O que você quer?”.",
+   "texto": "Quando ela chegou, insistiu com o marido para que pedisse ao pai dela o campo. Ela desceu do jumento, e Calebe lhe perguntou: “O que você quer?”",
    "notas": [],
    "referencias": []
   },
@@ -141,14 +141,14 @@
   {
    "capitulo": 1,
    "versiculo": 18,
-   "texto": "Judá tomou Gaza e o seu território, Ascalom e o seu território, Ecrom e o seu território.",
+   "texto": "Judá tomou Gaza, Ascalom e Ecrom, cada uma com o seu território.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 19,
-   "texto": "O SENHOR estava com Judá, e ele tomou posse da região montanhosa. Mas não conseguiu expulsar os moradores do vale, porque eles tinham carros de guerra de ferro.",
+   "texto": "O SENHOR estava com Judá, que tomou posse da região montanhosa. Mas não conseguiu expulsar os moradores do vale, porque eles tinham carros de guerra de ferro.",
    "notas": [],
    "referencias": []
   },
@@ -162,7 +162,7 @@
   {
    "capitulo": 1,
    "versiculo": 21,
-   "texto": "Mas os benjamitas não expulsaram os jebuseus que moravam em Jerusalém, e os jebuseus moram em Jerusalém com os benjamitas até hoje.",
+   "texto": "Mas os benjamitas não expulsaram os jebuseus que moravam em Jerusalém, e eles vivem na cidade com os benjamitas até hoje.",
    "notas": [],
    "referencias": []
   },
@@ -197,14 +197,14 @@
   {
    "capitulo": 1,
    "versiculo": 26,
-   "texto": "O homem foi para a terra dos hititas, construiu uma cidade e lhe deu o nome de Luz. Esse é o nome dela até hoje.",
+   "texto": "O homem foi para a terra dos hititas, construiu ali uma cidade e lhe deu o nome de Luz, que é o nome dela até hoje.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 27,
-   "texto": "Manassés não expulsou os moradores de Bete-Seã e dos seus povoados, nem os de Taanaque e dos seus povoados, nem os de Dor e dos seus povoados, nem os de Ibleão e dos seus povoados, nem os de Megido e dos seus povoados. Os cananeus continuaram decididos a morar naquela terra.",
+   "texto": "Manassés não expulsou os moradores de Bete-Seã, Taanaque, Dor, Ibleão e Megido, nem os dos povoados de cada uma delas. Os cananeus continuaram decididos a morar naquela terra.",
    "notas": [],
    "referencias": []
   },
@@ -218,21 +218,21 @@
   {
    "capitulo": 1,
    "versiculo": 29,
-   "texto": "Efraim não expulsou os cananeus que moravam em Gezer, e os cananeus continuaram morando em Gezer, no meio dele.",
+   "texto": "Efraim não expulsou os cananeus de Gezer, que continuaram morando ali, no meio dele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 30,
-   "texto": "Zebulom não expulsou os moradores de Quitrom nem os de Naalol. Os cananeus continuaram morando no meio dele e foram submetidos a trabalhos forçados.",
+   "texto": "Zebulom não expulsou os moradores de Quitrom nem os de Naalol. Os cananeus continuaram no meio dele e foram submetidos a trabalhos forçados.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 31,
-   "texto": "Aser não expulsou os moradores de Aco nem os de Sidom, nem os de Alabe, Aczibe, Helba, Afeque e Reobe.",
+   "texto": "Aser não expulsou os moradores de Aco nem os de Sidom, Alabe, Aczibe, Helba, Afeque e Reobe.",
    "notas": [],
    "referencias": []
   },
@@ -246,7 +246,7 @@
   {
    "capitulo": 1,
    "versiculo": 33,
-   "texto": "Naftali não expulsou os moradores de Bete-Semes nem os de Bete-Anate e ficou morando no meio dos cananeus que habitavam aquela terra. Os moradores de Bete-Semes e de Bete-Anate foram submetidos por ele a trabalhos forçados.",
+   "texto": "Naftali não expulsou os moradores de Bete-Semes nem os de Bete-Anate e ficou morando no meio dos cananeus que habitavam aquela terra, mas submeteu a trabalhos forçados os moradores dessas duas cidades.",
    "notas": [],
    "referencias": []
   },
@@ -283,14 +283,14 @@
   {
    "capitulo": 2,
    "versiculo": 2,
-   "texto": "Quanto a vocês, não façam aliança com os moradores desta terra. Derrubem os altares deles’. Mas vocês não obedeceram à minha voz. O que foi que vocês fizeram?",
+   "texto": "Quanto a vocês, não façam aliança com os moradores desta terra e derrubem os altares deles’. Mas vocês não obedeceram à minha voz. O que foi que vocês fizeram?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 3,
-   "texto": "E eu também disse: ‘Não expulsarei esses povos da frente de vocês. Eles serão espinhos no lado de vocês, e os deuses deles serão uma armadilha para vocês’”.",
+   "texto": "E eu também disse: ‘Não expulsarei esses povos da frente de vocês. Eles serão espinhos no seu lado, e os deuses deles serão uma armadilha para vocês’”.",
    "notas": [
     "Ou: Por isso, agora digo:",
     "O hebraico traz só serão lados para vocês. A imagem completa está em Números 33:55."
@@ -323,7 +323,7 @@
   {
    "capitulo": 2,
    "versiculo": 7,
-   "texto": "O povo serviu ao SENHOR durante toda a vida de Josué e durante toda a vida dos anciãos que viveram mais do que Josué e que tinham visto toda a grande obra que o SENHOR fez por Israel.",
+   "texto": "O povo serviu ao SENHOR durante toda a vida de Josué e dos anciãos que viveram mais do que ele e que tinham visto toda a grande obra que o SENHOR fez por Israel.",
    "notas": [],
    "referencias": []
   },
@@ -362,7 +362,7 @@
   {
    "capitulo": 2,
    "versiculo": 12,
-   "texto": "Abandonaram o SENHOR, o Deus dos seus antepassados, que os tinha tirado da terra do Egito. Seguiram outros deuses, os deuses dos povos ao redor, se curvaram diante deles e provocaram a ira do SENHOR.",
+   "texto": "Abandonaram o SENHOR, o Deus dos seus antepassados, que os tinha tirado da terra do Egito. Seguiram outros deuses, os dos povos ao redor, curvaram-se diante deles e provocaram a ira do SENHOR.",
    "notas": [],
    "referencias": []
   },
@@ -378,14 +378,14 @@
   {
    "capitulo": 2,
    "versiculo": 14,
-   "texto": "A ira do SENHOR se acendeu contra Israel. Ele os entregou nas mãos de saqueadores, que os saquearam, e os vendeu nas mãos dos inimigos ao redor. E eles não conseguiram mais resistir aos inimigos.",
+   "texto": "A ira do SENHOR se acendeu contra Israel. Ele os entregou nas mãos de saqueadores, que os saquearam, e os vendeu nas mãos dos inimigos ao redor, a quem eles não conseguiram mais resistir.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 15,
-   "texto": "Sempre que saíam para a guerra, a mão do SENHOR estava contra eles, para o mal, como o SENHOR tinha dito e como o SENHOR lhes tinha jurado. E ficaram muito aflitos.",
+   "texto": "Sempre que saíam para a guerra, a mão do SENHOR estava contra eles, para o mal, como ele tinha dito e lhes tinha jurado. E ficaram muito aflitos.",
    "notas": [],
    "referencias": []
   },
@@ -408,7 +408,7 @@
   {
    "capitulo": 2,
    "versiculo": 18,
-   "texto": "Quando o SENHOR lhes levantava juízes, o SENHOR estava com o juiz e os salvava das mãos dos inimigos enquanto o juiz vivia. Porque o SENHOR se compadecia ao ouvir os gemidos deles, por causa dos que os oprimiam e maltratavam.",
+   "texto": "Quando o SENHOR lhes levantava juízes, estava com o juiz e os salvava das mãos dos inimigos enquanto ele vivia, porque o SENHOR se compadecia ao ouvir os gemidos deles, por causa dos que os oprimiam e maltratavam.",
    "notas": [
     "O verbo também quer dizer voltar atrás, arrepender-se."
    ],
@@ -417,7 +417,7 @@
   {
    "capitulo": 2,
    "versiculo": 19,
-   "texto": "Mas, quando o juiz morria, eles voltavam a se corromper, mais do que os seus antepassados, seguindo outros deuses, servindo a eles e se curvando diante deles. Não deixavam nenhuma das suas práticas nem o seu caminho teimoso.",
+   "texto": "Mas, quando o juiz morria, eles voltavam a se corromper, mais do que os seus antepassados. Seguiam outros deuses, serviam a eles e se curvavam diante deles, e não deixavam nenhuma das suas práticas nem o seu caminho teimoso.",
    "notas": [],
    "referencias": []
   },
@@ -438,7 +438,7 @@
   {
    "capitulo": 2,
    "versiculo": 22,
-   "texto": "Era para, por meio delas, pôr Israel à prova e ver se eles guardariam ou não o caminho do SENHOR e andariam nele, como os seus antepassados o guardaram.",
+   "texto": "Era para pôr Israel à prova por meio delas e ver se eles guardariam ou não o caminho do SENHOR e andariam nele, como fizeram os seus antepassados.",
    "notas": [],
    "referencias": []
   },
@@ -452,7 +452,7 @@
   {
    "capitulo": 3,
    "versiculo": 1,
-   "texto": "Estas são as nações que o SENHOR deixou ficar para, por meio delas, pôr à prova Israel, todos os que não tinham conhecido nenhuma das guerras de Canaã.",
+   "texto": "São estas as nações que o SENHOR deixou ficar para, por meio delas, pôr à prova todos os israelitas que não tinham conhecido nenhuma das guerras de Canaã.",
    "notas": [],
    "referencias": []
   },
@@ -487,14 +487,14 @@
   {
    "capitulo": 3,
    "versiculo": 6,
-   "texto": "Casaram-se com as filhas deles, deram as próprias filhas aos filhos deles e serviram aos deuses deles.",
+   "texto": "Casaram-se com as filhas desses povos, deram as próprias filhas aos filhos deles e serviram aos deuses deles.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 7,
-   "texto": "Os israelitas fizeram o que era mau aos olhos do SENHOR. Eles se esqueceram do SENHOR, seu Deus, e serviram aos baalins e às Aserás.",
+   "texto": "Os israelitas fizeram o que era mau aos olhos do SENHOR. Esqueceram o SENHOR, seu Deus, e serviram aos baalins e às Aserás.",
    "notas": [
     "Aserá era uma deusa cananeia, representada por um poste de madeira junto ao altar."
    ],
@@ -503,7 +503,7 @@
   {
    "capitulo": 3,
    "versiculo": 8,
-   "texto": "A ira do SENHOR se acendeu contra Israel, e ele os vendeu nas mãos de Cusã-Risataim, rei de Arã-Naaraim. Os israelitas serviram a Cusã-Risataim oito anos.",
+   "texto": "A ira do SENHOR se acendeu contra Israel, e ele os vendeu nas mãos de Cusã-Risataim, rei de Arã-Naaraim, a quem os israelitas serviram por oito anos.",
    "notas": [
     "O nome soa em hebraico como “Cusã da dupla maldade”.",
     "Região no norte da Mesopotâmia, entre os rios."
@@ -513,14 +513,14 @@
   {
    "capitulo": 3,
    "versiculo": 9,
-   "texto": "Os israelitas clamaram ao SENHOR, e o SENHOR levantou para os israelitas um salvador, que os salvou: Otniel, filho de Quenaz, irmão mais novo de Calebe.",
+   "texto": "Os israelitas clamaram ao SENHOR, e ele lhes levantou um salvador, que os salvou. Foi Otniel, filho de Quenaz, irmão mais novo de Calebe.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 10,
-   "texto": "O Espírito do SENHOR veio sobre ele, e ele julgou Israel e saiu para a guerra. O SENHOR entregou nas mãos dele Cusã-Risataim, rei de Arã, e a mão de Otniel prevaleceu sobre Cusã-Risataim.",
+   "texto": "O Espírito do SENHOR veio sobre Otniel, e ele julgou Israel e saiu para a guerra. O SENHOR entregou nas mãos dele Cusã-Risataim, rei de Arã, e a mão de Otniel prevaleceu sobre o rei.",
    "notas": [],
    "referencias": []
   },
@@ -534,14 +534,14 @@
   {
    "capitulo": 3,
    "versiculo": 12,
-   "texto": "Os israelitas voltaram a fazer o que era mau aos olhos do SENHOR. O SENHOR fortaleceu Eglom, rei de Moabe, contra Israel, porque tinham feito o que era mau aos olhos do SENHOR.",
+   "texto": "Os israelitas voltaram a fazer o que era mau aos olhos do SENHOR, e ele fortaleceu Eglom, rei de Moabe, contra Israel, porque tinham feito o que era mau aos olhos do SENHOR.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 13,
-   "texto": "Eglom reuniu consigo os amonitas e os amalequitas, atacou e derrotou Israel, e eles tomaram posse da Cidade das Palmeiras.",
+   "texto": "Eglom se aliou aos amonitas e aos amalequitas, atacou e derrotou Israel, e eles tomaram posse da Cidade das Palmeiras.",
    "notas": [],
    "referencias": []
   },
@@ -555,7 +555,7 @@
   {
    "capitulo": 3,
    "versiculo": 15,
-   "texto": "Os israelitas clamaram ao SENHOR, e o SENHOR lhes levantou um salvador: Eúde, filho de Gera, benjamita, um homem canhoto. Pelas mãos dele, os israelitas enviaram o tributo a Eglom, rei de Moabe.",
+   "texto": "Os israelitas clamaram ao SENHOR, e ele lhes levantou um salvador, Eúde, filho de Gera, um benjamita canhoto. Pelas mãos dele, enviaram o tributo a Eglom, rei de Moabe.",
    "notas": [
     "Hebr.: impedido da mão direita. Benjamim quer dizer “filho da mão direita”."
    ],
@@ -564,7 +564,7 @@
   {
    "capitulo": 3,
    "versiculo": 16,
-   "texto": "Eúde fez para si uma espada de dois gumes, de um gomed de comprimento, e a prendeu debaixo da roupa, na coxa direita.",
+   "texto": "Eúde fez uma espada de dois gumes, de um gomed de comprimento, e a prendeu debaixo da roupa, na coxa direita.",
    "notas": [
     "Medida que só aparece aqui, talvez uns 40 centímetros."
    ],
@@ -580,35 +580,35 @@
   {
    "capitulo": 3,
    "versiculo": 18,
-   "texto": "Quando acabou de entregar o tributo, mandou embora os homens que o tinham carregado,",
+   "texto": "Depois de entregar o tributo, Eúde mandou embora os homens que o tinham carregado,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 19,
-   "texto": "mas ele mesmo, junto às imagens esculpidas que ficam perto de Gilgal, deu meia-volta. E disse: “Tenho uma palavra secreta para o senhor, ó rei”. O rei disse: “Silêncio!”. E todos os que estavam de pé ao seu lado saíram.",
+   "texto": "mas ele mesmo, junto às imagens esculpidas que ficam perto de Gilgal, deu meia-volta e disse: “Ó rei, tenho uma palavra secreta para o senhor”. “Silêncio!”, disse o rei. E todos os que estavam de pé ao seu lado saíram.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 20,
-   "texto": "Eúde se aproximou dele. O rei estava sentado na sala fresca do andar de cima, que era só dele. Eúde disse: “Tenho uma palavra de Deus para o senhor”. E o rei se levantou do trono.",
+   "texto": "Eúde se aproximou do rei, que estava sentado na sala fresca do andar de cima, só dele, e disse: “Tenho uma palavra de Deus para o senhor”. E o rei se levantou do trono.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 21,
-   "texto": "Eúde estendeu a mão esquerda, pegou a espada da coxa direita e a cravou na barriga dele.",
+   "texto": "Eúde estendeu a mão esquerda, pegou a espada que trazia na coxa direita e a cravou na barriga dele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 22,
-   "texto": "Até o cabo entrou atrás da lâmina, e a gordura se fechou sobre a lâmina, porque Eúde não tirou a espada da barriga dele. E as fezes saíram.",
+   "texto": "Até o cabo entrou atrás da lâmina, e a gordura se fechou sobre ela, porque Eúde não tirou a espada da barriga do rei. E as fezes saíram.",
    "notas": [
     "Hebraico incerto. Outros entendem que a espada saiu do outro lado ou que Eúde saiu por uma abertura."
    ],
@@ -626,7 +626,7 @@
   {
    "capitulo": 3,
    "versiculo": 24,
-   "texto": "Depois que ele saiu, os servos do rei vieram e viram que as portas da sala estavam trancadas. Disseram: “Com certeza ele está cobrindo os pés no quarto fresco”.",
+   "texto": "Depois que ele saiu, os servos do rei vieram e viram que as portas da sala estavam trancadas. “Com certeza ele está cobrindo os pés no quarto fresco”, disseram.",
    "notas": [
     "Modo discreto de dizer “fazendo as necessidades”."
    ],
@@ -635,49 +635,49 @@
   {
    "capitulo": 3,
    "versiculo": 25,
-   "texto": "Esperaram até ficar sem jeito, mas ele não abria as portas da sala. Então pegaram a chave e abriram, e lá estava o seu senhor, caído no chão, morto.",
+   "texto": "Esperaram até ficar sem jeito, mas ele não abria as portas da sala. Então pegaram a chave e abriram. Lá estava o seu senhor, caído no chão, morto.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 26,
-   "texto": "Enquanto eles esperavam, Eúde escapou. Passou pelas imagens esculpidas e escapou para Seirá.",
+   "texto": "Enquanto eles esperavam, Eúde escapou. Passou pelas imagens esculpidas e fugiu para Seirá.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 27,
-   "texto": "Quando chegou, tocou a trombeta na região montanhosa de Efraim. Os israelitas desceram dos montes com ele, e ele ia à frente.",
+   "texto": "Ao chegar, tocou a trombeta na região montanhosa de Efraim. Os israelitas desceram dos montes com ele, que ia à frente.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 28,
-   "texto": "Ele lhes disse: “Sigam-me, porque o SENHOR entregou os inimigos de vocês, os moabitas, nas mãos de vocês”. Eles desceram atrás dele, tomaram de Moabe os vaus do Jordão e não deixaram ninguém passar.",
+   "texto": "“Sigam-me”, disse ele, “porque o SENHOR entregou os moabitas, seus inimigos, nas mãos de vocês”. Eles desceram atrás dele, tomaram de Moabe os vaus do Jordão e não deixaram ninguém passar.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 29,
-   "texto": "Naquela ocasião, mataram uns dez mil moabitas, todos robustos, todos guerreiros valentes. Não escapou ninguém.",
+   "texto": "Naquela ocasião, mataram uns dez mil moabitas, todos robustos, todos guerreiros valentes, e não escapou ninguém.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 30,
-   "texto": "Naquele dia, Moabe foi subjugado debaixo da mão de Israel. E a terra teve paz por oitenta anos.",
+   "texto": "Naquele dia, Moabe foi subjugado pela mão de Israel. E a terra teve paz por oitenta anos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 31,
-   "texto": "Depois de Eúde veio Sangar, filho de Anate. Ele matou seiscentos filisteus com uma aguilhada de bois. Também ele salvou Israel.",
+   "texto": "Depois de Eúde veio Sangar, filho de Anate. Com uma aguilhada de bois, ele matou seiscentos filisteus. Também ele salvou Israel.",
    "notas": [
     "Vara comprida com ponta de ferro, usada para tocar os bois."
    ],
@@ -700,7 +700,7 @@
   {
    "capitulo": 4,
    "versiculo": 3,
-   "texto": "Os israelitas clamaram ao SENHOR, porque Jabim tinha novecentos carros de guerra de ferro e, por vinte anos, oprimiu duramente os israelitas.",
+   "texto": "Os israelitas clamaram ao SENHOR, porque Jabim tinha novecentos carros de guerra de ferro e havia vinte anos que os oprimia duramente.",
    "notas": [],
    "referencias": []
   },
@@ -735,28 +735,28 @@
   {
    "capitulo": 4,
    "versiculo": 8,
-   "texto": "Baraque lhe disse: “Se você for comigo, eu vou. Mas, se não for comigo, eu não vou”.",
+   "texto": "Baraque respondeu: “Se você for comigo, eu vou. Se não for, eu não vou”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 9,
-   "texto": "Ela respondeu: “Eu vou com você, sim. Mas a honra não será sua nesse caminho que você vai seguir, porque é nas mãos de uma mulher que o SENHOR venderá Sísera”. Débora se levantou e foi com Baraque a Quedes.",
+   "texto": "“Eu vou com você, sim”, disse ela. “Mas a honra não será sua nesse caminho que você vai seguir, porque é nas mãos de uma mulher que o SENHOR venderá Sísera”. Então Débora se levantou e foi com Baraque a Quedes.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 10,
-   "texto": "Baraque convocou Zebulom e Naftali em Quedes. Dez mil homens subiram atrás dele, e Débora subiu com ele.",
+   "texto": "Baraque convocou Zebulom e Naftali em Quedes, e dez mil homens subiram atrás dele. Débora também subiu com ele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 11,
-   "texto": "Héber, o queneu, tinha se separado dos outros queneus, os descendentes de Hobabe, sogro de Moisés. Ele armou a sua tenda junto ao carvalho de Zaananim, perto de Quedes.",
+   "texto": "Héber, o queneu, tinha se separado dos outros queneus, os descendentes de Hobabe, sogro de Moisés, e armado a sua tenda junto ao carvalho de Zaananim, perto de Quedes.",
    "notas": [
     "Ou: cunhado"
    ],
@@ -765,77 +765,77 @@
   {
    "capitulo": 4,
    "versiculo": 12,
-   "texto": "Contaram a Sísera que Baraque, filho de Abinoão, tinha subido ao monte Tabor.",
+   "texto": "Quando contaram a Sísera que Baraque, filho de Abinoão, tinha subido ao monte Tabor,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 13,
-   "texto": "E Sísera convocou todos os seus carros de guerra, novecentos carros de ferro, e toda a gente que estava com ele, de Harosete-Hagoim para o ribeiro Quisom.",
+   "texto": "ele convocou todos os seus carros de guerra, novecentos carros de ferro, e toda a gente que estava com ele, de Harosete-Hagoim até o ribeiro Quisom.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 14,
-   "texto": "Débora disse a Baraque: “Levante-se, porque este é o dia em que o SENHOR entregou Sísera nas suas mãos! O SENHOR não saiu à sua frente?”. Baraque desceu do monte Tabor, e dez mil homens atrás dele.",
+   "texto": "Débora disse a Baraque: “Levante-se, porque este é o dia em que o SENHOR entregou Sísera nas suas mãos! O SENHOR não saiu à sua frente?” E Baraque desceu do monte Tabor com dez mil homens atrás dele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 15,
-   "texto": "O SENHOR pôs em confusão Sísera, com todos os carros de guerra e todo o exército, ao fio da espada, diante de Baraque. Sísera desceu do seu carro e fugiu a pé.",
+   "texto": "Diante de Baraque, o SENHOR pôs Sísera em confusão, com todos os seus carros de guerra e todo o seu exército, ao fio da espada. Sísera desceu do carro e fugiu a pé.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 16,
-   "texto": "Baraque perseguiu os carros e o exército até Harosete-Hagoim. Todo o exército de Sísera caiu ao fio da espada. Não sobrou nem um.",
+   "texto": "Baraque perseguiu os carros e o exército até Harosete-Hagoim. Todo o exército de Sísera caiu ao fio da espada, e não sobrou nem um homem.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 17,
-   "texto": "Sísera fugiu a pé para a tenda de Jael, mulher de Héber, o queneu, porque havia paz entre Jabim, rei de Hazor, e a casa de Héber, o queneu.",
+   "texto": "Sísera fugiu a pé para a tenda de Jael, mulher de Héber, o queneu, porque havia paz entre Jabim, rei de Hazor, e a casa de Héber.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 18,
-   "texto": "Jael saiu ao encontro de Sísera e lhe disse: “Entre, meu senhor, entre aqui. Não tenha medo”. Ele entrou na tenda, e ela o cobriu com uma manta.",
+   "texto": "Jael saiu ao encontro dele e disse: “Entre, meu senhor, entre aqui. Não tenha medo”. Ele entrou na tenda, e ela o cobriu com uma manta.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 19,
-   "texto": "Ele lhe disse: “Por favor, dê-me um pouco de água, porque estou com sede”. Ela abriu o odre do leite, lhe deu de beber e o cobriu de novo.",
+   "texto": "“Por favor, dê-me um pouco de água, porque estou com sede”, pediu ele. Ela abriu o odre do leite, deu-lhe de beber e o cobriu de novo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 20,
-   "texto": "Ele lhe disse: “Fique na entrada da tenda. Se alguém vier e lhe perguntar: ‘Há algum homem aqui?’, diga que não”.",
+   "texto": "Ele disse ainda: “Fique na entrada da tenda. Se alguém vier e lhe perguntar: ‘Há algum homem aqui?’, diga que não”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 21,
-   "texto": "Mas Jael, mulher de Héber, pegou uma estaca da tenda e um martelo e se aproximou dele em silêncio. Cravou na têmpora dele a estaca, que entrou no chão. Ele dormia um sono profundo, exausto, e morreu.",
+   "texto": "Mas Jael, mulher de Héber, pegou uma estaca da tenda e um martelo e, enquanto ele dormia um sono profundo, exausto, se aproximou em silêncio e lhe cravou na têmpora a estaca, que entrou no chão. E ele morreu.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 22,
-   "texto": "Baraque vinha perseguindo Sísera. Jael saiu ao encontro dele e lhe disse: “Venha, vou mostrar a você o homem que está procurando”. Ele entrou na tenda dela, e lá estava Sísera, caído, morto, com a estaca na têmpora.",
+   "texto": "Jael saiu ao encontro de Baraque, que vinha perseguindo Sísera, e disse: “Venha, vou lhe mostrar o homem que você está procurando”. Ele entrou na tenda, e lá estava Sísera, caído, morto, com a estaca na têmpora.",
    "notas": [],
    "referencias": []
   },
@@ -849,7 +849,7 @@
   {
    "capitulo": 4,
    "versiculo": 24,
-   "texto": "E a mão dos israelitas pesou cada vez mais sobre Jabim, rei de Canaã, até que eliminaram Jabim, rei de Canaã.",
+   "texto": "E a mão dos israelitas pesou cada vez mais sobre ele, até que eliminaram Jabim, rei de Canaã.",
    "notas": [],
    "referencias": []
   },
@@ -1050,7 +1050,7 @@
   {
    "capitulo": 5,
    "versiculo": 26,
-   "texto": "Estendeu a mão para a estaca, a direita para o martelo dos trabalhadores. Martelou Sísera, esmagou a cabeça dele, partiu e atravessou a têmpora dele.",
+   "texto": "Estendeu a mão para a estaca, a direita para o martelo dos trabalhadores. Martelou Sísera, esmagou-lhe a cabeça, partiu e atravessou a sua têmpora.",
    "notas": [],
    "referencias": []
   },
@@ -1095,14 +1095,14 @@
   {
    "capitulo": 6,
    "versiculo": 1,
-   "texto": "Os israelitas fizeram o que era mau aos olhos do SENHOR, e o SENHOR os entregou nas mãos de Midiã por sete anos.",
+   "texto": "Os israelitas fizeram o que era mau aos olhos do SENHOR, e ele os entregou nas mãos de Midiã por sete anos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 2,
-   "texto": "A mão de Midiã prevaleceu sobre Israel. Por causa de Midiã, os israelitas fizeram para si os esconderijos que há nos montes, as cavernas e as fortalezas.",
+   "texto": "A mão de Midiã prevaleceu sobre Israel, e foi por causa dos midianitas que os israelitas fizeram os esconderijos que há nos montes, as cavernas e as fortalezas.",
    "notas": [],
    "referencias": []
   },
@@ -1116,14 +1116,14 @@
   {
    "capitulo": 6,
    "versiculo": 4,
-   "texto": "Acampavam contra os israelitas, destruíam a produção da terra até perto de Gaza e não deixavam em Israel nada para comer, nem ovelhas, nem bois, nem jumentos.",
+   "texto": "Acampavam contra os israelitas, destruíam a produção da terra até perto de Gaza e não deixavam em Israel nada para comer, nem ovelhas, nem bois, nem jumentos,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 5,
-   "texto": "Porque subiam com o seu gado e as suas tendas e chegavam numerosos como gafanhotos. Eles e os seus camelos não tinham conta, e entravam na terra para destruí-la.",
+   "texto": "porque subiam com o seu gado e as suas tendas e chegavam numerosos como gafanhotos. Eles e os seus camelos não tinham conta, e entravam na terra para destruí-la.",
    "notas": [],
    "referencias": []
   },
@@ -1151,21 +1151,21 @@
   {
    "capitulo": 6,
    "versiculo": 9,
-   "texto": "Eu os livrei das mãos dos egípcios e das mãos de todos os que os oprimiam. Expulsei esses povos da frente de vocês e dei a vocês a terra deles.",
+   "texto": "Eu os livrei das mãos dos egípcios e de todos os que os oprimiam. Expulsei esses povos da frente de vocês e lhes dei a terra deles.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 10,
-   "texto": "E eu lhes disse: Eu sou o SENHOR, o Deus de vocês. Não temam os deuses dos amorreus, em cuja terra vocês moram. Mas vocês não obedeceram à minha voz’”.",
+   "texto": "E lhes disse: Eu sou o SENHOR, o Deus de vocês. Não temam os deuses dos amorreus, em cuja terra vocês moram. Mas vocês não obedeceram à minha voz’”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 11,
-   "texto": "O anjo do SENHOR veio e se sentou debaixo do terebinto que havia em Ofra e que pertencia a Joás, o abiezrita. Gideão, filho de Joás, estava malhando trigo no lagar, para escondê-lo de Midiã.",
+   "texto": "O anjo do SENHOR veio e se sentou debaixo do terebinto de Ofra, que pertencia a Joás, o abiezrita. Gideão, filho de Joás, estava malhando trigo no lagar, para escondê-lo de Midiã.",
    "notas": [
     "Tanque onde se pisavam uvas. O trigo era malhado em lugar aberto, à vista de todos."
    ],
@@ -1174,21 +1174,21 @@
   {
    "capitulo": 6,
    "versiculo": 12,
-   "texto": "O anjo do SENHOR lhe apareceu e disse: “O SENHOR está com você, guerreiro valente!”.",
+   "texto": "O anjo do SENHOR lhe apareceu e disse: “O SENHOR está com você, guerreiro valente!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 13,
-   "texto": "Gideão lhe disse: “Perdão, meu senhor, mas, se o SENHOR está conosco, por que nos aconteceu tudo isto? Onde estão todas as suas maravilhas, que os nossos antepassados nos contaram? Eles diziam: ‘Não foi o SENHOR que nos fez subir do Egito?’ Mas agora o SENHOR nos abandonou e nos entregou nas mãos de Midiã”.",
+   "texto": "“Perdão, meu senhor”, disse Gideão, “mas, se o SENHOR está conosco, por que nos aconteceu tudo isto? Onde estão todas as maravilhas dele, que os nossos antepassados nos contaram, dizendo: ‘Não foi o SENHOR que nos fez subir do Egito?’ Mas agora o SENHOR nos abandonou e nos entregou nas mãos de Midiã”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 14,
-   "texto": "O SENHOR se voltou para ele e disse: “Vá com essa força que você tem e salve Israel das mãos de Midiã. Não sou eu que envio você?”.",
+   "texto": "O SENHOR se voltou para ele e disse: “Vá com essa força que você tem e salve Israel das mãos de Midiã. Não sou eu que envio você?”",
    "notas": [],
    "referencias": []
   },
@@ -1204,7 +1204,7 @@
   {
    "capitulo": 6,
    "versiculo": 16,
-   "texto": "O SENHOR lhe disse: “Eu estarei com você, e você derrotará os midianitas como se fossem um só homem”.",
+   "texto": "“Eu estarei com você”, disse o SENHOR, “e você derrotará os midianitas como se fossem um só homem”.",
    "notas": [],
    "referencias": []
   },
@@ -1218,14 +1218,14 @@
   {
    "capitulo": 6,
    "versiculo": 18,
-   "texto": "Por favor, não saia daqui até eu voltar, trazer a minha oferta e pô-la diante do senhor”. Ele respondeu: “Ficarei aqui até você voltar”.",
+   "texto": "Peço que não saia daqui até eu voltar com a minha oferta e colocá-la diante do senhor”. “Ficarei aqui até você voltar”, respondeu ele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 19,
-   "texto": "Gideão entrou, preparou um cabrito e fez pães sem fermento com um efa de farinha. Pôs a carne num cesto e o caldo numa panela, levou-os para ele, debaixo do terebinto, e os ofereceu.",
+   "texto": "Gideão entrou, preparou um cabrito e fez pães sem fermento com um efa de farinha. Pôs a carne num cesto e o caldo numa panela, levou-os até ele, debaixo do terebinto, e lhe ofereceu tudo.",
    "notas": [
     "Cerca de 22 litros."
    ],
@@ -1234,28 +1234,28 @@
   {
    "capitulo": 6,
    "versiculo": 20,
-   "texto": "O anjo de Deus lhe disse: “Pegue a carne e os pães sem fermento, ponha-os sobre esta rocha e derrame o caldo”. E ele fez assim.",
+   "texto": "O anjo de Deus lhe disse: “Pegue a carne e os pães sem fermento, ponha-os sobre esta rocha e derrame o caldo”. Gideão fez assim.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 21,
-   "texto": "O anjo do SENHOR estendeu a ponta do cajado que tinha na mão e tocou na carne e nos pães sem fermento. Subiu fogo da rocha e devorou a carne e os pães sem fermento, e o anjo do SENHOR desapareceu da vista dele.",
+   "texto": "O anjo do SENHOR estendeu a ponta do cajado que tinha na mão e tocou na carne e nos pães sem fermento. Subiu fogo da rocha e devorou a carne e os pães, e o anjo do SENHOR desapareceu da vista de Gideão.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 22,
-   "texto": "Então Gideão viu que era o anjo do SENHOR e disse: “Ai, Soberano SENHOR! Pois eu vi o anjo do SENHOR face a face!”.",
+   "texto": "Gideão viu então que era o anjo do SENHOR e disse: “Ai, Soberano SENHOR! Eu vi o anjo do SENHOR face a face!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 23,
-   "texto": "O SENHOR lhe disse: “Que a paz esteja com você! Não tenha medo. Você não vai morrer”.",
+   "texto": "“Que a paz esteja com você!”, disse o SENHOR. “Não tenha medo. Você não vai morrer”.",
    "notas": [],
    "referencias": []
   },
@@ -1288,28 +1288,28 @@
   {
    "capitulo": 6,
    "versiculo": 27,
-   "texto": "Gideão levou dez dos seus servos e fez como o SENHOR lhe tinha dito. Mas, como tinha medo da família do pai e dos homens da cidade, não fez isso de dia; fez de noite.",
+   "texto": "Gideão levou dez dos seus servos e fez como o SENHOR lhe tinha dito. Mas, como tinha medo da família do pai e dos homens da cidade, fez isso de noite, e não de dia.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 28,
-   "texto": "De manhã cedo, quando os homens da cidade se levantaram, viram o altar de Baal derrubado, o poste de Aserá ao lado dele cortado e o segundo novilho oferecido sobre o altar que tinha sido construído.",
+   "texto": "De manhã cedo, quando os homens da cidade se levantaram, viram que o altar de Baal estava derrubado, que o poste de Aserá ao lado dele estava cortado e que o segundo novilho tinha sido oferecido sobre o altar construído ali.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 29,
-   "texto": "Disseram uns aos outros: “Quem fez isto?”. Investigaram, procuraram saber e disseram: “Foi Gideão, filho de Joás, que fez isto”.",
+   "texto": "“Quem fez isto?”, perguntaram uns aos outros. Investigaram, procuraram saber e disseram: “Foi Gideão, filho de Joás”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 30,
-   "texto": "Os homens da cidade disseram a Joás: “Traga o seu filho para fora. Ele tem de morrer, porque derrubou o altar de Baal e porque cortou o poste de Aserá ao lado dele”.",
+   "texto": "Então disseram a Joás: “Traga o seu filho para fora. Ele tem de morrer, porque derrubou o altar de Baal e cortou o poste de Aserá ao lado dele”.",
    "notas": [],
    "referencias": []
   },
@@ -1346,7 +1346,7 @@
   {
    "capitulo": 6,
    "versiculo": 35,
-   "texto": "Enviou mensageiros por todo o Manassés, que também foi convocado para segui-lo. Enviou mensageiros a Aser, a Zebulom e a Naftali, e eles subiram ao encontro dos outros.",
+   "texto": "Enviou mensageiros por todo o Manassés, que também foi convocado para segui-lo, e outros a Aser, a Zebulom e a Naftali, que subiram ao encontro dos demais.",
    "notas": [],
    "referencias": []
   },
@@ -1360,21 +1360,21 @@
   {
    "capitulo": 6,
    "versiculo": 37,
-   "texto": "vê: vou pôr na eira a lã tosquiada de uma ovelha. Se houver orvalho só na lã, e todo o chão estiver seco, saberei que vais salvar Israel pela minha mão, como disseste”.",
+   "texto": "vê, vou pôr na eira a lã tosquiada de uma ovelha. Se houver orvalho só na lã, e todo o chão estiver seco, saberei que vais salvar Israel pela minha mão, como disseste”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 38,
-   "texto": "E assim foi. No dia seguinte, ele se levantou cedo, torceu a lã e espremeu dela o orvalho, uma tigela cheia de água.",
+   "texto": "E assim foi. No dia seguinte, Gideão se levantou cedo, torceu a lã e espremeu dela o orvalho, uma tigela cheia de água.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 39,
-   "texto": "Gideão disse a Deus: “Não se acenda contra mim a tua ira, se eu falar só mais esta vez. Deixa-me fazer só mais uma prova com a lã. Que só a lã fique seca, e que haja orvalho em todo o chão”.",
+   "texto": "Gideão disse ainda a Deus: “Não se acenda contra mim a tua ira, se eu falar só mais esta vez. Deixa-me fazer só mais uma prova com a lã. Que só ela fique seca, e que haja orvalho em todo o chão”.",
    "notas": [],
    "referencias": []
   },
@@ -1397,14 +1397,14 @@
   {
    "capitulo": 7,
    "versiculo": 2,
-   "texto": "O SENHOR disse a Gideão: “O povo que está com você é numeroso demais para que eu entregue Midiã nas mãos dele. Que Israel não se glorie contra mim, dizendo: ‘Foi a minha mão que me salvou’.",
+   "texto": "O SENHOR disse a Gideão: “O povo que está com você é numeroso demais para que eu entregue Midiã nas mãos dele. Israel poderia se gloriar contra mim, dizendo: ‘Foi a minha mão que me salvou’.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 3,
-   "texto": "Agora, pois, proclame ao povo: ‘Quem está com medo e tremendo volte e deixe o monte Gileade’”. Voltaram vinte e dois mil homens, e ficaram dez mil.",
+   "texto": "Agora, pois, proclame ao povo: ‘Quem está com medo e tremendo volte e deixe o monte Gileade’”. Vinte e dois mil homens voltaram, e ficaram dez mil.",
    "notas": [
     "O sentido de “deixe” é incerto. O monte Gileade conhecido fica do outro lado do Jordão."
    ],
@@ -1413,14 +1413,14 @@
   {
    "capitulo": 7,
    "versiculo": 4,
-   "texto": "O SENHOR disse a Gideão: “O povo ainda é numeroso. Faça-os descer até a água, e ali farei a escolha para você. Aquele de quem eu disser: ‘Este irá com você’, esse irá com você. E todo aquele de quem eu disser: ‘Este não irá com você’, esse não irá”.",
+   "texto": "O SENHOR disse a Gideão: “O povo ainda é numeroso demais. Faça todos descerem até a água, e ali farei a escolha para você. Aquele de quem eu disser: ‘Este irá com você’, esse irá, e todo aquele de quem eu disser: ‘Este não irá com você’, esse não irá”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 5,
-   "texto": "Gideão fez o povo descer até a água, e o SENHOR lhe disse: “Ponha de um lado todo aquele que lamber a água com a língua, como faz o cachorro; e, do outro, todo aquele que se ajoelhar para beber”.",
+   "texto": "Gideão fez o povo descer até a água, e o SENHOR lhe disse: “Separe todos os que lamberem a água com a língua, como o cachorro lambe, de todos os que se ajoelharem para beber”.",
    "notas": [],
    "referencias": []
   },
@@ -1441,7 +1441,7 @@
   {
    "capitulo": 7,
    "versiculo": 8,
-   "texto": "Os trezentos ficaram com as provisões do povo e com as trombetas. Gideão mandou todos os outros israelitas embora, cada um para a sua tenda, e ficou com os trezentos homens. O acampamento de Midiã estava abaixo dele, no vale.",
+   "texto": "Os trezentos ficaram com as provisões do povo e com as trombetas. Gideão mandou todos os outros israelitas embora, cada um para a sua tenda, e ficou só com os trezentos homens. O acampamento de Midiã estava abaixo dele, no vale.",
    "notas": [],
    "referencias": []
   },
@@ -1462,21 +1462,21 @@
   {
    "capitulo": 7,
    "versiculo": 11,
-   "texto": "e escute o que eles dizem. Depois disso, as suas mãos se fortalecerão, e você descerá contra o acampamento”. Ele desceu com Purá, seu ajudante, até a ponta do acampamento, onde estavam os homens armados.",
+   "texto": "e escute o que eles dizem. Depois disso, as suas mãos ganharão força, e você descerá contra o acampamento”. Gideão desceu com Purá, seu ajudante, até a ponta do acampamento, onde estavam os homens armados.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 12,
-   "texto": "Os midianitas, os amalequitas e todos os povos do leste cobriam o vale, numerosos como gafanhotos. Os seus camelos não tinham conta, numerosos como a areia na beira do mar.",
+   "texto": "Os midianitas, os amalequitas e todos os povos do leste cobriam o vale, numerosos como gafanhotos, e os seus camelos não tinham conta, tantos como a areia na beira do mar.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 13,
-   "texto": "Quando Gideão chegou, um homem contava um sonho ao companheiro: “Tive um sonho. Um pão de cevada vinha rolando pelo acampamento de Midiã. Chegou até a tenda e bateu nela, e a tenda caiu. Virou-a de cabeça para baixo, e a tenda ficou no chão”.",
+   "texto": "Quando Gideão chegou, um homem contava um sonho ao companheiro: “Tive um sonho. Rolando pelo acampamento de Midiã vinha um pão de cevada, que chegou até a tenda e bateu nela. A tenda caiu, ele a virou de cabeça para baixo, e ela ficou no chão”.",
    "notas": [],
    "referencias": []
   },
@@ -1490,28 +1490,28 @@
   {
    "capitulo": 7,
    "versiculo": 15,
-   "texto": "Quando Gideão ouviu a história do sonho e a sua interpretação, se curvou em adoração. Voltou ao acampamento de Israel e disse: “Levantem-se, porque o SENHOR entregou o acampamento de Midiã nas mãos de vocês!”.",
+   "texto": "Quando ouviu o sonho e a sua interpretação, Gideão se curvou em adoração. Voltou ao acampamento de Israel e disse: “Levantem-se, porque o SENHOR entregou o acampamento de Midiã nas mãos de vocês!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 16,
-   "texto": "Dividiu os trezentos homens em três grupos e pôs nas mãos de todos trombetas e jarros vazios, com tochas dentro dos jarros.",
+   "texto": "Dividiu os trezentos homens em três grupos e pôs nas mãos de todos trombetas e jarros vazios, com tochas dentro.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 17,
-   "texto": "Ele lhes disse: “Olhem para mim e façam o mesmo. Quando eu chegar à ponta do acampamento, façam o que eu fizer.",
+   "texto": "“Olhem para mim e façam o mesmo”, disse ele. “Quando eu chegar à ponta do acampamento, façam o que eu fizer.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 18,
-   "texto": "Quando eu e todos os que estão comigo tocarmos a trombeta, vocês também toquem as trombetas ao redor de todo o acampamento e digam: ‘Pelo SENHOR e por Gideão!’”.",
+   "texto": "Quando eu e todos os que estão comigo tocarmos a trombeta, toquem vocês também as suas ao redor de todo o acampamento e digam: ‘Pelo SENHOR e por Gideão!’”",
    "notas": [],
    "referencias": []
   },
@@ -1525,21 +1525,21 @@
   {
    "capitulo": 7,
    "versiculo": 20,
-   "texto": "Os três grupos tocaram as trombetas e despedaçaram os jarros. Com a mão esquerda seguravam as tochas, e com a direita, as trombetas que tocavam. E gritaram: “Espada pelo SENHOR e por Gideão!”.",
+   "texto": "Os três grupos tocaram as trombetas e despedaçaram os jarros. Com a mão esquerda seguravam as tochas, e com a direita, as trombetas que tocavam. E gritaram: “Espada pelo SENHOR e por Gideão!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 21,
-   "texto": "Cada um ficou no seu lugar ao redor do acampamento. E todo o acampamento correu, gritou e fugiu.",
+   "texto": "Cada um ficou no seu lugar ao redor do acampamento, e o acampamento inteiro correu, gritou e fugiu.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 22,
-   "texto": "Quando tocaram as trezentas trombetas, o SENHOR virou a espada de cada um contra o companheiro, em todo o acampamento. O exército fugiu até Bete-Sita, na direção de Zererá, até a divisa de Abel-Meolá, perto de Tabate.",
+   "texto": "Ao toque das trezentas trombetas, o SENHOR virou a espada de cada um contra o companheiro, em todo o acampamento. O exército fugiu até Bete-Sita, na direção de Zererá, até a divisa de Abel-Meolá, perto de Tabate.",
    "notas": [],
    "referencias": []
   },
@@ -1569,7 +1569,7 @@
   {
    "capitulo": 8,
    "versiculo": 1,
-   "texto": "Os homens de Efraim disseram a Gideão: “O que é isso que você fez conosco? Você não nos chamou quando foi lutar contra Midiã!”. E brigaram duramente com ele.",
+   "texto": "Os homens de Efraim disseram a Gideão: “O que é isso que você fez conosco? Você não nos chamou quando foi lutar contra Midiã!” E brigaram duramente com ele.",
    "notas": [],
    "referencias": []
   },
@@ -1585,28 +1585,28 @@
   {
    "capitulo": 8,
    "versiculo": 3,
-   "texto": "Foi nas mãos de vocês que Deus entregou os príncipes de Midiã, Orebe e Zeebe. O que eu pude fazer, em comparação com vocês?”. Quando ele disse isso, a irritação deles contra ele se acalmou.",
+   "texto": "Foi nas mãos de vocês que Deus entregou os príncipes de Midiã, Orebe e Zeebe. O que eu pude fazer, em comparação com vocês?” Quando ele disse isso, a irritação deles se acalmou.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 4,
-   "texto": "Gideão chegou ao Jordão e o atravessou, ele e os trezentos homens que estavam com ele, exaustos, mas ainda perseguindo o inimigo.",
+   "texto": "Gideão chegou ao Jordão e o atravessou com os seus trezentos homens, exaustos, mas ainda perseguindo o inimigo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 5,
-   "texto": "Ele disse aos homens de Sucote: “Por favor, deem alguns pães ao povo que me segue, porque eles estão exaustos, e eu estou perseguindo Zeba e Zalmuna, reis de Midiã”.",
+   "texto": "Ele disse aos homens de Sucote: “Por favor, deem alguns pães ao povo que me segue, porque todos estão exaustos, e eu estou perseguindo Zeba e Zalmuna, reis de Midiã”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 6,
-   "texto": "Mas os chefes de Sucote disseram: “Por acaso as mãos de Zeba e Zalmuna já estão nas suas, para darmos pão ao seu exército?”.",
+   "texto": "Mas os chefes de Sucote disseram: “Por acaso as mãos de Zeba e Zalmuna já estão nas suas, para darmos pão ao seu exército?”",
    "notas": [],
    "referencias": []
   },
@@ -1620,21 +1620,21 @@
   {
    "capitulo": 8,
    "versiculo": 8,
-   "texto": "Dali subiu a Peniel e disse a mesma coisa aos homens de lá. E os homens de Peniel lhe responderam como os homens de Sucote tinham respondido.",
+   "texto": "Dali subiu a Peniel e disse a mesma coisa aos homens de lá, que lhe responderam como os de Sucote.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 9,
-   "texto": "Ele disse também aos homens de Peniel: “Quando eu voltar em paz, vou derrubar esta torre”.",
+   "texto": "E disse também aos homens de Peniel: “Quando eu voltar em paz, vou derrubar esta torre”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 10,
-   "texto": "Zeba e Zalmuna estavam em Carcor com os seus exércitos, uns quinze mil homens, todos os que restavam de todo o exército dos povos do leste. Tinham caído cento e vinte mil homens armados de espada.",
+   "texto": "Zeba e Zalmuna estavam em Carcor com os seus exércitos, uns quinze mil homens. Era tudo o que restava do exército dos povos do leste, do qual tinham caído cento e vinte mil homens armados de espada.",
    "notas": [],
    "referencias": []
   },
@@ -1648,7 +1648,7 @@
   {
    "capitulo": 8,
    "versiculo": 12,
-   "texto": "Zeba e Zalmuna fugiram, mas ele os perseguiu, capturou os dois reis de Midiã, Zeba e Zalmuna, e pôs em pânico todo o exército.",
+   "texto": "Zeba e Zalmuna fugiram, mas ele os perseguiu, capturou os dois reis de Midiã e pôs em pânico todo o exército.",
    "notas": [],
    "referencias": []
   },
@@ -1662,21 +1662,21 @@
   {
    "capitulo": 8,
    "versiculo": 14,
-   "texto": "Capturou um rapaz de Sucote e o interrogou, e ele lhe escreveu os nomes dos chefes e dos anciãos de Sucote, setenta e sete homens.",
+   "texto": "Capturou um rapaz de Sucote e o interrogou, e o rapaz lhe escreveu os nomes dos chefes e dos anciãos da cidade, setenta e sete homens.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 15,
-   "texto": "Então Gideão chegou aos homens de Sucote e disse: “Aqui estão Zeba e Zalmuna. Foi por causa deles que vocês zombaram de mim: ‘Por acaso as mãos de Zeba e Zalmuna já estão nas suas, para darmos pão aos seus homens cansados?’”.",
+   "texto": "Então foi até os homens de Sucote e disse: “Aqui estão Zeba e Zalmuna, por causa de quem vocês zombaram de mim, dizendo: ‘Por acaso as mãos de Zeba e Zalmuna já estão nas suas, para darmos pão aos seus homens cansados?’”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 16,
-   "texto": "Pegou os anciãos da cidade, pegou espinhos do deserto e cardos, e com eles deu uma lição aos homens de Sucote.",
+   "texto": "Pegou os anciãos da cidade e, com espinhos do deserto e cardos, deu uma lição aos homens de Sucote.",
    "notas": [
     "Algumas traduções antigas trazem aqui o verbo “debulhar”, como no versículo 7."
    ],
@@ -1692,63 +1692,63 @@
   {
    "capitulo": 8,
    "versiculo": 18,
-   "texto": "Ele perguntou a Zeba e Zalmuna: “Onde estão os homens que vocês mataram no Tabor?”. Eles responderam: “Eram como você. Cada um parecia filho de rei”.",
+   "texto": "E perguntou a Zeba e Zalmuna: “Onde estão os homens que vocês mataram no Tabor?” “Eram como você”, responderam eles. “Cada um parecia filho de rei”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 19,
-   "texto": "Ele disse: “Eram meus irmãos, filhos de minha mãe. Tão certo como o SENHOR vive, se vocês os tivessem deixado viver, eu não mataria vocês”.",
+   "texto": "“Eram meus irmãos, filhos de minha mãe”, disse Gideão. “Tão certo como o SENHOR vive, se vocês os tivessem deixado viver, eu não mataria vocês”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 20,
-   "texto": "E disse a Jéter, seu filho mais velho: “Levante-se e mate-os!”. Mas o rapaz não puxou a espada. Estava com medo, porque ainda era um rapaz.",
+   "texto": "E disse a Jéter, seu filho mais velho: “Levante-se e mate-os!” Mas o rapaz não puxou a espada. Estava com medo, porque ainda era muito novo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 21,
-   "texto": "Zeba e Zalmuna disseram: “Levante-se você e nos ataque, porque a força é conforme o homem”. Gideão se levantou, matou Zeba e Zalmuna e pegou os enfeites em forma de lua que estavam no pescoço dos camelos deles.",
+   "texto": "Zeba e Zalmuna disseram: “Levante-se você e nos ataque, porque a força é conforme o homem”. Gideão se levantou, matou os dois e pegou os enfeites em forma de lua que estavam no pescoço dos camelos deles.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 22,
-   "texto": "Os israelitas disseram a Gideão: “Governe sobre nós, você, o seu filho e também o filho do seu filho, porque você nos salvou das mãos de Midiã”.",
+   "texto": "Os israelitas disseram a Gideão: “Governe sobre nós, você, o seu filho e também o seu neto, porque você nos salvou das mãos de Midiã”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 23,
-   "texto": "Gideão lhes respondeu: “Eu não governarei sobre vocês, nem meu filho governará sobre vocês. O SENHOR governará sobre vocês”.",
+   "texto": "Gideão respondeu: “Eu não governarei sobre vocês, nem meu filho governará sobre vocês. O SENHOR governará sobre vocês”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 24,
-   "texto": "E lhes disse: “Quero fazer um pedido: cada um me dê uma argola do seu saque”. Os inimigos usavam argolas de ouro, porque eram ismaelitas.",
+   "texto": "E disse ainda: “Quero lhes fazer um pedido. Que cada um me dê uma argola do seu saque”. Os inimigos usavam argolas de ouro, porque eram ismaelitas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 25,
-   "texto": "Eles responderam: “Daremos, sim”. Estenderam um manto, e cada um jogou ali uma argola do seu saque.",
+   "texto": "“Daremos, sim”, responderam eles. Estenderam um manto, e cada um jogou ali uma argola do seu saque.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 26,
-   "texto": "As argolas de ouro que ele pediu pesaram mil e setecentos siclos de ouro, sem contar os enfeites em forma de lua, os pingentes e as roupas de púrpura dos reis de Midiã, e sem contar os colares que estavam no pescoço dos camelos deles.",
+   "texto": "As argolas de ouro que ele pediu pesaram mil e setecentos siclos de ouro, sem contar os enfeites em forma de lua, os pingentes, as roupas de púrpura dos reis de Midiã e os colares que estavam no pescoço dos camelos deles.",
    "notas": [
     "Quase 20 quilos. O hebraico não diz a unidade."
    ],
@@ -1787,7 +1787,7 @@
   {
    "capitulo": 8,
    "versiculo": 31,
-   "texto": "A sua concubina, que morava em Siquém, também teve dele um filho, e ele pôs no menino o nome de Abimeleque.",
+   "texto": "A sua concubina, que morava em Siquém, também teve dele um filho, a quem ele deu o nome de Abimeleque.",
    "notas": [
     "Quer dizer “meu pai é rei”."
    ],
@@ -1812,42 +1812,42 @@
   {
    "capitulo": 8,
    "versiculo": 34,
-   "texto": "Os israelitas não se lembraram do SENHOR, seu Deus, que os tinha livrado das mãos de todos os inimigos ao redor.",
+   "texto": "Não se lembraram do SENHOR, seu Deus, que os tinha livrado das mãos de todos os inimigos ao redor,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 35,
-   "texto": "E não trataram com lealdade a casa de Jerubaal, isto é, Gideão, apesar de todo o bem que ele tinha feito a Israel.",
+   "texto": "nem trataram com lealdade a casa de Jerubaal, isto é, Gideão, apesar de todo o bem que ele tinha feito a Israel.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 1,
-   "texto": "Abimeleque, filho de Jerubaal, foi a Siquém falar com os irmãos de sua mãe e com todo o clã da família do pai dela. Ele disse:",
+   "texto": "Abimeleque, filho de Jerubaal, foi a Siquém falar com os irmãos de sua mãe e com todo o clã da família do pai dela, e lhes disse:",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 2,
-   "texto": "“Digam, por favor, a todos os cidadãos de Siquém: ‘O que é melhor para vocês: que setenta homens governem sobre vocês, todos eles filhos de Jerubaal, ou que um só homem governe sobre vocês?’ E lembrem que eu sou osso e carne de vocês”.",
+   "texto": "“Digam, por favor, a todos os cidadãos de Siquém: ‘O que é melhor para vocês, ser governados por setenta homens, todos eles filhos de Jerubaal, ou por um só?’ E lembrem que eu sou osso e carne de vocês”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 3,
-   "texto": "Os irmãos de sua mãe falaram a favor dele a todos os cidadãos de Siquém, repetindo todas essas palavras. E o coração deles se inclinou para Abimeleque, porque disseram: “É nosso irmão”.",
+   "texto": "Os irmãos de sua mãe repetiram tudo isso, a favor dele, a todos os cidadãos de Siquém. E o coração deles se inclinou para Abimeleque, porque disseram: “É nosso irmão”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 4,
-   "texto": "Deram a ele setenta peças de prata do templo de Baal-Berite. Com esse dinheiro, Abimeleque contratou homens vadios e atrevidos, que o seguiram.",
+   "texto": "Deram-lhe setenta peças de prata do templo de Baal-Berite, e com esse dinheiro Abimeleque contratou homens vadios e atrevidos, que o seguiram.",
    "notas": [
     "Quase um quilo. O hebraico não diz a unidade."
    ],
@@ -1856,7 +1856,7 @@
   {
    "capitulo": 9,
    "versiculo": 5,
-   "texto": "Ele foi à casa do pai, em Ofra, e matou os seus irmãos, os filhos de Jerubaal, setenta homens, sobre uma só pedra. Mas sobrou Jotão, o filho mais novo de Jerubaal, porque tinha se escondido.",
+   "texto": "Foi à casa do pai, em Ofra, e matou sobre uma só pedra os seus irmãos, os setenta filhos de Jerubaal. Mas sobrou Jotão, o filho mais novo, porque tinha se escondido.",
    "notas": [],
    "referencias": []
   },
@@ -1939,7 +1939,7 @@
   {
    "capitulo": 9,
    "versiculo": 16,
-   "texto": "Agora, pois, se foi com verdade e integridade que vocês agiram ao fazer Abimeleque rei, se agiram bem com Jerubaal e com a casa dele, se o trataram como as mãos dele mereciam —",
+   "texto": "Agora, pois, se foi com verdade e integridade que vocês fizeram Abimeleque rei, se agiram bem com Jerubaal e com a casa dele, se o trataram como ele merecia pelo que fez —",
    "notas": [],
    "referencias": []
   },
@@ -1967,14 +1967,14 @@
   {
    "capitulo": 9,
    "versiculo": 20,
-   "texto": "Mas, se não, que saia fogo de Abimeleque e devore os cidadãos de Siquém e Bete-Milo, e que saia fogo dos cidadãos de Siquém e de Bete-Milo e devore Abimeleque!”.",
+   "texto": "Mas, se não, que saia fogo de Abimeleque e devore os cidadãos de Siquém e Bete-Milo, e que saia fogo dos cidadãos de Siquém e de Bete-Milo e devore Abimeleque!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 21,
-   "texto": "Jotão fugiu às pressas, foi para Beer e ficou morando ali, com medo de Abimeleque, seu irmão.",
+   "texto": "Jotão fugiu às pressas para Beer e ficou morando ali, com medo de Abimeleque, seu irmão.",
    "notas": [],
    "referencias": []
   },
@@ -1988,35 +1988,35 @@
   {
    "capitulo": 9,
    "versiculo": 23,
-   "texto": "Então Deus enviou um espírito mau entre Abimeleque e os cidadãos de Siquém, e os cidadãos de Siquém traíram Abimeleque.",
+   "texto": "Então Deus enviou um espírito mau entre Abimeleque e os cidadãos de Siquém, que o traíram.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 24,
-   "texto": "Foi para que a violência contra os setenta filhos de Jerubaal fosse cobrada, e o sangue deles caísse sobre Abimeleque, seu irmão, que os matou, e sobre os cidadãos de Siquém, que fortaleceram as mãos dele para matar os irmãos.",
+   "texto": "Foi para que a violência contra os setenta filhos de Jerubaal fosse cobrada, e o sangue deles caísse sobre Abimeleque, seu irmão, que os matou, e sobre os cidadãos de Siquém, que lhe fortaleceram as mãos para matar os irmãos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 25,
-   "texto": "Os cidadãos de Siquém puseram homens de emboscada contra ele no alto dos montes, e eles roubavam todos os que passavam por ali no caminho. E isso foi contado a Abimeleque.",
+   "texto": "Os cidadãos de Siquém puseram contra ele homens de emboscada no alto dos montes, e eles roubavam todos os que passavam por aquele caminho. E isso foi contado a Abimeleque.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 26,
-   "texto": "Gaal, filho de Ebede, veio com os irmãos e se mudou para Siquém, e os cidadãos de Siquém confiaram nele.",
+   "texto": "Gaal, filho de Ebede, veio com os irmãos e se mudou para Siquém, e os cidadãos de lá confiaram nele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 27,
-   "texto": "Saíram ao campo, colheram as uvas das suas vinhas, pisaram as uvas e fizeram uma festa. Entraram no templo do seu deus, comeram, beberam e amaldiçoaram Abimeleque.",
+   "texto": "Eles saíram ao campo, colheram e pisaram as uvas das suas vinhas e fizeram uma festa. Entraram no templo do seu deus, comeram, beberam e amaldiçoaram Abimeleque.",
    "notas": [],
    "referencias": []
   },
@@ -2030,7 +2030,7 @@
   {
    "capitulo": 9,
    "versiculo": 29,
-   "texto": "Quem dera este povo estivesse nas minhas mãos! Eu afastaria Abimeleque”. E disse a Abimeleque: “Aumente o seu exército e saia!”.",
+   "texto": "Quem dera este povo estivesse nas minhas mãos! Eu afastaria Abimeleque”. E disse a Abimeleque: “Aumente o seu exército e saia!”",
    "notas": [
     "Talvez um desafio lançado à distância. Uma tradução antiga traz: Eu diria a Abimeleque."
    ],
@@ -2055,42 +2055,42 @@
   {
    "capitulo": 9,
    "versiculo": 32,
-   "texto": "Agora, pois, levante-se de noite, você e o povo que está com você, e fique de emboscada no campo.",
+   "texto": "Agora, pois, levante-se de noite com o povo que está com você e fique de emboscada no campo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 33,
-   "texto": "De manhã, ao nascer do sol, levante-se cedo e ataque a cidade. Quando Gaal e o povo que está com ele saírem contra você, faça com ele o que estiver ao alcance da sua mão”.",
+   "texto": "De manhã cedo, ao nascer do sol, ataque a cidade. Quando Gaal e o povo que está com ele saírem contra você, faça com ele o que estiver ao alcance da sua mão”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 34,
-   "texto": "Abimeleque e todo o povo que estava com ele se levantaram de noite e ficaram de emboscada contra Siquém, em quatro grupos.",
+   "texto": "Abimeleque e todo o seu povo se levantaram de noite e ficaram de emboscada contra Siquém, em quatro grupos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 35,
-   "texto": "Gaal, filho de Ebede, saiu e parou na entrada da porta da cidade. Então Abimeleque e o povo que estava com ele saíram da emboscada.",
+   "texto": "Quando Gaal, filho de Ebede, saiu e parou na entrada da porta da cidade, Abimeleque e o seu povo saíram da emboscada.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 36,
-   "texto": "Gaal viu o povo e disse a Zebul: “Olhe, há gente descendo do alto dos montes!”. Zebul lhe disse: “É a sombra dos montes que você está vendo como se fossem homens”.",
+   "texto": "Gaal viu o povo e disse a Zebul: “Olhe, há gente descendo do alto dos montes!” “É a sombra dos montes que você está vendo como se fossem homens”, respondeu Zebul.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 37,
-   "texto": "Gaal falou de novo: “Olhe, há gente descendo do Umbigo da Terra, e um grupo vem pelo caminho do Carvalho dos Adivinhos!”.",
+   "texto": "Gaal insistiu: “Olhe, há gente descendo do Umbigo da Terra, e um grupo vem pelo caminho do Carvalho dos Adivinhos!”",
    "notas": [
     "Nome de uma elevação perto de Siquém."
    ],
@@ -2099,7 +2099,7 @@
   {
    "capitulo": 9,
    "versiculo": 38,
-   "texto": "Zebul lhe disse: “Onde está agora a sua boca, que dizia: ‘Quem é Abimeleque, para servirmos a ele?’ Não é este o povo que você desprezou? Saia agora e lute contra ele!”.",
+   "texto": "Então Zebul lhe disse: “Onde está agora a sua boca, que dizia: ‘Quem é Abimeleque, para servirmos a ele?’ Não é este o povo que você desprezou? Saia agora e lute contra ele!”",
    "notas": [],
    "referencias": []
   },
@@ -2113,7 +2113,7 @@
   {
    "capitulo": 9,
    "versiculo": 40,
-   "texto": "Abimeleque o perseguiu, e ele fugiu. Muitos caíram mortos até a entrada da porta da cidade.",
+   "texto": "Mas fugiu, perseguido por Abimeleque, e muitos caíram mortos até a entrada da porta da cidade.",
    "notas": [],
    "referencias": []
   },
@@ -2134,7 +2134,7 @@
   {
    "capitulo": 9,
    "versiculo": 43,
-   "texto": "Ele pegou a sua gente, a dividiu em três grupos e ficou de emboscada no campo. Quando viu o povo saindo da cidade, se levantou contra eles e os atacou.",
+   "texto": "Ele pegou a sua gente, dividiu-a em três grupos e ficou de emboscada no campo. Quando viu o povo saindo da cidade, avançou contra eles e os atacou.",
    "notas": [],
    "referencias": []
   },
@@ -2148,7 +2148,7 @@
   {
    "capitulo": 9,
    "versiculo": 45,
-   "texto": "Abimeleque lutou contra a cidade todo aquele dia. Tomou-a, matou o povo que estava nela, derrubou-a e a semeou de sal.",
+   "texto": "Abimeleque lutou contra a cidade todo aquele dia e a tomou. Matou o povo que estava nela, derrubou-a e a semeou de sal.",
    "notas": [],
    "referencias": []
   },
@@ -2165,21 +2165,21 @@
   {
    "capitulo": 9,
    "versiculo": 47,
-   "texto": "Contaram a Abimeleque que todos os cidadãos da torre de Siquém tinham se reunido ali.",
+   "texto": "Quando contaram a Abimeleque que todos os cidadãos da torre de Siquém tinham se reunido ali,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 48,
-   "texto": "Então Abimeleque subiu ao monte Zalmom com todo o povo que estava com ele. Pegou um machado, cortou um galho de árvore, o levantou, o pôs no ombro e disse ao povo que estava com ele: “Vocês viram o que eu fiz. Depressa, façam como eu!”.",
+   "texto": "ele subiu ao monte Zalmom com todo o povo que o acompanhava. Pegou um machado, cortou um galho de árvore, levantou-o, colocou-o no ombro e disse aos que estavam com ele: “Vocês viram o que eu fiz. Depressa, façam como eu!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 49,
-   "texto": "Cada um do povo também cortou o seu galho, e todos seguiram Abimeleque. Puseram os galhos sobre o abrigo e, com eles, puseram fogo no abrigo, em cima dos que estavam lá. Morreram também todos os da torre de Siquém, uns mil homens e mulheres.",
+   "texto": "Cada um também cortou o seu galho, e todos seguiram Abimeleque. Puseram os galhos sobre o abrigo e, com eles, o incendiaram em cima dos que estavam lá. Morreram também todos os da torre de Siquém, uns mil homens e mulheres.",
    "notas": [],
    "referencias": []
   },
@@ -2193,21 +2193,21 @@
   {
    "capitulo": 9,
    "versiculo": 51,
-   "texto": "No meio da cidade havia uma torre forte. Para lá fugiram todos os homens e as mulheres e todos os cidadãos. Fecharam-se dentro dela e subiram ao terraço da torre.",
+   "texto": "No meio da cidade havia uma torre forte, para onde fugiram todos os homens e as mulheres e todos os cidadãos. Trancaram-se lá dentro e subiram ao terraço.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 52,
-   "texto": "Abimeleque chegou até a torre e a atacou. Aproximou-se da entrada da torre para pôr fogo nela,",
+   "texto": "Abimeleque chegou até a torre e a atacou. Aproximou-se da entrada para pôr fogo nela,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 53,
-   "texto": "mas uma mulher jogou uma pedra de moinho sobre a cabeça de Abimeleque e lhe esmagou o crânio.",
+   "texto": "mas uma mulher atirou na cabeça dele uma pedra de moinho, que lhe esmagou o crânio.",
    "notas": [],
    "referencias": []
   },
@@ -2235,7 +2235,7 @@
   {
    "capitulo": 9,
    "versiculo": 57,
-   "texto": "E todo o mal dos homens de Siquém Deus fez voltar sobre a cabeça deles. Veio sobre eles a maldição de Jotão, filho de Jerubaal.",
+   "texto": "Também sobre a cabeça dos homens de Siquém Deus fez voltar todo o mal que tinham feito, e veio sobre eles a maldição de Jotão, filho de Jerubaal.",
    "notas": [],
    "referencias": []
   },
@@ -2280,28 +2280,28 @@
   {
    "capitulo": 10,
    "versiculo": 6,
-   "texto": "Os israelitas voltaram a fazer o que era mau aos olhos do SENHOR. Serviram aos baalins, às Astarotes, aos deuses de Arã, aos deuses de Sidom, aos deuses de Moabe, aos deuses dos amonitas e aos deuses dos filisteus. Abandonaram o SENHOR e não o serviram.",
+   "texto": "Os israelitas voltaram a fazer o que era mau aos olhos do SENHOR. Serviram aos baalins, às Astarotes e aos deuses de Arã, de Sidom, de Moabe, dos amonitas e dos filisteus. Abandonaram o SENHOR e não o serviram.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 7,
-   "texto": "A ira do SENHOR se acendeu contra Israel, e ele os vendeu nas mãos dos filisteus e nas mãos dos amonitas.",
+   "texto": "A ira do SENHOR se acendeu contra Israel, e ele os vendeu nas mãos dos filisteus e dos amonitas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 8,
-   "texto": "Naquele ano, eles esmagaram e oprimiram os israelitas. Foram dezoito anos assim para todos os israelitas que viviam do outro lado do Jordão, na terra dos amorreus, em Gileade.",
+   "texto": "Naquele ano, eles esmagaram e oprimiram os israelitas, e foi assim por dezoito anos para todos os que viviam do outro lado do Jordão, na terra dos amorreus, em Gileade.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 9,
-   "texto": "Os amonitas atravessaram o Jordão para lutar também contra Judá, contra Benjamim e contra o povo de Efraim, e Israel ficou em grande aflição.",
+   "texto": "Os amonitas atravessaram o Jordão para lutar também contra Judá, Benjamim e o povo de Efraim, e Israel ficou em grande aflição.",
    "notas": [],
    "referencias": []
   },
@@ -2340,21 +2340,21 @@
   {
    "capitulo": 10,
    "versiculo": 14,
-   "texto": "Vão e clamem aos deuses que escolheram! Que eles salvem vocês na hora da aflição!”.",
+   "texto": "Vão e clamem aos deuses que escolheram! Que eles salvem vocês na hora da aflição!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 15,
-   "texto": "Os israelitas disseram ao SENHOR: “Pecamos. Faze conosco tudo o que te parecer bem, mas livra-nos hoje, por favor!”.",
+   "texto": "Os israelitas disseram ao SENHOR: “Pecamos. Faze conosco tudo o que te parecer bem, mas livra-nos hoje, por favor!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 16,
-   "texto": "E tiraram do meio deles os deuses estrangeiros e serviram ao SENHOR. E ele não suportou mais o sofrimento de Israel.",
+   "texto": "Tiraram do meio deles os deuses estrangeiros e serviram ao SENHOR, que não suportou mais o sofrimento de Israel.",
    "notas": [
     "Hebr.: a sua alma se encurtou, expressão de impaciência."
    ],
@@ -2384,7 +2384,7 @@
   {
    "capitulo": 11,
    "versiculo": 2,
-   "texto": "A esposa de Gileade lhe deu filhos. Quando cresceram, os filhos dela expulsaram Jefté e lhe disseram: “Você não vai ter herança na casa do nosso pai, porque é filho de outra mulher”.",
+   "texto": "A esposa de Gileade também lhe deu filhos. Depois de crescidos, eles expulsaram Jefté e lhe disseram: “Você não vai ter herança na casa do nosso pai, porque é filho de outra mulher”.",
    "notas": [],
    "referencias": []
   },
@@ -2405,35 +2405,35 @@
   {
    "capitulo": 11,
    "versiculo": 5,
-   "texto": "Quando os amonitas entraram em guerra contra Israel, os anciãos de Gileade foram buscar Jefté na terra de Tobe.",
+   "texto": "Quando a guerra começou, os anciãos de Gileade foram buscar Jefté na terra de Tobe",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 6,
-   "texto": "Disseram a Jefté: “Venha ser o nosso comandante, para lutarmos contra os amonitas”.",
+   "texto": "e lhe disseram: “Venha ser o nosso comandante, para lutarmos contra os amonitas”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 7,
-   "texto": "Jefté respondeu aos anciãos de Gileade: “Não foram vocês que me odiaram e me expulsaram da casa do meu pai? Por que vêm a mim agora, quando estão em aflição?”.",
+   "texto": "Jefté respondeu: “Não foram vocês que me odiaram e me expulsaram da casa do meu pai? Por que vêm a mim agora, quando estão em aflição?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 8,
-   "texto": "Os anciãos de Gileade disseram a Jefté: “É por isso que agora voltamos a você. Venha conosco, lute contra os amonitas e seja o nosso chefe, o chefe de todos os moradores de Gileade”.",
+   "texto": "Os anciãos de Gileade lhe disseram: “É por isso que agora voltamos a você. Venha conosco, lute contra os amonitas e seja o nosso chefe, o chefe de todos os moradores de Gileade”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 9,
-   "texto": "Jefté disse aos anciãos de Gileade: “Se vocês me levarem de volta para lutar contra os amonitas, e o SENHOR os entregar a mim, eu serei o chefe de vocês”.",
+   "texto": "Jefté disse aos anciãos: “Se vocês me levarem de volta para lutar contra os amonitas, e o SENHOR os entregar a mim, eu serei o chefe de vocês”.",
    "notas": [
     "Ou: serei mesmo o chefe de vocês?"
    ],
@@ -2442,21 +2442,21 @@
   {
    "capitulo": 11,
    "versiculo": 10,
-   "texto": "Os anciãos de Gileade responderam a Jefté: “O SENHOR é testemunha entre nós: faremos como você diz”.",
+   "texto": "“O SENHOR é testemunha entre nós”, responderam eles. “Faremos como você diz”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 11,
-   "texto": "Então Jefté foi com os anciãos de Gileade, e o povo o pôs como seu chefe e comandante. E Jefté disse todas as suas palavras diante do SENHOR, em Mispa.",
+   "texto": "Então Jefté foi com os anciãos de Gileade, e o povo fez dele seu chefe e comandante. E ele disse todas as suas palavras diante do SENHOR, em Mispa.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 12,
-   "texto": "Jefté enviou mensageiros ao rei dos amonitas para dizer: “O que eu tenho com você, para que venha lutar contra a minha terra?”.",
+   "texto": "Jefté enviou mensageiros ao rei dos amonitas para dizer: “O que eu tenho com você, para que venha lutar contra a minha terra?”",
    "notas": [],
    "referencias": []
   },
@@ -2477,28 +2477,28 @@
   {
    "capitulo": 11,
    "versiculo": 15,
-   "texto": "para lhe dizer: “Assim diz Jefté: Israel não tomou a terra de Moabe nem a terra dos amonitas.",
+   "texto": "para lhe dizer: “Assim diz Jefté: Israel não tomou a terra de Moabe nem a dos amonitas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 16,
-   "texto": "Pois, quando subiu do Egito, Israel foi pelo deserto até o mar Vermelho e chegou a Cades.",
+   "texto": "Quando subiu do Egito, Israel foi pelo deserto até o mar Vermelho e chegou a Cades.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 17,
-   "texto": "Israel enviou mensageiros ao rei de Edom, para dizer: ‘Deixe-me passar pela sua terra’. Mas o rei de Edom não o atendeu. Enviou também ao rei de Moabe, e ele não quis. E Israel ficou em Cades.",
+   "texto": "Enviou mensageiros ao rei de Edom, para dizer: ‘Deixe-me passar pela sua terra’, mas o rei não o atendeu. Enviou também ao rei de Moabe, que não quis. E Israel ficou em Cades.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 18,
-   "texto": "Depois andou pelo deserto, contornou a terra de Edom e a terra de Moabe, chegou pelo lado leste da terra de Moabe e acampou do outro lado do Arnom. Não entrou no território de Moabe, pois o Arnom é a fronteira de Moabe.",
+   "texto": "Depois andou pelo deserto, contornou a terra de Edom e a de Moabe, chegou pelo lado leste de Moabe e acampou do outro lado do Arnom. Não entrou no território moabita, pois o Arnom é a fronteira de Moabe.",
    "notas": [],
    "referencias": []
   },
@@ -2519,14 +2519,14 @@
   {
    "capitulo": 11,
    "versiculo": 21,
-   "texto": "E o SENHOR, o Deus de Israel, entregou Seom e todo o seu povo nas mãos de Israel, que os derrotou. Israel tomou posse de toda a terra dos amorreus que moravam ali.",
+   "texto": "E o SENHOR, o Deus de Israel, entregou Seom e todo o seu povo nas mãos de Israel, que os derrotou e tomou posse de toda a terra dos amorreus que moravam ali,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 22,
-   "texto": "Tomou posse de todo o território dos amorreus, desde o Arnom até o Jaboque e desde o deserto até o Jordão.",
+   "texto": "de todo o território deles, desde o Arnom até o Jaboque e desde o deserto até o Jordão.",
    "notas": [],
    "referencias": []
   },
@@ -2554,14 +2554,14 @@
   {
    "capitulo": 11,
    "versiculo": 26,
-   "texto": "Faz trezentos anos que Israel mora em Hesbom e nos seus povoados, em Aroer e nos seus povoados, e em todas as cidades à margem do Arnom. Por que vocês não as recuperaram em todo esse tempo?",
+   "texto": "Faz trezentos anos que Israel mora em Hesbom, em Aroer, nos povoados de uma e de outra e em todas as cidades à margem do Arnom. Por que vocês não as recuperaram em todo esse tempo?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 27,
-   "texto": "Eu não pequei contra você; é você que me faz mal, lutando contra mim. Que o SENHOR, o juiz, julgue hoje entre os israelitas e os amonitas!”.",
+   "texto": "Eu não pequei contra você. É você que me faz mal, lutando contra mim. Que o SENHOR, o juiz, julgue hoje entre os israelitas e os amonitas!”",
    "notas": [],
    "referencias": []
   },
@@ -2575,7 +2575,7 @@
   {
    "capitulo": 11,
    "versiculo": 29,
-   "texto": "O Espírito do SENHOR veio sobre Jefté. Ele passou por Gileade e Manassés, passou por Mispa de Gileade e de lá passou ao território dos amonitas.",
+   "texto": "O Espírito do SENHOR veio sobre Jefté. Ele passou por Gileade, por Manassés e por Mispa de Gileade, e dali passou ao território dos amonitas.",
    "notas": [],
    "referencias": []
   },
@@ -2613,7 +2613,7 @@
   {
    "capitulo": 11,
    "versiculo": 34,
-   "texto": "Quando Jefté chegou à sua casa, em Mispa, foi a filha que saiu ao seu encontro, dançando ao som de tamborins. Ela era filha única. Além dela, ele não tinha filho nem filha.",
+   "texto": "Quando Jefté chegou à sua casa, em Mispa, quem saiu ao seu encontro foi a filha, dançando ao som de tamborins. Era filha única. Além dela, ele não tinha filho nem filha.",
    "notas": [],
    "referencias": []
   },
@@ -2627,14 +2627,14 @@
   {
    "capitulo": 11,
    "versiculo": 36,
-   "texto": "Ela respondeu: “Meu pai, você abriu a boca diante do SENHOR. Faça comigo conforme o que saiu da sua boca, agora que o SENHOR vingou você dos seus inimigos, os amonitas”.",
+   "texto": "“Meu pai”, respondeu ela, “você abriu a boca diante do SENHOR. Faça comigo conforme o que saiu da sua boca, agora que o SENHOR vingou você dos seus inimigos, os amonitas”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 37,
-   "texto": "E disse ao pai: “Conceda-me isto: deixe-me por dois meses, para que eu desça pelos montes e chore a minha virgindade, eu e as minhas amigas”.",
+   "texto": "E disse ainda: “Conceda-me isto: deixe-me livre por dois meses, para que eu desça pelos montes e chore a minha virgindade com as minhas amigas”.",
    "notas": [
     "Ela morreria sem se casar e sem ter filhos."
    ],
@@ -2643,14 +2643,14 @@
   {
    "capitulo": 11,
    "versiculo": 38,
-   "texto": "“Vá”, disse ele. E a deixou ir por dois meses. Ela foi com as amigas e chorou a sua virgindade pelos montes.",
+   "texto": "“Vá”, disse ele, e a deixou ir por dois meses. Ela foi com as amigas e chorou a sua virgindade pelos montes.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 39,
-   "texto": "No fim dos dois meses, voltou para o pai, e ele cumpriu nela o voto que tinha feito. Ela nunca tinha tido relações com um homem. Daí veio um costume em Israel:",
+   "texto": "No fim dos dois meses, voltou para o pai, e ele cumpriu nela o voto que tinha feito. Ela nunca tinha tido relações com um homem. Daí veio em Israel o costume",
    "notas": [
     "Hebr.: não tinha conhecido homem."
    ],
@@ -2659,7 +2659,7 @@
   {
    "capitulo": 11,
    "versiculo": 40,
-   "texto": "todos os anos, as moças de Israel saem por quatro dias para relembrar a filha de Jefté, de Gileade.",
+   "texto": "de as moças saírem todos os anos, por quatro dias, para relembrar a filha de Jefté, de Gileade.",
    "notas": [
     "Ou: lamentar"
    ],
@@ -2668,7 +2668,7 @@
   {
    "capitulo": 12,
    "versiculo": 1,
-   "texto": "Os homens de Efraim foram convocados, atravessaram o Jordão até Zafom e disseram a Jefté: “Por que você passou ao território dos amonitas para lutar contra eles e não nos chamou para ir com você? Vamos queimar a sua casa com você dentro!”.",
+   "texto": "Os homens de Efraim foram convocados, atravessaram o Jordão até Zafom e disseram a Jefté: “Por que você passou ao território dos amonitas para lutar contra eles sem nos chamar para ir com você? Vamos queimar a sua casa com você dentro!”",
    "notas": [
     "Ou: para o norte"
    ],
@@ -2684,7 +2684,7 @@
   {
    "capitulo": 12,
    "versiculo": 3,
-   "texto": "Quando vi que vocês não me salvariam, arrisquei a vida e passei ao território dos amonitas, e o SENHOR os entregou nas minhas mãos. Por que vocês subiram hoje para lutar contra mim?”.",
+   "texto": "Quando vi que vocês não me salvariam, arrisquei a vida e passei ao território dos amonitas, e o SENHOR os entregou nas minhas mãos. Por que vocês subiram hoje para lutar contra mim?”",
    "notas": [
     "Hebr.: pus a vida na palma da mão."
    ],
@@ -2693,21 +2693,21 @@
   {
    "capitulo": 12,
    "versiculo": 4,
-   "texto": "Jefté reuniu todos os homens de Gileade e lutou contra Efraim. Os homens de Gileade derrotaram Efraim, porque os efraimitas diziam: “Vocês, gileaditas, são fugitivos de Efraim, no meio de Efraim e de Manassés”.",
+   "texto": "Jefté reuniu todos os homens de Gileade e lutou contra Efraim. Os gileaditas derrotaram os efraimitas, porque estes diziam: “Vocês, gileaditas, são fugitivos de Efraim, no meio de Efraim e de Manassés”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 5,
-   "texto": "Os gileaditas tomaram de Efraim os vaus do Jordão. Quando um fugitivo de Efraim dizia: “Deixem-me passar”, os homens de Gileade lhe perguntavam: “Você é efraimita?”. Se ele respondia: “Não”,",
+   "texto": "Os gileaditas tomaram de Efraim os vaus do Jordão. Quando um fugitivo de Efraim dizia: “Deixem-me passar”, eles lhe perguntavam: “Você é efraimita?” Se ele respondia: “Não”,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 6,
-   "texto": "eles lhe diziam: “Então diga ‘Chibolete’”. E ele dizia “Sibolete”, porque não conseguia falar direito. Então o agarravam e o degolavam ali, nos vaus do Jordão. Naquela ocasião caíram quarenta e dois mil homens de Efraim.",
+   "texto": "eles diziam: “Então diga ‘Chibolete’”. Se ele dizia “Sibolete”, porque não conseguia falar direito, o agarravam e o degolavam ali, nos vaus do Jordão. Naquela ocasião, caíram quarenta e dois mil homens de Efraim.",
    "notas": [
     "A palavra quer dizer “espiga” ou “correnteza”. Aqui importa só o som."
    ],
@@ -2716,7 +2716,7 @@
   {
    "capitulo": 12,
    "versiculo": 7,
-   "texto": "Jefté julgou Israel seis anos. Então Jefté, de Gileade, morreu e foi sepultado numa das cidades de Gileade.",
+   "texto": "Jefté, de Gileade, julgou Israel seis anos. Então morreu e foi sepultado numa das cidades de Gileade.",
    "notas": [
     "Hebr.: nas cidades de Gileade. A Septuaginta traz na sua cidade, em Gileade."
    ],
@@ -2746,14 +2746,14 @@
   {
    "capitulo": 12,
    "versiculo": 11,
-   "texto": "Depois dele, Elom, da tribo de Zebulom, julgou Israel. Julgou Israel dez anos.",
+   "texto": "Depois dele, Elom, da tribo de Zebulom, julgou Israel dez anos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 12,
-   "texto": "Elom, de Zebulom, morreu e foi sepultado em Aijalom, na terra de Zebulom.",
+   "texto": "Elom morreu e foi sepultado em Aijalom, na terra de Zebulom.",
    "notas": [],
    "referencias": []
   },
@@ -2774,42 +2774,42 @@
   {
    "capitulo": 12,
    "versiculo": 15,
-   "texto": "Abdom, filho de Hilel, de Piratom, morreu e foi sepultado em Piratom, na terra de Efraim, na região montanhosa dos amalequitas.",
+   "texto": "Abdom, filho de Hilel, morreu e foi sepultado em Piratom, na terra de Efraim, na região montanhosa dos amalequitas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 1,
-   "texto": "Os israelitas voltaram a fazer o que era mau aos olhos do SENHOR, e o SENHOR os entregou nas mãos dos filisteus por quarenta anos.",
+   "texto": "Os israelitas voltaram a fazer o que era mau aos olhos do SENHOR, e ele os entregou nas mãos dos filisteus por quarenta anos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 2,
-   "texto": "Havia um homem de Zorá, do clã dos danitas, chamado Manoá. A mulher dele era estéril e não tinha filhos.",
+   "texto": "Havia um homem de Zorá, do clã dos danitas, chamado Manoá, cuja mulher era estéril e não tinha filhos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 3,
-   "texto": "O anjo do SENHOR apareceu à mulher e lhe disse: “Veja, você é estéril e não tem filhos, mas vai engravidar e dar à luz um filho.",
+   "texto": "O anjo do SENHOR apareceu a ela e disse: “Você é estéril e não tem filhos, mas vai engravidar e dar à luz um filho.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 4,
-   "texto": "Agora, tenha cuidado: não beba vinho nem bebida forte e não coma nada impuro.",
+   "texto": "Agora, tenha cuidado. Não beba vinho nem bebida forte e não coma nada impuro,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 5,
-   "texto": "Porque você ficará grávida e dará à luz um filho. Nenhuma navalha passará sobre a cabeça dele, porque o menino será nazireu de Deus desde o ventre. E ele começará a salvar Israel das mãos dos filisteus”.",
+   "texto": "porque você ficará grávida e dará à luz um filho. Nenhuma navalha passará sobre a cabeça dele, porque o menino será nazireu de Deus desde o ventre. E ele começará a salvar Israel das mãos dos filisteus”.",
    "notas": [
     "Pessoa consagrada a Deus por um voto. Não bebia vinho nem cortava o cabelo. Ver Números 6:1-21."
    ],
@@ -2818,7 +2818,7 @@
   {
    "capitulo": 13,
    "versiculo": 6,
-   "texto": "A mulher foi e contou ao marido: “Um homem de Deus veio a mim. A aparência dele era como a do anjo de Deus, muito temível. Não perguntei de onde ele era, e ele não me contou o seu nome.",
+   "texto": "A mulher foi e contou ao marido: “Um homem de Deus veio a mim. Tinha a aparência do anjo de Deus, muito temível. Não perguntei de onde ele era, nem ele me disse o seu nome.",
    "notas": [],
    "referencias": []
   },
@@ -2839,42 +2839,42 @@
   {
    "capitulo": 13,
    "versiculo": 9,
-   "texto": "Deus ouviu a voz de Manoá, e o anjo de Deus veio outra vez à mulher. Ela estava sentada no campo, e Manoá, o marido, não estava com ela.",
+   "texto": "Deus ouviu a voz de Manoá, e o anjo de Deus veio outra vez à mulher, que estava sentada no campo. Manoá, o marido, não estava com ela.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 10,
-   "texto": "A mulher correu depressa para contar ao marido e lhe disse: “O homem que veio a mim naquele dia me apareceu!”.",
+   "texto": "Ela correu depressa para contar ao marido e lhe disse: “O homem que veio a mim naquele dia me apareceu!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 11,
-   "texto": "Manoá se levantou, seguiu a mulher, chegou até o homem e lhe perguntou: “É você o homem que falou com esta mulher?”. Ele respondeu: “Sou eu”.",
+   "texto": "Manoá se levantou, seguiu a mulher, chegou até o homem e lhe perguntou: “É você o homem que falou com esta mulher?” Ele respondeu: “Sou eu”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 12,
-   "texto": "Manoá disse: “Quando as suas palavras se cumprirem, como o menino deve viver e o que deve fazer?”.",
+   "texto": "“Quando as suas palavras se cumprirem”, disse Manoá, “como o menino deve viver e o que ele vai fazer?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 13,
-   "texto": "O anjo do SENHOR respondeu a Manoá: “A mulher deve se guardar de tudo o que eu disse a ela.",
+   "texto": "O anjo do SENHOR respondeu: “A mulher deve se guardar de tudo o que eu disse a ela.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 14,
-   "texto": "Não deve comer nada que venha da videira, nem beber vinho ou bebida forte, nem comer nada impuro. Deve guardar tudo o que eu lhe ordenei”.",
+   "texto": "Não pode comer nada que venha da videira, nem beber vinho ou bebida forte, nem comer nada impuro. Deve guardar tudo o que eu ordenei a ela”.",
    "notas": [],
    "referencias": []
   },
@@ -2888,21 +2888,21 @@
   {
    "capitulo": 13,
    "versiculo": 16,
-   "texto": "O anjo do SENHOR respondeu a Manoá: “Mesmo que você me detenha, não comerei da sua comida. Mas, se quiser preparar um holocausto, ofereça-o ao SENHOR”. Pois Manoá não sabia que era o anjo do SENHOR.",
+   "texto": "O anjo do SENHOR respondeu: “Mesmo que você me detenha, não comerei da sua comida. Mas, se quiser preparar um holocausto, ofereça-o ao SENHOR”. É que Manoá não sabia que aquele era o anjo do SENHOR.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 17,
-   "texto": "Então Manoá perguntou ao anjo do SENHOR: “Qual é o seu nome, para que honremos você quando a sua palavra se cumprir?”.",
+   "texto": "Então Manoá lhe perguntou: “Qual é o seu nome, para que possamos honrá-lo quando a sua palavra se cumprir?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 18,
-   "texto": "O anjo do SENHOR respondeu: “Por que você pergunta o meu nome? Ele é maravilhoso”.",
+   "texto": "“Por que você pergunta o meu nome?”, respondeu o anjo do SENHOR. “Ele é maravilhoso”.",
    "notas": [
     "Isto é, está além do que se pode entender."
    ],
@@ -2911,7 +2911,7 @@
   {
    "capitulo": 13,
    "versiculo": 19,
-   "texto": "Manoá pegou o cabrito e a oferta de cereal e os ofereceu sobre a rocha ao SENHOR, que fez uma maravilha enquanto Manoá e a mulher olhavam:",
+   "texto": "Manoá pegou o cabrito e a oferta de cereal e os ofereceu sobre a rocha ao SENHOR, que fez uma maravilha enquanto Manoá e a mulher olhavam.",
    "notas": [
     "O hebraico não diz quem a fez. Pode ser também o anjo."
    ],
@@ -2920,35 +2920,35 @@
   {
    "capitulo": 13,
    "versiculo": 20,
-   "texto": "quando a chama subiu do altar para o céu, o anjo do SENHOR subiu na chama do altar. Manoá e a mulher olhavam e caíram com o rosto em terra.",
+   "texto": "Quando a chama subiu do altar para o céu, o anjo do SENHOR subiu nela. Manoá e a mulher viram isso e caíram com o rosto em terra.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 21,
-   "texto": "O anjo do SENHOR não apareceu mais a Manoá nem à mulher. Então Manoá soube que era o anjo do SENHOR.",
+   "texto": "O anjo do SENHOR não apareceu mais a Manoá nem à mulher, e então Manoá soube que aquele era o anjo do SENHOR.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 22,
-   "texto": "Manoá disse à mulher: “Com certeza vamos morrer, porque vimos Deus!”.",
+   "texto": "E disse à mulher: “Com certeza vamos morrer, porque vimos Deus!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 23,
-   "texto": "Mas a mulher lhe disse: “Se o SENHOR quisesse nos matar, não teria aceitado das nossas mãos um holocausto e uma oferta de cereal, nem nos teria mostrado tudo isso, nem nos teria feito ouvir agora uma coisa dessas”.",
+   "texto": "Mas ela respondeu: “Se o SENHOR quisesse nos matar, não teria aceitado das nossas mãos um holocausto e uma oferta de cereal, nem nos teria mostrado tudo isso, nem nos teria feito ouvir agora uma coisa dessas”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 24,
-   "texto": "A mulher deu à luz um filho e lhe deu o nome de Sansão. O menino cresceu, e o SENHOR o abençoou.",
+   "texto": "A mulher deu à luz um filho, a quem deu o nome de Sansão. O menino cresceu, e o SENHOR o abençoou.",
    "notas": [],
    "referencias": []
   },
@@ -2971,14 +2971,14 @@
   {
    "capitulo": 14,
    "versiculo": 2,
-   "texto": "Subiu de volta e contou ao pai e à mãe: “Vi uma mulher em Timna, uma das filhas dos filisteus. Agora, tomem-na para ser minha mulher”.",
+   "texto": "Quando subiu de volta, contou ao pai e à mãe: “Vi uma mulher em Timna, uma das filhas dos filisteus. Agora, tomem-na para ser minha mulher”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 3,
-   "texto": "O pai e a mãe lhe disseram: “Será que não há mulher entre as filhas dos seus parentes nem em todo o meu povo, para você ir buscar mulher entre os filisteus, esses incircuncisos?”. Mas Sansão disse ao pai: “Tome essa para mim, porque é ela que me parece certa”.",
+   "texto": "O pai e a mãe lhe disseram: “Será que não há mulher entre as filhas dos seus parentes nem em todo o meu povo, para você ir buscar uma entre os filisteus, esses incircuncisos?” Mas Sansão disse ao pai: “Tome essa para mim, porque é ela que me parece certa”.",
    "notas": [],
    "referencias": []
   },
@@ -3008,21 +3008,21 @@
   {
    "capitulo": 14,
    "versiculo": 7,
-   "texto": "Depois desceu e falou com a mulher, e ela pareceu certa aos olhos de Sansão.",
+   "texto": "Depois desceu e falou com a mulher, que lhe pareceu certa.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 8,
-   "texto": "Algum tempo depois, quando voltou para se casar com ela, saiu do caminho para ver o cadáver do leão. E viu que havia no corpo do leão um enxame de abelhas, com mel.",
+   "texto": "Algum tempo depois, quando voltou para se casar com ela, saiu do caminho para ver o cadáver do leão. E viu que havia no corpo dele um enxame de abelhas, com mel.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 9,
-   "texto": "Ele raspou o mel com as mãos e foi andando e comendo. Chegou aonde estavam o pai e a mãe, deu mel a eles, e eles comeram. Mas não lhes contou que tinha raspado o mel do corpo do leão.",
+   "texto": "Raspou o mel com as mãos e foi comendo pelo caminho. Chegou aonde estavam o pai e a mãe e lhes deu mel, e eles comeram. Mas não contou que o tinha raspado do corpo do leão.",
    "notas": [],
    "referencias": []
   },
@@ -3043,14 +3043,14 @@
   {
    "capitulo": 14,
    "versiculo": 12,
-   "texto": "Sansão lhes disse: “Vou propor a vocês um enigma. Se vocês o acharem e me contarem a resposta nos sete dias da festa, eu lhes darei trinta túnicas de linho e trinta mudas de roupa.",
+   "texto": "Sansão lhes disse: “Vou lhes propor um enigma. Se vocês acharem a resposta e me contarem nos sete dias da festa, eu lhes darei trinta túnicas de linho e trinta mudas de roupa.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 13,
-   "texto": "Mas, se não conseguirem me contar a resposta, vocês é que me darão trinta túnicas de linho e trinta mudas de roupa”. Eles responderam: “Proponha o seu enigma, que nós queremos ouvir”.",
+   "texto": "Mas, se não conseguirem, vocês é que me darão trinta túnicas de linho e trinta mudas de roupa”. Eles responderam: “Proponha o seu enigma, que nós queremos ouvir”.",
    "notas": [],
    "referencias": []
   },
@@ -3064,7 +3064,7 @@
   {
    "capitulo": 14,
    "versiculo": 15,
-   "texto": "No sétimo dia, disseram à mulher de Sansão: “Seduza o seu marido para que ele nos conte o enigma, senão vamos queimar você e a casa do seu pai. Foi para tirar o que é nosso que vocês nos convidaram, não foi?”.",
+   "texto": "No sétimo dia, disseram à mulher de Sansão: “Seduza o seu marido para que ele nos conte o enigma, senão vamos queimar você e a casa do seu pai. Foi para tirar o que é nosso que vocês nos convidaram, não foi?”",
    "notas": [
     "Algumas traduções antigas trazem No quarto dia. Ver os versículos 14 e 17."
    ],
@@ -3073,14 +3073,14 @@
   {
    "capitulo": 14,
    "versiculo": 16,
-   "texto": "A mulher de Sansão chorou diante dele e disse: “Você só me odeia! Você não me ama! Propôs um enigma aos filhos do meu povo e não me contou a resposta”. Ele respondeu: “Olhe, nem ao meu pai e à minha mãe eu contei. Por que contaria a você?”.",
+   "texto": "A mulher de Sansão chorou diante dele e disse: “Você só me odeia! Você não me ama! Propôs um enigma aos filhos do meu povo e não me contou a resposta”. Ele respondeu: “Nem ao meu pai e à minha mãe eu contei. Por que contaria a você?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 17,
-   "texto": "Ela chorou diante dele os sete dias da festa. No sétimo dia, de tanto ela o pressionar, ele lhe contou. E ela contou o enigma aos filhos do seu povo.",
+   "texto": "Ela chorou diante dele os sete dias da festa. No sétimo, de tanto ela o pressionar, ele lhe contou, e ela contou a resposta aos filhos do seu povo.",
    "notas": [],
    "referencias": []
   },
@@ -3094,7 +3094,7 @@
   {
    "capitulo": 14,
    "versiculo": 19,
-   "texto": "O Espírito do SENHOR veio com força sobre Sansão. Ele desceu a Ascalom, matou trinta homens dali, tirou as roupas deles e deu as mudas aos que tinham contado a resposta do enigma. A ira dele se acendeu, e ele subiu para a casa do pai.",
+   "texto": "O Espírito do SENHOR veio com força sobre Sansão. Ele desceu a Ascalom, matou trinta homens dali, tirou-lhes as roupas e deu as mudas aos que tinham contado a resposta do enigma. A ira dele se acendeu, e ele subiu para a casa do pai.",
    "notas": [],
    "referencias": []
   },
@@ -3108,28 +3108,28 @@
   {
    "capitulo": 15,
    "versiculo": 1,
-   "texto": "Algum tempo depois, nos dias da colheita do trigo, Sansão foi visitar a mulher e levou um cabrito. Ele disse: “Quero entrar no quarto da minha mulher”. Mas o pai dela não o deixou entrar.",
+   "texto": "Algum tempo depois, nos dias da colheita do trigo, Sansão foi visitar a mulher, levando um cabrito, e disse: “Quero entrar no quarto da minha mulher”. Mas o pai dela não deixou.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 2,
-   "texto": "O pai dela disse: “Eu tinha certeza de que você a odiava, e a dei ao seu companheiro. A irmã mais nova não é mais bonita do que ela? Fique com ela no lugar da outra”.",
+   "texto": "“Eu tinha certeza de que você a odiava”, disse ele, “e a dei ao seu companheiro. A irmã mais nova não é mais bonita do que ela? Fique com ela no lugar da outra”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 3,
-   "texto": "Sansão lhes disse: “Desta vez não terei culpa diante dos filisteus quando eu fizer mal a eles”.",
+   "texto": "Sansão lhes disse: “Desta vez não terei culpa diante dos filisteus quando lhes fizer mal”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 4,
-   "texto": "Sansão foi e capturou trezentas raposas. Pegou tochas, amarrou as raposas cauda com cauda e pôs uma tocha no meio, entre cada par de caudas.",
+   "texto": "Saiu e capturou trezentas raposas. Pegou tochas, amarrou as raposas duas a duas, cauda com cauda, e pôs uma tocha no meio de cada par de caudas.",
    "notas": [
     "Ou: trezentos chacais"
    ],
@@ -3138,14 +3138,14 @@
   {
    "capitulo": 15,
    "versiculo": 5,
-   "texto": "Acendeu as tochas e soltou as raposas nas plantações dos filisteus. Queimou os feixes, o cereal ainda em pé e até os olivais.",
+   "texto": "Acendeu as tochas, soltou as raposas nas plantações dos filisteus e queimou os feixes, o cereal ainda em pé e até os olivais.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 6,
-   "texto": "Os filisteus perguntaram: “Quem fez isso?”. Responderam: “Foi Sansão, o genro do homem de Timna, porque o sogro lhe tomou a mulher e a deu ao companheiro dele”. Então os filisteus subiram e queimaram a mulher e o pai dela.",
+   "texto": "Os filisteus perguntaram: “Quem fez isso?” Responderam: “Foi Sansão, o genro do homem de Timna, porque o sogro lhe tomou a mulher e a deu ao companheiro dele”. Então os filisteus subiram e queimaram a mulher e o pai dela.",
    "notas": [],
    "referencias": []
   },
@@ -3175,28 +3175,28 @@
   {
    "capitulo": 15,
    "versiculo": 10,
-   "texto": "Os homens de Judá perguntaram: “Por que vocês subiram contra nós?”. Eles responderam: “Subimos para amarrar Sansão e fazer com ele o que ele fez conosco”.",
+   "texto": "Os homens de Judá perguntaram: “Por que vocês subiram contra nós?” Eles responderam: “Subimos para amarrar Sansão e fazer com ele o que ele fez conosco”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 11,
-   "texto": "Três mil homens de Judá desceram à fenda da rocha de Etã e disseram a Sansão: “Você não sabe que os filisteus nos dominam? O que foi que você nos fez?”. Ele respondeu: “O que fizeram comigo, eu fiz com eles”.",
+   "texto": "Três mil homens de Judá desceram à fenda da rocha de Etã e disseram a Sansão: “Você não sabe que os filisteus nos dominam? O que foi que você nos fez?” Ele respondeu: “O que fizeram comigo, eu fiz com eles”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 12,
-   "texto": "Disseram-lhe: “Descemos para amarrar você e entregá-lo nas mãos dos filisteus”. Sansão lhes disse: “Jurem que vocês mesmos não vão me atacar”.",
+   "texto": "Disseram-lhe: “Descemos para amarrar você e entregá-lo nas mãos dos filisteus”. Sansão respondeu: “Jurem que vocês mesmos não vão me atacar”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 13,
-   "texto": "Eles responderam: “Não vamos. Só vamos amarrar você e entregá-lo nas mãos deles, mas não vamos matá-lo”. Então o amarraram com duas cordas novas e o levaram para cima, para fora da rocha.",
+   "texto": "“Não vamos”, disseram eles. “Só vamos amarrar você e entregá-lo nas mãos deles, mas não vamos matá-lo”. Então o amarraram com duas cordas novas e o fizeram subir da rocha.",
    "notas": [],
    "referencias": []
   },
@@ -3235,7 +3235,7 @@
   {
    "capitulo": 15,
    "versiculo": 18,
-   "texto": "Sansão sentiu muita sede e clamou ao SENHOR: “Foste tu que deste esta grande salvação pelas mãos do teu servo. E agora vou morrer de sede e cair nas mãos dos incircuncisos?”.",
+   "texto": "Sansão sentiu muita sede e clamou ao SENHOR: “Foste tu que deste esta grande salvação pelas mãos do teu servo. E agora vou morrer de sede e cair nas mãos dos incircuncisos?”",
    "notas": [],
    "referencias": []
   },
@@ -3265,7 +3265,7 @@
   {
    "capitulo": 16,
    "versiculo": 2,
-   "texto": "Disseram aos homens de Gaza: “Sansão veio para cá!”. Eles cercaram o lugar e ficaram a noite toda de emboscada na porta da cidade. Ficaram quietos a noite toda, pensando: “Ao clarear a manhã, nós o mataremos”.",
+   "texto": "Disseram aos homens de Gaza: “Sansão veio para cá!” Eles cercaram o lugar e ficaram a noite toda de emboscada na porta da cidade, sem fazer barulho, pensando: “Ao clarear a manhã, nós o mataremos”.",
    "notas": [
     "O verbo falta no hebraico e vem da Septuaginta."
    ],
@@ -3274,21 +3274,21 @@
   {
    "capitulo": 16,
    "versiculo": 3,
-   "texto": "Sansão ficou deitado até o meio da noite. No meio da noite se levantou, agarrou as portas da cidade com os dois batentes e as arrancou, com tranca e tudo. Pôs tudo nos ombros e levou para o alto do monte que fica em frente a Hebrom.",
+   "texto": "Sansão ficou deitado até o meio da noite. Então se levantou, agarrou as portas da cidade com os dois batentes e as arrancou, com tranca e tudo. Pôs a carga nos ombros e a levou para o alto do monte que fica em frente a Hebrom.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 4,
-   "texto": "Depois disso, Sansão amou uma mulher no vale de Soreque. O nome dela era Dalila.",
+   "texto": "Depois disso, Sansão amou uma mulher no vale de Soreque, chamada Dalila.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 5,
-   "texto": "Os governantes dos filisteus subiram até ela e lhe disseram: “Seduza Sansão e veja de onde vem a sua grande força e como podemos vencê-lo, para o amarrar e humilhar. E cada um de nós lhe dará mil e cem peças de prata”.",
+   "texto": "Os governantes dos filisteus subiram até ela e lhe disseram: “Seduza Sansão e veja de onde vem a sua grande força e como podemos vencê-lo, para o amarrar e humilhar. Cada um de nós lhe dará mil e cem peças de prata”.",
    "notas": [],
    "referencias": []
   },
@@ -3302,21 +3302,21 @@
   {
    "capitulo": 16,
    "versiculo": 7,
-   "texto": "Sansão lhe respondeu: “Se me amarrarem com sete cordas de tendão frescas, que ainda não secaram, ficarei fraco e serei como qualquer homem”.",
+   "texto": "Sansão respondeu: “Se me amarrarem com sete cordas de tendão frescas, que ainda não secaram, ficarei fraco e serei como qualquer homem”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 8,
-   "texto": "Os governantes dos filisteus trouxeram a Dalila sete cordas de tendão frescas, que ainda não tinham secado, e ela o amarrou com elas.",
+   "texto": "Os governantes dos filisteus trouxeram a Dalila sete cordas de tendão frescas, que ainda não tinham secado, e ela o amarrou.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 9,
-   "texto": "Homens estavam de emboscada no quarto dela. Ela lhe disse: “Sansão, os filisteus vêm contra você!”. Ele arrebentou as cordas como se arrebenta um fio de estopa quando sente o fogo. E não se descobriu de onde vinha a sua força.",
+   "texto": "Com homens de emboscada no quarto, ela lhe disse: “Sansão, os filisteus vêm contra você!” Ele arrebentou as cordas como se arrebenta um fio de estopa quando sente o fogo. E não se descobriu de onde vinha a sua força.",
    "notas": [],
    "referencias": []
   },
@@ -3330,14 +3330,14 @@
   {
    "capitulo": 16,
    "versiculo": 11,
-   "texto": "Ele lhe respondeu: “Se me amarrarem bem com cordas novas, que nunca foram usadas, ficarei fraco e serei como qualquer homem”.",
+   "texto": "Ele respondeu: “Se me amarrarem bem com cordas novas, que nunca foram usadas, ficarei fraco e serei como qualquer homem”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 12,
-   "texto": "Dalila pegou cordas novas, amarrou-o com elas e lhe disse: “Sansão, os filisteus vêm contra você!”. Homens estavam de emboscada no quarto. E ele arrebentou as cordas dos braços como se fossem linha.",
+   "texto": "Dalila o amarrou com cordas novas e, com homens de emboscada no quarto, lhe disse: “Sansão, os filisteus vêm contra você!” Mas ele arrebentou as cordas dos braços como se fossem linha.",
    "notas": [],
    "referencias": []
   },
@@ -3354,7 +3354,7 @@
   {
    "capitulo": 16,
    "versiculo": 14,
-   "texto": "Enquanto ele dormia, Dalila pegou as sete tranças da cabeça dele e as teceu com a urdidura. Prendeu com o pino e lhe disse: “Sansão, os filisteus vêm contra você!”. Ele acordou do sono e arrancou o pino do tear e a urdidura.",
+   "texto": "Enquanto ele dormia, Dalila pegou as sete tranças da cabeça dele e as teceu com a urdidura. Prendeu com o pino e lhe disse: “Sansão, os filisteus vêm contra você!” Ele acordou do sono e arrancou o pino do tear e a urdidura.",
    "notas": [],
    "referencias": []
   },
@@ -3375,14 +3375,14 @@
   {
    "capitulo": 16,
    "versiculo": 17,
-   "texto": "Então lhe contou tudo o que tinha no coração. Ele disse: “Nunca passou navalha sobre a minha cabeça, porque sou nazireu de Deus desde o ventre da minha mãe. Se eu for raspado, a minha força se afastará de mim, ficarei fraco e serei como todos os homens”.",
+   "texto": "Então lhe contou tudo o que tinha no coração. “Nunca passou navalha sobre a minha cabeça”, disse ele, “porque sou nazireu de Deus desde o ventre da minha mãe. Se eu for raspado, a minha força se afastará de mim, ficarei fraco e serei como todos os homens”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 18,
-   "texto": "Dalila viu que ele lhe tinha contado tudo o que tinha no coração. Mandou chamar os governantes dos filisteus: “Subam desta vez, porque ele me contou tudo o que tem no coração”. Os governantes dos filisteus subiram até ela com a prata nas mãos.",
+   "texto": "Quando viu que ele lhe tinha contado tudo o que tinha no coração, Dalila mandou chamar os governantes dos filisteus: “Subam desta vez, porque ele me contou tudo o que tem no coração”. Eles subiram até ela com a prata nas mãos.",
    "notas": [],
    "referencias": []
   },
@@ -3396,7 +3396,7 @@
   {
    "capitulo": 16,
    "versiculo": 20,
-   "texto": "Ela disse: “Sansão, os filisteus vêm contra você!”. Ele acordou do sono e pensou: “Vou sair como das outras vezes e me livrar”. Mas não sabia que o SENHOR tinha se afastado dele.",
+   "texto": "Ela disse: “Sansão, os filisteus vêm contra você!” Ele acordou do sono e pensou: “Vou sair como das outras vezes e me livrar”. Mas não sabia que o SENHOR tinha se afastado dele.",
    "notas": [],
    "referencias": []
   },
@@ -3417,7 +3417,7 @@
   {
    "capitulo": 16,
    "versiculo": 23,
-   "texto": "Os governantes dos filisteus se reuniram para oferecer um grande sacrifício a Dagom, o deus deles, e para festejar. Eles diziam: “O nosso deus entregou nas nossas mãos Sansão, o nosso inimigo!”",
+   "texto": "Os governantes dos filisteus se reuniram para oferecer um grande sacrifício a Dagom, o deus deles, e para festejar, dizendo: “O nosso deus entregou nas nossas mãos Sansão, o nosso inimigo!”",
    "notas": [],
    "referencias": []
   },
@@ -3431,7 +3431,7 @@
   {
    "capitulo": 16,
    "versiculo": 25,
-   "texto": "Com o coração alegre, disseram: “Chamem Sansão para nos divertir!”. Chamaram Sansão da prisão, e ele os divertiu. Eles o puseram entre as colunas.",
+   "texto": "Com o coração alegre, disseram: “Chamem Sansão para nos divertir!” Trouxeram Sansão da prisão, e ele os divertiu. Eles o puseram entre as colunas.",
    "notas": [],
    "referencias": []
   },
@@ -3447,14 +3447,14 @@
   {
    "capitulo": 16,
    "versiculo": 27,
-   "texto": "A casa estava cheia de homens e mulheres. Todos os governantes dos filisteus estavam ali, e no terraço havia uns três mil homens e mulheres, que olhavam Sansão divertir o povo.",
+   "texto": "A casa estava cheia de homens e mulheres. Todos os governantes dos filisteus estavam ali, e do terraço uns três mil homens e mulheres olhavam Sansão divertir o povo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 28,
-   "texto": "Sansão clamou ao SENHOR: “Soberano SENHOR, lembra-te de mim! Dá-me força só mais esta vez, ó Deus, para que eu me vingue dos filisteus de uma só vez, pelos meus dois olhos!”.",
+   "texto": "Sansão clamou ao SENHOR: “Soberano SENHOR, lembra-te de mim! Dá-me força só mais esta vez, ó Deus, para que eu me vingue dos filisteus de uma só vez, pelos meus dois olhos!”",
    "notas": [
     "Ou: por um dos meus dois olhos"
    ],
@@ -3470,7 +3470,7 @@
   {
    "capitulo": 16,
    "versiculo": 30,
-   "texto": "e disse: “Que eu morra com os filisteus!”. Então empurrou com força, e a casa caiu sobre os governantes e sobre todo o povo que estava nela. Os que ele matou ao morrer foram mais do que os que tinha matado em vida.",
+   "texto": "e disse: “Que eu morra com os filisteus!” Então empurrou com força, e a casa caiu sobre os governantes e sobre todo o povo que estava nela. Os que ele matou ao morrer foram mais do que os que tinha matado em vida.",
    "notas": [],
    "referencias": []
   },
@@ -3491,21 +3491,21 @@
   {
    "capitulo": 17,
    "versiculo": 2,
-   "texto": "Ele disse à mãe: “Lembra-se das mil e cem peças de prata que lhe tiraram? A senhora lançou uma maldição por causa delas, e eu mesmo ouvi. Pois a prata está comigo; fui eu que a peguei”. A mãe disse: “Bendito seja o meu filho pelo SENHOR!”.",
+   "texto": "Ele disse à mãe: “Lembra-se das mil e cem peças de prata que lhe tiraram? A senhora lançou uma maldição por causa delas, e eu mesmo ouvi. A prata está comigo, fui eu que a peguei”. A mãe disse: “Bendito seja o meu filho pelo SENHOR!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 3,
-   "texto": "Ele devolveu à mãe as mil e cem peças de prata, e ela disse: “Eu consagro esta prata ao SENHOR, em favor do meu filho, para fazer uma imagem esculpida e uma imagem fundida. Agora a devolvo a você”.",
+   "texto": "Quando ele lhe devolveu as mil e cem peças de prata, a mãe disse: “Eu consagro esta prata ao SENHOR, em favor do meu filho, para fazer uma imagem esculpida e outra fundida. Agora a devolvo a você”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 4,
-   "texto": "Mas ele devolveu a prata à mãe. Ela pegou duzentas peças de prata e deu ao ourives, que fez uma imagem esculpida e uma imagem fundida. E elas ficaram na casa de Mica.",
+   "texto": "Mas ele devolveu a prata à mãe, que pegou duzentas peças e as deu ao ourives. Ele fez uma imagem esculpida e outra fundida, que ficaram na casa de Mica.",
    "notas": [],
    "referencias": []
   },
@@ -3530,14 +3530,14 @@
   {
    "capitulo": 17,
    "versiculo": 7,
-   "texto": "Havia um rapaz de Belém de Judá, do clã de Judá. Ele era levita e morava ali como estrangeiro.",
+   "texto": "Havia um rapaz de Belém de Judá, do clã de Judá, que era levita e morava ali como estrangeiro.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 8,
-   "texto": "Esse homem saiu da cidade, de Belém de Judá, para viver como estrangeiro onde encontrasse lugar. Seguindo o seu caminho, chegou à região montanhosa de Efraim, à casa de Mica.",
+   "texto": "Ele saiu da cidade, de Belém de Judá, para viver onde encontrasse lugar. Seguindo o seu caminho, chegou à região montanhosa de Efraim, à casa de Mica.",
    "notas": [],
    "referencias": []
   },
@@ -3560,14 +3560,14 @@
   {
    "capitulo": 17,
    "versiculo": 11,
-   "texto": "O levita aceitou morar com aquele homem, e o rapaz se tornou para ele como um dos seus filhos.",
+   "texto": "O levita aceitou morar com ele, e o rapaz se tornou como um dos seus filhos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 12,
-   "texto": "Mica consagrou o levita, e o rapaz se tornou o seu sacerdote e ficou na casa de Mica.",
+   "texto": "Mica consagrou o levita, e o rapaz se tornou o seu sacerdote e ficou na casa dele.",
    "notas": [],
    "referencias": []
   },
@@ -3581,21 +3581,21 @@
   {
    "capitulo": 18,
    "versiculo": 1,
-   "texto": "Naquele tempo não havia rei em Israel. E, naquele tempo, a tribo de Dã procurava uma herança onde morar, porque até aquele dia não lhe tinha cabido herança entre as tribos de Israel.",
+   "texto": "Naquele tempo não havia rei em Israel. A tribo de Dã procurava então uma herança onde morar, porque até aquele dia não lhe tinha cabido nenhuma entre as tribos de Israel.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 2,
-   "texto": "Os danitas enviaram de Zorá e de Estaol cinco homens valentes, escolhidos em todo o seu clã, para espionar a terra e explorá-la. Disseram-lhes: “Vão e explorem a terra”. Eles chegaram à região montanhosa de Efraim, à casa de Mica, e passaram a noite ali.",
+   "texto": "Os danitas enviaram de Zorá e de Estaol cinco homens valentes, escolhidos em todo o seu clã, para espionar e explorar a terra, com esta ordem: “Vão e explorem a terra”. Eles chegaram à região montanhosa de Efraim, à casa de Mica, e passaram a noite ali.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 3,
-   "texto": "Perto da casa de Mica, reconheceram a voz do rapaz levita. Foram até lá e lhe perguntaram: “Quem trouxe você para cá? O que você faz neste lugar? O que você tem aqui?”.",
+   "texto": "Perto da casa de Mica, reconheceram a voz do rapaz levita. Foram até lá e lhe perguntaram: “Quem trouxe você para cá? O que você faz neste lugar? O que você tem aqui?”",
    "notas": [],
    "referencias": []
   },
@@ -3632,21 +3632,21 @@
   {
    "capitulo": 18,
    "versiculo": 8,
-   "texto": "Quando voltaram a Zorá e Estaol, os seus irmãos lhes perguntaram: “O que vocês contam?”.",
+   "texto": "Quando voltaram a Zorá e Estaol, os seus irmãos lhes perguntaram: “O que vocês contam?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 9,
-   "texto": "Eles responderam: “Levantem-se, vamos subir contra eles, porque vimos a terra, e ela é muito boa! E vocês ficam aí parados? Não tenham preguiça de ir até lá e tomar posse da terra.",
+   "texto": "Eles responderam: “Levantem-se, vamos subir contra eles, porque vimos a terra, e ela é muito boa! E vocês ficam aí parados? Não tenham preguiça de ir até lá e tomar posse dela.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 10,
-   "texto": "Quando chegarem, vão encontrar um povo confiante e uma terra ampla. Pois Deus a entregou nas mãos de vocês. É um lugar onde não falta nada do que há na terra”.",
+   "texto": "Quando chegarem, vão encontrar um povo confiante e uma terra ampla, que Deus entregou nas mãos de vocês, um lugar onde não falta nada do que há na terra”.",
    "notas": [],
    "referencias": []
   },
@@ -3683,7 +3683,7 @@
   {
    "capitulo": 18,
    "versiculo": 15,
-   "texto": "Eles se desviaram para lá, foram à casa do rapaz levita, na casa de Mica, e perguntaram se ele estava bem.",
+   "texto": "Eles se desviaram para lá, foram aonde morava o rapaz levita, na casa de Mica, e perguntaram se ele estava bem.",
    "notas": [],
    "referencias": []
   },
@@ -3704,7 +3704,7 @@
   {
    "capitulo": 18,
    "versiculo": 18,
-   "texto": "Quando eles entraram na casa de Mica e pegaram a imagem esculpida, o efode, os ídolos domésticos e a imagem fundida, o sacerdote lhes disse: “O que vocês estão fazendo?”.",
+   "texto": "Quando eles entraram na casa de Mica e pegaram a imagem esculpida, o efode, os ídolos domésticos e a imagem fundida, o sacerdote lhes disse: “O que vocês estão fazendo?”",
    "notas": [
     "Hebr.: a imagem esculpida do efode. O versículo 17 separa os dois."
    ],
@@ -3713,7 +3713,7 @@
   {
    "capitulo": 18,
    "versiculo": 19,
-   "texto": "Eles responderam: “Cale-se! Ponha a mão na boca, venha conosco e seja para nós um pai e um sacerdote. O que é melhor: ser sacerdote da casa de um homem só ou ser sacerdote de uma tribo e de um clã em Israel?”.",
+   "texto": "Eles responderam: “Cale-se! Ponha a mão na boca, venha conosco e seja para nós um pai e um sacerdote. O que é melhor, ser sacerdote da casa de um homem só ou de uma tribo e de um clã em Israel?”",
    "notas": [],
    "referencias": []
   },
@@ -3741,28 +3741,28 @@
   {
    "capitulo": 18,
    "versiculo": 23,
-   "texto": "Gritaram para os danitas, que se viraram e disseram a Mica: “O que você tem, para convocar essa gente?”.",
+   "texto": "Gritaram para eles, que se viraram e disseram a Mica: “O que você tem, para convocar essa gente?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 24,
-   "texto": "Ele respondeu: “Vocês pegaram os deuses que eu fiz e também o sacerdote e foram embora. O que me resta? E ainda me perguntam o que eu tenho?”.",
+   "texto": "Ele respondeu: “Vocês pegaram os deuses que eu fiz e também o sacerdote e foram embora. O que me resta? E ainda me perguntam o que eu tenho?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 25,
-   "texto": "Os danitas lhe disseram: “Não levante a voz para nós, senão homens de ânimo amargo vão atacar vocês, e você vai perder a vida, você e a sua família”.",
+   "texto": "“Não levante a voz para nós”, disseram os danitas, “senão homens de ânimo amargo vão atacar vocês, e você e a sua família vão perder a vida”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 26,
-   "texto": "E os danitas seguiram o seu caminho. Mica viu que eles eram mais fortes do que ele, virou-se e voltou para casa.",
+   "texto": "E seguiram o seu caminho. Mica viu que eles eram mais fortes do que ele, virou-se e voltou para casa.",
    "notas": [],
    "referencias": []
   },
@@ -3776,21 +3776,21 @@
   {
    "capitulo": 18,
    "versiculo": 28,
-   "texto": "Não houve quem os livrasse, porque a cidade ficava longe de Sidom, e eles não tinham negócios com ninguém. Ela ficava no vale de Bete-Reobe. Os danitas reconstruíram a cidade e foram morar nela.",
+   "texto": "Não houve quem os livrasse, porque a cidade, que ficava no vale de Bete-Reobe, estava longe de Sidom, e eles não tinham negócios com ninguém. Os danitas a reconstruíram e foram morar nela.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 29,
-   "texto": "Deram à cidade o nome de Dã, o nome do seu antepassado Dã, filho de Israel. Antes, porém, a cidade se chamava Laís.",
+   "texto": "Deram-lhe o nome do seu antepassado Dã, filho de Israel. Antes, porém, a cidade se chamava Laís.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 30,
-   "texto": "Os danitas ergueram para si a imagem esculpida. E Jônatas, filho de Gérson, filho de Moisés, ele e os seus filhos, foram sacerdotes da tribo de Dã até o dia em que a terra foi para o exílio.",
+   "texto": "Os danitas ergueram para si a imagem esculpida. E Jônatas, filho de Gérson, filho de Moisés, e os filhos dele foram sacerdotes da tribo de Dã até o dia em que a terra foi para o exílio.",
    "notas": [
     "Leitura de parte das traduções antigas. O códice hebraico traz Manassés, mas com o n escrito acima da linha: sem essa letra, o nome é Moisés."
    ],
@@ -3799,7 +3799,7 @@
   {
    "capitulo": 18,
    "versiculo": 31,
-   "texto": "Mantiveram a imagem esculpida que Mica tinha feito todo o tempo em que a casa de Deus esteve em Siló.",
+   "texto": "Mantiveram a imagem esculpida que Mica tinha feito durante todo o tempo em que a casa de Deus esteve em Siló.",
    "notas": [],
    "referencias": []
   },
@@ -3813,7 +3813,7 @@
   {
    "capitulo": 19,
    "versiculo": 2,
-   "texto": "Mas a concubina lhe foi infiel e o deixou. Foi para a casa do pai, em Belém de Judá, e ficou ali quatro meses.",
+   "texto": "Mas ela lhe foi infiel e o deixou. Foi para a casa do pai, em Belém de Judá, onde ficou quatro meses.",
    "notas": [
     "Algumas traduções antigas trazem ficou irada com ele."
    ],
@@ -3829,7 +3829,7 @@
   {
    "capitulo": 19,
    "versiculo": 4,
-   "texto": "O sogro, o pai da moça, insistiu para que ele ficasse, e ele ficou lá três dias. Comeram, beberam e passaram as noites ali.",
+   "texto": "O sogro, o pai da moça, insistiu para que ele ficasse, e ele passou três dias lá. Comeram, beberam e dormiram ali.",
    "notas": [],
    "referencias": []
   },
@@ -3843,7 +3843,7 @@
   {
    "capitulo": 19,
    "versiculo": 6,
-   "texto": "Os dois se sentaram e comeram e beberam juntos. O pai da moça disse ao homem: “Por favor, aceite passar a noite aqui e alegre o seu coração”.",
+   "texto": "Os dois se sentaram, comeram e beberam juntos. O pai da moça disse ao homem: “Por favor, aceite passar a noite aqui e alegre o seu coração”.",
    "notas": [],
    "referencias": []
   },
@@ -3857,14 +3857,14 @@
   {
    "capitulo": 19,
    "versiculo": 8,
-   "texto": "No quinto dia, ele se levantou cedo para ir embora, e o pai da moça disse: “Por favor, fortaleça o coração”. E se demoraram até o dia declinar, comendo juntos os dois.",
+   "texto": "No quinto dia, ele se levantou cedo para ir embora, e o pai da moça disse: “Por favor, fortaleça o coração”. Os dois comeram juntos e se demoraram até o dia declinar.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 9,
-   "texto": "O homem se levantou para ir embora com a concubina e o ajudante. Mas o sogro, o pai da moça, lhe disse: “Veja, o dia está acabando, já vai anoitecer. Por favor, passem a noite aqui. O dia se foi; passe a noite aqui e alegre o seu coração. Amanhã vocês se levantam cedo para a viagem, e você volta para a sua tenda”.",
+   "texto": "O homem se levantou para ir embora com a concubina e o ajudante. Mas o sogro, o pai da moça, lhe disse: “Veja, o dia está acabando, já vai anoitecer. Por favor, passem a noite aqui. O dia já se foi. Fique mais esta noite e alegre o seu coração. Amanhã vocês se levantam cedo para a viagem, e você volta para a sua tenda”.",
    "notas": [],
    "referencias": []
   },
@@ -3906,7 +3906,7 @@
   {
    "capitulo": 19,
    "versiculo": 15,
-   "texto": "Entraram ali para passar a noite em Gibeá. O levita foi se sentar na praça da cidade, mas ninguém os recolheu em casa para passarem a noite.",
+   "texto": "Entraram ali para passar a noite. O levita foi se sentar na praça da cidade, mas ninguém os recolheu em casa.",
    "notas": [],
    "referencias": []
   },
@@ -3920,7 +3920,7 @@
   {
    "capitulo": 19,
    "versiculo": 17,
-   "texto": "O velho levantou os olhos, viu o viajante na praça da cidade e perguntou: “Para onde você vai? De onde vem?”.",
+   "texto": "O velho levantou os olhos, viu o viajante na praça da cidade e perguntou: “Para onde você vai? De onde vem?”",
    "notas": [],
    "referencias": []
   },
@@ -3943,7 +3943,7 @@
   {
    "capitulo": 19,
    "versiculo": 20,
-   "texto": "O velho disse: “Que a paz esteja com você! Tudo o que lhe faltar fica por minha conta. Só não passe a noite na praça”.",
+   "texto": "“Que a paz esteja com você!”, disse o velho. “Tudo o que lhe faltar fica por minha conta. Só não passe a noite na praça”.",
    "notas": [],
    "referencias": []
   },
@@ -4003,7 +4003,7 @@
   {
    "capitulo": 19,
    "versiculo": 28,
-   "texto": "Ele lhe disse: “Levante-se, vamos”. Mas não houve resposta. Então ele a pôs no jumento e partiu para o lugar onde morava.",
+   "texto": "“Levante-se, vamos”, disse ele. Mas não houve resposta. Então ele a pôs no jumento e partiu para o lugar onde morava.",
    "notas": [],
    "referencias": []
   },
@@ -4017,7 +4017,7 @@
   {
    "capitulo": 19,
    "versiculo": 30,
-   "texto": "Todos os que viam diziam: “Nunca aconteceu nem se viu coisa assim, desde o dia em que os israelitas subiram da terra do Egito até hoje. Pensem nisso, aconselhem-se e falem!”.",
+   "texto": "Todos os que viam aquilo diziam: “Nunca aconteceu nem se viu coisa assim, desde o dia em que os israelitas subiram da terra do Egito até hoje. Pensem nisso, aconselhem-se e falem!”",
    "notas": [],
    "referencias": []
   },
@@ -4031,7 +4031,7 @@
   {
    "capitulo": 20,
    "versiculo": 2,
-   "texto": "Os chefes de todo o povo, de todas as tribos de Israel, se apresentaram na assembleia do povo de Deus: quatrocentos mil homens a pé, armados de espada.",
+   "texto": "Os chefes de todo o povo, de todas as tribos de Israel, se apresentaram na assembleia do povo de Deus, quatrocentos mil homens a pé, armados de espada.",
    "notas": [],
    "referencias": []
   },
@@ -4073,21 +4073,21 @@
   {
    "capitulo": 20,
    "versiculo": 8,
-   "texto": "Todo o povo se levantou como um só homem e disse: “Nenhum de nós irá para a sua tenda, e nenhum de nós voltará para casa.",
+   "texto": "Todo o povo se levantou como um só homem e disse: “Nenhum de nós irá para a sua tenda nem voltará para casa.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 9,
-   "texto": "Isto é o que vamos fazer com Gibeá: iremos contra ela por sorteio.",
+   "texto": "É isto que vamos fazer com Gibeá. Iremos contra ela por sorteio.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 10,
-   "texto": "Tomaremos dez homens de cada cem, de todas as tribos de Israel, cem de cada mil e mil de cada dez mil, para buscar alimento para o povo. Isso é para que, quando chegar a Gibeá de Benjamim, o povo faça com ela conforme toda a infâmia que ela cometeu em Israel”.",
+   "texto": "Em todas as tribos de Israel, separaremos dez de cada cem homens, cem de cada mil e mil de cada dez mil. Eles vão buscar provisões para o povo, para que este, ao chegar a Gibeá de Benjamim, faça com a cidade conforme toda a infâmia que ela cometeu em Israel”.",
    "notas": [
     "Hebr.: Geba, nome que neste capítulo se mistura com o de Gibeá."
    ],
@@ -4138,14 +4138,14 @@
   {
    "capitulo": 20,
    "versiculo": 17,
-   "texto": "Foram contados os homens de Israel, sem Benjamim: quatrocentos mil homens armados de espada, todos homens de guerra.",
+   "texto": "Do lado de Israel, sem Benjamim, foram contados quatrocentos mil homens armados de espada, todos homens de guerra.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 18,
-   "texto": "Os israelitas se levantaram, subiram a Betel e consultaram a Deus: “Quem de nós subirá primeiro para a guerra contra os benjamitas?”. O SENHOR respondeu: “Judá primeiro”.",
+   "texto": "Os israelitas se levantaram, subiram a Betel e consultaram a Deus: “Quem de nós será o primeiro a subir para a guerra contra os benjamitas?” O SENHOR respondeu: “Judá será o primeiro”.",
    "notas": [],
    "referencias": []
   },
@@ -4159,7 +4159,7 @@
   {
    "capitulo": 20,
    "versiculo": 20,
-   "texto": "Os homens de Israel saíram para a guerra contra Benjamim e tomaram posição de batalha diante de Gibeá.",
+   "texto": "Saíram para a guerra contra Benjamim e tomaram posição de batalha diante da cidade.",
    "notas": [],
    "referencias": []
   },
@@ -4180,7 +4180,7 @@
   {
    "capitulo": 20,
    "versiculo": 23,
-   "texto": "Os israelitas subiram, choraram diante do SENHOR até o anoitecer e consultaram o SENHOR: “Devo entrar de novo em guerra contra os filhos de Benjamim, meu irmão?”. O SENHOR respondeu: “Subam contra ele”.",
+   "texto": "Os israelitas subiram, choraram diante do SENHOR até o anoitecer e consultaram o SENHOR: “Devo entrar de novo em guerra contra os filhos de Benjamim, meu irmão?” O SENHOR respondeu: “Subam contra ele”.",
    "notas": [],
    "referencias": []
   },
@@ -4194,14 +4194,14 @@
   {
    "capitulo": 20,
    "versiculo": 25,
-   "texto": "No segundo dia, os benjamitas saíram de Gibeá ao encontro deles e deixaram mortos por terra mais dezoito mil israelitas, todos armados de espada.",
+   "texto": "Estes saíram de Gibeá ao encontro deles e deixaram mortos por terra mais dezoito mil israelitas, todos armados de espada.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 26,
-   "texto": "Então todos os israelitas, todo o povo, subiram a Betel. Choraram, ficaram sentados ali diante do SENHOR e jejuaram naquele dia até o anoitecer. E ofereceram holocaustos e sacrifícios de comunhão diante do SENHOR.",
+   "texto": "Então todos os israelitas, todo o povo, subiram a Betel. Ali choraram, sentados diante do SENHOR, e jejuaram naquele dia até o anoitecer. E ofereceram holocaustos e sacrifícios de comunhão diante do SENHOR.",
    "notas": [],
    "referencias": []
   },
@@ -4215,7 +4215,7 @@
   {
    "capitulo": 20,
    "versiculo": 28,
-   "texto": "e Fineias, filho de Eleazar, filho de Arão, servia diante dela. Eles perguntaram: “Devo sair ainda outra vez para a guerra contra os filhos de Benjamim, meu irmão, ou devo parar?”. O SENHOR respondeu: “Subam, porque amanhã eu o entregarei nas mãos de vocês”.",
+   "texto": "e Fineias, filho de Eleazar, filho de Arão, servia diante dela. Eles perguntaram: “Devo sair ainda outra vez para a guerra contra os filhos de Benjamim, meu irmão, ou devo parar?” O SENHOR respondeu: “Subam, porque amanhã eu o entregarei nas mãos de vocês”.",
    "notas": [],
    "referencias": []
   },
@@ -4236,7 +4236,7 @@
   {
    "capitulo": 20,
    "versiculo": 31,
-   "texto": "Os benjamitas saíram ao encontro do povo e foram atraídos para longe da cidade. Como das outras vezes, começaram a ferir de morte alguns do povo, uns trinta homens de Israel, nas estradas, uma que sobe a Betel e outra que vai a Gibeá pelo campo.",
+   "texto": "Os benjamitas saíram ao encontro do povo e foram atraídos para longe da cidade. Como das outras vezes, começaram a ferir de morte alguns do povo, uns trinta homens de Israel, nas estradas, a que sobe a Betel e a que vai a Gibeá pelo campo.",
    "notas": [],
    "referencias": []
   },
@@ -4331,7 +4331,7 @@
   {
    "capitulo": 20,
    "versiculo": 44,
-   "texto": "Caíram dezoito mil homens de Benjamim, todos homens valentes.",
+   "texto": "Caíram dezoito mil homens de Benjamim, todos valentes.",
    "notas": [],
    "referencias": []
   },
@@ -4347,14 +4347,14 @@
   {
    "capitulo": 20,
    "versiculo": 46,
-   "texto": "Ao todo, caíram de Benjamim naquele dia vinte e cinco mil homens armados de espada, todos homens valentes.",
+   "texto": "Ao todo, caíram de Benjamim naquele dia vinte e cinco mil homens armados de espada, todos valentes.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 47,
-   "texto": "Mas seiscentos homens se viraram e fugiram para o deserto, para a rocha de Rimom, e ficaram quatro meses na rocha de Rimom.",
+   "texto": "Mas seiscentos homens se viraram na direção do deserto e fugiram para a rocha de Rimom. Ali, na rocha, ficaram quatro meses.",
    "notas": [],
    "referencias": []
   },
@@ -4382,7 +4382,7 @@
   {
    "capitulo": 21,
    "versiculo": 3,
-   "texto": "e disseram: “SENHOR, Deus de Israel, por que aconteceu isto em Israel, que hoje falte uma tribo de Israel?”.",
+   "texto": "e disseram: “SENHOR, Deus de Israel, por que aconteceu isto em Israel, que hoje falte uma tribo de Israel?”",
    "notas": [],
    "referencias": []
   },
@@ -4396,7 +4396,7 @@
   {
    "capitulo": 21,
    "versiculo": 5,
-   "texto": "Os israelitas perguntaram: “Quem, de todas as tribos de Israel, não subiu à assembleia diante do SENHOR?”. Pois tinham feito um juramento solene contra quem não subisse até o SENHOR, em Mispa: “Terá de ser morto”.",
+   "texto": "Os israelitas perguntaram: “Quem, de todas as tribos de Israel, não subiu à assembleia diante do SENHOR?” É que tinham feito um juramento solene contra quem não subisse até o SENHOR, em Mispa: “Terá de ser morto”.",
    "notas": [],
    "referencias": []
   },
@@ -4417,21 +4417,21 @@
   {
    "capitulo": 21,
    "versiculo": 8,
-   "texto": "E perguntaram: “Existe alguém, das tribos de Israel, que não subiu até o SENHOR, em Mispa?”. E viram que de Jabes-Gileade ninguém tinha vindo ao acampamento, à assembleia.",
+   "texto": "E perguntaram: “Quem, das tribos de Israel, não subiu até o SENHOR, em Mispa?” E viram que ninguém de Jabes-Gileade tinha vindo ao acampamento, à assembleia.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 9,
-   "texto": "O povo foi contado, e não havia ali nenhum dos moradores de Jabes-Gileade.",
+   "texto": "O povo foi contado, e não havia ali nenhum dos moradores daquela cidade.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 10,
-   "texto": "Então a comunidade enviou para lá doze mil homens valentes, com esta ordem: “Vão e matem ao fio da espada os moradores de Jabes-Gileade, também as mulheres e as crianças.",
+   "texto": "Então a comunidade enviou para lá doze mil homens valentes, com esta ordem: “Vão e matem ao fio da espada os moradores de Jabes-Gileade, até as mulheres e as crianças.",
    "notas": [],
    "referencias": []
   },
@@ -4445,7 +4445,7 @@
   {
    "capitulo": 21,
    "versiculo": 12,
-   "texto": "Entre os moradores de Jabes-Gileade, eles encontraram quatrocentas moças virgens, que nunca tinham se deitado com um homem, e as levaram para o acampamento em Siló, na terra de Canaã.",
+   "texto": "Entre os moradores da cidade, encontraram quatrocentas moças virgens, que nunca tinham se deitado com um homem, e as levaram para o acampamento em Siló, na terra de Canaã.",
    "notas": [],
    "referencias": []
   },
@@ -4459,7 +4459,7 @@
   {
    "capitulo": 21,
    "versiculo": 14,
-   "texto": "Naquela ocasião, os benjamitas voltaram, e deram a eles as mulheres de Jabes-Gileade que tinham sido deixadas vivas. Mas não havia o bastante para eles.",
+   "texto": "Naquela ocasião, os benjamitas voltaram e receberam as mulheres de Jabes-Gileade que tinham sido deixadas vivas. Mas elas não bastavam para todos.",
    "notas": [],
    "referencias": []
   },
@@ -4473,7 +4473,7 @@
   {
    "capitulo": 21,
    "versiculo": 16,
-   "texto": "Os anciãos da comunidade disseram: “O que faremos para conseguir mulheres para os que restaram? Pois as mulheres de Benjamim foram exterminadas”.",
+   "texto": "Os anciãos da comunidade disseram: “O que faremos para conseguir mulheres para os que restaram, já que as mulheres de Benjamim foram exterminadas?”",
    "notas": [],
    "referencias": []
   },
@@ -4487,7 +4487,7 @@
   {
    "capitulo": 21,
    "versiculo": 18,
-   "texto": "Mas nós não podemos lhes dar as nossas filhas em casamento”. Pois os israelitas tinham jurado: “Maldito quem der uma mulher a Benjamim”.",
+   "texto": "Mas nós não podemos lhes dar as nossas filhas em casamento”. É que os israelitas tinham jurado: “Maldito quem der uma mulher a Benjamim”.",
    "notas": [],
    "referencias": []
   },
@@ -4508,14 +4508,14 @@
   {
    "capitulo": 21,
    "versiculo": 21,
-   "texto": "Observem. Quando as moças de Siló saírem para as danças, saiam das vinhas, agarrem cada um a sua mulher entre as moças de Siló e vão para a terra de Benjamim.",
+   "texto": "Observem e, quando as moças de Siló saírem para as danças, saiam das vinhas. Que cada um agarre a sua mulher entre essas moças, e vão para a terra de Benjamim.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 22,
-   "texto": "Se os pais ou os irmãos delas vierem reclamar conosco, nós lhes diremos: ‘Tenham misericórdia deles, por nós, porque não conseguimos na guerra uma mulher para cada um. E não foram vocês que as deram a eles; se fosse assim, agora seriam culpados’”.",
+   "texto": "Se os pais ou os irmãos delas vierem reclamar conosco, nós lhes diremos: ‘Tenham misericórdia deles, por nós, porque não conseguimos na guerra uma mulher para cada um. E não foram vocês que as deram a eles. Se fosse assim, agora seriam culpados’”.",
    "notas": [
     "Culpados de quebrar o juramento do versículo 1."
    ],
@@ -4531,7 +4531,7 @@
   {
    "capitulo": 21,
    "versiculo": 24,
-   "texto": "Naquela ocasião os israelitas saíram dali, cada um para a sua tribo e o seu clã, cada um para a sua herança.",
+   "texto": "Naquela ocasião os israelitas saíram dali, cada um para a sua tribo, o seu clã e a sua herança.",
    "notas": [],
    "referencias": []
   },
