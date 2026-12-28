@@ -2,7 +2,7 @@
 
 > **O sentido vem do original; a frase tem de nascer em português.**
 
-Plano e técnica para tirar do texto as marcas de tradução literal e de escrita automática. **Situação: em teste.** Só a [amostra](amostra-naturalidade.txt) foi reescrita. Os livros publicados ainda não mudaram.
+Plano e técnica para tirar do texto as marcas de tradução literal e de escrita automática. A [amostra](amostra-naturalidade.txt) foi lida e aprovada, e a técnica está sendo aplicada aos 66 livros.
 
 ## O que a medição mostrou
 
@@ -72,8 +72,8 @@ Hoje, 280 dos 1.189 capítulos passam de todas as outras. As palavras que mais s
 
 ## Ordem
 
-1. **Amostra**, para leitura e ajuste da técnica: Gênesis 1; 1 Reis 5; Salmos 19, 23 e 103; Isaías 40; Jonas; João 3; Romanos 1 e 8; Filemom. *Estamos aqui.*
-2. Com a aprovação, ajustar o [método](metodo.md), o [refino](refino-do-portugues.md) e o [método para o hebraico](metodo-hebraico.md).
+1. **Amostra**, para leitura e ajuste da técnica: Gênesis 1; 1 Reis 5; Salmos 19, 23 e 103; Isaías 40; Jonas; João 3; Romanos 1 e 8; Filemom.
+2. Ajuste do [método](metodo.md), do [refino](refino-do-portugues.md) e do [método para o hebraico](metodo-hebraico.md).
 3. Novo Testamento, começando pelas cartas de Paulo.
 4. Lei e história; depois poesia; depois os profetas.
 

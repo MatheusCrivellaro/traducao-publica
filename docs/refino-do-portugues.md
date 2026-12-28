@@ -6,7 +6,7 @@
 
 ## As cinco passadas
 
-Uma preocupação por vez, sempre com o parágrafo inteiro.
+Uma preocupação por vez, sempre com o parágrafo inteiro. As regras de repetição, dois-pontos e ligação entre frases estão em [português natural](naturalidade.md).
 
 | Passada | Pergunta | O que se faz |
 |---|---|---|

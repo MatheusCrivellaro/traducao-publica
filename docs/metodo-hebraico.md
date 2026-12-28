@@ -53,7 +53,7 @@ Perder um "e" de sequência não precisa de registro. Perder **contraste, causa 
 | **עתה** | "agora", "agora, pois" quando conclui |
 | **מעל, על** com pessoas | "De sobre", alívio; "contra", ameaça. Não reduzir a "para" nem criar um verbo novo |
 | **נא** | Tom de pedido: "por favor", ou a própria forma do pedido |
-| **לאמר** | Dois-pontos. Não se traduz "dizendo" |
+| **לאמר** | Só abre a fala: dois-pontos. Não se traduz "dizendo" |
 | **Juramento** (חי־יהוה; אם) | "Tão certo como o SENHOR vive". Depois de juramento, אם nega e אם־לא afirma: o português diz o sentido, sem a forma cortada |
 
 ## Construções
@@ -85,7 +85,7 @@ Perder um "e" de sequência não precisa de registro. Perder **contraste, causa 
 - a ligação falsa também nasce ao contrário: antes de fechar o livro, conferir se a mesma expressão portuguesa de peso não cobre hebraicos diferentes
 - lida sozinha, a frase com a palavra-guia tem de dizer o mesmo que o hebraico: "se perde na sua justiça" não é "morre"
 - toda combinação se testa pelo sentido que já tem em português: "de boca aberta" é espantado, "entregar os pontos" é desistir
-- palavra comum repetida por acaso segue o português
+- palavra comum repetida por acaso segue o português. O nome do sujeito, "e disse" e o objeto óbvio são gramática do hebraico, não estilo: valem as regras do [português natural](naturalidade.md)
 
 ## Corpo, imagens e Deus
 

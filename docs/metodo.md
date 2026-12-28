@@ -53,8 +53,8 @@ Quando as regras apontam para lados diferentes, vence a que vier primeiro:
 | Fenômeno | Regra |
 |---|---|
 | **Termo-chave** | Uma palavra portuguesa por **sentido**, conforme o [glossário](glossario.md). Se o argumento joga com a repetição, repetimos |
-| **Repetição no trecho** | Palavra que conduz o parágrafo se repete em português: "circuncidado" e "incircunciso" em 4:9-12 |
-| **Conectivo** | Todo conectivo é considerado. Γάρ, οὖν, ἄρα, διό e ἀλλά normalmente aparecem, com variação ("porque", "pois", "de fato", "é que"). Nunca duas frases seguidas com "Pois". Só ficam implícitos se a ligação se perceber sem eles, por exemplo com dois-pontos. Δέ e καί podem virar pontuação |
+| **Repetição no trecho** | Palavra que conduz o parágrafo se repete em português: "circuncidado" e "incircunciso" em 4:9-12. Repetição que é só gramática do original segue as regras do [português natural](naturalidade.md) |
+| **Conectivo** | Todo conectivo é considerado. Γάρ, οὖν, ἄρα, διό e ἀλλά normalmente aparecem, com variação ("porque", "pois", "de fato", "é que"). Nunca duas frases seguidas com "Pois". Γάρ pode ficar implícito quando a frase já explica a anterior; se sustenta o argumento, aparece. Dois-pontos não substituem conectivo. Δέ e καί podem virar pontuação |
 | **Preposição** | Decidem o caso e o contexto. Διά com genitivo é meio ("por meio de"); com acusativo é causa ("por causa de"). Διά com genitivo também pode indicar circunstância (8:25, "com perseverança") |
 | **Frase longa** | Pode ser dividida, sem que se perca a ligação. O fio principal fica na oração principal |
 | **Particípio** | Relação clara: conjunção. Relação aberta: gerúndio |
