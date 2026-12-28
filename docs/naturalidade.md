@@ -2,9 +2,9 @@
 
 > **O sentido vem do original; a frase tem de nascer em português.**
 
-Plano e técnica para tirar do texto as marcas de tradução literal e de escrita automática. A [amostra](amostra-naturalidade.txt) foi lida e aprovada, e a técnica está sendo aplicada aos 66 livros.
+Plano e técnica para tirar do texto as marcas de tradução literal e de escrita automática. A [amostra](amostra-naturalidade.txt) foi lida e aprovada, e a técnica foi aplicada aos 66 livros. Alguns versículos dela mudaram depois, na conferência final.
 
-## O que a medição mostrou
+## O que a primeira medição mostrou
 
 Comparamos nossos livros com nove traduções brasileiras e portuguesas. Só usamos contagens: nenhum texto alheio foi copiado.
 
@@ -43,7 +43,7 @@ Não trocar por sinônimo enfeitado: "o Criador" no lugar de "Deus" acrescenta i
 - acima de **todas**: exagero, e o capítulo é revisto
 - palavra que só na nossa se repete: revista uma a uma
 
-Hoje, 280 dos 1.189 capítulos passam de todas as outras. As palavras que mais sobram são "dele", "deles", "disse", "casa" e termos técnicos em listas, como "pasto" e "côvados". Os livros com maior parte de capítulos acima são 1 e 2 Samuel, 1 Reis, Gênesis, Jonas e os muito curtos.
+Antes da revisão, 280 dos 1.189 capítulos passavam de todas as outras. Agora são 77 ([resultado](#resultado-nos-66-livros)).
 
 **Nome de volta** quando muda a cena, quando muda o sujeito ou quando houver dúvida sobre quem age.
 
@@ -86,6 +86,26 @@ Hoje, 280 dos 1.189 capítulos passam de todas as outras. As palavras que mais s
 | Abre com "Pois" ou "Porque" | 7,6% | 2,4% | 4,9% |
 | Frases seguidas com o mesmo começo | 5,5% | 3,8% | 6,6% |
 | "Deus" em Gênesis 1 | 30 | 15 | 29 |
+
+## Resultado nos 66 livros
+
+| Capítulos, de 1.189 | Antes | Depois |
+|---|---|---|
+| Repetem mais que **todas** as outras traduções | 280 | 77 |
+| Repetem mais que a mediana delas | 955 | 647 |
+
+Dos 77 que sobraram, poucos passam por mais de um ponto percentual: Levítico 15, 1 Crônicas 6, Juízes 5 e Gênesis 39. São fórmulas de lei, listas de nomes, um cântico em escada e palavras que conduzem a cena.
+
+Por tipo de livro, em relação à média das outras traduções:
+
+| Marca | Depois |
+|---|---|
+| Palavra repetida de perto | de 1% a 13% acima |
+| Dois-pontos fora de fala | de 36% a 89% abaixo |
+| Frase que abre com "Pois" ou "Porque" | de 69% abaixo a 10% acima |
+| "Dele", "dela" | de 1,5 a 2,9 vezes a média |
+
+"Dele" e "dela" continuam acima. É escolha: "seu" pode ser da pessoa com quem se fala ou da pessoa de quem se fala, e o ouvinte precisa saber qual.
 
 Os números são alarme, não meta. Quem decide é a leitura.
 

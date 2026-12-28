@@ -32,5 +32,5 @@ Os versículos 4 a 18 têm o mesmo assunto de 2 Pedro 2:1–3:3 e foram comparad
 
 - 5: "mais tarde", com nota, marca o "na segunda vez" do grego.
 - 9: "não se atreveu…, mas disse" voltou a ser uma frase só.
-- 10: "são destruídos", passivo, como em 2 Pedro 2:12.
+- 10: "é o que os destrói".
 - 21: saiu "os leve", que o grego não traz.
