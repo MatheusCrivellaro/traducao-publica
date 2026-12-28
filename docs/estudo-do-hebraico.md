@@ -110,3 +110,4 @@ O método foi testado em livros de estilos e épocas diferentes. Jonas, Isaías 
 | **Deuteronômio** | "Você" e "vocês" acompanham o hebraico, mas não se misturam na mesma frase. "Jurou a terra a alguém" não é português: "jurou dar". Finalidade negativa ("para que não") vira "Senão" quando a frase em português fica com duas negações |
 | **1 Reis** | Fórmula fixa no hebraico, fórmula fixa em português. Descrição de construção é testada de ouvido: a medida diz do que é, e o objeto desconhecido ganha nota na primeira vez. "Carro de guerra" na primeira menção de cada cena |
 | **2 Samuel** | Nota sobre manuscrito ou tradução antiga só entra se o material conferido a sustenta. Onde 2 Samuel 22 e o Salmo 18 têm verbos diferentes, o português também tem |
+| **2 Reis** | Ano de reinado: ordinal até dez, cardinal daí em diante. "Servo do senhor", dito a uma pessoa, soa como "servo do SENHOR": usar "seu servo". "Eis" que marca surpresa vira "de repente" ou "ali" |
