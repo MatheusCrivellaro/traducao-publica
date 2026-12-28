@@ -1,6 +1,6 @@
 {
  "traducao": "Tradução Pública",
- "versao": "0.2",
+ "versao": "0.3",
  "licenca": "CC0 1.0",
  "idioma": "pt-BR",
  "livro": "2 Reis",
@@ -39,7 +39,7 @@
   {
    "capitulo": 1,
    "versiculo": 5,
-   "texto": "Os mensageiros voltaram ao rei, e ele lhes perguntou: “Por que vocês voltaram?”.",
+   "texto": "Os mensageiros voltaram ao rei, que lhes perguntou: “Por que vocês voltaram?”",
    "notas": [],
    "referencias": []
   },
@@ -53,7 +53,7 @@
   {
    "capitulo": 1,
    "versiculo": 7,
-   "texto": "O rei lhes perguntou: “Como era o homem que subiu ao encontro de vocês e lhes disse essas palavras?”.",
+   "texto": "“Como era o homem que subiu ao encontro de vocês e lhes disse essas palavras?”, perguntou o rei.",
    "notas": [],
    "referencias": []
   },
@@ -71,14 +71,14 @@
   {
    "capitulo": 1,
    "versiculo": 9,
-   "texto": "Então mandou a Elias um comandante de cinquenta com os seus cinquenta homens. Ele subiu até Elias, que estava sentado no alto do monte, e lhe disse: “Homem de Deus, o rei mandou: ‘Desça!’”.",
+   "texto": "Então mandou a Elias um comandante com os seus cinquenta homens. O comandante subiu até ele, que estava sentado no alto do monte, e lhe disse: “Homem de Deus, o rei mandou: ‘Desça!’”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 10,
-   "texto": "Elias respondeu ao comandante dos cinquenta: “Se eu sou homem de Deus, que desça fogo do céu e devore você e os seus cinquenta homens!”. E desceu fogo do céu e devorou o comandante e os seus cinquenta homens.",
+   "texto": "Elias respondeu ao comandante: “Se eu sou homem de Deus, que desça fogo do céu e devore você e os seus cinquenta homens!” E desceu fogo do céu e devorou o comandante e os seus cinquenta homens.",
    "notas": [
     "Em hebraico, “homem” (ish) e “fogo” (esh) têm som parecido."
    ],
@@ -89,42 +89,42 @@
   {
    "capitulo": 1,
    "versiculo": 11,
-   "texto": "O rei mandou a Elias outro comandante de cinquenta com os seus cinquenta homens. Ele disse a Elias: “Homem de Deus, assim diz o rei: ‘Desça depressa!’”.",
+   "texto": "O rei mandou outro comandante com os seus cinquenta homens, e ele disse a Elias: “Homem de Deus, assim diz o rei: ‘Desça depressa!’”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 12,
-   "texto": "Elias lhes respondeu: “Se eu sou homem de Deus, que desça fogo do céu e devore você e os seus cinquenta homens!”. E desceu do céu o fogo de Deus e devorou o comandante e os seus cinquenta homens.",
+   "texto": "Elias lhes respondeu: “Se eu sou homem de Deus, que desça fogo do céu e devore você e os seus cinquenta homens!” E desceu do céu o fogo de Deus e devorou o comandante e os seus cinquenta homens.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 13,
-   "texto": "O rei mandou ainda um terceiro comandante de cinquenta com os seus cinquenta homens. O terceiro comandante subiu, chegou, se ajoelhou diante de Elias e lhe suplicou: “Homem de Deus, que a minha vida e a vida destes seus cinquenta servos tenham valor aos seus olhos!",
+   "texto": "O rei mandou ainda um terceiro comandante com os seus cinquenta homens. Este subiu até Elias, ajoelhou-se diante dele e suplicou: “Homem de Deus, que a minha vida e a vida destes seus cinquenta servos tenham valor aos seus olhos!",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 14,
-   "texto": "Desceu fogo do céu e devorou os dois primeiros comandantes de cinquenta com os seus cinquenta homens. Agora, que a minha vida tenha valor aos seus olhos!”.",
+   "texto": "Desceu fogo do céu e devorou os dois primeiros comandantes, cada um com os seus cinquenta homens. Mas agora, que a minha vida tenha valor aos seus olhos!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 15,
-   "texto": "O anjo do SENHOR disse a Elias: “Desça com ele. Não tenha medo dele”. Elias se levantou, desceu com ele até o rei",
+   "texto": "O anjo do SENHOR disse a Elias: “Desça com ele. Não tenha medo dele”. Elias se levantou, desceu com o comandante até o rei",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 16,
-   "texto": "e disse ao rei: “Assim diz o SENHOR: Você enviou mensageiros para consultar Baal-Zebube, o deus de Ecrom. É porque não há Deus em Israel, para você consultar a palavra dele? Por isso, você não descerá da cama em que subiu, porque com certeza morrerá”.",
+   "texto": "e lhe disse: “Assim diz o SENHOR: Você enviou mensageiros para consultar Baal-Zebube, o deus de Ecrom. É porque não há Deus em Israel, para você consultar a palavra dele? Por isso, você não descerá da cama em que subiu, porque com certeza morrerá”.",
    "notas": [],
    "referencias": []
   },
@@ -161,7 +161,7 @@
   {
    "capitulo": 2,
    "versiculo": 3,
-   "texto": "O grupo dos profetas que estava em Betel saiu ao encontro de Eliseu e lhe perguntou: “Você sabe que hoje o SENHOR vai tirar de você o seu mestre?”. Ele respondeu: “Eu também sei. Fiquem calados”.",
+   "texto": "O grupo dos profetas que estava em Betel saiu ao encontro de Eliseu e lhe perguntou: “Você sabe que hoje o SENHOR vai tirar de você o seu mestre?” Ele respondeu: “Eu também sei. Fiquem calados”.",
    "notas": [
     "Hebr.: os filhos dos profetas, isto é, os membros de um grupo ligado a um profeta.",
     "Hebr.: tirar o seu senhor de cima da sua cabeça."
@@ -178,7 +178,7 @@
   {
    "capitulo": 2,
    "versiculo": 5,
-   "texto": "O grupo dos profetas que estava em Jericó se aproximou de Eliseu e lhe perguntou: “Você sabe que hoje o SENHOR vai tirar de você o seu mestre?”. Ele respondeu: “Eu também sei. Fiquem calados”.",
+   "texto": "O grupo dos profetas que estava em Jericó se aproximou de Eliseu e lhe perguntou: “Você sabe que hoje o SENHOR vai tirar de você o seu mestre?” Ele respondeu: “Eu também sei. Fiquem calados”.",
    "notas": [],
    "referencias": []
   },
@@ -192,21 +192,21 @@
   {
    "capitulo": 2,
    "versiculo": 7,
-   "texto": "Cinquenta homens do grupo dos profetas foram e pararam em frente, a distância, e os dois pararam junto ao Jordão.",
+   "texto": "Cinquenta homens do grupo dos profetas foram até lá e ficaram a distância, em frente deles, e os dois pararam junto ao Jordão.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 8,
-   "texto": "Elias pegou o seu manto, o enrolou e bateu nas águas. Elas se dividiram para um lado e para o outro, e os dois atravessaram em terra seca.",
+   "texto": "Elias pegou o manto, enrolou-o e bateu com ele nas águas, que se dividiram para um lado e para o outro, e os dois atravessaram em terra seca.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 9,
-   "texto": "Depois de atravessarem, Elias disse a Eliseu: “Peça: o que posso fazer por você, antes que eu seja tirado de você?”. Eliseu respondeu: “Que venha a mim uma porção dupla do seu espírito”.",
+   "texto": "Depois de atravessarem, Elias disse a Eliseu: “Peça o que você quer que eu lhe faça, antes que eu seja tirado de você”. Eliseu respondeu: “Que venha a mim uma porção dupla do seu espírito”.",
    "notas": [
     "A porção dupla era a parte do filho mais velho na herança (Deuteronômio 21:17)."
    ],
@@ -215,35 +215,35 @@
   {
    "capitulo": 2,
    "versiculo": 10,
-   "texto": "Elias disse: “Você pediu uma coisa difícil. Se você me vir quando eu for tirado de você, assim será. Se não, não será”.",
+   "texto": "“Você pediu uma coisa difícil”, disse Elias. “Se me vir quando eu for tirado de você, assim será. Se não, não será”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 11,
-   "texto": "Enquanto eles iam andando e conversando, de repente um carro de fogo com cavalos de fogo separou os dois, e Elias subiu ao céu na tempestade.",
+   "texto": "Enquanto iam andando e conversando, de repente um carro de fogo com cavalos de fogo separou os dois, e Elias subiu ao céu na tempestade.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 12,
-   "texto": "Eliseu via isso e gritava: “Meu pai, meu pai! Os carros de Israel e os seus cavaleiros!”. E não o viu mais. Então agarrou as próprias roupas e as rasgou em dois pedaços.",
+   "texto": "Eliseu via isso e gritava: “Meu pai, meu pai! Os carros de Israel e os seus cavaleiros!” E não o viu mais. Então agarrou as próprias roupas e as rasgou em dois pedaços.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 13,
-   "texto": "Eliseu levantou o manto de Elias, que tinha caído, voltou e parou à margem do Jordão.",
+   "texto": "Depois levantou o manto que tinha caído de Elias, voltou e parou à margem do Jordão.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 14,
-   "texto": "Pegou o manto de Elias, que tinha caído, bateu nas águas e disse: “Onde está o SENHOR, o Deus de Elias? Onde está ele?”. Bateu nas águas, elas se dividiram para um lado e para o outro, e Eliseu atravessou.",
+   "texto": "Pegou o manto de Elias, bateu com ele nas águas e disse: “Onde está o SENHOR, o Deus de Elias? Onde está ele?” Quando bateu nas águas, elas se dividiram para um lado e para o outro, e Eliseu atravessou.",
    "notas": [
     "O sentido das últimas palavras é discutido. Outra leitura liga também ele à frase seguinte: “Também Eliseu bateu nas águas”."
    ],
@@ -252,14 +252,14 @@
   {
    "capitulo": 2,
    "versiculo": 15,
-   "texto": "O grupo dos profetas que estava em Jericó o viu ali em frente e disse: “O espírito de Elias repousa sobre Eliseu”. Foram ao encontro dele e se prostraram diante dele com o rosto em terra.",
+   "texto": "O grupo dos profetas que estava em Jericó o viu ali em frente e disse: “O espírito de Elias repousa sobre Eliseu”. Foram ao encontro dele, prostraram-se diante dele com o rosto em terra",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 16,
-   "texto": "Disseram a Eliseu: “Olhe, há entre estes seus servos cinquenta homens de valor. Deixe que eles vão procurar o seu mestre. Talvez o Espírito do SENHOR o tenha levado e lançado em algum monte ou em algum vale”. Ele respondeu: “Não mandem ninguém”.",
+   "texto": "e lhe disseram: “Olhe, há entre estes seus servos cinquenta homens de valor. Deixe que eles vão procurar o seu mestre. Talvez o Espírito do SENHOR o tenha levado e lançado em algum monte ou vale”. “Não mandem ninguém”, respondeu ele.",
    "notas": [
     "Ou: um vento do SENHOR"
    ],
@@ -268,21 +268,21 @@
   {
    "capitulo": 2,
    "versiculo": 17,
-   "texto": "Mas insistiram com ele até constrangê-lo, e ele disse: “Mandem”. Eles mandaram cinquenta homens, que procuraram Elias três dias e não o encontraram.",
+   "texto": "Mas insistiram tanto que ele ficou constrangido e disse: “Mandem”. E mandaram cinquenta homens, que procuraram Elias três dias e não o encontraram.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 18,
-   "texto": "Quando voltaram a Eliseu, que estava em Jericó, ele lhes disse: “Eu não falei para vocês não irem?”.",
+   "texto": "Quando voltaram a Eliseu, que estava em Jericó, ele lhes disse: “Eu não falei para vocês não irem?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 19,
-   "texto": "Os homens da cidade disseram a Eliseu: “Olhe, a cidade fica num bom lugar, como meu senhor vê. Mas as águas são ruins, e a terra faz perder os filhos”.",
+   "texto": "Os homens da cidade disseram a Eliseu: “Olhe, a cidade fica num bom lugar, como meu senhor vê, mas as águas são ruins, e a terra faz perder os filhos”.",
    "notas": [
     "A palavra hebraica pode indicar abortos ou a morte de filhos pequenos."
    ],
@@ -291,28 +291,28 @@
   {
    "capitulo": 2,
    "versiculo": 20,
-   "texto": "Ele disse: “Tragam-me uma tigela nova e ponham sal nela”. E a trouxeram.",
+   "texto": "“Tragam-me uma tigela nova e ponham sal nela”, disse ele. Eles a trouxeram,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 21,
-   "texto": "Eliseu saiu até a nascente das águas, jogou sal ali e disse: “Assim diz o SENHOR: ‘Curei estas águas. Não virá mais dali morte nem perda de filhos’”.",
+   "texto": "e Eliseu saiu até a nascente das águas, jogou sal ali e disse: “Assim diz o SENHOR: ‘Curei estas águas. Não virá mais dali morte nem perda de filhos’”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 22,
-   "texto": "E as águas ficaram curadas, até hoje, conforme a palavra que Eliseu falou.",
+   "texto": "E as águas ficaram curadas até hoje, conforme a palavra de Eliseu.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 23,
-   "texto": "Dali Eliseu subiu para Betel. Quando subia pelo caminho, uns meninos pequenos saíram da cidade e zombaram dele: “Suba, careca! Suba, careca!”.",
+   "texto": "Dali Eliseu subiu para Betel. Quando subia pelo caminho, uns meninos pequenos saíram da cidade e zombaram dele: “Suba, careca! Suba, careca!”",
    "notas": [],
    "referencias": []
   },
@@ -340,7 +340,7 @@
   {
    "capitulo": 3,
    "versiculo": 2,
-   "texto": "Ele fez o que era mau aos olhos do SENHOR, mas não como o seu pai e a sua mãe, e tirou a coluna sagrada de Baal que o seu pai tinha feito.",
+   "texto": "Ele fez o que era mau aos olhos do SENHOR, mas não como o pai e a mãe, e tirou a coluna sagrada de Baal que o pai tinha feito.",
    "notas": [],
    "referencias": []
   },
@@ -375,35 +375,35 @@
   {
    "capitulo": 3,
    "versiculo": 7,
-   "texto": "E mandou dizer a Josafá, rei de Judá: “O rei de Moabe se rebelou contra mim. Você vai comigo à guerra contra Moabe?”. Josafá respondeu: “Subirei. Eu sou como você, o meu povo é como o seu povo, e os meus cavalos são como os seus cavalos”.",
+   "texto": "E mandou dizer a Josafá, rei de Judá: “O rei de Moabe se rebelou contra mim. Você vai comigo à guerra contra Moabe?” Josafá respondeu: “Subirei. Eu sou como você, o meu povo é como o seu povo, e os meus cavalos são como os seus cavalos”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 8,
-   "texto": "E perguntou: “Por qual caminho vamos subir?”. Jorão respondeu: “Pelo caminho do deserto de Edom”.",
+   "texto": "E perguntou: “Por qual caminho vamos subir?” Jorão respondeu: “Pelo caminho do deserto de Edom”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 9,
-   "texto": "Partiram o rei de Israel, o rei de Judá e o rei de Edom. Deram a volta numa marcha de sete dias, e não havia água para o exército nem para os animais que iam com eles.",
+   "texto": "Assim partiram os reis de Israel, de Judá e de Edom. Deram a volta numa marcha de sete dias, e não havia água para o exército nem para os animais que iam com eles.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 10,
-   "texto": "O rei de Israel disse: “Ai! O SENHOR chamou estes três reis para entregá-los nas mãos de Moabe!”.",
+   "texto": "O rei de Israel disse: “Ai! O SENHOR chamou estes três reis para entregá-los nas mãos de Moabe!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 11,
-   "texto": "Josafá perguntou: “Não há aqui um profeta do SENHOR, para consultarmos o SENHOR por meio dele?”. Um dos servos do rei de Israel respondeu: “Está aqui Eliseu, filho de Safate, que derramava água nas mãos de Elias”.",
+   "texto": "Josafá perguntou: “Não há aqui um profeta do SENHOR, para consultarmos o SENHOR por meio dele?” Um dos servos do rei de Israel respondeu: “Está aqui Eliseu, filho de Safate, que derramava água nas mãos de Elias”.",
    "notas": [
     "Isto é, servia Elias."
    ],
@@ -419,7 +419,7 @@
   {
    "capitulo": 3,
    "versiculo": 13,
-   "texto": "Eliseu disse ao rei de Israel: “O que eu tenho com você? Vá aos profetas do seu pai e aos profetas da sua mãe!”. O rei de Israel lhe respondeu: “Não! Porque o SENHOR chamou estes três reis para entregá-los nas mãos de Moabe”.",
+   "texto": "Eliseu disse ao rei de Israel: “O que eu tenho a ver com você? Vá aos profetas do seu pai e aos profetas da sua mãe!” “Não”, respondeu o rei de Israel, “porque o SENHOR chamou estes três reis para entregá-los nas mãos de Moabe”.",
    "notas": [],
    "referencias": []
   },
@@ -449,14 +449,14 @@
   {
    "capitulo": 3,
    "versiculo": 17,
-   "texto": "Porque assim diz o SENHOR: ‘Vocês não verão vento nem verão chuva, mas este vale se encherá de água, e beberão vocês, os seus rebanhos e os seus animais’.",
+   "texto": "Porque assim diz o SENHOR: ‘Vocês não verão vento nem chuva, mas este vale se encherá de água, e beberão vocês, os seus rebanhos e os seus animais’.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 18,
-   "texto": "E isso é pouco aos olhos do SENHOR: ele também entregará Moabe nas mãos de vocês.",
+   "texto": "Isso ainda é pouco aos olhos do SENHOR, que também entregará Moabe nas mãos de vocês.",
    "notas": [],
    "referencias": []
   },
@@ -470,21 +470,21 @@
   {
    "capitulo": 3,
    "versiculo": 20,
-   "texto": "De manhã, na hora de apresentar a oferta de cereal, de repente veio água do lado de Edom, e a terra se encheu de água.",
+   "texto": "De manhã, na hora de apresentar a oferta de cereal, de repente a água veio do lado de Edom e encheu a terra.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 21,
-   "texto": "Todos os moabitas tinham ouvido que os reis haviam subido para lutar contra eles. Foram convocados todos os que tinham idade para pegar em armas, e também os mais velhos, e tomaram posição na fronteira.",
+   "texto": "Todos os moabitas tinham ouvido que os reis haviam subido para lutar contra eles. Foram convocados todos os homens em idade de pegar em armas, e também os mais velhos, e tomaram posição na fronteira.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 22,
-   "texto": "De manhã cedo, quando se levantaram, o sol brilhava sobre a água, e os moabitas viram que a água, ali em frente, estava vermelha como sangue.",
+   "texto": "De manhã cedo, quando se levantaram, o sol brilhava sobre a água, e os moabitas a viram, ali em frente, vermelha como sangue.",
    "notas": [
     "Em hebraico, “vermelho” (adom) e “sangue” (dam) lembram o nome Edom."
    ],
@@ -493,7 +493,7 @@
   {
    "capitulo": 3,
    "versiculo": 23,
-   "texto": "Disseram: “É sangue! Com certeza os reis lutaram entre si e se mataram uns aos outros. Agora, ao despojo, Moabe!”.",
+   "texto": "“É sangue!”, disseram. “Com certeza os reis lutaram entre si e se mataram uns aos outros. Agora, ao despojo, Moabe!”",
    "notas": [],
    "referencias": []
   },
@@ -509,21 +509,21 @@
   {
    "capitulo": 3,
    "versiculo": 25,
-   "texto": "Destruíram as cidades. Cada um jogava uma pedra em todo campo bom, até o encher. Taparam todas as fontes de água e derrubaram todas as árvores boas. Por fim, só em Quir-Haresete as pedras ficaram no lugar, mas os atiradores de funda cercaram a cidade e a atacaram.",
+   "texto": "Destruíram as cidades, e cada um jogava uma pedra em todo campo bom, até o encher. Taparam todas as fontes de água e derrubaram todas as árvores boas. Por fim, só em Quir-Haresete as pedras ficaram no lugar, mas os atiradores de funda cercaram a cidade e a atacaram.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 26,
-   "texto": "O rei de Moabe viu que a batalha era forte demais para ele. Então levou consigo setecentos homens que puxavam da espada, para abrir caminho até o rei de Edom, mas não conseguiram.",
+   "texto": "Quando viu que a batalha era forte demais para ele, o rei de Moabe levou consigo setecentos homens armados de espada, para abrir caminho até o rei de Edom, mas não conseguiram.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 27,
-   "texto": "Ele pegou o seu filho mais velho, que reinaria em seu lugar, e o ofereceu em holocausto sobre a muralha. E houve grande ira contra Israel. Eles se retiraram dali e voltaram para a sua terra.",
+   "texto": "Então pegou o filho mais velho, que reinaria em seu lugar, e o ofereceu em holocausto sobre a muralha. Houve grande ira contra Israel, e os israelitas se retiraram dali e voltaram para a sua terra.",
    "notas": [
     "Oferta queimada por inteiro.",
     "O texto não diz de quem era a ira."
@@ -533,14 +533,14 @@
   {
    "capitulo": 4,
    "versiculo": 1,
-   "texto": "Uma mulher, casada com um dos homens do grupo dos profetas, clamou a Eliseu: “Meu marido, seu servo, morreu, e o senhor bem sabe: o seu servo temia o SENHOR. Agora o credor veio levar os meus dois filhos para serem escravos dele”.",
+   "texto": "Uma mulher, casada com um dos homens do grupo dos profetas, clamou a Eliseu: “Meu marido, seu servo, morreu, e o senhor bem sabe que ele temia o SENHOR. Agora o credor veio levar os meus dois filhos como escravos”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 2,
-   "texto": "Eliseu lhe perguntou: “O que posso fazer por você? Conte-me: o que você tem em casa?”. Ela respondeu: “Esta sua criada não tem nada em casa, a não ser um jarro de azeite”.",
+   "texto": "“O que posso fazer por você?”, perguntou Eliseu. “Conte-me o que você tem em casa”. Ela respondeu: “Esta sua criada não tem nada em casa, a não ser um jarro de azeite”.",
    "notas": [],
    "referencias": []
   },
@@ -554,21 +554,21 @@
   {
    "capitulo": 4,
    "versiculo": 4,
-   "texto": "Depois entre em casa, feche a porta, com você e os seus filhos dentro, e derrame azeite em todas essas vasilhas. A que ficar cheia, ponha de lado”.",
+   "texto": "Depois entre em casa com os seus filhos, feche a porta e derrame azeite em todas essas vasilhas, pondo de lado as que ficarem cheias”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 5,
-   "texto": "Ela o deixou e fechou a porta, com ela e os seus filhos dentro. Eles lhe traziam as vasilhas, e ela derramava o azeite.",
+   "texto": "Ela o deixou e se fechou em casa com os filhos. Eles lhe traziam as vasilhas, e ela derramava o azeite.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 6,
-   "texto": "Quando as vasilhas ficaram cheias, ela disse a um dos filhos: “Traga-me mais uma vasilha”. Ele respondeu: “Não há mais nenhuma vasilha”. E o azeite parou.",
+   "texto": "Quando ficaram cheias, ela disse a um dos filhos: “Traga-me mais uma vasilha”. “Não há mais nenhuma”, respondeu ele. E o azeite parou.",
    "notas": [],
    "referencias": []
   },
@@ -582,14 +582,14 @@
   {
    "capitulo": 4,
    "versiculo": 8,
-   "texto": "Um dia, Eliseu passou por Suném. Havia ali uma mulher importante, que insistiu com ele para que comesse na casa dela. E, sempre que passava, ele parava ali para comer.",
+   "texto": "Um dia, Eliseu passou por Suném, onde havia uma mulher importante, que insistiu com ele para que comesse na casa dela. E, sempre que passava, ele parava ali para comer.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 9,
-   "texto": "Ela disse ao marido: “Olhe, eu sei que é um santo homem de Deus esse que sempre passa por aqui.",
+   "texto": "Ela disse ao marido: “Olhe, eu sei que esse homem que sempre passa por aqui é um santo homem de Deus.",
    "notas": [],
    "referencias": []
   },
@@ -603,7 +603,7 @@
   {
    "capitulo": 4,
    "versiculo": 11,
-   "texto": "Um dia, Eliseu chegou, foi para o quarto de cima e se deitou ali.",
+   "texto": "Um dia, Eliseu chegou, foi para o quarto de cima e se deitou.",
    "notas": [],
    "referencias": []
   },
@@ -617,28 +617,28 @@
   {
    "capitulo": 4,
    "versiculo": 13,
-   "texto": "Eliseu disse a Geazi: “Diga a ela: ‘Você teve todo este cuidado conosco. O que se pode fazer por você? Quer que se fale em seu favor ao rei ou ao comandante do exército?’”. Ela respondeu: “Eu moro no meio do meu povo”.",
+   "texto": "Eliseu disse a Geazi: “Diga a ela: ‘Você teve todo este cuidado conosco. O que podemos fazer por você? Quer que falemos em seu favor ao rei ou ao comandante do exército?’” “Eu moro no meio do meu povo”, respondeu ela.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 14,
-   "texto": "Eliseu perguntou: “Então, o que se pode fazer por ela?”. Geazi respondeu: “Bem, ela não tem filho, e o marido dela é velho”.",
+   "texto": "“Então, o que podemos fazer por ela?”, perguntou Eliseu. Geazi respondeu: “Bem, ela não tem filho, e o marido é velho”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 15,
-   "texto": "Ele disse: “Chame-a”. Geazi a chamou, e ela ficou de pé à porta.",
+   "texto": "“Chame-a”, disse ele. Geazi a chamou, e ela ficou de pé à porta.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 16,
-   "texto": "Eliseu disse: “No tempo marcado, daqui a um ano, você abraçará um filho”. Ela respondeu: “Não, meu senhor, homem de Deus, não minta a esta sua criada!”",
+   "texto": "Eliseu disse: “No tempo marcado, daqui a um ano, você terá um filho nos braços”. “Não, meu senhor, homem de Deus”, respondeu ela, “não minta a esta sua criada!”",
    "notas": [],
    "referencias": []
   },
@@ -652,14 +652,14 @@
   {
    "capitulo": 4,
    "versiculo": 18,
-   "texto": "O menino cresceu. Um dia, saiu para ir ao encontro do pai, que estava com os ceifeiros.",
+   "texto": "O menino cresceu. Um dia, foi ao encontro do pai, que estava com os ceifeiros,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 19,
-   "texto": "E disse ao pai: “Minha cabeça! Minha cabeça!”. O pai disse a um rapaz: “Leve-o para a mãe dele”.",
+   "texto": "e lhe disse: “Minha cabeça! Minha cabeça!” “Leve-o para a mãe”, disse o pai a um rapaz.",
    "notas": [],
    "referencias": []
   },
@@ -673,7 +673,7 @@
   {
    "capitulo": 4,
    "versiculo": 21,
-   "texto": "Ela subiu, deitou o menino na cama do homem de Deus, fechou a porta com ele dentro e saiu.",
+   "texto": "Ela subiu, deitou-o na cama do homem de Deus, fechou a porta, deixando-o lá dentro, e saiu.",
    "notas": [],
    "referencias": []
   },
@@ -687,7 +687,7 @@
   {
    "capitulo": 4,
    "versiculo": 23,
-   "texto": "Ele perguntou: “Por que você vai até ele hoje? Não é lua nova nem sábado”. Ela respondeu: “Está tudo bem”.",
+   "texto": "“Por que você vai até ele hoje?”, perguntou o marido. “Não é lua nova nem sábado”. “Está tudo bem”, respondeu ela.",
    "notas": [
     "A festa do primeiro dia de cada mês."
    ],
@@ -703,28 +703,28 @@
   {
    "capitulo": 4,
    "versiculo": 25,
-   "texto": "Partiu e chegou ao homem de Deus, no monte Carmelo. Quando a viu de longe, o homem de Deus disse a Geazi, seu ajudante: “Olhe, é a sunamita!",
+   "texto": "Partiu e chegou ao homem de Deus, no monte Carmelo. Quando a viu de longe, ele disse a Geazi, seu ajudante: “Olhe, é a sunamita!",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 26,
-   "texto": "Corra agora ao encontro dela e pergunte: ‘Está tudo bem com você? Está tudo bem com o seu marido? Está tudo bem com o menino?’”. Ela respondeu: “Está tudo bem”.",
+   "texto": "Corra agora ao encontro dela e pergunte: ‘Está tudo bem com você? Está tudo bem com o seu marido? Está tudo bem com o menino?’” Ela respondeu: “Está tudo bem”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 27,
-   "texto": "Mas, quando chegou ao homem de Deus, no monte, agarrou os pés dele. Geazi se aproximou para empurrá-la, mas o homem de Deus disse: “Deixe-a, porque ela está amargurada, e o SENHOR escondeu isso de mim e não me contou”.",
+   "texto": "Mas, quando chegou ao monte, ela agarrou os pés do homem de Deus. Geazi se aproximou para empurrá-la, mas o homem de Deus disse: “Deixe-a, porque ela está amargurada, e o SENHOR escondeu isso de mim e não me contou”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 28,
-   "texto": "Ela disse: “Por acaso pedi um filho a meu senhor? Eu não disse: ‘Não me iluda’?”.",
+   "texto": "Ela disse: “Por acaso pedi um filho a meu senhor? Eu não disse: ‘Não me iluda’?”",
    "notas": [],
    "referencias": []
   },
@@ -759,28 +759,28 @@
   {
    "capitulo": 4,
    "versiculo": 33,
-   "texto": "Entrou, fechou a porta, com os dois ali dentro, e orou ao SENHOR.",
+   "texto": "Entrou, fechou a porta, ficando a sós com ele, e orou ao SENHOR.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 34,
-   "texto": "Subiu na cama e se deitou sobre o menino: pôs a boca sobre a boca dele, os olhos sobre os olhos dele, as mãos sobre as mãos dele. Ficou debruçado sobre ele, e o corpo do menino se aqueceu.",
+   "texto": "Subiu na cama e se deitou sobre o menino, boca com boca, olhos com olhos, mãos com mãos. Ficou debruçado sobre ele, e o corpo do menino se aqueceu.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 35,
-   "texto": "Eliseu voltou e andou pela casa, de um lado para o outro. Depois subiu na cama e se debruçou sobre ele. O menino espirrou sete vezes e abriu os olhos.",
+   "texto": "Eliseu voltou e andou pela casa, de um lado para o outro. Depois subiu na cama e se debruçou sobre o menino, que espirrou sete vezes e abriu os olhos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 36,
-   "texto": "Eliseu chamou Geazi e disse: “Chame essa sunamita”. Ele a chamou, e ela veio até Eliseu, que lhe disse: “Pegue o seu filho”.",
+   "texto": "Eliseu chamou Geazi e disse: “Chame essa sunamita”. Ele a chamou, e, quando ela veio, Eliseu lhe disse: “Pegue o seu filho”.",
    "notas": [],
    "referencias": []
   },
@@ -794,14 +794,14 @@
   {
    "capitulo": 4,
    "versiculo": 38,
-   "texto": "Eliseu voltou a Gilgal, e havia fome na terra. Quando o grupo dos profetas estava sentado diante dele, ele disse ao seu ajudante: “Ponha no fogo a panela grande e cozinhe um ensopado para o grupo dos profetas”.",
+   "texto": "Eliseu voltou a Gilgal, e havia fome na terra. Quando o grupo dos profetas estava sentado diante dele, Eliseu disse ao seu ajudante: “Ponha no fogo a panela grande e cozinhe um ensopado para eles”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 39,
-   "texto": "Um deles saiu ao campo para colher ervas e achou uma trepadeira do campo. Colheu dela frutos do campo, até encher a roupa, voltou e os cortou em pedaços na panela do ensopado, porque ninguém sabia o que eram.",
+   "texto": "Um deles saiu ao campo para colher ervas, achou uma trepadeira silvestre e encheu a roupa com os frutos dela. Quando voltou, cortou-os em pedaços na panela do ensopado, porque ninguém sabia o que eram.",
    "notas": [
     "Provavelmente a coloquíntida, fruto amargo e venenoso."
    ],
@@ -810,21 +810,21 @@
   {
    "capitulo": 4,
    "versiculo": 40,
-   "texto": "Serviram aos homens, para que comessem. Mas, quando comeram do ensopado, gritaram: “Homem de Deus, há morte na panela!”. E não conseguiam comer.",
+   "texto": "Serviram aos homens, para que comessem. Mas, quando começaram a comer, eles gritaram: “Homem de Deus, há morte na panela!” E não conseguiam comer.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 41,
-   "texto": "Ele disse: “Tragam farinha”. Jogou a farinha na panela e disse: “Sirva ao povo, para que comam”. E não havia mais nada de mau na panela.",
+   "texto": "“Tragam farinha”, disse Eliseu. Jogou a farinha na panela e disse: “Sirva ao povo, para que comam”. E já não havia nada de mau na panela.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 42,
-   "texto": "Veio um homem de Baal-Salisa e trouxe ao homem de Deus pão dos primeiros frutos da colheita: vinte pães de cevada, e também grãos novos na sacola. Eliseu disse: “Dê ao povo, para que comam”.",
+   "texto": "Veio um homem de Baal-Salisa e trouxe ao homem de Deus pão dos primeiros frutos da colheita, vinte pães de cevada, e também grãos novos na sacola. “Dê ao povo, para que comam”, disse Eliseu.",
    "notas": [
     "A palavra traduzida por sacola só aparece aqui, e o sentido é incerto."
    ],
@@ -833,21 +833,21 @@
   {
    "capitulo": 4,
    "versiculo": 43,
-   "texto": "Aquele que o servia perguntou: “Como vou pôr isto diante de cem homens?”. Eliseu respondeu: “Dê ao povo, para que comam. Porque assim diz o SENHOR: ‘Comerão, e vai sobrar’”.",
+   "texto": "“Como vou pôr isto diante de cem homens?”, perguntou aquele que o servia. Eliseu respondeu: “Dê ao povo, para que comam, porque assim diz o SENHOR: ‘Comerão, e vai sobrar’”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 44,
-   "texto": "Ele pôs os pães diante deles, e eles comeram, e sobrou, conforme a palavra do SENHOR.",
+   "texto": "Ele pôs os pães diante deles, e eles comeram, e ainda sobrou, conforme a palavra do SENHOR.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 1,
-   "texto": "Naamã, comandante do exército do rei de Arã, era um homem importante diante do seu rei e muito respeitado, porque por meio dele o SENHOR tinha dado vitória a Arã. Era guerreiro valente, mas tinha uma doença de pele grave.",
+   "texto": "Naamã, comandante do exército do rei de Arã, era um homem importante diante do seu rei e muito respeitado, porque por meio dele o SENHOR tinha dado vitória a Arã. Era um guerreiro valente, mas tinha uma doença de pele grave.",
    "notas": [
     "O hebraico tsaraat abrange várias doenças de pele, não só a lepra de hoje."
    ],
@@ -872,14 +872,14 @@
   {
    "capitulo": 5,
    "versiculo": 4,
-   "texto": "Naamã foi contar ao seu senhor: “A menina da terra de Israel falou assim e assim”.",
+   "texto": "Naamã foi contar ao seu senhor o que a menina da terra de Israel tinha dito.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 5,
-   "texto": "O rei de Arã disse: “Vá, e eu mandarei uma carta ao rei de Israel”. Naamã partiu, levando dez talentos de prata, seis mil peças de ouro e dez mudas de roupa.",
+   "texto": "“Vá”, disse o rei de Arã, “e eu mandarei uma carta ao rei de Israel”. Naamã partiu, levando dez talentos de prata, seis mil peças de ouro e dez mudas de roupa.",
    "notas": [
     "Cerca de trezentos e quarenta quilos."
    ],
@@ -888,35 +888,35 @@
   {
    "capitulo": 5,
    "versiculo": 6,
-   "texto": "Levou ao rei de Israel a carta, que dizia: “Agora, quando esta carta chegar a você, saiba que lhe enviei Naamã, meu servo, para que você o livre da sua doença”.",
+   "texto": "Levou ao rei de Israel a carta, que dizia: “Quando esta carta chegar a você, saiba que lhe enviei Naamã, meu servo, para que você o livre da sua doença”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 7,
-   "texto": "Quando o rei de Israel leu a carta, rasgou as suas roupas e disse: “Por acaso eu sou Deus, que tira a vida e dá a vida, para esse homem me mandar livrar alguém da sua doença? Pensem bem e vejam: ele está procurando motivo para brigar comigo”.",
+   "texto": "Quando leu a carta, o rei de Israel rasgou as suas roupas e disse: “Por acaso eu sou Deus, que tira a vida e dá a vida, para esse homem me mandar livrar alguém da sua doença? Pensem bem e vejam como ele está procurando motivo para brigar comigo”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 8,
-   "texto": "Quando Eliseu, o homem de Deus, ouviu que o rei de Israel tinha rasgado as suas roupas, mandou dizer ao rei: “Por que você rasgou as suas roupas? Que esse homem venha a mim e saiba que há profeta em Israel”.",
+   "texto": "Quando Eliseu, o homem de Deus, ouviu que o rei de Israel tinha rasgado as roupas, mandou-lhe dizer: “Por que você rasgou as roupas? Que esse homem venha a mim e saiba que há profeta em Israel”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 9,
-   "texto": "Naamã veio com os seus cavalos e os seus carros e parou à porta da casa de Eliseu.",
+   "texto": "Naamã veio com os seus cavalos e carros e parou à porta da casa de Eliseu,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 10,
-   "texto": "Eliseu lhe enviou um mensageiro para dizer: “Vá e lave-se sete vezes no Jordão. A sua carne voltará ao que era, e você ficará puro”.",
+   "texto": "que lhe mandou dizer por um mensageiro: “Vá e lave-se sete vezes no Jordão. A sua carne voltará ao que era, e você ficará puro”.",
    "notas": [],
    "referencias": []
   },
@@ -930,7 +930,7 @@
   {
    "capitulo": 5,
    "versiculo": 12,
-   "texto": "Não são o Amana e o Farpar, rios de Damasco, melhores que todas as águas de Israel? Não posso me lavar neles e ficar puro?”. E se virou e foi embora, furioso.",
+   "texto": "Não são o Amana e o Farpar, rios de Damasco, melhores que todas as águas de Israel? Não posso me lavar neles e ficar puro?” E deu as costas e foi embora, furioso.",
    "notas": [
     "Leitura da margem. A forma escrita no hebraico é Abana."
    ],
@@ -939,21 +939,21 @@
   {
    "capitulo": 5,
    "versiculo": 13,
-   "texto": "Mas os seus servos se aproximaram e lhe disseram: “Meu pai, se o profeta lhe tivesse mandado fazer uma grande coisa, o senhor não faria? Quanto mais agora, que ele lhe disse: ‘Lave-se e fique puro’!”.",
+   "texto": "Mas os seus servos se aproximaram e lhe disseram: “Meu pai, se o profeta lhe tivesse mandado fazer uma grande coisa, o senhor não faria? Quanto mais agora, que ele lhe disse: ‘Lave-se e fique puro’!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 14,
-   "texto": "Então ele desceu e mergulhou sete vezes no Jordão, conforme a palavra do homem de Deus. A sua carne voltou a ser como a carne de um menino pequeno, e ele ficou puro.",
+   "texto": "Então ele desceu e mergulhou sete vezes no Jordão, conforme a palavra do homem de Deus. A sua carne voltou a ser como a de um menino pequeno, e ele ficou puro.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 15,
-   "texto": "Naamã voltou ao homem de Deus com toda a sua comitiva. Chegou, ficou de pé diante dele e disse: “Olhe, eu sei que não há Deus em toda a terra, a não ser em Israel. E agora, por favor, aceite um presente deste seu servo”.",
+   "texto": "Naamã voltou ao homem de Deus com toda a sua comitiva, ficou de pé diante dele e disse: “Olhe, eu sei que não há Deus em toda a terra, a não ser em Israel. Agora, por favor, aceite um presente deste seu servo”.",
    "notas": [
     "Hebr.: uma bênção."
    ],
@@ -962,21 +962,21 @@
   {
    "capitulo": 5,
    "versiculo": 16,
-   "texto": "Eliseu respondeu: “Tão certo como vive o SENHOR, diante de quem estou, não aceitarei”. Naamã insistiu com ele para que aceitasse, mas ele recusou.",
+   "texto": "Eliseu respondeu: “Tão certo como vive o SENHOR, diante de quem estou, não aceitarei”. Naamã insistiu, mas ele recusou.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 17,
-   "texto": "Naamã disse: “Se não, permita que deem a este seu servo a terra que dois mulos possam carregar, porque este seu servo não oferecerá mais holocausto nem sacrifício a outros deuses, mas só ao SENHOR.",
+   "texto": "Então Naamã disse: “Se não aceita, permita que deem a este seu servo a terra que dois mulos possam carregar, porque nunca mais oferecerei holocausto nem sacrifício a outros deuses, mas só ao SENHOR.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 18,
-   "texto": "Que o SENHOR perdoe a este seu servo uma coisa: quando o meu rei entra no templo de Rimom para se prostrar ali, ele se apoia no meu braço, e eu também me prostro no templo de Rimom. Quando eu me prostrar no templo de Rimom, que o SENHOR perdoe a este seu servo essa coisa”.",
+   "texto": "Que o SENHOR perdoe a este seu servo uma coisa: quando o meu rei entra no templo de Rimom para se prostrar ali, ele se apoia no meu braço, e eu também me prostro. Quando eu me prostrar no templo de Rimom, que o SENHOR perdoe isso a este seu servo”.",
    "notas": [
     "Deus da tempestade, adorado em Damasco."
    ],
@@ -985,21 +985,21 @@
   {
    "capitulo": 5,
    "versiculo": 19,
-   "texto": "Eliseu lhe disse: “Vá em paz”. Quando Naamã já estava a certa distância,",
+   "texto": "“Vá em paz”, disse Eliseu. Quando Naamã já estava a certa distância,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 20,
-   "texto": "Geazi, ajudante de Eliseu, o homem de Deus, pensou: “Meu senhor poupou esse arameu Naamã e não aceitou da mão dele o que ele trouxe. Tão certo como o SENHOR vive, vou correr atrás dele e pegar dele alguma coisa”.",
+   "texto": "Geazi, ajudante de Eliseu, o homem de Deus, pensou: “Meu senhor poupou esse arameu Naamã e não aceitou o que ele trouxe. Tão certo como o SENHOR vive, vou correr atrás dele e conseguir alguma coisa”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 21,
-   "texto": "E Geazi foi atrás de Naamã. Quando Naamã viu alguém correndo atrás dele, desceu do carro para ir ao encontro dele e perguntou: “Está tudo bem?”.",
+   "texto": "E foi atrás de Naamã, que, ao ver alguém correndo na sua direção, desceu do carro para ir ao encontro dele e perguntou: “Está tudo bem?”",
    "notas": [],
    "referencias": []
   },
@@ -1013,35 +1013,35 @@
   {
    "capitulo": 5,
    "versiculo": 23,
-   "texto": "Naamã disse: “Por favor, aceite dois talentos”. Insistiu com ele e amarrou dois talentos de prata em duas sacolas, com duas mudas de roupa. Deu tudo a dois dos seus rapazes, e eles foram carregando à frente de Geazi.",
+   "texto": "“Por favor, aceite dois talentos”, disse Naamã. Insistiu com ele e amarrou os dois talentos de prata em duas sacolas, com duas mudas de roupa. Deu tudo a dois dos seus rapazes, que foram carregando à frente de Geazi.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 24,
-   "texto": "Ao chegar à colina, Geazi pegou tudo das mãos deles e guardou na casa. Mandou os homens embora, e eles se foram.",
+   "texto": "Ao chegar à colina, Geazi pegou tudo das mãos deles, guardou na casa e mandou os homens embora, e eles se foram.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 25,
-   "texto": "Depois entrou e ficou de pé diante do seu senhor. Eliseu lhe perguntou: “De onde você vem, Geazi?”. Ele respondeu: “Este seu servo não foi a lugar nenhum”.",
+   "texto": "Depois entrou e ficou de pé diante do seu senhor. “De onde você vem, Geazi?”, perguntou Eliseu. “Este seu servo não foi a lugar nenhum”, respondeu ele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 26,
-   "texto": "Mas Eliseu lhe disse: “Não foi com você o meu coração, quando um homem se virou no seu carro e foi ao seu encontro? É hora de aceitar prata e aceitar roupas, oliveiras e vinhas, ovelhas e bois, servos e servas?",
+   "texto": "Mas Eliseu lhe disse: “O meu coração não foi com você, quando um homem se virou no seu carro e foi ao seu encontro? É hora de aceitar prata e roupas, oliveiras e vinhas, ovelhas e bois, servos e servas?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 27,
-   "texto": "A doença de Naamã se apegará a você e à sua descendência para sempre!”. E Geazi saiu da presença dele com doença de pele grave, branco como a neve.",
+   "texto": "A doença de Naamã se apegará a você e à sua descendência para sempre!” E Geazi saiu da presença dele com doença de pele grave, branco como a neve.",
    "notas": [],
    "referencias": []
   },
@@ -1055,49 +1055,49 @@
   {
    "capitulo": 6,
    "versiculo": 2,
-   "texto": "Vamos até o Jordão. Cada um de nós pegará ali uma viga, e faremos ali um lugar para morar”. Ele respondeu: “Vão”.",
+   "texto": "Vamos até o Jordão. Cada um de nós pegará ali uma viga, e faremos um lugar para morar”. “Vão”, respondeu ele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 3,
-   "texto": "Um deles disse: “Por favor, venha com estes seus servos”. Ele respondeu: “Eu vou”.",
+   "texto": "“Por favor, venha com estes seus servos”, disse um deles. “Eu vou”, respondeu Eliseu,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 4,
-   "texto": "E foi com eles. Chegaram ao Jordão e cortaram árvores.",
+   "texto": "e foi com eles. Chegaram ao Jordão e começaram a cortar árvores.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 5,
-   "texto": "Quando um deles derrubava um tronco, o ferro do machado caiu na água. Ele gritou: “Ai, meu senhor! Era emprestado!”.",
+   "texto": "Quando um deles derrubava um tronco, o ferro do machado caiu na água. “Ai, meu senhor!”, gritou ele. “Era emprestado!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 6,
-   "texto": "O homem de Deus perguntou: “Onde caiu?”. Ele lhe mostrou o lugar. Eliseu cortou um pedaço de madeira, jogou ali e fez o ferro flutuar.",
+   "texto": "“Onde caiu?”, perguntou o homem de Deus. Ele lhe mostrou o lugar, e Eliseu cortou um pedaço de madeira, jogou ali e fez o ferro flutuar.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 7,
-   "texto": "E disse: “Pegue-o”. Ele estendeu a mão e o pegou.",
+   "texto": "“Pegue-o”, disse, e o homem estendeu a mão e o pegou.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 8,
-   "texto": "O rei de Arã estava em guerra contra Israel. Ele se aconselhou com os seus servos e disse: “Em tal e tal lugar será o meu acampamento”.",
+   "texto": "O rei de Arã, que estava em guerra contra Israel, se aconselhou com os seus servos e disse: “Em tal e tal lugar será o meu acampamento”.",
    "notas": [],
    "referencias": []
   },
@@ -1111,42 +1111,42 @@
   {
    "capitulo": 6,
    "versiculo": 10,
-   "texto": "O rei de Israel mandou gente ao lugar que o homem de Deus lhe tinha dito. Eliseu o avisava, e ele tomava cuidado ali. Isso aconteceu não uma nem duas vezes.",
+   "texto": "O rei de Israel mandou gente ao lugar que o homem de Deus lhe tinha indicado. Eliseu o avisava, e ele tomava cuidado ali. Isso aconteceu mais de uma ou duas vezes.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 11,
-   "texto": "O coração do rei de Arã ficou agitado com isso. Ele chamou os seus servos e lhes perguntou: “Vocês não vão me contar quem dos nossos está do lado do rei de Israel?”.",
+   "texto": "O rei de Arã ficou com o coração agitado por causa disso, chamou os seus servos e lhes perguntou: “Vocês não vão me contar quem dos nossos está do lado do rei de Israel?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 12,
-   "texto": "Um dos servos respondeu: “Ninguém, ó rei, meu senhor. É Eliseu, o profeta que está em Israel, que conta ao rei de Israel as palavras que o senhor fala no seu quarto de dormir”.",
+   "texto": "Um dos servos respondeu: “Ninguém, ó rei, meu senhor. É Eliseu, o profeta que está em Israel, quem conta ao rei de Israel as palavras que o senhor fala no seu quarto de dormir”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 13,
-   "texto": "O rei disse: “Vão ver onde ele está, para que eu mande prendê-lo”. Contaram-lhe: “Ele está em Dotã”.",
+   "texto": "“Vão ver onde ele está, para que eu mande prendê-lo”, disse o rei. Contaram-lhe: “Ele está em Dotã”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 14,
-   "texto": "Então o rei mandou para lá cavalos, carros e um grande exército. Eles chegaram de noite e cercaram a cidade.",
+   "texto": "Então o rei mandou para lá cavalos, carros e um grande exército, que chegaram de noite e cercaram a cidade.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 15,
-   "texto": "Aquele que servia o homem de Deus se levantou de manhã cedo e saiu, e viu um exército com cavalos e carros em volta da cidade. O ajudante disse a Eliseu: “Ai, meu senhor! O que vamos fazer?”.",
+   "texto": "Aquele que servia o homem de Deus se levantou de manhã cedo e, ao sair, viu um exército com cavalos e carros em volta da cidade. “Ai, meu senhor!”, disse o ajudante a Eliseu. “O que vamos fazer?”",
    "notas": [],
    "referencias": []
   },
@@ -1160,7 +1160,7 @@
   {
    "capitulo": 6,
    "versiculo": 17,
-   "texto": "E Eliseu orou: “SENHOR, abre os olhos dele, para que ele veja”. O SENHOR abriu os olhos do ajudante, e ele viu: o monte estava cheio de cavalos e carros de fogo em volta de Eliseu.",
+   "texto": "E Eliseu orou: “SENHOR, abre os olhos dele, para que ele veja”. O SENHOR abriu os olhos do ajudante, e ele viu o monte cheio de cavalos e carros de fogo em volta de Eliseu.",
    "notas": [],
    "referencias": []
   },
@@ -1174,35 +1174,35 @@
   {
    "capitulo": 6,
    "versiculo": 19,
-   "texto": "Eliseu lhes disse: “Não é este o caminho, nem é esta a cidade. Sigam-me, e eu levarei vocês ao homem que estão procurando”. E os levou a Samaria.",
+   "texto": "Eliseu lhes disse: “O caminho não é este, nem é esta a cidade. Sigam-me, e eu levarei vocês ao homem que estão procurando”. E os levou a Samaria.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 20,
-   "texto": "Quando entraram em Samaria, Eliseu disse: “SENHOR, abre os olhos deles, para que vejam”. O SENHOR abriu os olhos deles, e eles viram que estavam no meio de Samaria.",
+   "texto": "Quando entraram lá, Eliseu disse: “SENHOR, abre os olhos deles, para que vejam”. O SENHOR abriu os olhos deles, e eles viram que estavam no meio de Samaria.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 21,
-   "texto": "Ao vê-los, o rei de Israel perguntou a Eliseu: “Devo matá-los, meu pai? Devo matá-los?”.",
+   "texto": "Ao vê-los, o rei de Israel perguntou a Eliseu: “Devo matá-los, meu pai? Devo matá-los?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 22,
-   "texto": "Ele respondeu: “Não os mate. Você mata os que captura com a sua espada e com o seu arco? Ponha pão e água diante deles, para que comam e bebam e voltem ao senhor deles”.",
+   "texto": "Ele respondeu: “Não os mate. Você mata os que captura com a sua espada e com o seu arco? Sirva-lhes pão e água, para que comam e bebam e voltem ao seu senhor”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 23,
-   "texto": "O rei lhes ofereceu um grande banquete. Eles comeram e beberam, e ele os mandou embora, e eles voltaram ao senhor deles. E os bandos de Arã não entraram mais na terra de Israel.",
+   "texto": "O rei lhes ofereceu um grande banquete. Depois que comeram e beberam, ele os mandou embora, e eles voltaram ao seu senhor. E os bandos de Arã não entraram mais na terra de Israel.",
    "notas": [],
    "referencias": []
   },
@@ -1216,7 +1216,7 @@
   {
    "capitulo": 6,
    "versiculo": 25,
-   "texto": "Houve grande fome em Samaria. O cerco durou até que uma cabeça de jumento chegou a custar oitenta peças de prata, e a quarta parte de um cabo de esterco de pomba, cinco peças de prata.",
+   "texto": "Houve grande fome na cidade. O cerco durou até que uma cabeça de jumento chegou a custar oitenta peças de prata, e a quarta parte de um cabo de esterco de pomba, cinco peças de prata.",
    "notas": [
     "Menos de meio litro.",
     "Talvez usado como combustível. Outros entendem que era o nome popular de uma planta."
@@ -1226,35 +1226,35 @@
   {
    "capitulo": 6,
    "versiculo": 26,
-   "texto": "Quando o rei de Israel passava sobre a muralha, uma mulher gritou para ele: “Salve-me, ó rei, meu senhor!”.",
+   "texto": "Quando o rei de Israel passava sobre a muralha, uma mulher gritou para ele: “Salve-me, ó rei, meu senhor!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 27,
-   "texto": "Ele respondeu: “Se o SENHOR não salva você, de onde eu tiraria com que salvá-la? Da eira? Do lagar?”.",
+   "texto": "Ele respondeu: “Se o SENHOR não salva você, de onde eu tiraria com que salvá-la? Da eira? Do lagar?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 28,
-   "texto": "E o rei lhe perguntou: “O que você tem?”. Ela respondeu: “Esta mulher me disse: ‘Dê o seu filho, para que o comamos hoje, e amanhã comeremos o meu filho’.",
+   "texto": "E lhe perguntou: “O que você tem?” Ela respondeu: “Esta mulher me disse: ‘Dê o seu filho, para que o comamos hoje, e amanhã comeremos o meu’.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 29,
-   "texto": "Cozinhamos o meu filho e o comemos. No outro dia, eu disse a ela: ‘Dê o seu filho, para que o comamos’, mas ela escondeu o filho dela”.",
+   "texto": "Cozinhamos o meu filho e o comemos. No outro dia, eu disse a ela: ‘Dê o seu filho, para que o comamos’, mas ela o escondeu”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 30,
-   "texto": "Quando o rei ouviu as palavras da mulher, rasgou as suas roupas. Ele passava sobre a muralha, e o povo viu que por baixo, sobre a pele, ele vestia pano de saco.",
+   "texto": "Quando ouviu as palavras da mulher, o rei rasgou as suas roupas. Ele passava sobre a muralha, e o povo viu que por baixo, sobre a pele, ele vestia pano de saco.",
    "notas": [
     "Tecido áspero, usado em sinal de luto."
    ],
@@ -1263,7 +1263,7 @@
   {
    "capitulo": 6,
    "versiculo": 31,
-   "texto": "E disse: “Que Deus me castigue, e com todo o rigor, se a cabeça de Eliseu, filho de Safate, continuar hoje no lugar!”.",
+   "texto": "E ele disse: “Que Deus me castigue, e com todo o rigor, se a cabeça de Eliseu, filho de Safate, continuar hoje no lugar!”",
    "notas": [
     "Hebr.: assim me faça Deus, e ainda mais, fórmula de juramento."
    ],
@@ -1272,14 +1272,14 @@
   {
    "capitulo": 6,
    "versiculo": 32,
-   "texto": "Eliseu estava sentado em sua casa, e os anciãos estavam sentados com ele. O rei mandou um homem à sua frente, mas, antes que o mensageiro chegasse, Eliseu disse aos anciãos: “Estão vendo? Esse filho de assassino mandou alguém para cortar a minha cabeça. Prestem atenção: quando o mensageiro chegar, fechem a porta e a segurem contra ele. Não é o som dos passos do senhor dele que vem atrás?”.",
+   "texto": "Eliseu estava sentado em casa com os anciãos. O rei mandou um homem à sua frente, mas, antes que o mensageiro chegasse, Eliseu disse aos anciãos: “Estão vendo? Esse filho de assassino mandou alguém para cortar a minha cabeça. Prestem atenção: quando o mensageiro chegar, fechem a porta e a segurem contra ele. Não é o som dos passos do senhor dele que vem atrás?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 33,
-   "texto": "Ele ainda falava com eles quando o mensageiro desceu até ele e disse: “Vejam, esta desgraça vem do SENHOR. Por que eu ainda esperaria no SENHOR?”.",
+   "texto": "Ele ainda falava com eles quando o mensageiro desceu e lhe disse: “Esta desgraça vem do SENHOR. Por que eu ainda esperaria no SENHOR?”",
    "notas": [
     "Palavras do rei, ditas pelo mensageiro ou pelo próprio rei, que vinha atrás."
    ],
@@ -1297,14 +1297,14 @@
   {
    "capitulo": 7,
    "versiculo": 2,
-   "texto": "O oficial em cujo braço o rei se apoiava respondeu ao homem de Deus: “Mesmo que o SENHOR abrisse comportas no céu, uma coisa dessas poderia acontecer?”. Eliseu disse: “Você verá com os seus próprios olhos, mas não comerá disso”.",
+   "texto": "O oficial em cujo braço o rei se apoiava respondeu ao homem de Deus: “Mesmo que o SENHOR abrisse comportas no céu, uma coisa dessas poderia acontecer?” Eliseu disse: “Você verá com os seus próprios olhos, mas não comerá disso”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 3,
-   "texto": "Quatro homens com doença de pele grave estavam na entrada da porta da cidade. Disseram uns aos outros: “Por que ficar sentados aqui até morrer?",
+   "texto": "Quatro homens com doença de pele grave estavam na entrada da porta da cidade e disseram uns aos outros: “Por que ficar sentados aqui até morrer?",
    "notas": [
     "Quem tinha essa doença precisava morar fora da cidade (Levítico 13:46)."
    ],
@@ -1313,42 +1313,42 @@
   {
    "capitulo": 7,
    "versiculo": 4,
-   "texto": "Se dissermos: ‘Vamos entrar na cidade’, há fome na cidade, e morreremos lá; se ficarmos sentados aqui, morreremos também. Agora venham, vamos passar para o acampamento dos arameus. Se eles nos deixarem viver, viveremos; se nos matarem, morreremos”.",
+   "texto": "Se resolvermos entrar na cidade, lá há fome, e morreremos; se ficarmos sentados aqui, morreremos também. Vamos, então, passar para o acampamento dos arameus. Se eles nos deixarem viver, viveremos; se nos matarem, morreremos”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 5,
-   "texto": "Ao anoitecer, eles se levantaram para ir ao acampamento dos arameus. Chegaram à beira do acampamento e viram que não havia ninguém ali.",
+   "texto": "Ao anoitecer, eles se levantaram para ir ao acampamento dos arameus. Quando chegaram à beira dele, viram que não havia ninguém ali.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 6,
-   "texto": "Pois o Senhor tinha feito o acampamento dos arameus ouvir um barulho de carros, um barulho de cavalos, o barulho de um grande exército. E eles disseram uns aos outros: “O rei de Israel contratou contra nós os reis dos hititas e os reis do Egito, para nos atacarem!”.",
+   "texto": "É que o Senhor tinha feito os arameus ouvirem no acampamento um barulho de carros e de cavalos, o barulho de um grande exército, e eles disseram uns aos outros: “O rei de Israel contratou os reis dos hititas e os reis do Egito para nos atacarem!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 7,
-   "texto": "Então se levantaram e fugiram ao anoitecer. Abandonaram as tendas, os cavalos e os jumentos, o acampamento como estava, e fugiram para salvar a vida.",
+   "texto": "Então, ao anoitecer, fugiram. Abandonaram as tendas, os cavalos e os jumentos, o acampamento como estava, e correram para salvar a vida.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 8,
-   "texto": "Os doentes chegaram à beira do acampamento e entraram numa tenda. Comeram, beberam, levaram dali prata, ouro e roupas, e foram escondê-los. Voltaram, entraram em outra tenda, levaram coisas dali e foram escondê-las.",
+   "texto": "Os doentes chegaram à beira do acampamento e entraram numa tenda. Comeram, beberam, levaram dali prata, ouro e roupas e foram esconder tudo. Depois voltaram, entraram em outra tenda, pegaram o que havia ali e também foram esconder.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 9,
-   "texto": "Então disseram uns aos outros: “Não está certo o que estamos fazendo. Hoje é um dia de boa notícia, e nós estamos calados. Se esperarmos até a luz da manhã, seremos castigados. Agora venham, vamos dar a notícia na casa do rei”.",
+   "texto": "Então disseram uns aos outros: “Não está certo o que estamos fazendo. Hoje é um dia de boa notícia, e nós estamos calados. Se esperarmos até a luz da manhã, seremos castigados. Vamos agora dar a notícia na casa do rei”.",
    "notas": [
     "Ou: a nossa culpa nos alcançará"
    ],
@@ -1357,7 +1357,7 @@
   {
    "capitulo": 7,
    "versiculo": 10,
-   "texto": "Eles foram, chamaram os porteiros da cidade e lhes contaram: “Fomos ao acampamento dos arameus e vimos que não havia ninguém ali, nem voz de gente; só os cavalos amarrados, os jumentos amarrados e as tendas como estavam”.",
+   "texto": "Eles foram, chamaram os porteiros da cidade e lhes contaram: “Fomos ao acampamento dos arameus, e não havia ninguém ali, nem voz de gente, só os cavalos e os jumentos amarrados e as tendas como estavam”.",
    "notas": [],
    "referencias": []
   },
@@ -1371,7 +1371,7 @@
   {
    "capitulo": 7,
    "versiculo": 12,
-   "texto": "O rei se levantou de noite e disse aos seus servos: “Vou dizer a vocês o que os arameus nos fizeram. Eles sabem que estamos com fome. Saíram do acampamento para se esconder no campo, pensando: ‘Quando eles saírem da cidade, nós os pegaremos vivos e entraremos na cidade’”.",
+   "texto": "O rei se levantou de noite e disse aos seus servos: “Vou dizer a vocês o que os arameus nos fizeram. Eles sabem que estamos com fome e saíram do acampamento para se esconder no campo, pensando: ‘Quando eles saírem da cidade, nós os pegaremos vivos e entraremos nela’”.",
    "notas": [],
    "referencias": []
   },
@@ -1394,14 +1394,14 @@
   {
    "capitulo": 7,
    "versiculo": 15,
-   "texto": "Eles foram atrás dos arameus até o Jordão. Todo o caminho estava cheio de roupas e objetos que os arameus tinham jogado fora na pressa. Os mensageiros voltaram e contaram isso ao rei.",
+   "texto": "Eles foram atrás dos arameus até o Jordão. Todo o caminho estava cheio de roupas e objetos que eles tinham jogado fora na pressa. Os mensageiros voltaram e contaram isso ao rei.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 16,
-   "texto": "Então o povo saiu e saqueou o acampamento dos arameus. E uma medida da melhor farinha custou um siclo, e duas medidas de cevada custaram um siclo, conforme a palavra do SENHOR.",
+   "texto": "Então o povo saiu e saqueou o acampamento. E uma medida da melhor farinha custou um siclo, e duas medidas de cevada custaram um siclo, conforme a palavra do SENHOR.",
    "notas": [],
    "referencias": []
   },
@@ -1415,28 +1415,28 @@
   {
    "capitulo": 7,
    "versiculo": 18,
-   "texto": "Pois o homem de Deus tinha dito ao rei: “Amanhã, a esta hora, na porta de Samaria, duas medidas de cevada custarão um siclo, e uma medida da melhor farinha custará um siclo”.",
+   "texto": "O homem de Deus tinha dito ao rei: “Amanhã, a esta hora, na porta de Samaria, duas medidas de cevada custarão um siclo, e uma medida da melhor farinha custará um siclo”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 19,
-   "texto": "E o oficial tinha respondido ao homem de Deus: “Mesmo que o SENHOR abrisse comportas no céu, uma coisa dessas poderia acontecer?”. E Eliseu tinha dito: “Você verá com os seus próprios olhos, mas não comerá disso”.",
+   "texto": "E o oficial tinha respondido: “Mesmo que o SENHOR abrisse comportas no céu, uma coisa dessas poderia acontecer?” E Eliseu tinha dito: “Você verá com os seus próprios olhos, mas não comerá disso”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 20,
-   "texto": "E foi isso que lhe aconteceu: o povo o pisoteou na porta, e ele morreu.",
+   "texto": "E foi isso que lhe aconteceu. O povo o pisoteou na porta, e ele morreu.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 1,
-   "texto": "Eliseu tinha falado à mulher cujo filho ele fez reviver: “Levante-se e vá, você e a sua família, e more onde puder, porque o SENHOR chamou a fome, e ela virá sobre esta terra por sete anos”.",
+   "texto": "Eliseu tinha falado à mulher cujo filho ele fez reviver: “Levante-se, vá com a sua família e more onde puder, porque o SENHOR chamou a fome, e ela virá sobre esta terra por sete anos”.",
    "notas": [],
    "referencias": [
     "2 Reis 4:8-37"
@@ -1445,35 +1445,35 @@
   {
    "capitulo": 8,
    "versiculo": 2,
-   "texto": "A mulher se levantou e fez conforme a palavra do homem de Deus: foi com a sua família e morou sete anos na terra dos filisteus.",
+   "texto": "A mulher fez conforme a palavra do homem de Deus, partiu com a sua família e morou sete anos na terra dos filisteus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 3,
-   "texto": "Ao fim dos sete anos, a mulher voltou da terra dos filisteus e foi apelar ao rei por sua casa e seu campo.",
+   "texto": "Ao fim dos sete anos, ela voltou da terra dos filisteus e foi apelar ao rei por sua casa e seu campo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 4,
-   "texto": "O rei estava falando com Geazi, ajudante do homem de Deus: “Conte-me, por favor, todas as grandes coisas que Eliseu fez”.",
+   "texto": "O rei estava falando com Geazi, ajudante do homem de Deus, e lhe dizia: “Conte-me, por favor, todas as grandes coisas que Eliseu fez”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 5,
-   "texto": "Geazi contava ao rei como Eliseu tinha feito reviver o morto, quando a mulher cujo filho Eliseu fez reviver chegou, apelando ao rei por sua casa e seu campo. Geazi disse: “Ó rei, meu senhor, esta é a mulher, e este é o filho dela, que Eliseu fez reviver”.",
+   "texto": "Geazi contava ao rei como Eliseu tinha feito reviver o morto, quando chegou a mulher cujo filho ele fez reviver, apelando ao rei por sua casa e seu campo. “Ó rei, meu senhor”, disse Geazi, “esta é a mulher, e este é o filho dela, que Eliseu fez reviver”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 6,
-   "texto": "O rei fez perguntas à mulher, e ela lhe contou tudo. Então o rei designou um oficial para cuidar do caso dela e lhe ordenou: “Devolva tudo o que é dela e tudo o que o campo rendeu, desde o dia em que ela deixou a terra até agora”.",
+   "texto": "O rei fez perguntas à mulher, e ela lhe contou tudo. Então ele designou um oficial para cuidar do caso e lhe ordenou: “Devolva tudo o que é dela e tudo o que o campo rendeu, desde o dia em que ela deixou a terra até agora”.",
    "notas": [],
    "referencias": []
   },
@@ -1494,7 +1494,7 @@
   {
    "capitulo": 8,
    "versiculo": 9,
-   "texto": "Hazael foi ao encontro dele, levando como presente tudo o que havia de bom em Damasco, a carga de quarenta camelos. Chegou, ficou de pé diante dele e disse: “Seu filho Ben-Hadade, rei de Arã, me enviou ao senhor para perguntar: ‘Vou sobreviver a esta doença?’”.",
+   "texto": "Hazael foi ao encontro de Eliseu, levando como presente tudo o que havia de bom em Damasco, a carga de quarenta camelos. Ficou de pé diante dele e disse: “Seu filho Ben-Hadade, rei de Arã, me enviou ao senhor para perguntar: ‘Vou sobreviver a esta doença?’”",
    "notas": [],
    "referencias": []
   },
@@ -1510,7 +1510,7 @@
   {
    "capitulo": 8,
    "versiculo": 11,
-   "texto": "O homem de Deus fixou o olhar em Hazael até deixá-lo constrangido. Depois o homem de Deus chorou.",
+   "texto": "O homem de Deus fixou o olhar em Hazael até deixá-lo constrangido. Depois chorou.",
    "notas": [
     "O hebraico não deixa claro quem fixou o olhar nem quem ficou constrangido."
    ],
@@ -1519,28 +1519,28 @@
   {
    "capitulo": 8,
    "versiculo": 12,
-   "texto": "Hazael perguntou: “Por que o meu senhor está chorando?”. Ele respondeu: “Porque sei o mal que você vai fazer aos israelitas. Você vai pôr fogo nas fortalezas deles, matar à espada os jovens deles, despedaçar as crianças deles e rasgar o ventre das grávidas deles”.",
+   "texto": "“Por que o meu senhor está chorando?”, perguntou Hazael. Ele respondeu: “Porque sei o mal que você vai fazer aos israelitas. Você vai pôr fogo nas fortalezas deles, matar os seus jovens à espada, despedaçar as suas crianças e rasgar o ventre das suas grávidas”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 13,
-   "texto": "Hazael disse: “Mas o que é este seu servo, este cão, para fazer uma coisa tão grande?”. Eliseu respondeu: “O SENHOR me mostrou você como rei de Arã”.",
+   "texto": "“Mas o que é este seu servo, este cão, para fazer uma coisa tão grande?”, disse Hazael. Eliseu respondeu: “O SENHOR me mostrou você como rei de Arã”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 14,
-   "texto": "Hazael deixou Eliseu e foi até o seu senhor, que lhe perguntou: “O que Eliseu lhe disse?”. Ele respondeu: “Ele me disse que com certeza o senhor sobreviverá”.",
+   "texto": "Hazael deixou Eliseu e voltou ao seu senhor, que lhe perguntou: “O que Eliseu lhe disse?” Ele respondeu: “Disse que com certeza o senhor sobreviverá”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 15,
-   "texto": "Mas, no dia seguinte, Hazael pegou a coberta, mergulhou-a na água e a estendeu sobre o rosto do rei, e ele morreu. E Hazael reinou em seu lugar.",
+   "texto": "Mas, no dia seguinte, Hazael pegou a coberta, mergulhou-a na água e a estendeu sobre o rosto do rei, que morreu. E Hazael reinou em seu lugar.",
    "notas": [
     "Palavra rara; talvez uma manta ou um pano grosso."
    ],
@@ -1589,7 +1589,7 @@
   {
    "capitulo": 8,
    "versiculo": 21,
-   "texto": "Então Jorão passou a Zair com todos os seus carros. Ele se levantou de noite e atacou os edomitas que o cercavam e os chefes dos carros, mas os soldados fugiram para as suas tendas.",
+   "texto": "Então Jorão passou a Zair com todos os seus carros. De noite, levantou-se e atacou os edomitas que o cercavam e os chefes dos carros, mas os soldados fugiram para as suas tendas.",
    "notas": [
     "Hebr.: o povo, provavelmente o exército de Jorão. O versículo é difícil no hebraico."
    ],
@@ -1612,7 +1612,7 @@
   {
    "capitulo": 8,
    "versiculo": 24,
-   "texto": "Jorão descansou com os seus antepassados e foi sepultado com os seus antepassados na Cidade de Davi; Acazias, seu filho, reinou em seu lugar.",
+   "texto": "Jorão descansou com os seus antepassados e foi sepultado com eles na Cidade de Davi. Acazias, seu filho, reinou em seu lugar.",
    "notas": [],
    "referencias": []
   },
@@ -1649,7 +1649,7 @@
   {
    "capitulo": 8,
    "versiculo": 29,
-   "texto": "O rei Jorão voltou a Jezreel para se curar das feridas que os arameus lhe tinham feito em Ramá, quando lutava contra Hazael, rei de Arã. E Acazias, filho de Jorão, rei de Judá, desceu a Jezreel para visitar Jorão, filho de Acabe, porque ele estava ferido.",
+   "texto": "O rei Jorão voltou a Jezreel para se curar das feridas que os arameus lhe tinham feito em Ramá, quando lutava contra Hazael, rei de Arã. E Acazias, filho de Jorão, rei de Judá, desceu a Jezreel para visitar Jorão, filho de Acabe, que estava ferido.",
    "notas": [
     "O mesmo que Ramote de Gileade."
    ],
@@ -1672,7 +1672,7 @@
   {
    "capitulo": 9,
    "versiculo": 3,
-   "texto": "Pegue o frasco de óleo, derrame-o sobre a cabeça dele e diga: ‘Assim diz o SENHOR: Eu o ungi rei sobre Israel’. Depois abra a porta e fuja; não espere”.",
+   "texto": "Pegue o frasco de óleo, derrame-o sobre a cabeça dele e diga: ‘Assim diz o SENHOR: Eu o ungi rei sobre Israel’. Depois abra a porta e fuja, sem esperar”.",
    "notas": [],
    "referencias": []
   },
@@ -1688,7 +1688,7 @@
   {
    "capitulo": 9,
    "versiculo": 5,
-   "texto": "Quando chegou, os comandantes do exército estavam sentados ali. Ele disse: “Tenho uma palavra para o senhor, comandante”. Jeú perguntou: “Para qual de todos nós?” Ele respondeu: “Para o senhor, comandante”.",
+   "texto": "Quando chegou, os comandantes do exército estavam sentados ali. “Tenho uma palavra para o senhor, comandante”, disse ele. “Para qual de todos nós?”, perguntou Jeú. Ele respondeu: “Para o senhor, comandante”.",
    "notas": [],
    "referencias": []
   },
@@ -1718,14 +1718,14 @@
   {
    "capitulo": 9,
    "versiculo": 9,
-   "texto": "Farei a casa de Acabe ficar como a casa de Jeroboão, filho de Nebate, e como a casa de Baasa, filho de Aías.",
+   "texto": "Farei a casa de Acabe ficar como a de Jeroboão, filho de Nebate, e como a de Baasa, filho de Aías.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 10,
-   "texto": "E os cães comerão Jezabel no campo de Jezreel, e não haverá quem a sepulte’”. Então abriu a porta e fugiu.",
+   "texto": "Os cães comerão Jezabel no campo de Jezreel, e não haverá quem a sepulte’”. Então abriu a porta e fugiu.",
    "notas": [],
    "referencias": [
     "1 Reis 21:23"
@@ -1734,7 +1734,7 @@
   {
    "capitulo": 9,
    "versiculo": 11,
-   "texto": "Jeú saiu para onde estavam os servos do seu senhor, e lhe perguntaram: “Está tudo bem? Por que esse louco veio falar com você?”. Ele respondeu: “Vocês conhecem o homem e a conversa dele”.",
+   "texto": "Jeú saiu para onde estavam os servos do seu senhor, que lhe perguntaram: “Está tudo bem? Por que esse louco veio falar com você?” “Vocês conhecem o homem e a conversa dele”, respondeu Jeú.",
    "notas": [
     "Hebr.: Há paz? A palavra shalom (paz, bem-estar) se repete neste capítulo (versículos 17-19, 22 e 31)."
    ],
@@ -1743,14 +1743,14 @@
   {
    "capitulo": 9,
    "versiculo": 12,
-   "texto": "Eles disseram: “Mentira! Conte para nós, por favor”. Jeú disse: “Ele me falou isto e isto: ‘Assim diz o SENHOR: Eu o ungi rei sobre Israel’”.",
+   "texto": "“Mentira!”, disseram eles. “Conte para nós, por favor”. Jeú disse: “Ele me falou isto e isto: ‘Assim diz o SENHOR: Eu o ungi rei sobre Israel’”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 13,
-   "texto": "Depressa, cada um pegou o seu manto e o pôs debaixo de Jeú, sobre os próprios degraus da escada. Tocaram a trombeta e gritaram: “Jeú é rei!”.",
+   "texto": "Depressa, cada um pegou o seu manto e o pôs debaixo de Jeú, sobre os próprios degraus da escada. Tocaram a trombeta e gritaram: “Jeú é rei!”",
    "notas": [
     "O sentido exato de os próprios degraus é incerto."
    ],
@@ -1773,70 +1773,70 @@
   {
    "capitulo": 9,
    "versiculo": 16,
-   "texto": "Então Jeú subiu no seu carro e foi para Jezreel, porque Jorão estava de cama ali. E Acazias, rei de Judá, tinha descido para visitar Jorão.",
+   "texto": "Então subiu no seu carro e foi para Jezreel, porque Jorão estava de cama ali. E Acazias, rei de Judá, tinha descido para visitá-lo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 17,
-   "texto": "A sentinela que estava de pé na torre, em Jezreel, viu a tropa de Jeú chegando e disse: “Estou vendo uma tropa”. Jorão ordenou: “Pegue um cavaleiro e mande-o ao encontro deles, para perguntar: ‘Está tudo bem?’”",
+   "texto": "A sentinela que estava de pé na torre, em Jezreel, viu a tropa de Jeú chegando e disse: “Estou vendo uma tropa”. Jorão ordenou: “Mande um cavaleiro ao encontro deles, para perguntar: ‘Está tudo bem?’”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 18,
-   "texto": "O homem a cavalo foi ao encontro de Jeú e disse: “Assim diz o rei: ‘Está tudo bem?’”. Jeú respondeu: “Que lhe importa se está tudo bem? Passe para trás e me siga”. A sentinela avisou: “O mensageiro chegou até eles, mas não voltou”.",
+   "texto": "O homem a cavalo foi ao encontro de Jeú e disse: “Assim diz o rei: ‘Está tudo bem?’” Jeú respondeu: “Que lhe importa se está tudo bem? Passe para trás e me siga”. A sentinela avisou: “O mensageiro chegou até eles, mas não voltou”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 19,
-   "texto": "O rei enviou um segundo homem a cavalo, que chegou até eles e disse: “Assim diz o rei: ‘Está tudo bem?’”. Jeú respondeu: “Que lhe importa se está tudo bem? Passe para trás e me siga”.",
+   "texto": "O rei enviou um segundo homem a cavalo, que chegou até eles e disse: “Assim diz o rei: ‘Está tudo bem?’” Jeú respondeu: “Que lhe importa se está tudo bem? Passe para trás e me siga”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 20,
-   "texto": "A sentinela avisou: “Ele chegou até eles, mas não voltou. E o modo de conduzir é o de Jeú, filho de Ninsi, porque ele conduz como louco”.",
+   "texto": "A sentinela avisou: “Ele chegou até eles, mas não voltou. E o jeito de conduzir é o de Jeú, filho de Ninsi, porque ele conduz como louco”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 21,
-   "texto": "Jorão disse: “Prepare o carro!”. Prepararam o carro dele, e Jorão, rei de Israel, e Acazias, rei de Judá, saíram, cada um no seu carro. Saíram ao encontro de Jeú e o encontraram no terreno de Nabote, o jezreelita.",
+   "texto": "“Prepare o carro!”, disse Jorão. Prepararam o carro, e Jorão, rei de Israel, e Acazias, rei de Judá, saíram, cada um no seu, ao encontro de Jeú. Eles o encontraram no terreno de Nabote, o jezreelita.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 22,
-   "texto": "Quando Jorão viu Jeú, perguntou: “Está tudo bem, Jeú?”. Ele respondeu: “Como pode estar tudo bem, enquanto continuam as prostituições de Jezabel, sua mãe, e as muitas feitiçarias dela?”",
+   "texto": "Quando viu Jeú, Jorão perguntou: “Está tudo bem, Jeú?” Ele respondeu: “Como pode estar tudo bem, enquanto continuam as prostituições de Jezabel, sua mãe, e as muitas feitiçarias dela?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 23,
-   "texto": "Jorão deu meia-volta e fugiu, dizendo a Acazias: “Traição, Acazias!”.",
+   "texto": "Jorão deu meia-volta e fugiu, dizendo a Acazias: “Traição, Acazias!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 24,
-   "texto": "Jeú puxou o arco com toda a força e feriu Jorão entre os ombros. A flecha saiu pelo coração, e ele caiu no seu carro.",
+   "texto": "Jeú puxou o arco com toda a força e o feriu entre os ombros. A flecha saiu pelo coração, e Jorão caiu no seu carro.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 25,
-   "texto": "Jeú disse a Bidcar, seu oficial: “Pegue-o e jogue-o no terreno do campo de Nabote, o jezreelita. Lembre-se: eu e você íamos lado a lado, atrás de Acabe, pai dele, quando o SENHOR pronunciou contra ele esta sentença:",
+   "texto": "Jeú disse a Bidcar, seu oficial: “Pegue-o e jogue-o no terreno do campo de Nabote, o jezreelita. Lembre-se de quando eu e você íamos lado a lado, atrás de Acabe, pai dele, e o SENHOR pronunciou contra ele esta sentença:",
    "notas": [],
    "referencias": []
   },
@@ -1852,7 +1852,7 @@
   {
    "capitulo": 9,
    "versiculo": 27,
-   "texto": "Quando viu isso, Acazias, rei de Judá, fugiu pelo caminho de Bete-Hagã. Jeú o perseguiu e disse: “Firam também a ele, no carro!”. Isso foi na subida de Gur, perto de Ibleão. Acazias fugiu para Megido e morreu ali.",
+   "texto": "Quando viu isso, Acazias, rei de Judá, fugiu pelo caminho de Bete-Hagã. Jeú o perseguiu e disse: “Firam também a ele, no carro!” Isso foi na subida de Gur, perto de Ibleão. Acazias fugiu para Megido e morreu ali.",
    "notas": [
     "O hebraico não diz que o feriram; algumas traduções antigas acrescentam e o feriram."
    ],
@@ -1861,7 +1861,7 @@
   {
    "capitulo": 9,
    "versiculo": 28,
-   "texto": "Os seus servos o levaram de carro a Jerusalém e o sepultaram no túmulo dele, com os seus antepassados, na Cidade de Davi.",
+   "texto": "Os seus servos o levaram de carro a Jerusalém e o sepultaram no seu túmulo, com os seus antepassados, na Cidade de Davi.",
    "notas": [],
    "referencias": []
   },
@@ -1884,7 +1884,7 @@
   {
    "capitulo": 9,
    "versiculo": 31,
-   "texto": "Quando Jeú entrou pela porta da cidade, ela perguntou: “Está tudo bem, Zinri, assassino do seu senhor?”.",
+   "texto": "Quando ele entrou pela porta da cidade, ela perguntou: “Está tudo bem, Zinri, assassino do seu senhor?”",
    "notas": [
     "Zinri matou o rei Elá e reinou sete dias (1 Reis 16:9-18)."
    ],
@@ -1893,14 +1893,14 @@
   {
    "capitulo": 9,
    "versiculo": 32,
-   "texto": "Ele ergueu o rosto para a janela e disse: “Quem está comigo? Quem?”. Dois ou três eunucos olharam para ele.",
+   "texto": "Jeú ergueu o rosto para a janela e disse: “Quem está comigo? Quem?” Dois ou três eunucos olharam para ele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 33,
-   "texto": "Ele disse: “Joguem-na para baixo!”. Eles a jogaram, e um pouco do sangue dela respingou na parede e nos cavalos. E Jeú a pisoteou.",
+   "texto": "“Joguem-na para baixo!”, disse ele. Eles a jogaram, e um pouco do sangue dela respingou na parede e nos cavalos. E Jeú a pisoteou.",
    "notas": [],
    "referencias": []
   },
@@ -1944,21 +1944,21 @@
   {
    "capitulo": 10,
    "versiculo": 2,
-   "texto": "“Agora, vocês têm consigo os filhos do seu senhor, os carros e os cavalos, uma cidade fortificada e as armas. Assim que esta carta chegar a vocês,",
+   "texto": "“Vocês têm consigo os filhos do seu senhor, os carros e os cavalos, uma cidade fortificada e as armas. Agora, assim que esta carta chegar a vocês,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 3,
-   "texto": "vejam qual dos filhos do seu senhor é o melhor e o mais correto, ponham-no no trono do pai dele e lutem pela casa do seu senhor”.",
+   "texto": "vejam qual dos filhos do seu senhor é o melhor e o mais correto, ponham-no no trono do pai e lutem pela casa do seu senhor”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 4,
-   "texto": "Eles ficaram com muito, muito medo e disseram: “Vejam, os dois reis não resistiram diante dele. Como nós vamos resistir?”.",
+   "texto": "Eles ficaram com muito, muito medo e disseram: “Os dois reis não resistiram a ele. Como nós vamos resistir?”",
    "notas": [],
    "referencias": []
   },
@@ -1972,14 +1972,14 @@
   {
    "capitulo": 10,
    "versiculo": 6,
-   "texto": "Ele lhes escreveu uma segunda carta: “Se vocês estão comigo e obedecem à minha voz, peguem as cabeças dos homens, os filhos do seu senhor, e venham a mim em Jezreel amanhã, a esta hora”. Os filhos do rei, setenta homens, estavam com os grandes da cidade, que os criavam.",
+   "texto": "Ele lhes escreveu uma segunda carta: “Se vocês estão comigo e obedecem à minha voz, peguem as cabeças dos filhos do seu senhor e venham a mim em Jezreel amanhã, a esta hora”. Os filhos do rei, setenta homens, estavam com os grandes da cidade, que os criavam.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 7,
-   "texto": "Quando a carta chegou, eles pegaram os filhos do rei e degolaram os setenta homens. Puseram as cabeças em cestos e as enviaram a Jeú, em Jezreel.",
+   "texto": "Quando a carta chegou, eles pegaram os filhos do rei e degolaram todos os setenta. Puseram as cabeças em cestos e as enviaram a Jeú, em Jezreel.",
    "notas": [],
    "referencias": []
   },
@@ -1993,49 +1993,49 @@
   {
    "capitulo": 10,
    "versiculo": 9,
-   "texto": "De manhã, Jeú saiu, ficou de pé e disse a todo o povo: “Vocês são inocentes. Fui eu que conspirei contra o meu senhor e o matei. Mas quem matou todos estes?",
+   "texto": "De manhã, Jeú saiu e, de pé, disse a todo o povo: “Vocês são inocentes. Fui eu que conspirei contra o meu senhor e o matei. Mas quem matou todos estes?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 10,
-   "texto": "Saibam, então, que não cairá por terra nada da palavra do SENHOR, do que o SENHOR falou contra a casa de Acabe. O SENHOR fez o que tinha falado por meio do seu servo Elias”.",
+   "texto": "Saibam, então, que não cairá por terra nada da palavra que o SENHOR falou contra a casa de Acabe. O SENHOR fez o que tinha falado por meio do seu servo Elias”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 11,
-   "texto": "E Jeú matou todos os que restavam da casa de Acabe em Jezreel, e também todos os seus grandes, os seus amigos e os seus sacerdotes, até não lhe sobrar nenhum sobrevivente.",
+   "texto": "E Jeú matou todos os que restavam da casa de Acabe em Jezreel, e também todos os seus grandes, os seus amigos e os seus sacerdotes, sem deixar nenhum sobrevivente.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 12,
-   "texto": "Depois Jeú se levantou, partiu e foi para Samaria. No caminho, em Bete-Equede dos Pastores,",
+   "texto": "Depois partiu para Samaria. No caminho, em Bete-Equede dos Pastores,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 13,
-   "texto": "encontrou os irmãos de Acazias, rei de Judá, e perguntou: “Quem são vocês?”. Eles responderam: “Somos irmãos de Acazias e descemos para saudar os filhos do rei e os filhos da rainha-mãe”.",
+   "texto": "encontrou os irmãos de Acazias, rei de Judá, e perguntou: “Quem são vocês?” Eles responderam: “Somos irmãos de Acazias e descemos para saudar os filhos do rei e os filhos da rainha-mãe”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 14,
-   "texto": "Jeú disse: “Peguem-nos vivos!”. Eles os pegaram vivos e os degolaram junto à cisterna de Bete-Equede, quarenta e dois homens. Jeú não deixou restar nenhum deles.",
+   "texto": "“Peguem-nos vivos!”, disse Jeú. Eles os pegaram vivos e os degolaram junto à cisterna de Bete-Equede. Eram quarenta e dois homens, e Jeú não deixou restar nenhum.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 15,
-   "texto": "Partindo dali, Jeú encontrou Jonadabe, filho de Recabe, que vinha ao seu encontro. Jeú o saudou e lhe perguntou: “O seu coração é reto comigo, como o meu coração é com o seu?”. Jonadabe respondeu: “É”. “Se é, me dê a mão”, disse Jeú. Jonadabe lhe deu a mão, e Jeú o fez subir com ele no carro.",
+   "texto": "Partindo dali, encontrou Jonadabe, filho de Recabe, que vinha ao seu encontro. Jeú o saudou e lhe perguntou: “O seu coração é reto comigo, como o meu é com o seu?” “É”, respondeu Jonadabe. “Se é, me dê a mão”, disse Jeú. Jonadabe lhe deu a mão, e Jeú o fez subir com ele no carro.",
    "notas": [
     "Antepassado dos recabitas (Jeremias 35).",
     "O hebraico não marca a troca de quem fala."
@@ -2045,14 +2045,14 @@
   {
    "capitulo": 10,
    "versiculo": 16,
-   "texto": "Jeú disse: “Venha comigo e veja o meu zelo pelo SENHOR”. E o levaram no carro dele.",
+   "texto": "“Venha comigo”, disse, “e veja o meu zelo pelo SENHOR”. E o levaram no carro dele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 17,
-   "texto": "Quando chegou a Samaria, Jeú matou todos os que restavam de Acabe em Samaria, até exterminar a sua casa, conforme a palavra que o SENHOR tinha falado a Elias.",
+   "texto": "Quando chegou a Samaria, Jeú matou todos os que restavam ali da família de Acabe, até exterminá-la, conforme a palavra que o SENHOR tinha falado a Elias.",
    "notas": [],
    "referencias": []
   },
@@ -2066,49 +2066,49 @@
   {
    "capitulo": 10,
    "versiculo": 19,
-   "texto": "Agora, chamem a mim todos os profetas de Baal, todos os que o servem e todos os seus sacerdotes. Que não falte ninguém, porque tenho um grande sacrifício para Baal. Quem faltar não viverá”. Mas Jeú agia com astúcia, para destruir os que serviam a Baal.",
+   "texto": "Agora, chamem todos os profetas de Baal, todos os que o servem e todos os seus sacerdotes. Que não falte ninguém, porque tenho um grande sacrifício para Baal. Quem faltar não viverá”. Mas Jeú agia com astúcia, para destruir os que serviam a Baal.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 20,
-   "texto": "Jeú disse: “Convoquem uma assembleia solene para Baal”. E eles a proclamaram.",
+   "texto": "“Convoquem uma assembleia solene para Baal”, disse Jeú. E eles a proclamaram.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 21,
-   "texto": "Jeú enviou mensageiros por todo o Israel, e vieram todos os que serviam a Baal; não restou ninguém que não viesse. Entraram no templo de Baal, e o templo de Baal ficou cheio de ponta a ponta.",
+   "texto": "Jeú enviou mensageiros por todo o Israel, e vieram todos os que serviam a Baal, sem que faltasse um só. Entraram no templo de Baal, que ficou cheio de ponta a ponta.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 22,
-   "texto": "Jeú disse ao encarregado das vestes: “Traga vestes para todos os que servem a Baal”. E ele lhes trouxe as vestes.",
+   "texto": "Jeú disse ao encarregado das vestes: “Traga vestes para todos os que servem a Baal”. E ele as trouxe.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 23,
-   "texto": "Jeú e Jonadabe, filho de Recabe, entraram no templo de Baal, e Jeú disse aos que serviam a Baal: “Procurem e vejam que não haja aqui com vocês nenhum dos servos do SENHOR, mas só os que servem a Baal”.",
+   "texto": "Jeú e Jonadabe, filho de Recabe, entraram no templo, e Jeú disse aos que serviam a Baal: “Procurem e vejam que não haja aqui com vocês nenhum dos servos do SENHOR, mas só os que servem a Baal”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 24,
-   "texto": "E entraram para oferecer sacrifícios e holocaustos. Do lado de fora, Jeú tinha posto oitenta homens, com esta ordem: “Se escapar um só dos homens que estou pondo nas mãos de vocês, quem o deixou escapar pagará vida por vida”.",
+   "texto": "E entraram para oferecer sacrifícios e holocaustos. Do lado de fora, Jeú tinha posto oitenta homens, com esta ordem: “Se escapar um só dos que estou pondo nas mãos de vocês, quem o deixou escapar pagará vida por vida”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 25,
-   "texto": "Quando terminou a oferta do holocausto, Jeú disse aos guardas e aos oficiais: “Entrem e matem-nos! Que ninguém saia!”. Eles os mataram ao fio da espada. Os guardas e os oficiais jogaram fora os corpos e foram até a cidade do templo de Baal.",
+   "texto": "Quando terminou a oferta do holocausto, Jeú disse aos guardas e aos oficiais: “Entrem e matem-nos! Que ninguém saia!” Eles os mataram ao fio da espada, jogaram fora os corpos e foram até a cidade do templo de Baal.",
    "notas": [
     "Sentido incerto; talvez a parte interna ou fortificada do templo."
    ],
@@ -2117,14 +2117,14 @@
   {
    "capitulo": 10,
    "versiculo": 26,
-   "texto": "Tiraram as colunas sagradas do templo de Baal e as queimaram.",
+   "texto": "Tiraram as colunas sagradas do templo e as queimaram.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 27,
-   "texto": "Derrubaram a coluna sagrada de Baal, derrubaram o templo de Baal e fizeram dele uma latrina, que existe até hoje.",
+   "texto": "Derrubaram a coluna sagrada de Baal e também o templo, e fizeram dele uma latrina, que existe até hoje.",
    "notas": [],
    "referencias": []
   },
@@ -2138,7 +2138,7 @@
   {
    "capitulo": 10,
    "versiculo": 29,
-   "texto": "Mas Jeú não se afastou dos pecados de Jeroboão, filho de Nebate, que tinha feito Israel pecar: os bezerros de ouro que estavam em Betel e em Dã.",
+   "texto": "Mas não se afastou dos pecados de Jeroboão, filho de Nebate, que tinha feito Israel pecar com os bezerros de ouro que estavam em Betel e em Dã.",
    "notas": [],
    "referencias": []
   },
@@ -2166,7 +2166,7 @@
   {
    "capitulo": 10,
    "versiculo": 33,
-   "texto": "do Jordão para o leste: toda a terra de Gileade, dos gaditas, dos rubenitas e dos manassitas, desde Aroer, junto ao ribeiro do Arnom, tanto Gileade como Basã.",
+   "texto": "do Jordão para o leste, toda a terra de Gileade, dos gaditas, dos rubenitas e dos manassitas, desde Aroer, junto ao ribeiro do Arnom, tanto Gileade como Basã.",
    "notas": [],
    "referencias": []
   },
@@ -2187,21 +2187,21 @@
   {
    "capitulo": 10,
    "versiculo": 36,
-   "texto": "O tempo que Jeú reinou sobre Israel, em Samaria, foi de vinte e oito anos.",
+   "texto": "Jeú reinou sobre Israel, em Samaria, durante vinte e oito anos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 1,
-   "texto": "Quando Atalia, mãe de Acazias, viu que o seu filho estava morto, levantou-se e destruiu toda a descendência real.",
+   "texto": "Quando Atalia, mãe de Acazias, viu que o filho estava morto, levantou-se e destruiu toda a descendência real.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 2,
-   "texto": "Mas Jeoseba, filha do rei Jorão e irmã de Acazias, pegou Joás, filho de Acazias, e o tirou às escondidas do meio dos filhos do rei que estavam sendo mortos. Pôs o menino e a sua ama no quarto das camas. Assim o esconderam de Atalia, e ele não foi morto.",
+   "texto": "Mas Jeoseba, filha do rei Jorão e irmã de Acazias, pegou Joás, filho de Acazias, e o tirou às escondidas do meio dos filhos do rei que estavam sendo mortos. Pôs o menino e a sua ama no quarto das camas, e assim o esconderam de Atalia, e ele não foi morto.",
    "notas": [],
    "referencias": []
   },
@@ -2217,7 +2217,7 @@
   {
    "capitulo": 11,
    "versiculo": 4,
-   "texto": "No sétimo ano, Joiada mandou buscar os chefes de cem dos cários e dos guardas e os fez vir a ele, na casa do SENHOR. Fez com eles uma aliança, os fez jurar na casa do SENHOR e lhes mostrou o filho do rei.",
+   "texto": "No sétimo ano, Joiada mandou buscar os chefes de cem dos cários e dos guardas e os fez vir a ele, na casa do SENHOR. Fez com eles uma aliança, os fez jurar ali e lhes mostrou o filho do rei.",
    "notas": [
     "Soldados mercenários, provavelmente da Ásia Menor."
    ],
@@ -2249,21 +2249,21 @@
   {
    "capitulo": 11,
    "versiculo": 8,
-   "texto": "Cerquem o rei por todos os lados, cada um com as suas armas na mão. Quem entrar nas fileiras será morto. Fiquem com o rei quando ele sair e quando ele entrar”.",
+   "texto": "Cerquem o rei por todos os lados, cada um com as suas armas na mão. Quem entrar nas fileiras será morto. Fiquem com o rei quando ele sair e quando entrar”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 9,
-   "texto": "Os chefes de cem fizeram tudo o que o sacerdote Joiada tinha ordenado. Cada um pegou os seus homens, os que entravam em serviço no sábado e os que saíam no sábado, e vieram ao sacerdote Joiada.",
+   "texto": "Os chefes de cem fizeram tudo o que o sacerdote Joiada tinha ordenado. Cada um pegou os seus homens, os que entravam em serviço no sábado e os que saíam, e vieram a Joiada,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 10,
-   "texto": "O sacerdote entregou aos chefes de cem as lanças e os escudos que tinham sido do rei Davi e que estavam na casa do SENHOR.",
+   "texto": "que lhes entregou as lanças e os escudos que tinham sido do rei Davi e que estavam na casa do SENHOR.",
    "notas": [
     "Hebr.: a lança. O plural está em algumas traduções antigas e em 2 Crônicas 23:9."
    ],
@@ -2279,7 +2279,7 @@
   {
    "capitulo": 11,
    "versiculo": 12,
-   "texto": "Então Joiada trouxe para fora o filho do rei, pôs nele a coroa e lhe entregou o testemunho. Eles o fizeram rei e o ungiram, bateram palmas e gritaram: “Viva o rei!”.",
+   "texto": "Então Joiada trouxe para fora o filho do rei, pôs nele a coroa e lhe entregou o testemunho. Eles o fizeram rei e o ungiram, bateram palmas e gritaram: “Viva o rei!”",
    "notas": [
     "Provavelmente um documento com os termos da aliança."
    ],
@@ -2288,21 +2288,21 @@
   {
    "capitulo": 11,
    "versiculo": 13,
-   "texto": "Atalia ouviu o barulho dos guardas e do povo e foi até o povo, na casa do SENHOR.",
+   "texto": "Quando ouviu o barulho dos guardas e do povo, Atalia foi até onde o povo estava, na casa do SENHOR.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 14,
-   "texto": "Ela olhou e viu o rei de pé junto à coluna, conforme o costume, com os chefes e os tocadores de trombeta ao lado do rei. Todo o povo da terra se alegrava e tocava trombetas. Atalia rasgou as roupas e gritou: “Conspiração! Conspiração!”.",
+   "texto": "Ela olhou e viu o rei de pé junto à coluna, conforme o costume, com os chefes e os tocadores de trombeta ao lado dele, e todo o povo da terra se alegrando e tocando trombetas. Então rasgou as roupas e gritou: “Conspiração! Conspiração!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 15,
-   "texto": "O sacerdote Joiada ordenou aos chefes de cem, encarregados do exército: “Levem-na para fora, por entre as fileiras, e matem à espada quem a seguir”. Pois o sacerdote tinha dito: “Que ela não seja morta na casa do SENHOR”.",
+   "texto": "O sacerdote Joiada ordenou aos chefes de cem, encarregados do exército: “Levem-na para fora, por entre as fileiras, e matem à espada quem a seguir”, porque o sacerdote tinha dito: “Que ela não seja morta na casa do SENHOR”.",
    "notas": [],
    "referencias": []
   },
@@ -2316,7 +2316,7 @@
   {
    "capitulo": 11,
    "versiculo": 17,
-   "texto": "Joiada fez uma aliança entre o SENHOR, o rei e o povo, para que eles fossem o povo do SENHOR. E fez outra entre o rei e o povo.",
+   "texto": "Joiada fez uma aliança entre o SENHOR, o rei e o povo, para que eles fossem o povo do SENHOR, e outra entre o rei e o povo.",
    "notas": [],
    "referencias": []
   },
@@ -2330,7 +2330,7 @@
   {
    "capitulo": 11,
    "versiculo": 19,
-   "texto": "Reuniu os chefes de cem, os cários, os guardas e todo o povo da terra, e eles fizeram o rei descer da casa do SENHOR e foram pelo caminho da porta dos Guardas até a casa do rei. E Joás se sentou no trono dos reis.",
+   "texto": "Reuniu os chefes de cem, os cários, os guardas e todo o povo da terra, e eles fizeram o rei descer da casa do SENHOR e o levaram pelo caminho da porta dos Guardas até a casa do rei. E Joás se sentou no trono dos reis.",
    "notas": [],
    "referencias": []
   },
@@ -2376,7 +2376,7 @@
   {
    "capitulo": 12,
    "versiculo": 4,
-   "texto": "Joás disse aos sacerdotes: “Todo o dinheiro das ofertas sagradas que é trazido à casa do SENHOR — o dinheiro do recenseamento, o dinheiro da avaliação de cada pessoa e todo o dinheiro que alguém decide no coração trazer à casa do SENHOR —,",
+   "texto": "Joás disse aos sacerdotes: “Todo o dinheiro das ofertas sagradas que é trazido à casa do SENHOR — o do recenseamento, o da avaliação de cada pessoa e tudo o que alguém decide no coração trazer à casa do SENHOR —,",
    "notas": [
     "Hebr.: prata, que se pesava; ainda não havia moedas.",
     "Hebraico incerto. Sobre o recenseamento e a avaliação, ver Êxodo 30:13 e Levítico 27:2-8."
@@ -2386,7 +2386,7 @@
   {
    "capitulo": 12,
    "versiculo": 5,
-   "texto": "que os sacerdotes o recebam, cada um dos seus conhecidos, e consertem os estragos do templo, onde quer que se encontre algum estrago”.",
+   "texto": "que os sacerdotes o recebam, cada um dos seus conhecidos, e consertem os estragos do templo, onde quer que se encontrem”.",
    "notas": [
     "Palavra rara, de sentido incerto. Também no versículo 7."
    ],
@@ -2402,14 +2402,14 @@
   {
    "capitulo": 12,
    "versiculo": 7,
-   "texto": "Então o rei Joás chamou o sacerdote Joiada e os outros sacerdotes e lhes disse: “Por que vocês não estão consertando os estragos do templo? Agora, não recebam mais dinheiro dos seus conhecidos, porque vocês devem entregá-lo para os estragos do templo”.",
+   "texto": "Então o rei chamou o sacerdote Joiada e os outros sacerdotes e lhes disse: “Por que vocês não estão consertando os estragos do templo? Agora, não recebam mais dinheiro dos seus conhecidos, porque devem entregá-lo para o conserto”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 8,
-   "texto": "Os sacerdotes concordaram em não receber mais dinheiro do povo e em não cuidar mais do conserto dos estragos do templo.",
+   "texto": "Os sacerdotes concordaram em não receber mais dinheiro do povo e em não cuidar mais do conserto do templo.",
    "notas": [],
    "referencias": []
   },
@@ -2423,63 +2423,63 @@
   {
    "capitulo": 12,
    "versiculo": 10,
-   "texto": "Quando viam que havia muito dinheiro na caixa, o escrivão do rei e o sumo sacerdote vinham, punham em sacos e contavam o dinheiro que se encontrava na casa do SENHOR.",
+   "texto": "Quando viam que havia muito dinheiro na caixa, o escrivão do rei e o sumo sacerdote vinham, punham em sacos o que se encontrava na casa do SENHOR e o contavam.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 11,
-   "texto": "Entregavam o dinheiro, já pesado, nas mãos dos que faziam a obra, os encarregados da casa do SENHOR. Estes pagavam aos carpinteiros e aos construtores que trabalhavam na casa do SENHOR,",
+   "texto": "Entregavam o dinheiro, já pesado, nas mãos dos que faziam a obra, os encarregados da casa do SENHOR. Estes pagavam aos carpinteiros e aos construtores que trabalhavam ali,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 12,
-   "texto": "aos pedreiros e aos cortadores de pedra. Também compravam madeira e pedras lavradas para consertar os estragos da casa do SENHOR e pagavam tudo o que se gastava para consertar o templo.",
+   "texto": "aos pedreiros e aos cortadores de pedra. Também compravam madeira e pedras lavradas para consertar os estragos da casa do SENHOR e pagavam tudo o mais que se gastava no conserto.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 13,
-   "texto": "Mas, com o dinheiro trazido à casa do SENHOR, não se faziam bacias de prata, cortadores de pavio, tigelas, trombetas nem qualquer utensílio de ouro ou de prata para a casa do SENHOR.",
+   "texto": "Mas, com o dinheiro trazido à casa do SENHOR, não se faziam bacias de prata, cortadores de pavio, tigelas, trombetas nem qualquer utensílio de ouro ou de prata para a casa do SENHOR,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 14,
-   "texto": "Pois o entregavam aos que faziam a obra, e com ele estes consertavam a casa do SENHOR.",
+   "texto": "porque ele era entregue aos que faziam a obra, que com ele consertavam a casa do SENHOR.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 15,
-   "texto": "Não pediam contas aos homens a quem entregavam o dinheiro para pagar aos que faziam a obra, porque eles agiam com fidelidade.",
+   "texto": "Não se pediam contas aos homens que recebiam o dinheiro para pagar aos que faziam a obra, porque eles agiam com fidelidade.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 16,
-   "texto": "O dinheiro das ofertas pela culpa e o dinheiro das ofertas pelo pecado não eram trazidos à casa do SENHOR; eram dos sacerdotes.",
+   "texto": "O dinheiro das ofertas pela culpa e das ofertas pelo pecado não era trazido à casa do SENHOR; era dos sacerdotes.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 17,
-   "texto": "Naquele tempo, Hazael, rei de Arã, subiu, lutou contra Gate e a tomou. Depois Hazael se voltou para atacar Jerusalém.",
+   "texto": "Naquele tempo, Hazael, rei de Arã, subiu, lutou contra Gate e a tomou. Depois se voltou para atacar Jerusalém.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 18,
-   "texto": "Joás, rei de Judá, pegou todas as coisas consagradas por Josafá, Jorão e Acazias, seus antepassados, reis de Judá, as que ele mesmo tinha consagrado e todo o ouro que se encontrava nos tesouros da casa do SENHOR e da casa do rei, e enviou tudo a Hazael, rei de Arã. E Hazael se retirou de Jerusalém.",
+   "texto": "Joás, rei de Judá, pegou todas as coisas consagradas por Josafá, Jorão e Acazias, seus antepassados, reis de Judá, as que ele mesmo tinha consagrado e todo o ouro que se encontrava nos tesouros da casa do SENHOR e da casa do rei, e enviou tudo a Hazael, rei de Arã, que se retirou de Jerusalém.",
    "notas": [],
    "referencias": []
   },
@@ -2493,7 +2493,7 @@
   {
    "capitulo": 12,
    "versiculo": 20,
-   "texto": "Os seus servos se levantaram, fizeram uma conspiração e feriram Joás em Bete-Milo, na descida para Sila.",
+   "texto": "Os servos de Joás se levantaram, fizeram uma conspiração e o feriram em Bete-Milo, na descida para Sila.",
    "notas": [
     "Lugar desconhecido. O fim do versículo é incerto no hebraico."
    ],
@@ -2502,7 +2502,7 @@
   {
    "capitulo": 12,
    "versiculo": 21,
-   "texto": "Foram os seus servos Jozabade, filho de Simeate, e Jeozabade, filho de Somer, que o feriram, e ele morreu. Sepultaram Joás com os seus antepassados na Cidade de Davi, e Amazias, seu filho, reinou em seu lugar.",
+   "texto": "Quem o feriu foram os seus servos Jozabade, filho de Simeate, e Jeozabade, filho de Somer. Ele morreu, e o sepultaram com os seus antepassados na Cidade de Davi, e Amazias, seu filho, reinou em seu lugar.",
    "notas": [
     "Muitos manuscritos hebraicos trazem Jozacar."
    ],
@@ -2539,14 +2539,14 @@
   {
    "capitulo": 13,
    "versiculo": 5,
-   "texto": "O SENHOR deu a Israel um salvador, e eles saíram do domínio de Arã. E os israelitas moraram em suas tendas como antes.",
+   "texto": "O SENHOR deu a Israel um salvador, e eles saíram do domínio de Arã e voltaram a morar em suas tendas como antes.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 6,
-   "texto": "Mas não se afastaram dos pecados da casa de Jeroboão, que tinha feito Israel pecar; andaram neles. E também o poste de Aserá continuou de pé em Samaria.",
+   "texto": "Mas não se afastaram dos pecados da casa de Jeroboão, que tinha feito Israel pecar, e andaram neles. E também o poste de Aserá continuou de pé em Samaria.",
    "notas": [
     "Poste de madeira que representava uma deusa cananeia."
    ],
@@ -2555,7 +2555,7 @@
   {
    "capitulo": 13,
    "versiculo": 7,
-   "texto": "A Jeoacaz não tinha sobrado exército, a não ser cinquenta cavaleiros, dez carros e dez mil soldados a pé, porque o rei de Arã os tinha destruído e feito deles pó, como o que se pisa na debulha.",
+   "texto": "Do exército de Jeoacaz não tinham sobrado mais que cinquenta cavaleiros, dez carros e dez mil soldados a pé, porque o rei de Arã o tinha destruído e feito dele pó, como o que se pisa na debulha.",
    "notas": [],
    "referencias": []
   },
@@ -2585,7 +2585,7 @@
   {
    "capitulo": 13,
    "versiculo": 11,
-   "texto": "Ele fez o que era mau aos olhos do SENHOR. Não se afastou de nenhum dos pecados de Jeroboão, filho de Nebate, que tinha feito Israel pecar; andou neles.",
+   "texto": "Ele fez o que era mau aos olhos do SENHOR. Não se afastou de nenhum dos pecados de Jeroboão, filho de Nebate, que tinha feito Israel pecar, e andou neles.",
    "notas": [],
    "referencias": []
   },
@@ -2599,14 +2599,14 @@
   {
    "capitulo": 13,
    "versiculo": 13,
-   "texto": "Joás descansou com os seus antepassados, e Jeroboão se sentou no trono dele. Joás foi sepultado em Samaria, com os reis de Israel.",
+   "texto": "Joás descansou com os seus antepassados e foi sepultado em Samaria, com os reis de Israel, e Jeroboão se sentou no trono dele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 14,
-   "texto": "Eliseu ficou doente, da doença de que iria morrer. Joás, rei de Israel, desceu para vê-lo, chorou sobre o rosto dele e disse: “Meu pai, meu pai! Os carros de Israel e os seus cavaleiros!”.",
+   "texto": "Eliseu ficou com a doença de que iria morrer. Joás, rei de Israel, desceu para vê-lo, chorou sobre o rosto dele e disse: “Meu pai, meu pai! Os carros de Israel e os seus cavaleiros!”",
    "notas": [],
    "referencias": [
     "2 Reis 2:12"
@@ -2615,35 +2615,35 @@
   {
    "capitulo": 13,
    "versiculo": 15,
-   "texto": "Eliseu lhe disse: “Pegue um arco e flechas”. E ele pegou um arco e flechas.",
+   "texto": "“Pegue um arco e flechas”, disse Eliseu. Ele os pegou,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 16,
-   "texto": "Eliseu disse ao rei de Israel: “Ponha a mão no arco”. Ele pôs a mão, e Eliseu pôs as suas mãos sobre as mãos do rei.",
+   "texto": "e Eliseu disse ao rei de Israel: “Ponha a mão no arco”. Quando ele a pôs, Eliseu colocou as suas mãos sobre as do rei",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 17,
-   "texto": "E disse: “Abra a janela do lado leste”. Ele abriu. Eliseu disse: “Atire!”. Ele atirou. E Eliseu disse: “Flecha da vitória do SENHOR, flecha da vitória contra Arã! Você derrotará os arameus em Afeque até acabar com eles”.",
+   "texto": "e disse: “Abra a janela do lado leste”. Ele a abriu. “Atire!”, disse Eliseu, e ele atirou. Então Eliseu disse: “Flecha da vitória do SENHOR, flecha da vitória contra Arã! Você derrotará os arameus em Afeque até acabar com eles”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 18,
-   "texto": "Depois disse: “Pegue as flechas”. Ele as pegou. Eliseu disse ao rei de Israel: “Bata no chão”. Ele bateu três vezes e parou.",
+   "texto": "Depois disse: “Pegue as flechas”. O rei as pegou, e Eliseu lhe disse: “Bata no chão”. Ele bateu três vezes e parou.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 19,
-   "texto": "O homem de Deus ficou irado com ele e disse: “Era preciso bater cinco ou seis vezes. Então você derrotaria os arameus até acabar com eles. Mas agora você os derrotará três vezes”.",
+   "texto": "O homem de Deus ficou irado com ele e disse: “Era preciso bater cinco ou seis vezes. Então você derrotaria os arameus até acabar com eles. Mas agora só os derrotará três vezes”.",
    "notas": [
     "Em hebraico, bater e derrotar são o mesmo verbo."
    ],
@@ -2659,7 +2659,7 @@
   {
    "capitulo": 13,
    "versiculo": 21,
-   "texto": "Certa vez, alguns homens estavam sepultando um morto e viram um bando. Então jogaram o morto no túmulo de Eliseu e foram embora. Quando o morto tocou nos ossos de Eliseu, reviveu e ficou de pé.",
+   "texto": "Certa vez, alguns homens que estavam sepultando um morto viram um bando, jogaram o corpo no túmulo de Eliseu e foram embora. Quando tocou nos ossos de Eliseu, o morto reviveu e ficou de pé.",
    "notas": [
     "A frase foram embora está no singular no hebraico: foi."
    ],
@@ -2675,7 +2675,7 @@
   {
    "capitulo": 13,
    "versiculo": 23,
-   "texto": "Mas o SENHOR teve misericórdia deles, teve compaixão deles e se voltou para eles, por causa da sua aliança com Abraão, Isaque e Jacó. Ele não quis destruí-los e, até agora, não os lançou para longe da sua presença.",
+   "texto": "Mas o SENHOR teve misericórdia e compaixão deles e se voltou para eles, por causa da sua aliança com Abraão, Isaque e Jacó. Ele não quis destruí-los e, até agora, não os lançou para longe da sua presença.",
    "notas": [],
    "referencias": []
   },
@@ -2689,7 +2689,7 @@
   {
    "capitulo": 13,
    "versiculo": 25,
-   "texto": "Então Joás, filho de Jeoacaz, retomou das mãos de Ben-Hadade, filho de Hazael, as cidades que Hazael, na guerra, tinha tomado das mãos de Jeoacaz, pai de Joás. Três vezes Joás o derrotou, e recuperou as cidades de Israel.",
+   "texto": "Então Joás, filho de Jeoacaz, retomou das mãos de Ben-Hadade, filho de Hazael, as cidades que Hazael, na guerra, tinha tomado de Jeoacaz, seu pai. Três vezes Joás derrotou Ben-Hadade e recuperou as cidades de Israel.",
    "notas": [],
    "referencias": []
   },
@@ -2765,21 +2765,21 @@
   {
    "capitulo": 14,
    "versiculo": 10,
-   "texto": "É verdade que você derrotou Edom, e o seu coração ficou orgulhoso. Fique com a sua glória e permaneça em casa. Por que provocar a desgraça e cair, você e Judá com você?”.",
+   "texto": "É verdade que você derrotou Edom, e o seu coração ficou orgulhoso. Fique com a sua glória, mas fique em casa. Por que provocar a desgraça e cair, você e Judá com você?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 11,
-   "texto": "Mas Amazias não ouviu. Então Joás, rei de Israel, subiu, e ele e Amazias, rei de Judá, se enfrentaram cara a cara em Bete-Semes, que pertence a Judá.",
+   "texto": "Mas Amazias não ouviu. Então Joás, rei de Israel, subiu, e os dois se enfrentaram cara a cara em Bete-Semes, que pertence a Judá.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 12,
-   "texto": "Judá foi derrotado por Israel, e eles fugiram, cada um para a sua tenda.",
+   "texto": "Judá foi derrotado por Israel, e todos fugiram, cada um para a sua tenda.",
    "notas": [],
    "referencias": []
   },
@@ -2795,7 +2795,7 @@
   {
    "capitulo": 14,
    "versiculo": 14,
-   "texto": "Tomou todo o ouro, toda a prata e todos os utensílios que se encontravam na casa do SENHOR e nos tesouros da casa do rei, e também reféns. E voltou para Samaria.",
+   "texto": "Tomou todo o ouro, toda a prata e todos os utensílios que se encontravam na casa do SENHOR e nos tesouros da casa do rei, levou também reféns e voltou para Samaria.",
    "notas": [],
    "referencias": []
   },
@@ -2830,14 +2830,14 @@
   {
    "capitulo": 14,
    "versiculo": 19,
-   "texto": "Conspiraram contra ele em Jerusalém, e ele fugiu para Laquis. Mas mandaram gente atrás dele até Laquis, e ali o mataram.",
+   "texto": "Conspiraram contra ele em Jerusalém, e ele fugiu para Laquis. Mas mandaram gente atrás dele até lá, e ali o mataram.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 20,
-   "texto": "Levaram o corpo dele sobre cavalos, e ele foi sepultado em Jerusalém, com os seus antepassados, na Cidade de Davi.",
+   "texto": "Levaram o corpo sobre cavalos, e ele foi sepultado em Jerusalém, com os seus antepassados, na Cidade de Davi.",
    "notas": [],
    "referencias": []
   },
@@ -2889,7 +2889,7 @@
   {
    "capitulo": 14,
    "versiculo": 26,
-   "texto": "Porque o SENHOR viu como era amarga a aflição de Israel: não restava ninguém, nem preso nem livre, e não havia quem socorresse Israel.",
+   "texto": "Pois o SENHOR viu como era amarga a aflição de Israel. Não restava ninguém, nem preso nem livre, e não havia quem socorresse Israel.",
    "notas": [],
    "referencias": []
   },
@@ -2951,7 +2951,7 @@
   {
    "capitulo": 15,
    "versiculo": 5,
-   "texto": "O SENHOR feriu o rei, e ele teve uma doença de pele grave até o dia da sua morte. Morava numa casa separada. Jotão, filho do rei, era o administrador do palácio e governava o povo da terra.",
+   "texto": "O SENHOR feriu o rei, que teve uma doença de pele grave até o dia da sua morte e morava numa casa separada. Jotão, filho do rei, era o administrador do palácio e governava o povo da terra.",
    "notas": [
     "O termo hebraico abrange várias doenças de pele, não só a lepra de hoje.",
     "Sentido incerto. Hebr.: talvez casa da liberdade, isto é, livre das funções de rei."
@@ -2989,7 +2989,7 @@
   {
    "capitulo": 15,
    "versiculo": 10,
-   "texto": "Salum, filho de Jabes, conspirou contra ele, o atacou diante do povo e o matou. E reinou em seu lugar.",
+   "texto": "Salum, filho de Jabes, conspirou contra ele, atacou-o diante do povo, matou-o e reinou em seu lugar.",
    "notas": [
     "Parte da Septuaginta traz em Ibleão."
    ],
@@ -3021,7 +3021,7 @@
   {
    "capitulo": 15,
    "versiculo": 14,
-   "texto": "Menaém, filho de Gadi, subiu de Tirza e chegou a Samaria. Ali atacou Salum, filho de Jabes, e o matou. E reinou em seu lugar.",
+   "texto": "Menaém, filho de Gadi, subiu de Tirza e chegou a Samaria. Ali atacou Salum, filho de Jabes, matou-o e reinou em seu lugar.",
    "notas": [],
    "referencias": []
   },
@@ -3035,7 +3035,7 @@
   {
    "capitulo": 15,
    "versiculo": 16,
-   "texto": "Naquele tempo Menaém, partindo de Tirza, atacou Tifsa, todos os que estavam nela e o seu território, porque não lhe abriram as portas. Ele a atacou e rasgou o ventre de todas as mulheres grávidas da cidade.",
+   "texto": "Naquele tempo Menaém, partindo de Tirza, atacou Tifsa, todos os que estavam nela e o seu território, porque não lhe abriram as portas. E rasgou o ventre de todas as mulheres grávidas da cidade.",
    "notas": [],
    "referencias": []
   },
@@ -3056,7 +3056,7 @@
   {
    "capitulo": 15,
    "versiculo": 19,
-   "texto": "Pul, rei da Assíria, invadiu a terra. Menaém deu a Pul mil talentos de prata, para ter o apoio dele e firmar o reino nas próprias mãos.",
+   "texto": "Pul, rei da Assíria, invadiu a terra, e Menaém lhe deu mil talentos de prata, para ter o apoio dele e firmar o reino nas próprias mãos.",
    "notas": [
     "Outro nome de Tiglate-Pileser (15:29).",
     "Mais de trinta toneladas."
@@ -3066,7 +3066,7 @@
   {
    "capitulo": 15,
    "versiculo": 20,
-   "texto": "Menaém cobrou esse dinheiro de Israel, de todos os homens ricos: cada um tinha de dar cinquenta siclos de prata para o rei da Assíria. O rei da Assíria foi embora e não ficou ali, na terra.",
+   "texto": "Menaém cobrou esse dinheiro de Israel, de todos os homens ricos, e cada um teve de dar cinquenta siclos de prata para o rei da Assíria, que foi embora e não ficou ali, na terra.",
    "notas": [
     "Pouco mais de meio quilo."
    ],
@@ -3140,7 +3140,7 @@
   {
    "capitulo": 15,
    "versiculo": 30,
-   "texto": "Oseias, filho de Elá, conspirou contra Peca, filho de Remalias, o atacou e o matou. E reinou em seu lugar, no ano vinte do reinado de Jotão, filho de Uzias.",
+   "texto": "Oseias, filho de Elá, conspirou contra Peca, filho de Remalias, atacou-o, matou-o e reinou em seu lugar, no ano vinte do reinado de Jotão, filho de Uzias.",
    "notas": [],
    "referencias": []
   },
@@ -3244,7 +3244,7 @@
   {
    "capitulo": 16,
    "versiculo": 6,
-   "texto": "Nessa ocasião, Rezim, rei de Arã, recuperou Elate para Arã e expulsou de lá os judeus. Os edomitas foram para Elate e moram ali até hoje.",
+   "texto": "Nessa ocasião, Rezim, rei de Arã, recuperou Elate para Arã e expulsou de lá os judeus. Os edomitas foram para a cidade e moram ali até hoje.",
    "notas": [
     "Leitura da margem hebraica. A forma escrita é arameus."
    ],
@@ -3253,14 +3253,14 @@
   {
    "capitulo": 16,
    "versiculo": 7,
-   "texto": "Acaz enviou mensageiros a Tiglate-Pileser, rei da Assíria, para lhe dizer: “Sou seu servo e seu filho. Suba e me salve das mãos do rei de Arã e das mãos do rei de Israel, que estão me atacando”.",
+   "texto": "Acaz enviou mensageiros a Tiglate-Pileser, rei da Assíria, para lhe dizer: “Sou seu servo e seu filho. Suba e me salve das mãos do rei de Arã e do rei de Israel, que estão me atacando”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 8,
-   "texto": "Acaz pegou a prata e o ouro que se encontravam na casa do SENHOR e nos tesouros da casa do rei e os enviou como presente ao rei da Assíria.",
+   "texto": "E pegou a prata e o ouro que se encontravam na casa do SENHOR e nos tesouros da casa do rei e os enviou como presente ao rei da Assíria,",
    "notas": [
     "Ou: como suborno"
    ],
@@ -3269,21 +3269,21 @@
   {
    "capitulo": 16,
    "versiculo": 9,
-   "texto": "O rei da Assíria o atendeu: subiu contra Damasco e a tomou. Levou os moradores para o exílio em Quir e matou Rezim.",
+   "texto": "que o atendeu, subiu contra Damasco e a tomou. Levou os moradores para o exílio em Quir e matou Rezim.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 10,
-   "texto": "O rei Acaz foi a Damasco ao encontro de Tiglate-Pileser, rei da Assíria. Quando viu o altar que havia em Damasco, o rei Acaz enviou ao sacerdote Urias um desenho do altar e o modelo dele, com todos os detalhes da construção.",
+   "texto": "O rei Acaz foi a Damasco ao encontro de Tiglate-Pileser, rei da Assíria. Quando viu o altar que havia lá, enviou ao sacerdote Urias um desenho e um modelo dele, com todos os detalhes da construção.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 11,
-   "texto": "O sacerdote Urias construiu o altar, tudo como o rei Acaz tinha mandado de Damasco. Assim fez o sacerdote Urias, antes que o rei Acaz chegasse de Damasco.",
+   "texto": "O sacerdote Urias construiu o altar, tudo como o rei Acaz tinha mandado de Damasco, e o fez antes que ele chegasse de lá.",
    "notas": [],
    "referencias": []
   },
@@ -3308,14 +3308,14 @@
   {
    "capitulo": 16,
    "versiculo": 14,
-   "texto": "Quanto ao altar de bronze, que estava diante do SENHOR, ele o tirou da frente da casa, do lugar entre o novo altar e a casa do SENHOR, e o pôs do lado norte do novo altar.",
+   "texto": "Quanto ao altar de bronze, que estava diante do SENHOR, ele o tirou da frente da casa, do lugar entre o novo altar e a casa do SENHOR, e o pôs do lado norte do novo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 15,
-   "texto": "Depois o rei Acaz ordenou ao sacerdote Urias: “Sobre o altar grande, queime o holocausto da manhã e a oferta de cereal da tarde, o holocausto do rei e a sua oferta de cereal, e o holocausto de todo o povo da terra, com as suas ofertas de cereal e as suas ofertas de bebida. Jogue sobre ele todo o sangue dos holocaustos e todo o sangue dos sacrifícios. O altar de bronze ficará para eu fazer consultas”.",
+   "texto": "Depois o rei Acaz ordenou ao sacerdote Urias: “Sobre o altar grande, queime o holocausto da manhã e a oferta de cereal da tarde, o holocausto do rei e a sua oferta de cereal, e o holocausto de todo o povo da terra, com as suas ofertas de cereal e de bebida. Jogue sobre ele todo o sangue dos holocaustos e dos sacrifícios. O altar de bronze ficará para eu fazer consultas”.",
    "notas": [
     "Ou: para eu decidir o que fazer com ele"
    ],
@@ -3384,14 +3384,14 @@
   {
    "capitulo": 17,
    "versiculo": 4,
-   "texto": "Mas o rei da Assíria descobriu que Oseias conspirava: tinha enviado mensageiros a Sô, rei do Egito, e não mandou mais o tributo ao rei da Assíria, como fazia todos os anos. O rei da Assíria o prendeu e o pôs acorrentado na prisão.",
+   "texto": "Mas o rei da Assíria descobriu que Oseias conspirava, porque tinha enviado mensageiros a Sô, rei do Egito, e não pagava mais o tributo, como fazia todos os anos. Então o prendeu e o pôs acorrentado na prisão.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 5,
-   "texto": "O rei da Assíria invadiu toda a terra, atacou Samaria e a cercou por três anos.",
+   "texto": "Depois invadiu toda a terra, atacou Samaria e a cercou por três anos.",
    "notas": [],
    "referencias": []
   },
@@ -3423,7 +3423,7 @@
   {
    "capitulo": 17,
    "versiculo": 9,
-   "texto": "Os israelitas fizeram às escondidas coisas que não eram certas, contra o SENHOR, seu Deus. Construíram para si lugares altos em todas as suas cidades, desde a torre de vigia até a cidade fortificada.",
+   "texto": "Os israelitas fizeram às escondidas coisas que não eram certas, contra o SENHOR, seu Deus. Construíram lugares altos em todas as suas cidades, desde a torre de vigia até a cidade fortificada.",
    "notas": [
     "Sentido incerto."
    ],
@@ -3432,7 +3432,7 @@
   {
    "capitulo": 17,
    "versiculo": 10,
-   "texto": "Ergueram para si colunas sagradas e postes de Aserá, em toda colina alta e debaixo de toda árvore verde.",
+   "texto": "Ergueram colunas sagradas e postes de Aserá, em toda colina alta e debaixo de toda árvore verde.",
    "notas": [
     "Postes de madeira ligados ao culto da deusa Aserá."
    ],
@@ -3441,7 +3441,7 @@
   {
    "capitulo": 17,
    "versiculo": 11,
-   "texto": "Ali, em todos os lugares altos, queimaram incenso, como as nações que o SENHOR tinha exilado de diante deles. Fizeram coisas más, para provocar a ira do SENHOR.",
+   "texto": "Ali, em todos os lugares altos, queimaram incenso, como as nações que o SENHOR tinha exilado de diante deles, e fizeram coisas más, para provocar a ira do SENHOR.",
    "notas": [],
    "referencias": []
   },
@@ -3455,7 +3455,7 @@
   {
    "capitulo": 17,
    "versiculo": 13,
-   "texto": "O SENHOR advertiu Israel e Judá por meio de todos os profetas e de todos os videntes: “Deixem os seus maus caminhos e obedeçam aos meus mandamentos e aos meus decretos, conforme toda a lei que ordenei aos antepassados de vocês e que lhes enviei por meio dos meus servos, os profetas”.",
+   "texto": "O SENHOR advertiu Israel e Judá por meio de todos os profetas e videntes: “Deixem os seus maus caminhos e obedeçam aos meus mandamentos e decretos, conforme toda a lei que ordenei aos antepassados de vocês e que lhes enviei por meio dos meus servos, os profetas”.",
    "notas": [],
    "referencias": []
   },
@@ -3478,7 +3478,7 @@
   {
    "capitulo": 17,
    "versiculo": 16,
-   "texto": "Abandonaram todos os mandamentos do SENHOR, seu Deus, e fizeram para si imagens de metal fundido, dois bezerros. Fizeram um poste de Aserá, prostraram-se diante de todo o exército do céu e serviram a Baal.",
+   "texto": "Abandonaram todos os mandamentos do SENHOR, seu Deus, e fizeram para si imagens de metal fundido, dois bezerros, e um poste de Aserá. Prostraram-se diante de todo o exército do céu e serviram a Baal.",
    "notas": [
     "Os astros."
    ],
@@ -3517,7 +3517,7 @@
   {
    "capitulo": 17,
    "versiculo": 21,
-   "texto": "Pois, quando ele arrancou Israel da casa de Davi, eles fizeram rei Jeroboão, filho de Nebate. Jeroboão afastou Israel do SENHOR e os fez cometer um grande pecado.",
+   "texto": "Pois, quando ele arrancou Israel da casa de Davi, os israelitas fizeram rei Jeroboão, filho de Nebate, que os afastou do SENHOR e os fez cometer um grande pecado.",
    "notas": [
     "Ou: quando Israel se separou da casa de Davi"
    ],
@@ -3526,7 +3526,7 @@
   {
    "capitulo": 17,
    "versiculo": 22,
-   "texto": "Os israelitas andaram em todos os pecados que Jeroboão tinha cometido e não se afastaram deles,",
+   "texto": "Eles andaram em todos os pecados que Jeroboão tinha cometido e não se afastaram deles,",
    "notas": [],
    "referencias": []
   },
@@ -3554,7 +3554,7 @@
   {
    "capitulo": 17,
    "versiculo": 26,
-   "texto": "Disseram ao rei da Assíria: “As nações que o senhor levou para o exílio e fez morar nas cidades de Samaria não conhecem o costume do deus daquela terra. Ele mandou leões contra elas, e os leões as estão matando, porque elas não conhecem o costume do deus daquela terra”.",
+   "texto": "Disseram ao rei da Assíria: “As nações que o senhor levou para o exílio e fez morar nas cidades de Samaria não conhecem o costume do deus daquela terra. Ele mandou contra elas leões, que as estão matando, porque elas não conhecem esse costume”.",
    "notas": [
     "Isto é, o modo de lhe prestar culto."
    ],
@@ -3577,7 +3577,7 @@
   {
    "capitulo": 17,
    "versiculo": 29,
-   "texto": "Mas cada nação fazia os seus próprios deuses e os punha nos templos dos lugares altos que os samaritanos tinham feito, cada nação nas cidades em que morava.",
+   "texto": "Mas cada nação, nas cidades em que morava, fazia os seus próprios deuses e os punha nos templos dos lugares altos que os samaritanos tinham feito.",
    "notas": [
     "Os antigos moradores israelitas de Samaria."
    ],
@@ -3586,7 +3586,7 @@
   {
    "capitulo": 17,
    "versiculo": 30,
-   "texto": "Os homens da Babilônia fizeram Sucote-Benote, os homens de Cuta fizeram Nergal, os homens de Hamate fizeram Asima,",
+   "texto": "Os homens da Babilônia fizeram Sucote-Benote, os de Cuta fizeram Nergal, os de Hamate fizeram Asima,",
    "notas": [
     "Os nomes dos versículos 30 e 31 são de deuses desses povos."
    ],
@@ -3602,7 +3602,7 @@
   {
    "capitulo": 17,
    "versiculo": 32,
-   "texto": "Eles temiam o SENHOR e fizeram para si sacerdotes dos lugares altos, tirados de todo o povo, que ofereciam sacrifícios por eles nos templos dos lugares altos.",
+   "texto": "Eles temiam o SENHOR e puseram gente tirada de todo o povo como sacerdotes dos lugares altos, que ofereciam sacrifícios por eles nos templos desses lugares.",
    "notas": [],
    "referencias": []
   },
@@ -3632,7 +3632,7 @@
   {
    "capitulo": 17,
    "versiculo": 36,
-   "texto": "Mas é o SENHOR, que tirou vocês da terra do Egito com grande poder e com braço estendido, que vocês devem temer. Diante dele se curvem e a ele ofereçam sacrifícios.",
+   "texto": "Mas é o SENHOR, que tirou vocês da terra do Egito com grande poder e com braço estendido, que vocês devem temer. Curvem-se diante dele e a ele ofereçam sacrifícios.",
    "notas": [],
    "referencias": []
   },
@@ -3660,14 +3660,14 @@
   {
    "capitulo": 17,
    "versiculo": 40,
-   "texto": "Mas eles não ouviram: seguem o seu costume antigo.",
+   "texto": "Mas eles não ouviram e seguem o seu costume antigo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 41,
-   "texto": "Essas nações temiam o SENHOR, mas serviam às suas imagens esculpidas. Também os seus filhos e os filhos dos seus filhos fazem até hoje como fizeram os seus antepassados.",
+   "texto": "Essas nações temiam o SENHOR, mas serviam às suas imagens esculpidas. Também os seus filhos e netos fazem até hoje como fizeram os antepassados.",
    "notas": [],
    "referencias": []
   },
@@ -3709,7 +3709,7 @@
   {
    "capitulo": 18,
    "versiculo": 5,
-   "texto": "Ezequias confiou no SENHOR, o Deus de Israel. Não houve ninguém como ele entre todos os reis de Judá, nem depois dele nem antes dele.",
+   "texto": "Ezequias confiou no SENHOR, o Deus de Israel. Entre todos os reis de Judá, não houve ninguém como ele, nem depois nem antes dele.",
    "notas": [],
    "referencias": []
   },
@@ -3737,7 +3737,7 @@
   {
    "capitulo": 18,
    "versiculo": 9,
-   "texto": "No quarto ano do rei Ezequias, que era o sétimo ano de Oseias, filho de Elá, rei de Israel, Salmaneser, rei da Assíria, atacou Samaria e a cercou.",
+   "texto": "No quarto ano do rei Ezequias, que era o sétimo de Oseias, filho de Elá, rei de Israel, Salmaneser, rei da Assíria, atacou Samaria e a cercou.",
    "notas": [],
    "referencias": [
     "2 Reis 17:3-6"
@@ -3746,7 +3746,7 @@
   {
    "capitulo": 18,
    "versiculo": 10,
-   "texto": "Depois de três anos, eles a conquistaram. Samaria foi conquistada no sexto ano de Ezequias, que era o nono ano de Oseias, rei de Israel.",
+   "texto": "Depois de três anos, eles a conquistaram. Isso aconteceu no sexto ano de Ezequias, que era o nono de Oseias, rei de Israel.",
    "notas": [],
    "referencias": []
   },
@@ -3760,7 +3760,7 @@
   {
    "capitulo": 18,
    "versiculo": 12,
-   "texto": "porque não tinham obedecido à voz do SENHOR, seu Deus. Quebraram a aliança dele, tudo o que Moisés, servo do SENHOR, tinha ordenado. Não ouviram nem cumpriram.",
+   "texto": "porque não tinham obedecido à voz do SENHOR, seu Deus. Quebraram a aliança dele, tudo o que Moisés, servo do SENHOR, tinha ordenado, e não ouviram nem cumpriram.",
    "notas": [],
    "referencias": []
   },
@@ -3792,7 +3792,7 @@
   {
    "capitulo": 18,
    "versiculo": 16,
-   "texto": "Naquele tempo Ezequias arrancou o revestimento das portas do templo do SENHOR e dos batentes, que ele mesmo, Ezequias, rei de Judá, tinha revestido, e o deu ao rei da Assíria.",
+   "texto": "Naquele tempo Ezequias arrancou o revestimento que ele mesmo, rei de Judá, tinha posto nas portas do templo do SENHOR e nos batentes, e o deu ao rei da Assíria.",
    "notas": [
     "Sentido incerto. Ou: das colunas."
    ],
@@ -3801,7 +3801,7 @@
   {
    "capitulo": 18,
    "versiculo": 17,
-   "texto": "De Laquis, o rei da Assíria enviou o comandante-chefe, o chefe dos oficiais e o rabsaqué, com um grande exército, a Jerusalém, ao rei Ezequias. Eles subiram, chegaram a Jerusalém e pararam junto ao canal do reservatório de cima, na estrada do campo do Lavadeiro.",
+   "texto": "De Laquis, o rei da Assíria enviou ao rei Ezequias, em Jerusalém, o comandante-chefe, o chefe dos oficiais e o rabsaqué, com um grande exército. Eles subiram a Jerusalém e, quando chegaram, pararam junto ao canal do reservatório de cima, na estrada do campo do Lavadeiro.",
    "notas": [
     "Três altos oficiais assírios. Hebr.: tartã, rab-saris e rab-saqué."
    ],
@@ -3817,7 +3817,7 @@
   {
    "capitulo": 18,
    "versiculo": 19,
-   "texto": "O rabsaqué lhes disse: “Digam a Ezequias: ‘Assim diz o grande rei, o rei da Assíria: Que confiança é essa em que você confia?",
+   "texto": "O rabsaqué lhes disse: “Digam a Ezequias: ‘Assim diz o grande rei, o rei da Assíria: Que confiança é essa que você tem?",
    "notas": [],
    "referencias": []
   },
@@ -3831,7 +3831,7 @@
   {
    "capitulo": 18,
    "versiculo": 21,
-   "texto": "Agora, veja: você confia no Egito, nessa bengala de cana rachada, que fura e atravessa a mão de quem se apoia nela. Assim é o faraó, rei do Egito, para todos os que confiam nele’.",
+   "texto": "Veja, você confia no Egito, nessa bengala de cana rachada, que fura e atravessa a mão de quem se apoia nela. Assim é o faraó, rei do Egito, para todos os que confiam nele’.",
    "notas": [],
    "referencias": []
   },
@@ -3845,7 +3845,7 @@
   {
    "capitulo": 18,
    "versiculo": 23,
-   "texto": "Agora, faça uma aposta com o meu senhor, o rei da Assíria: eu lhe dou dois mil cavalos, se você conseguir cavaleiros para montá-los.",
+   "texto": "Agora, faça uma aposta com o meu senhor, o rei da Assíria. Eu lhe dou dois mil cavalos, se você conseguir cavaleiros para montá-los.",
    "notas": [],
    "referencias": []
   },
@@ -3873,21 +3873,21 @@
   {
    "capitulo": 18,
    "versiculo": 27,
-   "texto": "Mas o rabsaqué lhes respondeu: “Por acaso foi ao seu senhor e a você que o meu senhor me mandou dizer estas palavras? Não foi aos homens sentados em cima do muro, que vão comer as próprias fezes e beber a própria urina junto com vocês?”.",
+   "texto": "Mas o rabsaqué lhes respondeu: “Por acaso foi ao seu senhor e a você que o meu senhor me mandou dizer estas palavras? Não foi aos homens sentados em cima do muro, que vão comer as próprias fezes e beber a própria urina junto com vocês?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 28,
-   "texto": "Então o rabsaqué ficou de pé e gritou bem alto, na língua de Judá: “Ouçam a palavra do grande rei, do rei da Assíria!",
+   "texto": "Então ficou de pé e gritou bem alto, na língua de Judá: “Ouçam a palavra do grande rei, do rei da Assíria!",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 29,
-   "texto": "Assim diz o rei: Não deixem Ezequias enganar vocês, pois ele não poderá livrar vocês das mãos do rei.",
+   "texto": "Assim diz o rei: Não deixem Ezequias enganar vocês, pois ele não poderá livrá-los das mãos do rei.",
    "notas": [
     "Hebr.: das mãos dele."
    ],
@@ -3896,7 +3896,7 @@
   {
    "capitulo": 18,
    "versiculo": 30,
-   "texto": "Não deixem Ezequias fazer vocês confiarem no SENHOR, quando ele diz: ‘O SENHOR com certeza nos livrará, e esta cidade não será entregue nas mãos do rei da Assíria’.",
+   "texto": "Não deixem Ezequias levá-los a confiar no SENHOR, quando ele diz: ‘O SENHOR com certeza nos livrará, e esta cidade não será entregue nas mãos do rei da Assíria’.",
    "notas": [],
    "referencias": []
   },
@@ -3912,7 +3912,7 @@
   {
    "capitulo": 18,
    "versiculo": 32,
-   "texto": "até que eu venha e leve vocês para uma terra como a de vocês, terra de cereal e vinho novo, terra de pão e vinhas, terra de oliveiras, azeite e mel. Vocês viverão e não morrerão. Não ouçam Ezequias, pois ele ilude vocês, dizendo: ‘O SENHOR nos livrará’.",
+   "texto": "até que eu venha e os leve para uma terra como a de vocês, terra de cereal e vinho novo, terra de pão e vinhas, terra de oliveiras, azeite e mel. Vocês viverão e não morrerão. Não ouçam Ezequias, pois ele os ilude, dizendo: ‘O SENHOR nos livrará’.",
    "notas": [],
    "referencias": []
   },
@@ -3933,7 +3933,7 @@
   {
    "capitulo": 18,
    "versiculo": 35,
-   "texto": "Entre todos os deuses das terras, qual livrou a sua terra das minhas mãos, para que o SENHOR livre Jerusalém das minhas mãos?”.",
+   "texto": "Entre todos os deuses das terras, qual livrou a sua terra das minhas mãos, para que o SENHOR livre Jerusalém das minhas mãos?”",
    "notas": [],
    "referencias": []
   },
@@ -3954,7 +3954,7 @@
   {
    "capitulo": 19,
    "versiculo": 1,
-   "texto": "Quando o rei Ezequias ouviu isso, rasgou as roupas, vestiu pano de saco e entrou na casa do SENHOR.",
+   "texto": "Quando ouviu isso, o rei Ezequias rasgou as roupas, vestiu pano de saco e entrou na casa do SENHOR.",
    "notas": [],
    "referencias": [
     "Isaías 37:1-38"
@@ -3998,7 +3998,7 @@
   {
    "capitulo": 19,
    "versiculo": 7,
-   "texto": "Vou pôr nele um espírito, e ele ouvirá uma notícia e voltará para a sua terra; e na sua terra eu o farei cair à espada’”.",
+   "texto": "Vou pôr nele um espírito, e ele ouvirá uma notícia e voltará para a sua terra, e lá eu o farei cair à espada’”.",
    "notas": [],
    "referencias": []
   },
@@ -4012,7 +4012,7 @@
   {
    "capitulo": 19,
    "versiculo": 9,
-   "texto": "O rei ouviu dizer de Tiraca, rei de Cuxe: “Veja, ele saiu para lutar contra você”. E enviou de novo mensageiros a Ezequias, com esta ordem:",
+   "texto": "O rei ouviu dizer de Tiraca, rei de Cuxe: “Ele saiu para lutar contra você”. E enviou de novo mensageiros a Ezequias, com esta ordem:",
    "notas": [],
    "referencias": []
   },
@@ -4040,21 +4040,21 @@
   {
    "capitulo": 19,
    "versiculo": 13,
-   "texto": "Onde está o rei de Hamate, o rei de Arpade, o rei da cidade de Sefarvaim, de Hena e de Iva?’”.",
+   "texto": "Onde está o rei de Hamate, o rei de Arpade, o rei da cidade de Sefarvaim, de Hena e de Iva?’”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 14,
-   "texto": "Ezequias pegou a carta das mãos dos mensageiros e a leu. Subiu à casa do SENHOR e estendeu a carta diante do SENHOR.",
+   "texto": "Ezequias pegou a carta das mãos dos mensageiros e a leu. Depois subiu à casa do SENHOR e estendeu a carta diante do SENHOR.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 15,
-   "texto": "E Ezequias orou diante do SENHOR: “SENHOR, Deus de Israel, que tens o teu trono sobre os querubins, só tu és o Deus de todos os reinos da terra; tu fizeste o céu e a terra.",
+   "texto": "E Ezequias orou diante dele: “SENHOR, Deus de Israel, que tens o teu trono sobre os querubins, só tu és o Deus de todos os reinos da terra. Tu fizeste o céu e a terra.",
    "notas": [],
    "referencias": []
   },
@@ -4068,14 +4068,14 @@
   {
    "capitulo": 19,
    "versiculo": 17,
-   "texto": "É verdade, SENHOR: os reis da Assíria arrasaram as nações e o território delas.",
+   "texto": "É verdade, SENHOR, que os reis da Assíria arrasaram as nações e o território delas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 18,
-   "texto": "Jogaram no fogo os deuses delas, pois não eram deuses, mas obra de mãos humanas, madeira e pedra; e assim os destruíram.",
+   "texto": "Jogaram no fogo os deuses delas e os destruíram, pois não eram deuses, mas obra de mãos humanas, madeira e pedra.",
    "notas": [],
    "referencias": []
   },
@@ -4096,7 +4096,7 @@
   {
    "capitulo": 19,
    "versiculo": 21,
-   "texto": "Esta é a palavra que o SENHOR falou contra ele: A virgem filha de Sião despreza você e zomba de você; a filha de Jerusalém balança a cabeça atrás de você.",
+   "texto": "Esta é a palavra que o SENHOR falou contra ele: A virgem filha de Sião despreza você e zomba de você, a filha de Jerusalém balança a cabeça atrás de você.",
    "notas": [],
    "referencias": []
   },
@@ -4110,7 +4110,7 @@
   {
    "capitulo": 19,
    "versiculo": 23,
-   "texto": "Por meio dos seus mensageiros, você insultou o Senhor e disse: ‘Com os meus muitos carros subi ao alto dos montes, aos confins do Líbano. Cortei os seus cedros mais altos, os seus melhores ciprestes; cheguei ao seu abrigo mais distante, à sua floresta mais fértil.",
+   "texto": "Por meio dos seus mensageiros, você insultou o Senhor e disse: ‘Com os meus muitos carros subi ao alto dos montes, aos confins do Líbano. Cortei os seus cedros mais altos e os seus melhores ciprestes. Cheguei ao seu abrigo mais distante, à sua floresta mais fértil.",
    "notas": [],
    "referencias": []
   },
@@ -4124,14 +4124,14 @@
   {
    "capitulo": 19,
    "versiculo": 25,
-   "texto": "Por acaso você não ouviu? Há muito tempo eu fiz isso, desde os dias antigos eu o formei; agora o fiz acontecer: você existe para reduzir cidades fortificadas a montes de ruínas.",
+   "texto": "Por acaso você não ouviu? Há muito tempo eu fiz isso, desde os dias antigos eu o formei. Agora o fiz acontecer, e você existe para reduzir cidades fortificadas a montes de ruínas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 26,
-   "texto": "Os seus moradores, sem força nas mãos, se apavoraram e se envergonharam; ficaram como planta do campo, como erva verde, como capim dos telhados, como lavoura queimada antes de crescer.",
+   "texto": "Os seus moradores, sem força nas mãos, se apavoraram e se envergonharam. Ficaram como planta do campo, como erva verde, como capim dos telhados, como lavoura queimada antes de crescer.",
    "notas": [],
    "referencias": []
   },
@@ -4152,28 +4152,28 @@
   {
    "capitulo": 19,
    "versiculo": 29,
-   "texto": "E este será o sinal para você, Ezequias: neste ano, vocês comerão o que nascer sozinho; no segundo ano, o que brotar disso; mas, no terceiro ano, semeiem e colham, plantem vinhas e comam do fruto delas.",
+   "texto": "E este será o sinal para você, Ezequias: neste ano, vocês comerão o que nascer sozinho e, no segundo, o que brotar disso. Mas, no terceiro ano, semeiem e colham, plantem vinhas e comam do fruto delas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 30,
-   "texto": "Os sobreviventes da casa de Judá, os que restarem, de novo criarão raízes embaixo e darão frutos em cima.",
+   "texto": "Os sobreviventes da casa de Judá, os que restarem, voltarão a criar raízes embaixo e a dar frutos em cima,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 31,
-   "texto": "Pois de Jerusalém sairá um resto, e do monte Sião, sobreviventes. O zelo do SENHOR dos Exércitos fará isto.",
+   "texto": "pois de Jerusalém sairá um resto, e do monte Sião, sobreviventes. O zelo do SENHOR dos Exércitos fará isto.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 32,
-   "texto": "Por isso, assim diz o SENHOR sobre o rei da Assíria: ‘Ele não entrará nesta cidade nem atirará nela uma flecha; não virá contra ela com escudo nem levantará contra ela uma rampa de ataque.",
+   "texto": "Por isso, assim diz o SENHOR sobre o rei da Assíria: ‘Ele não entrará nesta cidade nem atirará nela uma flecha. Não virá contra ela com escudo nem levantará contra ela uma rampa de ataque.",
    "notas": [],
    "referencias": []
   },
@@ -4194,14 +4194,14 @@
   {
    "capitulo": 19,
    "versiculo": 35,
-   "texto": "Naquela noite, o anjo do SENHOR saiu e matou, no acampamento da Assíria, cento e oitenta e cinco mil homens. De manhã, quando se levantaram, viram que todos eram cadáveres.",
+   "texto": "Naquela noite, o anjo do SENHOR saiu e matou cento e oitenta e cinco mil homens no acampamento da Assíria. De manhã, quem se levantou viu que todos eles eram cadáveres.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 36,
-   "texto": "Senaqueribe, rei da Assíria, levantou acampamento, foi embora e voltou; e ficou em Nínive.",
+   "texto": "Senaqueribe, rei da Assíria, levantou acampamento, foi embora, voltou para Nínive e ficou lá.",
    "notas": [],
    "referencias": []
   },
@@ -4215,7 +4215,7 @@
   {
    "capitulo": 20,
    "versiculo": 1,
-   "texto": "Naqueles dias, Ezequias ficou doente, à beira da morte. O profeta Isaías, filho de Amoz, foi até ele e lhe disse: “Assim diz o SENHOR: ‘Ponha em ordem a sua casa, porque você vai morrer; não vai viver’”.",
+   "texto": "Naqueles dias, Ezequias ficou doente, à beira da morte. O profeta Isaías, filho de Amoz, foi até ele e lhe disse: “Assim diz o SENHOR: ‘Ponha em ordem a sua casa, porque você vai morrer, não vai viver’”.",
    "notas": [],
    "referencias": [
     "Isaías 38:1-22"
@@ -4231,7 +4231,7 @@
   {
    "capitulo": 20,
    "versiculo": 3,
-   "texto": "“Ah, SENHOR, peço que te lembres de que andei diante de ti com fidelidade e de coração inteiro, e fiz o que é bom aos teus olhos”. E Ezequias chorou muito.",
+   "texto": "“Ah, SENHOR, peço que te lembres de que andei diante de ti com fidelidade e de coração inteiro, e fiz o que é bom aos teus olhos”. E chorou muito.",
    "notas": [],
    "referencias": []
   },
@@ -4247,7 +4247,7 @@
   {
    "capitulo": 20,
    "versiculo": 5,
-   "texto": "“Volte e diga a Ezequias, líder do meu povo: ‘Assim diz o SENHOR, o Deus de Davi, seu pai: Ouvi a sua oração, vi as suas lágrimas. Vou curar você; no terceiro dia, você subirá à casa do SENHOR.",
+   "texto": "“Volte e diga a Ezequias, líder do meu povo: ‘Assim diz o SENHOR, o Deus de Davi, seu pai: Ouvi a sua oração e vi as suas lágrimas. Vou curar você, e no terceiro dia você subirá à casa do SENHOR.",
    "notas": [],
    "referencias": []
   },
@@ -4261,21 +4261,21 @@
   {
    "capitulo": 20,
    "versiculo": 7,
-   "texto": "Isaías disse: “Peguem uma pasta de figos”. Eles a pegaram e a puseram sobre a úlcera, e Ezequias viveu.",
+   "texto": "Isaías disse: “Peguem uma pasta de figos”. Eles a trouxeram e a puseram sobre a úlcera, e Ezequias viveu.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 8,
-   "texto": "Ezequias perguntou a Isaías: “Qual será o sinal de que o SENHOR vai me curar e de que, no terceiro dia, vou subir à casa do SENHOR?”.",
+   "texto": "Ezequias perguntou a Isaías: “Qual será o sinal de que o SENHOR vai me curar e de que, no terceiro dia, vou subir à casa do SENHOR?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 9,
-   "texto": "Isaías respondeu: “Este será o sinal do SENHOR para você, de que o SENHOR vai cumprir o que falou: a sombra deve avançar dez degraus ou voltar dez degraus?”.",
+   "texto": "Isaías respondeu: “Este será o sinal do SENHOR para você, de que o SENHOR vai cumprir o que falou: a sombra deve avançar dez degraus ou voltar dez degraus?”",
    "notas": [
     "Ou: A sombra avançou dez degraus; ela voltará dez degraus?"
    ],
@@ -4284,14 +4284,14 @@
   {
    "capitulo": 20,
    "versiculo": 10,
-   "texto": "Ezequias disse: “É fácil a sombra se estender dez degraus. Não! Que a sombra volte dez degraus para trás”.",
+   "texto": "“É fácil a sombra se estender dez degraus”, disse Ezequias. “Não! Que ela volte dez degraus para trás”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 11,
-   "texto": "Então o profeta Isaías clamou ao SENHOR, e ele fez a sombra que tinha descido nos degraus de Acaz voltar dez degraus para trás.",
+   "texto": "Então o profeta Isaías clamou ao SENHOR, que fez voltar dez degraus para trás a sombra que tinha descido nos degraus de Acaz.",
    "notas": [
     "Talvez uma escada que servia de relógio de sol."
    ],
@@ -4300,7 +4300,7 @@
   {
    "capitulo": 20,
    "versiculo": 12,
-   "texto": "Naquele tempo, Merodaque-Baladã, filho de Baladã, rei da Babilônia, mandou cartas e um presente a Ezequias, porque soube que Ezequias tinha ficado doente.",
+   "texto": "Naquele tempo, Merodaque-Baladã, filho de Baladã, rei da Babilônia, mandou cartas e um presente a Ezequias, porque soube que ele tinha ficado doente.",
    "notas": [
     "O hebraico daqui traz Berodaque-Baladã. A forma usada é a de Isaías 39:1."
    ],
@@ -4311,7 +4311,7 @@
   {
    "capitulo": 20,
    "versiculo": 13,
-   "texto": "Ezequias ouviu os enviados e lhes mostrou toda a casa do tesouro: a prata, o ouro, as especiarias e o óleo fino. Mostrou também o seu arsenal e tudo o que havia nos seus depósitos. Não houve nada, na sua casa e em todo o seu domínio, que Ezequias não lhes mostrasse.",
+   "texto": "Ezequias ouviu os enviados e lhes mostrou toda a casa do tesouro, com a prata, o ouro, as especiarias e o óleo fino, e também o seu arsenal e tudo o que havia nos seus depósitos. Não houve nada, na sua casa e em todo o seu domínio, que ele não lhes mostrasse.",
    "notas": [
     "Isaías 39:2 tem se alegrou com os enviados."
    ],
@@ -4320,14 +4320,14 @@
   {
    "capitulo": 20,
    "versiculo": 14,
-   "texto": "Então o profeta Isaías foi ao rei Ezequias e lhe perguntou: “O que esses homens disseram? E de onde vieram para ver o senhor?”. Ezequias respondeu: “Vieram de uma terra distante, da Babilônia”.",
+   "texto": "Então o profeta Isaías foi ao rei Ezequias e lhe perguntou: “O que esses homens disseram? E de onde vieram para ver o senhor?” “Vieram de uma terra distante, da Babilônia”, respondeu Ezequias.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 15,
-   "texto": "Isaías perguntou: “O que eles viram na sua casa?”. Ezequias respondeu: “Viram tudo o que há na minha casa. Não houve nada nos meus depósitos que eu não lhes mostrasse”.",
+   "texto": "“O que eles viram na sua casa?”, perguntou Isaías. Ele respondeu: “Viram tudo o que há nela. Não houve nada nos meus depósitos que eu não lhes mostrasse”.",
    "notas": [],
    "referencias": []
   },
@@ -4348,14 +4348,14 @@
   {
    "capitulo": 20,
    "versiculo": 18,
-   "texto": "‘E dos seus próprios filhos, saídos de você e gerados por você, alguns serão levados e serão eunucos no palácio do rei da Babilônia’”.",
+   "texto": "‘E alguns dos seus próprios filhos, saídos de você e gerados por você, serão levados e serão eunucos no palácio do rei da Babilônia’”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 19,
-   "texto": "Ezequias respondeu a Isaías: “É boa a palavra do SENHOR que você falou”. E disse: “E por que não, se houver paz e segurança nos meus dias?”.",
+   "texto": "“É boa a palavra do SENHOR que você falou”, respondeu Ezequias a Isaías. E disse: “Por que não, se houver paz e segurança nos meus dias?”",
    "notas": [],
    "referencias": []
   },
@@ -4466,7 +4466,7 @@
   {
    "capitulo": 21,
    "versiculo": 13,
-   "texto": "Estenderei sobre Jerusalém a linha de medir de Samaria e o prumo da casa de Acabe. Limparei Jerusalém como quem limpa um prato: limpa e vira de boca para baixo.",
+   "texto": "Estenderei sobre Jerusalém a linha de medir de Samaria e o prumo da casa de Acabe. Limparei Jerusalém como quem limpa um prato e o vira de boca para baixo.",
    "notas": [
     "Isto é, Jerusalém será julgada com a mesma medida."
    ],
@@ -4475,7 +4475,7 @@
   {
    "capitulo": 21,
    "versiculo": 14,
-   "texto": "Abandonarei o resto da minha herança e o entregarei nas mãos dos seus inimigos. Eles serão presa e despojo de todos os seus inimigos,",
+   "texto": "Abandonarei o resto da minha herança e o entregarei nas mãos dos seus inimigos. Será presa e despojo de todos eles,",
    "notas": [],
    "referencias": []
   },
@@ -4505,14 +4505,14 @@
   {
    "capitulo": 21,
    "versiculo": 18,
-   "texto": "Manassés descansou com os seus antepassados e foi sepultado no jardim da sua casa, no jardim de Uzá; Amom, seu filho, reinou em seu lugar.",
+   "texto": "Manassés descansou com os seus antepassados e foi sepultado no jardim da sua casa, no jardim de Uzá. Amom, seu filho, reinou em seu lugar.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 19,
-   "texto": "Amom tinha vinte e dois anos quando começou a reinar, e reinou dois anos em Jerusalém. O nome da sua mãe era Mesulemete; ela era filha de Haruz, de Jotbá.",
+   "texto": "Amom tinha vinte e dois anos quando começou a reinar, e reinou dois anos em Jerusalém. O nome da sua mãe era Mesulemete, filha de Haruz, de Jotbá.",
    "notas": [],
    "referencias": []
   },
@@ -4526,7 +4526,7 @@
   {
    "capitulo": 21,
    "versiculo": 21,
-   "texto": "Andou em todo o caminho em que o seu pai tinha andado, serviu aos ídolos a que o seu pai tinha servido e se prostrou diante deles.",
+   "texto": "Andou em todo o caminho em que o pai tinha andado, serviu aos mesmos ídolos e se prostrou diante deles.",
    "notas": [],
    "referencias": []
   },
@@ -4540,7 +4540,7 @@
   {
    "capitulo": 21,
    "versiculo": 23,
-   "texto": "Os servos de Amom conspiraram contra ele e mataram o rei no palácio.",
+   "texto": "Os servos de Amom conspiraram contra ele e o mataram no palácio.",
    "notas": [],
    "referencias": []
   },
@@ -4561,14 +4561,14 @@
   {
    "capitulo": 21,
    "versiculo": 26,
-   "texto": "Ele foi sepultado no seu túmulo, no jardim de Uzá; e Josias, seu filho, reinou em seu lugar.",
+   "texto": "Ele foi sepultado no seu túmulo, no jardim de Uzá, e Josias, seu filho, reinou em seu lugar.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 1,
-   "texto": "Josias tinha oito anos quando começou a reinar, e reinou trinta e um anos em Jerusalém. O nome da sua mãe era Jedida; ela era filha de Adaías, de Bozcate.",
+   "texto": "Josias tinha oito anos quando começou a reinar, e reinou trinta e um anos em Jerusalém. O nome da sua mãe era Jedida, filha de Adaías, de Bozcate.",
    "notas": [],
    "referencias": []
   },
@@ -4582,7 +4582,7 @@
   {
    "capitulo": 22,
    "versiculo": 3,
-   "texto": "No ano dezoito do rei Josias, o rei enviou à casa do SENHOR o escrivão Safã, filho de Azalias, neto de Mesulão, com esta ordem:",
+   "texto": "No ano dezoito do seu reinado, o rei Josias enviou à casa do SENHOR o escrivão Safã, filho de Azalias, neto de Mesulão, com esta ordem:",
    "notas": [],
    "referencias": []
   },
@@ -4596,70 +4596,70 @@
   {
    "capitulo": 22,
    "versiculo": 5,
-   "texto": "Que o entreguem nas mãos dos que fazem a obra, os encarregados da casa do SENHOR. E que estes paguem aos que fazem a obra na casa do SENHOR, para consertar os estragos do templo:",
+   "texto": "Que o entreguem nas mãos dos que fazem a obra, os encarregados da casa do SENHOR, e que estes paguem aos que trabalham ali para consertar os estragos do templo,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 6,
-   "texto": "aos carpinteiros, aos construtores e aos pedreiros. E que comprem madeira e pedras lavradas para consertar o templo.",
+   "texto": "aos carpinteiros, aos construtores e aos pedreiros. E que comprem madeira e pedras lavradas para o conserto.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 7,
-   "texto": "Mas não peçam contas a eles do dinheiro entregue nas suas mãos, porque eles agem com fidelidade”.",
+   "texto": "Mas não lhes peçam contas do dinheiro que receberem, porque eles agem com fidelidade”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 8,
-   "texto": "Hilquias, o sumo sacerdote, disse ao escrivão Safã: “Encontrei o livro da lei na casa do SENHOR”. E Hilquias deu o livro a Safã, que o leu.",
+   "texto": "Hilquias, o sumo sacerdote, disse ao escrivão Safã: “Encontrei o livro da lei na casa do SENHOR”. E deu o livro a Safã, que o leu.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 9,
-   "texto": "O escrivão Safã foi ao rei e lhe deu esta notícia: “Os seus servos retiraram o dinheiro que se achava no templo e o entregaram nas mãos dos que fazem a obra, os encarregados da casa do SENHOR”.",
+   "texto": "O escrivão foi ao rei e lhe deu esta notícia: “Os seus servos retiraram o dinheiro que se achava no templo e o entregaram nas mãos dos que fazem a obra, os encarregados da casa do SENHOR”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 10,
-   "texto": "E o escrivão Safã contou ao rei: “O sacerdote Hilquias me deu um livro”. E Safã o leu diante do rei.",
+   "texto": "E contou ao rei: “O sacerdote Hilquias me deu um livro”. E Safã o leu diante do rei.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 11,
-   "texto": "Quando o rei ouviu as palavras do livro da lei, rasgou as roupas.",
+   "texto": "Quando ouviu as palavras do livro da lei, o rei rasgou as roupas",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 12,
-   "texto": "E deu esta ordem ao sacerdote Hilquias, a Aicão, filho de Safã, a Acbor, filho de Micaías, ao escrivão Safã e a Asaías, servo do rei:",
+   "texto": "e deu esta ordem ao sacerdote Hilquias, a Aicão, filho de Safã, a Acbor, filho de Micaías, ao escrivão Safã e a Asaías, servo do rei:",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 13,
-   "texto": "“Vão e consultem o SENHOR por mim, pelo povo e por todo o Judá, sobre as palavras deste livro que foi encontrado. Porque é grande o furor do SENHOR que se acendeu contra nós, já que os nossos antepassados não ouviram as palavras deste livro, para fazer tudo o que está escrito para nós”.",
+   "texto": "“Vão e consultem o SENHOR por mim, pelo povo e por todo o Judá, sobre as palavras deste livro que foi encontrado, porque é grande o furor do SENHOR que se acendeu contra nós, já que os nossos antepassados não ouviram as palavras deste livro, para fazer tudo o que está escrito para nós”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 14,
-   "texto": "O sacerdote Hilquias, Aicão, Acbor, Safã e Asaías foram à profetisa Hulda, mulher de Salum, filho de Ticvá, neto de Harás, o guarda das roupas. Ela morava em Jerusalém, no Segundo Bairro. Eles falaram com ela,",
+   "texto": "O sacerdote Hilquias, Aicão, Acbor, Safã e Asaías foram falar com a profetisa Hulda, mulher de Salum, filho de Ticvá, neto de Harás, o guarda das roupas. Ela morava em Jerusalém, no Segundo Bairro.",
    "notas": [
     "Hebr.: Mishné, uma parte da cidade."
    ],
@@ -4668,14 +4668,14 @@
   {
    "capitulo": 22,
    "versiculo": 15,
-   "texto": "e ela lhes disse: “Assim diz o SENHOR, o Deus de Israel: Digam ao homem que enviou vocês a mim:",
+   "texto": "Ela lhes disse: “Assim diz o SENHOR, o Deus de Israel: Digam ao homem que enviou vocês a mim:",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 16,
-   "texto": "‘Assim diz o SENHOR: Vou trazer uma desgraça sobre este lugar e sobre os seus moradores: todas as palavras do livro que o rei de Judá leu.",
+   "texto": "‘Assim diz o SENHOR: Vou trazer sobre este lugar e sobre os seus moradores uma desgraça, todas as palavras do livro que o rei de Judá leu.",
    "notas": [],
    "referencias": []
   },
@@ -4726,14 +4726,14 @@
   {
    "capitulo": 23,
    "versiculo": 3,
-   "texto": "O rei ficou de pé junto à coluna e fez a aliança diante do SENHOR: seguir o SENHOR e guardar os seus mandamentos, os seus testemunhos e os seus decretos, com todo o coração e com toda a alma, para cumprir as palavras desta aliança, escritas neste livro. E todo o povo aderiu à aliança.",
+   "texto": "O rei ficou de pé junto à coluna e fez diante do SENHOR a aliança de segui-lo e de guardar os seus mandamentos, testemunhos e decretos, com todo o coração e com toda a alma, para cumprir as palavras desta aliança, escritas neste livro. E todo o povo aderiu à aliança.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 23,
    "versiculo": 4,
-   "texto": "O rei ordenou a Hilquias, o sumo sacerdote, aos sacerdotes auxiliares e aos guardas da entrada que tirassem do templo do SENHOR todos os objetos feitos para Baal, para Aserá e para todo o exército do céu. Ele os queimou fora de Jerusalém, nos campos do Cedrom, e levou as cinzas deles para Betel.",
+   "texto": "O rei ordenou a Hilquias, o sumo sacerdote, aos sacerdotes auxiliares e aos guardas da entrada que tirassem do templo do SENHOR todos os objetos feitos para Baal, para Aserá e para todo o exército do céu. Ele os queimou fora de Jerusalém, nos campos do Cedrom, e levou as cinzas para Betel.",
    "notas": [],
    "referencias": []
   },
@@ -4749,7 +4749,7 @@
   {
    "capitulo": 23,
    "versiculo": 6,
-   "texto": "Tirou da casa do SENHOR o poste de Aserá e o levou para fora de Jerusalém, ao ribeiro do Cedrom. Ali, no ribeiro do Cedrom, o queimou, o reduziu a pó e jogou o pó sobre as sepulturas da gente do povo.",
+   "texto": "Tirou da casa do SENHOR o poste de Aserá e o levou para fora de Jerusalém, ao ribeiro do Cedrom. Ali o queimou, reduziu-o a pó e jogou o pó sobre as sepulturas da gente do povo.",
    "notas": [],
    "referencias": []
   },
@@ -4765,21 +4765,21 @@
   {
    "capitulo": 23,
    "versiculo": 8,
-   "texto": "Trouxe das cidades de Judá todos os sacerdotes e tornou impuros os lugares altos onde os sacerdotes tinham queimado incenso, de Geba a Berseba. Derrubou os lugares altos das portas, que ficavam na entrada da porta de Josué, chefe da cidade, à esquerda de quem passa pela porta da cidade.",
+   "texto": "Trouxe das cidades de Judá todos os sacerdotes e tornou impuros os lugares altos onde eles tinham queimado incenso, de Geba a Berseba. Derrubou os lugares altos das portas, que ficavam na entrada da porta de Josué, chefe da cidade, à esquerda de quem passa pela porta da cidade.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 23,
    "versiculo": 9,
-   "texto": "Mas os sacerdotes dos lugares altos não subiam ao altar do SENHOR em Jerusalém; só comiam pães sem fermento no meio dos seus irmãos.",
+   "texto": "Os sacerdotes dos lugares altos, porém, não subiam ao altar do SENHOR em Jerusalém, mas comiam pães sem fermento no meio dos seus irmãos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 23,
    "versiculo": 10,
-   "texto": "Tornou impuro Tofete, no vale de Ben-Hinom, para que ninguém fizesse o seu filho ou a sua filha passar pelo fogo, para Moloque.",
+   "texto": "Tornou impuro Tofete, no vale de Ben-Hinom, para que ninguém fizesse o filho ou a filha passar pelo fogo, para Moloque.",
    "notas": [],
    "referencias": []
   },
@@ -4795,7 +4795,7 @@
   {
    "capitulo": 23,
    "versiculo": 12,
-   "texto": "O rei derrubou os altares que os reis de Judá tinham feito no terraço, junto à sala de cima de Acaz, e os altares que Manassés tinha feito nos dois pátios da casa do SENHOR. Saiu dali correndo e jogou o pó deles no ribeiro do Cedrom.",
+   "texto": "Derrubou os altares que os reis de Judá tinham feito no terraço, junto à sala de cima de Acaz, e os que Manassés tinha feito nos dois pátios da casa do SENHOR. Saiu dali correndo e jogou o pó deles no ribeiro do Cedrom.",
    "notas": [
     "Ou: Despedaçou-os ali"
    ],
@@ -4804,7 +4804,7 @@
   {
    "capitulo": 23,
    "versiculo": 13,
-   "texto": "O rei tornou impuros os lugares altos que ficavam em frente de Jerusalém, ao sul do monte da Destruição. Salomão, rei de Israel, os tinha construído para Astarote, a abominação dos sidônios, para Quemos, a abominação de Moabe, e para Milcom, a abominação dos amonitas.",
+   "texto": "Também tornou impuros os lugares altos que ficavam em frente de Jerusalém, ao sul do monte da Destruição. Salomão, rei de Israel, os tinha construído para Astarote, a abominação dos sidônios, para Quemos, a abominação de Moabe, e para Milcom, a abominação dos amonitas.",
    "notas": [
     "O monte das Oliveiras. Em hebraico, destruição (mashhit) tem som parecido com unção (mishhá)."
    ],
@@ -4822,14 +4822,14 @@
   {
    "capitulo": 23,
    "versiculo": 15,
-   "texto": "E também o altar que estava em Betel, o lugar alto feito por Jeroboão, filho de Nebate, que tinha feito Israel pecar: até esse altar e o lugar alto ele derrubou. Queimou o lugar alto, o reduziu a pó e queimou o poste de Aserá.",
+   "texto": "Derrubou até o altar que estava em Betel e o lugar alto feito por Jeroboão, filho de Nebate, que tinha feito Israel pecar. Queimou o lugar alto, reduziu-o a pó e queimou o poste de Aserá.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 23,
    "versiculo": 16,
-   "texto": "Josias se virou e viu os sepulcros que havia ali no monte. Mandou tirar os ossos dos sepulcros e os queimou sobre o altar, tornando-o impuro, conforme a palavra do SENHOR que o homem de Deus tinha clamado, ele que clamou essas coisas.",
+   "texto": "Josias se virou e viu os sepulcros que havia ali no monte. Mandou tirar deles os ossos e os queimou sobre o altar, tornando-o impuro, conforme a palavra do SENHOR que o homem de Deus tinha clamado, o mesmo que anunciou essas coisas.",
    "notas": [
     "A Septuaginta tem um texto mais longo: clamado, quando Jeroboão estava junto ao altar, na festa. Josias se virou e viu o sepulcro do homem de Deus."
    ],
@@ -4840,14 +4840,14 @@
   {
    "capitulo": 23,
    "versiculo": 17,
-   "texto": "Ele perguntou: “Que marco é aquele que estou vendo?”. Os homens da cidade responderam: “É o sepulcro do homem de Deus que veio de Judá e clamou essas coisas que o senhor fez contra o altar de Betel”.",
+   "texto": "“Que marco é aquele que estou vendo?”, perguntou ele. Os homens da cidade responderam: “É o sepulcro do homem de Deus que veio de Judá e clamou essas coisas que o senhor fez contra o altar de Betel”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 23,
    "versiculo": 18,
-   "texto": "Ele disse: “Deixem-no em paz. Que ninguém mexa nos ossos dele”. Assim pouparam os ossos dele, com os ossos do profeta que tinha vindo de Samaria.",
+   "texto": "“Deixem-no em paz”, disse ele. “Que ninguém mexa nos seus ossos”. Assim os pouparam, junto com os ossos do profeta que tinha vindo de Samaria.",
    "notas": [],
    "referencias": [
     "1 Reis 13:29-32"
@@ -4856,14 +4856,14 @@
   {
    "capitulo": 23,
    "versiculo": 19,
-   "texto": "Josias tirou também todos os templos dos lugares altos nas cidades de Samaria, que os reis de Israel tinham feito, provocando a ira de Deus. Fez com eles tudo o que tinha feito em Betel.",
+   "texto": "Josias tirou também todos os templos dos lugares altos que os reis de Israel tinham feito nas cidades de Samaria, provocando a ira de Deus. Fez com eles tudo o que tinha feito em Betel.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 23,
    "versiculo": 20,
-   "texto": "Sacrificou sobre os altares todos os sacerdotes dos lugares altos que estavam ali e queimou ossos humanos sobre eles. E voltou para Jerusalém.",
+   "texto": "Sacrificou sobre os altares todos os sacerdotes dos lugares altos que estavam ali e queimou sobre eles ossos humanos. Depois voltou para Jerusalém.",
    "notas": [],
    "referencias": []
   },
@@ -4898,7 +4898,7 @@
   {
    "capitulo": 23,
    "versiculo": 25,
-   "texto": "Antes dele não houve rei como ele, que voltasse ao SENHOR com todo o coração, com toda a alma e com todas as forças, conforme toda a lei de Moisés; e, depois dele, não se levantou outro igual.",
+   "texto": "Antes dele não houve rei que, como ele, voltasse ao SENHOR com todo o coração, com toda a alma e com todas as forças, conforme toda a lei de Moisés. E, depois dele, não se levantou outro igual.",
    "notas": [],
    "referencias": [
     "Deuteronômio 6:5"
@@ -4937,14 +4937,14 @@
   {
    "capitulo": 23,
    "versiculo": 30,
-   "texto": "Os seus servos levaram o corpo dele num carro, de Megido a Jerusalém, e o sepultaram no túmulo dele. O povo da terra pegou Jeoacaz, filho de Josias, o ungiu e o fez rei em lugar do pai.",
+   "texto": "Os seus servos levaram o corpo num carro, de Megido a Jerusalém, e o sepultaram no seu túmulo. O povo da terra pegou Jeoacaz, filho de Josias, ungiu-o e o fez rei em lugar do pai.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 23,
    "versiculo": 31,
-   "texto": "Jeoacaz tinha vinte e três anos quando começou a reinar, e reinou três meses em Jerusalém. O nome da sua mãe era Hamutal; ela era filha de Jeremias, de Libna.",
+   "texto": "Jeoacaz tinha vinte e três anos quando começou a reinar, e reinou três meses em Jerusalém. O nome da sua mãe era Hamutal, filha de Jeremias, de Libna.",
    "notas": [],
    "referencias": []
   },
@@ -4965,21 +4965,21 @@
   {
    "capitulo": 23,
    "versiculo": 34,
-   "texto": "O faraó Neco fez de Eliaquim, filho de Josias, rei em lugar de Josias, seu pai, e mudou o nome dele para Jeoaquim. E levou Jeoacaz, que foi para o Egito e morreu ali.",
+   "texto": "Fez de Eliaquim, filho de Josias, rei em lugar do pai e mudou o nome dele para Jeoaquim. E levou Jeoacaz para o Egito, onde ele morreu.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 23,
    "versiculo": 35,
-   "texto": "Jeoaquim deu a prata e o ouro ao faraó. Mas, para dar o dinheiro que o faraó exigia, avaliou os bens da terra. De cada um do povo da terra cobrou a prata e o ouro conforme a sua avaliação, para dar ao faraó Neco.",
+   "texto": "Jeoaquim deu a prata e o ouro ao faraó. Mas, para dar o dinheiro que ele exigia, avaliou os bens da terra. De cada um do povo da terra cobrou a prata e o ouro conforme a sua avaliação, para dar ao faraó Neco.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 23,
    "versiculo": 36,
-   "texto": "Jeoaquim tinha vinte e cinco anos quando começou a reinar, e reinou onze anos em Jerusalém. O nome da sua mãe era Zebida; ela era filha de Pedaías, de Rumá.",
+   "texto": "Jeoaquim tinha vinte e cinco anos quando começou a reinar, e reinou onze anos em Jerusalém. O nome da sua mãe era Zebida, filha de Pedaías, de Rumá.",
    "notas": [],
    "referencias": []
   },
@@ -4993,14 +4993,14 @@
   {
    "capitulo": 24,
    "versiculo": 1,
-   "texto": "No tempo de Jeoaquim, Nabucodonosor, rei da Babilônia, atacou a terra. Jeoaquim se tornou servo dele por três anos, mas depois se revoltou contra ele.",
+   "texto": "No tempo de Jeoaquim, Nabucodonosor, rei da Babilônia, atacou a terra. Jeoaquim foi seu servo por três anos, mas depois se revoltou contra ele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 24,
    "versiculo": 2,
-   "texto": "O SENHOR mandou contra Jeoaquim bandos de caldeus, de arameus, de moabitas e de amonitas. Mandou-os contra Judá para destruí-lo, conforme a palavra que o SENHOR tinha falado por meio dos seus servos, os profetas.",
+   "texto": "O SENHOR mandou contra Jeoaquim bandos de caldeus, de arameus, de moabitas e de amonitas. Mandou-os contra Judá para destruí-lo, conforme a palavra que tinha falado por meio dos seus servos, os profetas.",
    "notas": [],
    "referencias": []
   },
@@ -5014,7 +5014,7 @@
   {
    "capitulo": 24,
    "versiculo": 4,
-   "texto": "e também por causa do sangue inocente que ele tinha derramado, pois encheu Jerusalém de sangue inocente. E o SENHOR não quis perdoar.",
+   "texto": "e também por causa do sangue inocente que ele tinha derramado, com que encheu Jerusalém. E o SENHOR não quis perdoar.",
    "notas": [],
    "referencias": []
   },
@@ -5035,14 +5035,14 @@
   {
    "capitulo": 24,
    "versiculo": 7,
-   "texto": "O rei do Egito não saiu mais da sua terra, porque o rei da Babilônia tinha tomado tudo o que era do rei do Egito, desde o ribeiro do Egito até o rio Eufrates.",
+   "texto": "O rei do Egito não saiu mais da sua terra, porque o rei da Babilônia tinha tomado tudo o que era dele, desde o ribeiro do Egito até o rio Eufrates.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 24,
    "versiculo": 8,
-   "texto": "Joaquim tinha dezoito anos quando começou a reinar, e reinou três meses em Jerusalém. O nome da sua mãe era Neusta; ela era filha de Elnatã, de Jerusalém.",
+   "texto": "Joaquim tinha dezoito anos quando começou a reinar, e reinou três meses em Jerusalém. O nome da sua mãe era Neusta, filha de Elnatã, de Jerusalém.",
    "notas": [],
    "referencias": []
   },
@@ -5070,14 +5070,14 @@
   {
    "capitulo": 24,
    "versiculo": 12,
-   "texto": "Joaquim, rei de Judá, se entregou ao rei da Babilônia, com a sua mãe, os seus servos, os seus chefes e os seus oficiais. O rei da Babilônia, no oitavo ano do seu reinado, o prendeu.",
+   "texto": "Joaquim, rei de Judá, se entregou ao rei da Babilônia, com a mãe, os servos, os chefes e os oficiais. O rei da Babilônia, no oitavo ano do seu reinado, o prendeu.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 24,
    "versiculo": 13,
-   "texto": "Tirou dali todos os tesouros da casa do SENHOR e os tesouros do palácio do rei e despedaçou todos os objetos de ouro que Salomão, rei de Israel, tinha feito para o templo do SENHOR, como o SENHOR tinha falado.",
+   "texto": "Tirou dali todos os tesouros da casa do SENHOR e do palácio do rei e despedaçou todos os objetos de ouro que Salomão, rei de Israel, tinha feito para o templo do SENHOR, como o SENHOR tinha falado.",
    "notas": [],
    "referencias": [
     "2 Reis 20:17"
@@ -5093,28 +5093,28 @@
   {
    "capitulo": 24,
    "versiculo": 15,
-   "texto": "Levou Joaquim para o exílio na Babilônia. Levou também de Jerusalém para o exílio na Babilônia a mãe do rei, as mulheres do rei, os oficiais dele e os poderosos da terra.",
+   "texto": "Levou Joaquim para o exílio na Babilônia. Também levou de Jerusalém para lá a mãe e as mulheres do rei, os seus oficiais e os poderosos da terra.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 24,
    "versiculo": 16,
-   "texto": "Todos os homens de valor, sete mil, e os artesãos e ferreiros, mil, todos eles valentes e treinados para a guerra, o rei da Babilônia os levou para o exílio na Babilônia.",
+   "texto": "Levou também para o exílio na Babilônia todos os homens de valor, sete mil, e os artesãos e ferreiros, mil, todos eles valentes e treinados para a guerra.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 24,
    "versiculo": 17,
-   "texto": "E o rei da Babilônia fez de Matanias, tio de Joaquim, rei em lugar dele, e mudou o nome de Matanias para Zedequias.",
+   "texto": "E o rei da Babilônia fez de Matanias, tio de Joaquim, rei em lugar dele e mudou o seu nome para Zedequias.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 24,
    "versiculo": 18,
-   "texto": "Zedequias tinha vinte e um anos quando começou a reinar, e reinou onze anos em Jerusalém. O nome da sua mãe era Hamutal; ela era filha de Jeremias, de Libna.",
+   "texto": "Zedequias tinha vinte e um anos quando começou a reinar, e reinou onze anos em Jerusalém. O nome da sua mãe era Hamutal, filha de Jeremias, de Libna.",
    "notas": [],
    "referencias": [
     "Jeremias 52:1-34"
@@ -5137,7 +5137,7 @@
   {
    "capitulo": 25,
    "versiculo": 1,
-   "texto": "No nono ano do reinado de Zedequias, no décimo mês, no dia dez do mês, Nabucodonosor, rei da Babilônia, veio contra Jerusalém com todo o seu exército. Acampou diante dela, e construíram obras de cerco ao redor.",
+   "texto": "No nono ano do reinado de Zedequias, no dia dez do décimo mês, Nabucodonosor, rei da Babilônia, veio contra Jerusalém com todo o seu exército. Acampou diante dela, e construíram obras de cerco ao redor.",
    "notas": [],
    "referencias": []
   },
@@ -5169,7 +5169,7 @@
   {
    "capitulo": 25,
    "versiculo": 5,
-   "texto": "Mas o exército dos caldeus perseguiu o rei e o alcançou nas planícies de Jericó. E todo o exército do rei se dispersou, para longe dele.",
+   "texto": "Mas o exército dos caldeus o perseguiu e o alcançou nas planícies de Jericó, e todas as suas tropas se dispersaram, para longe dele.",
    "notas": [],
    "referencias": []
   },
@@ -5183,49 +5183,49 @@
   {
    "capitulo": 25,
    "versiculo": 7,
-   "texto": "Degolaram os filhos de Zedequias diante dos olhos dele. E o rei da Babilônia cegou os olhos de Zedequias, o prendeu com correntes de bronze e o levou para a Babilônia.",
+   "texto": "Degolaram os filhos de Zedequias diante dos olhos dele. Depois o rei da Babilônia cegou Zedequias, prendeu-o com correntes de bronze e o levou para a Babilônia.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 25,
    "versiculo": 8,
-   "texto": "No quinto mês, no dia sete do mês, no ano dezenove do rei Nabucodonosor, rei da Babilônia, veio a Jerusalém Nebuzaradã, comandante da guarda, servo do rei da Babilônia.",
+   "texto": "No dia sete do quinto mês, no ano dezenove do rei Nabucodonosor, rei da Babilônia, veio a Jerusalém Nebuzaradã, comandante da guarda, servo do rei da Babilônia.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 25,
    "versiculo": 9,
-   "texto": "Ele queimou a casa do SENHOR, o palácio do rei e todas as casas de Jerusalém; queimou no fogo todas as casas grandes.",
+   "texto": "Ele queimou a casa do SENHOR, o palácio do rei e todas as casas de Jerusalém. Pôs fogo em todas as casas grandes.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 25,
    "versiculo": 10,
-   "texto": "Todo o exército dos caldeus que estava com o comandante da guarda derrubou os muros em volta de Jerusalém.",
+   "texto": "Todo o exército dos caldeus que estava com ele derrubou os muros em volta de Jerusalém.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 25,
    "versiculo": 11,
-   "texto": "Nebuzaradã, comandante da guarda, levou para o exílio o resto do povo que tinha ficado na cidade, os que tinham passado para o lado do rei da Babilônia e o resto da multidão.",
+   "texto": "Nebuzaradã, comandante da guarda, levou para o exílio o resto do povo que tinha ficado na cidade, os que tinham passado para o lado do rei da Babilônia e o resto da multidão,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 25,
    "versiculo": 12,
-   "texto": "Mas o comandante da guarda deixou alguns dos mais pobres da terra para cuidarem das vinhas e dos campos.",
+   "texto": "mas deixou alguns dos mais pobres da terra para cuidarem das vinhas e dos campos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 25,
    "versiculo": 13,
-   "texto": "Os caldeus quebraram as colunas de bronze que estavam na casa do SENHOR, os suportes e o Mar de bronze que estavam na casa do SENHOR, e levaram o bronze para a Babilônia.",
+   "texto": "Os caldeus quebraram as colunas de bronze, os suportes e o Mar de bronze que estavam na casa do SENHOR e levaram o bronze para a Babilônia.",
    "notas": [
     "O grande tanque do templo (1 Reis 7:23-26)."
    ],
@@ -5248,7 +5248,7 @@
   {
    "capitulo": 25,
    "versiculo": 16,
-   "texto": "As duas colunas, o Mar, que era um só, e os suportes que Salomão tinha feito para a casa do SENHOR: o bronze de todos esses objetos não se podia pesar.",
+   "texto": "Não se podia pesar o bronze das duas colunas, do Mar, que era um só, e dos suportes, de todos esses objetos que Salomão tinha feito para a casa do SENHOR.",
    "notas": [],
    "referencias": []
   },
@@ -5269,7 +5269,7 @@
   {
    "capitulo": 25,
    "versiculo": 19,
-   "texto": "Da cidade levou preso um oficial, encarregado dos homens de guerra, cinco dos conselheiros do rei que foram encontrados na cidade, o escrivão do comandante do exército, que convocava o povo da terra para a guerra, e sessenta homens do povo da terra que foram encontrados na cidade.",
+   "texto": "Da cidade levou preso um oficial, encarregado dos homens de guerra, cinco dos conselheiros do rei que ainda estavam lá, o escrivão do comandante do exército, que convocava o povo da terra para a guerra, e sessenta homens do povo da terra que foram encontrados na cidade.",
    "notas": [
     "Hebr.: dos que viam o rosto do rei."
    ],
@@ -5278,21 +5278,21 @@
   {
    "capitulo": 25,
    "versiculo": 20,
-   "texto": "Nebuzaradã, comandante da guarda, os levou ao rei da Babilônia, em Ribla.",
+   "texto": "Nebuzaradã os levou ao rei da Babilônia, em Ribla.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 25,
    "versiculo": 21,
-   "texto": "O rei da Babilônia mandou feri-los e matá-los em Ribla, na terra de Hamate. E Judá foi levado da sua terra para o exílio.",
+   "texto": "E ali, em Ribla, na terra de Hamate, o rei mandou feri-los e matá-los. E Judá foi levado da sua terra para o exílio.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 25,
    "versiculo": 22,
-   "texto": "Nabucodonosor, rei da Babilônia, nomeou Gedalias, filho de Aicão, neto de Safã, para governar o povo que ficou na terra de Judá, o povo que ele tinha deixado ali.",
+   "texto": "Nabucodonosor, rei da Babilônia, nomeou Gedalias, filho de Aicão, neto de Safã, para governar o povo que ele tinha deixado na terra de Judá.",
    "notas": [],
    "referencias": [
     "Jeremias 40:5–41:3"
@@ -5301,21 +5301,21 @@
   {
    "capitulo": 25,
    "versiculo": 23,
-   "texto": "Todos os comandantes das tropas e os seus homens ouviram que o rei da Babilônia tinha nomeado Gedalias. Então foram a Gedalias, em Mispa: Ismael, filho de Netanias, Joanã, filho de Careá, Seraías, filho de Tanumete, o netofatita, e Jaazanias, filho do maacatita, com os seus homens.",
+   "texto": "Quando os comandantes das tropas e os seus homens ouviram que o rei da Babilônia tinha nomeado Gedalias, foram todos a ele, em Mispa. Eram Ismael, filho de Netanias, Joanã, filho de Careá, Seraías, filho de Tanumete, o netofatita, e Jaazanias, filho do maacatita, com os seus homens.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 25,
    "versiculo": 24,
-   "texto": "Gedalias fez um juramento a eles e aos homens deles. Disse-lhes: “Não tenham medo dos servos dos caldeus. Fiquem na terra, sirvam ao rei da Babilônia, e tudo irá bem com vocês”.",
+   "texto": "Gedalias fez um juramento a eles e aos seus homens e lhes disse: “Não tenham medo dos servos dos caldeus. Fiquem na terra, sirvam ao rei da Babilônia, e tudo irá bem com vocês”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 25,
    "versiculo": 25,
-   "texto": "Mas, no sétimo mês, Ismael, filho de Netanias, neto de Elisama, da família real, veio com dez homens. Eles feriram Gedalias, e ele morreu, assim como os judeus e os caldeus que estavam com ele em Mispa.",
+   "texto": "Mas, no sétimo mês, Ismael, filho de Netanias, neto de Elisama, da família real, veio com dez homens. Eles feriram e mataram Gedalias, assim como os judeus e os caldeus que estavam com ele em Mispa.",
    "notas": [],
    "referencias": []
   },
@@ -5329,7 +5329,7 @@
   {
    "capitulo": 25,
    "versiculo": 27,
-   "texto": "No ano trinta e sete do exílio de Joaquim, rei de Judá, no décimo segundo mês, no dia vinte e sete do mês, Evil-Merodaque, rei da Babilônia, no ano em que começou a reinar, levantou a cabeça de Joaquim, rei de Judá, e o tirou da prisão.",
+   "texto": "No ano trinta e sete do exílio de Joaquim, rei de Judá, no dia vinte e sete do décimo segundo mês, Evil-Merodaque, rei da Babilônia, no ano em que começou a reinar, levantou a cabeça de Joaquim, rei de Judá, e o tirou da prisão.",
    "notas": [
     "Isto é, mostrou favor a ele. Ver Gênesis 40:13."
    ],
@@ -5352,7 +5352,7 @@
   {
    "capitulo": 25,
    "versiculo": 30,
-   "texto": "O seu sustento, um sustento constante, lhe foi dado pelo rei, a porção de cada dia, todos os dias da sua vida.",
+   "texto": "O seu sustento lhe foi dado pelo rei sem falta, a porção de cada dia, todos os dias da sua vida.",
    "notas": [],
    "referencias": []
   }

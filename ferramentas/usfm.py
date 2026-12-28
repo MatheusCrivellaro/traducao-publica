@@ -77,7 +77,7 @@ rute 08-RUT Rute Ruth 0.3
 1samuel 09-1SA 1_Samuel 1Sam 0.3
 2samuel 10-2SA 2_Samuel 2Sam 0.3
 1reis 11-1KI 1_Reis 1Kgs 0.1
-2reis 12-2KI 2_Reis 2Kgs 0.2
+2reis 12-2KI 2_Reis 2Kgs 0.3
 1cronicas 13-1CH 1_Crônicas 1Chr 0.1
 2cronicas 14-2CH 2_Crônicas 2Chr 0.1
 esdras 15-EZR Esdras Ezra 0.3
