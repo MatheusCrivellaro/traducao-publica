@@ -95,7 +95,7 @@ ezequiel 26-EZK Ezequiel Ezek -
 daniel 27-DAN Daniel Dan 0.1
 oseias 28-HOS Oseias Hos -
 joel 29-JOL Joel Joel -
-amos 30-AMO Amós Amos -
+amos 30-AMO Amós Amos 0.1
 obadias 31-OBA Obadias Obad -
 jonas 32-JON Jonas Jonah 0.3
 miqueias 33-MIC Miqueias Mic -
