@@ -176,7 +176,9 @@ def main():
     esperados = (set(grego) - OMITIDOS.get(nome, set())) | ACRESCENTADOS.get(nome, set())
     if faltam := sorted(esperados - set(traducao)):
         erros.append(f"versículos ausentes: {faltam}")
-    if sobram := sorted(set(traducao) - esperados):
+    # títulos dos salmos: versículo 0 no JSON, também quando o hebraico os junta ao versículo 1
+    titulos = {(c, 0) for c, v in traducao if v == 0} if nome == "salmos" else set()
+    if sobram := sorted(set(traducao) - esperados - titulos):
         erros.append(f"versículos inesperados: {sobram}")
     ordem = [tuple(v) for v in _ordem(bruto)]
     if ordem != sorted(set(ordem)):
