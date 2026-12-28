@@ -124,3 +124,4 @@ O método foi testado em livros de estilos e épocas diferentes. Jonas, Isaías 
 | **Jó** | Quando alguém cita outra pessoa sem verbo de fala, o verbo entra, com nota, se quem só ouve não perceberia a citação |
 | **Joel, Obadias, Sofonias** | Oráculo sem fórmula fica sem aspas; com "declara o SENHOR" ou "o SENHOR falou", leva aspas |
 | **Miqueias, Naum, Habacuque** | Quando o hebraico só diz "você" ou "ele", o nome entra se o ouvinte se perderia, com nota. *Mishpat* sozinho pode ser "justiça" quando "praticar o direito" soaria como advocacia |
+| **Ageu, Zacarias, Malaquias** | Nas visões e nas discussões, as aspas e o nome dizem quem fala. "O SENHOR me enviou" é do enviado, e as aspas de Deus fecham antes |

@@ -10,7 +10,7 @@ O nome diz o principal: o texto é público. É de todos e não tem dono.
 
 ### Antigo Testamento
 
-Em andamento: 34 de 39 livros.
+Em andamento: 35 de 39 livros.
 
 | Livro | Versão | Capítulos | Decisões |
 |---|---|---|---|
@@ -48,6 +48,7 @@ Em andamento: 34 de 39 livros.
 | **Naum** | 0.1 | [1](texto/naum/01.md) · [2](texto/naum/02.md) · [3](texto/naum/03.md) | [decisões](docs/naum/decisoes.md) |
 | **Habacuque** | 0.1 | [1](texto/habacuque/01.md) · [2](texto/habacuque/02.md) · [3](texto/habacuque/03.md) | [decisões](docs/habacuque/decisoes.md) |
 | **Sofonias** | 0.1 | [1](texto/sofonias/01.md) · [2](texto/sofonias/02.md) · [3](texto/sofonias/03.md) | [decisões](docs/sofonias/decisoes.md) |
+| **Ageu** | 0.1 | [1](texto/ageu/01.md) · [2](texto/ageu/02.md) | [decisões](docs/ageu/decisoes.md) |
 
 ### Novo Testamento
 
