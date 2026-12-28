@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verifica a tradução de um livro contra o texto grego e as regras do projeto.
+"""Verifica a tradução de um livro contra o texto grego ou hebraico e as regras do projeto.
 
 Uso: python3 ferramentas/verificar.py              verificações obrigatórias (Romanos)
      python3 ferramentas/verificar.py 1corintios   outro livro
@@ -14,11 +14,14 @@ import statistics
 import sys
 from collections import Counter
 
+from hebraico import ler_hebraico
 from usfm import LIVROS, RAIZ, ler, ler_grego, livro_pedido, versiculos
 
 # Exceções ao SBLGNT, justificadas em docs/<livro>/decisoes-textuais.md
 OMITIDOS = {"romanos": {(16, 24)}}
 ACRESCENTADOS = {
+    # Falta no Códice de Leningrado; está em outros manuscritos e em Esdras 2:66.
+    "neemias": {(7, 68)},
     "romanos": {(16, 25), (16, 26), (16, 27)},
     # João 7:53–8:11: só no aparato do SBLGNT (Robinson-Pierpont). Vai entre colchetes, com nota.
     "joao": {(7, 53)} | {(8, v) for v in range(1, 12)},
@@ -167,7 +170,8 @@ def main():
     caminho = livro["usfm"]
     bruto = caminho.read_text("utf-8")
     traducao = {(v["capitulo"], v["versiculo"]): v for v in versiculos(ler(caminho))}
-    grego = {tuple(map(int, ref.split(":"))): texto for ref, texto in ler_grego(nome).items()}
+    grego = {tuple(map(int, ref.split(":"))): texto for ref, texto in
+             (ler_hebraico if "wlc" in livro else ler_grego)(nome).items()}
 
     esperados = (set(grego) - OMITIDOS.get(nome, set())) | ACRESCENTADOS.get(nome, set())
     if faltam := sorted(esperados - set(traducao)):
@@ -178,7 +182,7 @@ def main():
     if ordem != sorted(set(ordem)):
         erros.append("versículos repetidos ou fora de ordem")
     for ref, v in traducao.items():
-        if len(v["texto"]) < 5:
+        if len(v["texto"]) < 5 and v["versiculo"]:
             erros.append(f"{ref}: texto vazio ou curto demais")
         if re.search(r'"|\s[,.;:!?]|\.\.(?!\.)|,,', v["texto"]):
             erros.append(f"{ref}: pontuação suspeita")
@@ -192,7 +196,7 @@ def main():
             atual = [int(m[1]), 0]
         elif m[2]:
             atual[1] = int(m[2])
-        elif [int(m[3]), int(m[4])] != atual:
+        elif [int(m[3]), int(m[4])] != atual:  # nos títulos dos Salmos, 3.0
             erros.append(f"nota {m[3]}.{m[4]} está em {atual[0]}.{atual[1]}")
 
     try:
@@ -205,7 +209,10 @@ def main():
     except ImportError:
         print("usfm-grammar não instalado: sintaxe verificada só pelo leitor do projeto")
 
-    if "--relatorio" in sys.argv:
+    if "--relatorio" in sys.argv and "wlc" in livro:
+        from relatorio_hebraico import relatorio
+        relatorio(nome, traducao, grego)
+    elif "--relatorio" in sys.argv:
         razoes = {r: len(traducao[r]["texto"]) / len(g) for r, g in grego.items() if r in traducao}
         media, desvio = statistics.mean(razoes.values()), statistics.stdev(razoes.values())
         print(f"\nTamanho português/grego: média {media:.2f}, desvio {desvio:.2f}. Fora de 2 desvios:")

@@ -63,7 +63,56 @@ LIVROS = {
     "apocalipse": {"usfm": RAIZ / "usfm/67-REV.usfm", "nome": "Apocalipse", "versao": "0.1",
              "sblgnt": "Rev", "aparato": "Revelation", "macula": "REV", "numero": 66},
 }
-BLOCOS = {"p", "m", "q1", "q2"}
+# Antigo Testamento: pasta, arquivo USFM, nome, nome do arquivo em fontes/wlc e versão ("-": ainda não traduzido).
+# A ordem dá o número do livro: Gênesis 1 ... Malaquias 39.
+_ANTIGO = """
+genesis 02-GEN Gênesis Gen -
+exodo 03-EXO Êxodo Exod -
+levitico 04-LEV Levítico Lev -
+numeros 05-NUM Números Num -
+deuteronomio 06-DEU Deuteronômio Deut -
+josue 07-JOS Josué Josh -
+juizes 08-JDG Juízes Judg -
+rute 09-RUT Rute Ruth -
+1samuel 10-1SA 1_Samuel 1Sam -
+2samuel 11-2SA 2_Samuel 2Sam -
+1reis 12-1KI 1_Reis 1Kgs -
+2reis 13-2KI 2_Reis 2Kgs -
+1cronicas 14-1CH 1_Crônicas 1Chr -
+2cronicas 15-2CH 2_Crônicas 2Chr -
+esdras 16-EZR Esdras Ezra -
+neemias 17-NEH Neemias Neh -
+ester 18-EST Ester Esth -
+jo 19-JOB Jó Job -
+salmos 20-PSA Salmos Ps -
+proverbios 21-PRO Provérbios Prov -
+eclesiastes 22-ECC Eclesiastes Eccl -
+cantico 23-SNG Cântico_dos_Cânticos Song -
+isaias 24-ISA Isaías Isa -
+jeremias 25-JER Jeremias Jer -
+lamentacoes 26-LAM Lamentações Lam -
+ezequiel 27-EZK Ezequiel Ezek -
+daniel 28-DAN Daniel Dan -
+oseias 29-HOS Oseias Hos -
+joel 30-JOL Joel Joel -
+amos 31-AMO Amós Amos -
+obadias 32-OBA Obadias Obad -
+jonas 33-JON Jonas Jonah -
+miqueias 34-MIC Miqueias Mic -
+naum 35-NAM Naum Nah -
+habacuque 36-HAB Habacuque Hab -
+sofonias 37-ZEP Sofonias Zeph -
+ageu 38-HAG Ageu Hag -
+zacarias 39-ZEC Zacarias Zech -
+malaquias 40-MAL Malaquias Mal -
+"""
+ANTIGO = {}
+for _n, _linha in enumerate(_ANTIGO.split("\n")[1:-1], 1):
+    _pasta, _arquivo, _nome, _wlc, _versao = _linha.split()
+    ANTIGO[_pasta] = {"usfm": RAIZ / f"usfm/{_arquivo}.usfm", "nome": _nome.replace("_", " "),
+                      "versao": _versao, "wlc": _wlc, "numero": _n}
+LIVROS = {**{k: l for k, l in ANTIGO.items() if l["versao"] != "-"}, **LIVROS}
+BLOCOS = {"p", "m", "q1", "q2", "d", "b"}  # d: título de salmo; b: espaço entre estrofes
 CABECALHO = {"id", "usfm", "ide", "h", "toc1", "toc2", "toc3", "mt1", "mt2"}
 NOTA = re.compile(r"\\(f|x) [+-] (.*?)\\\1\*")
 
@@ -120,8 +169,8 @@ def ler(caminho):
         elif marca == "c":
             capitulo = {"numero": int(resto), "blocos": []}
             livro["capitulos"].append(capitulo)
-        elif marca == "s1":
-            capitulo["blocos"].append({"tipo": "s1", "partes": [("texto", resto)]})
+        elif marca in ("s1", "qa"):  # qa: letra que abre a estrofe num acróstico
+            capitulo["blocos"].append({"tipo": marca, "partes": [("texto", resto)]})
         elif marca in BLOCOS:
             capitulo["blocos"].append({"tipo": marca, "partes": partes_do_texto(resto)})
         elif marca == "v":
@@ -134,7 +183,7 @@ def ler(caminho):
 
 
 def partes_do_texto(texto):
-    texto = re.sub(r"\\tl (.*?)\\tl\*", r"\1", texto)
+    texto = re.sub(r"\\(tl|qs) (.*?)\\\1\*", r"\2", texto)
     partes, fim = [], 0
     for nota in NOTA.finditer(texto):
         if nota.start() > fim:
@@ -154,8 +203,12 @@ def versiculos(livro):
     saida, atual = [], None
     for capitulo in livro["capitulos"]:
         for bloco in capitulo["blocos"]:
-            if bloco["tipo"] == "s1":
+            if bloco["tipo"] in ("s1", "qa", "b"):
                 continue
+            if bloco["tipo"] == "d":  # título de salmo: versículo 0
+                atual = {"capitulo": capitulo["numero"], "versiculo": 0,
+                         "texto": "", "notas": [], "referencias": []}
+                saida.append(atual)
             novo_bloco = True
             for parte in bloco["partes"]:
                 if parte[0] == "versiculo":

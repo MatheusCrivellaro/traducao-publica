@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Mostra a mesma palavra grega traduzida de jeitos diferentes no mesmo livro.
+"""Mostra a mesma palavra grega ou hebraica traduzida de jeitos diferentes no mesmo livro.
 
 Uso: python3 ferramentas/repeticoes.py              Romanos
      python3 ferramentas/repeticoes.py 1corintios   outro livro
@@ -33,20 +33,26 @@ def radical(palavra):
 
 
 def main():
-    if not DADOS.exists():
+    nome = livro_pedido()
+    livro = LIVROS[nome]
+    if "sblgnt" in livro and not DADOS.exists():
         sys.exit("Falta o MACULA. Rode antes: python3 ferramentas/obter_fontes.py")
-    livro = LIVROS[livro_pedido()]
     texto = {(v["capitulo"], v["versiculo"]): v["texto"] for v in versiculos(ler(livro["usfm"]))}
     radicais = {ref: {radical(p) for p in re.findall(r"\w+", t)} - {""} for ref, t in texto.items()}
     fundo = Counter(r for conjunto in radicais.values() for r in conjunto)
 
     onde = defaultdict(set)
-    with DADOS.open(encoding="utf-8") as arquivo:
-        for linha in csv.DictReader(arquivo, delimiter="\t", quoting=csv.QUOTE_NONE):
-            if linha["ref"].startswith(livro["macula"] + " ") and linha["class"] in CLASSES:
-                ref = tuple(map(int, linha["ref"].split()[1].split("!")[0].split(":")))
-                if ref in texto and linha["lemma"] not in GERAIS and not linha["lemma"][0].isupper():
-                    onde[linha["lemma"]].add(ref)
+    if "wlc" in livro:
+        from relatorio_hebraico import palavras_repetidas
+        for (numero, forma), refs in palavras_repetidas(nome).items():
+            onde[f"{forma} {numero}"] = refs & set(texto)
+    else:
+        with DADOS.open(encoding="utf-8") as arquivo:
+            for linha in csv.DictReader(arquivo, delimiter="\t", quoting=csv.QUOTE_NONE):
+                if linha["ref"].startswith(livro["macula"] + " ") and linha["class"] in CLASSES:
+                    ref = tuple(map(int, linha["ref"].split()[1].split("!")[0].split(":")))
+                    if ref in texto and linha["lemma"] not in GERAIS and not linha["lemma"][0].isupper():
+                        onde[linha["lemma"]].add(ref)
 
     achados = 0
     for lema, refs in sorted(onde.items(), key=lambda x: (-len(x[1]), x[0])):
