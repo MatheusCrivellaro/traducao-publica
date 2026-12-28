@@ -10,7 +10,7 @@ O nome diz o principal: o texto é público. É de todos e não tem dono.
 
 ### Antigo Testamento
 
-Em andamento: 36 de 39 livros.
+Em andamento: 37 de 39 livros.
 
 | Livro | Versão | Capítulos | Decisões |
 |---|---|---|---|
@@ -50,6 +50,7 @@ Em andamento: 36 de 39 livros.
 | **Sofonias** | 0.1 | [1](texto/sofonias/01.md) · [2](texto/sofonias/02.md) · [3](texto/sofonias/03.md) | [decisões](docs/sofonias/decisoes.md) |
 | **Ageu** | 0.1 | [1](texto/ageu/01.md) · [2](texto/ageu/02.md) | [decisões](docs/ageu/decisoes.md) |
 | **Zacarias** | 0.1 | [1](texto/zacarias/01.md) · [2](texto/zacarias/02.md) · [3](texto/zacarias/03.md) · [4](texto/zacarias/04.md) · [5](texto/zacarias/05.md) · [6](texto/zacarias/06.md) · [7](texto/zacarias/07.md) · [8](texto/zacarias/08.md) · [9](texto/zacarias/09.md) · [10](texto/zacarias/10.md) · [11](texto/zacarias/11.md) · [12](texto/zacarias/12.md) · [13](texto/zacarias/13.md) · [14](texto/zacarias/14.md) | [decisões](docs/zacarias/decisoes.md) |
+| **Malaquias** | 0.1 | [1](texto/malaquias/01.md) · [2](texto/malaquias/02.md) · [3](texto/malaquias/03.md) · [4](texto/malaquias/04.md) | [decisões](docs/malaquias/decisoes.md) |
 
 ### Novo Testamento
 
