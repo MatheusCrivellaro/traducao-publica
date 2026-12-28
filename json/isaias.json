@@ -1,6 +1,6 @@
 {
  "traducao": "Tradução Pública",
- "versao": "0.3",
+ "versao": "0.4",
  "licenca": "CC0 1.0",
  "idioma": "pt-BR",
  "livro": "Isaías",
@@ -391,7 +391,7 @@
   {
    "capitulo": 2,
    "versiculo": 21,
-   "texto": "Fará isso para entrar nas fendas das rochas e nas brechas dos penhascos, diante do pavor do SENHOR e do brilho da sua majestade, quando ele se levantar para aterrorizar a terra.",
+   "texto": "Fará isso para entrar nas fendas das rochas e nas brechas dos rochedos, diante do pavor do SENHOR e do brilho da sua majestade, quando ele se levantar para aterrorizar a terra.",
    "notas": [],
    "referencias": []
   },
@@ -1110,7 +1110,7 @@
   {
    "capitulo": 7,
    "versiculo": 19,
-   "texto": "Todas elas virão e pousarão nos vales íngremes, nas fendas dos penhascos, em todos os espinheiros e em todos os pastos.",
+   "texto": "Todas elas virão e pousarão nos vales íngremes, nas fendas dos rochedos, em todos os espinheiros e em todos os pastos.",
    "notas": [],
    "referencias": []
   },
@@ -1298,7 +1298,7 @@
   {
    "capitulo": 8,
    "versiculo": 18,
-   "texto": "Aqui estou eu, com os filhos que o SENHOR me deu. Somos sinais e avisos em Israel, da parte do SENHOR dos Exércitos, que mora no monte Sião.",
+   "texto": "Aqui estou eu, com os filhos que o SENHOR me deu. Somos sinais e presságios em Israel, da parte do SENHOR dos Exércitos, que mora no monte Sião.",
    "notas": [],
    "referencias": [
     "Hebreus 2:13"
@@ -1504,7 +1504,7 @@
   {
    "capitulo": 10,
    "versiculo": 2,
-   "texto": "para negar julgamento aos necessitados e roubar o direito dos pobres do meu povo, para fazer das viúvas o seu despojo e saquear os órfãos!",
+   "texto": "para negar julgamento aos pobres e roubar o direito dos aflitos do meu povo, para fazer das viúvas o seu despojo e saquear os órfãos!",
    "notas": [],
    "referencias": []
   },
@@ -1541,7 +1541,7 @@
   {
    "capitulo": 10,
    "versiculo": 7,
-   "texto": "Mas a Assíria não pensa assim, o seu coração não planeja assim. O que ela tem no coração é destruir e eliminar nações, e não poucas.",
+   "texto": "Mas a Assíria não pensa assim, o seu coração não planeja assim. O que ela tem no coração é exterminar e eliminar nações, e não poucas.",
    "notas": [],
    "referencias": []
   },
@@ -1785,7 +1785,7 @@
   {
    "capitulo": 11,
    "versiculo": 4,
-   "texto": "Julgará com justiça os necessitados e decidirá com retidão pelos humildes da terra. Ferirá a terra com a vara da sua boca e, com o sopro dos seus lábios, matará o ímpio.",
+   "texto": "Julgará com justiça os pobres e decidirá com retidão pelos humildes da terra. Ferirá a terra com a vara da sua boca e, com o sopro dos seus lábios, matará o ímpio.",
    "notas": [],
    "referencias": [
     "2 Tessalonicenses 2:8"
@@ -1898,7 +1898,7 @@
   {
    "capitulo": 12,
    "versiculo": 2,
-   "texto": "Deus é a minha salvação; confiarei e não terei pavor, pois o SENHOR, o SENHOR, é a minha força e o meu cântico; ele se tornou a minha salvação”.",
+   "texto": "Deus é a minha salvação; confiarei e não terei pavor, pois o SENHOR, o SENHOR, é a minha força e o meu canto; ele foi a minha salvação”.",
    "notas": [],
    "referencias": [
     "Êxodo 15:2; Salmo 118:14"
@@ -1997,7 +1997,7 @@
   {
    "capitulo": 13,
    "versiculo": 9,
-   "texto": "Vejam: o dia do SENHOR vem, cruel, com fúria e ardor de ira, para deixar a terra arrasada e eliminar dela os pecadores.",
+   "texto": "Vejam: o dia do SENHOR vem, cruel, com fúria e ardor de ira, para deixar a terra arrasada e exterminar dela os pecadores.",
    "notas": [],
    "referencias": []
   },
@@ -2106,7 +2106,7 @@
   {
    "capitulo": 14,
    "versiculo": 2,
-   "texto": "Povos irão buscar os israelitas e os levarão ao lugar deles, e a casa de Israel receberá esses povos por herança, como servos e servas, na terra do SENHOR. Os israelitas farão cativos aqueles que os fizeram cativos e dominarão os seus opressores.",
+   "texto": "Povos irão buscar os israelitas e os levarão ao lugar deles, e a casa de Israel receberá esses povos por herança, como servos e criadas, na terra do SENHOR. Os israelitas farão cativos aqueles que os fizeram cativos e dominarão os seus opressores.",
    "notas": [],
    "referencias": []
   },
@@ -2263,7 +2263,7 @@
   {
    "capitulo": 14,
    "versiculo": 23,
-   "texto": "“Farei dela propriedade de ouriços e pântano; eu a varrerei com a vassoura da destruição”, declara o SENHOR dos Exércitos.",
+   "texto": "“Farei dela propriedade de ouriços e pântano; eu a varrerei com a vassoura do extermínio”, declara o SENHOR dos Exércitos.",
    "notas": [
     "Ou: corujas"
    ],
@@ -2316,7 +2316,7 @@
   {
    "capitulo": 14,
    "versiculo": 30,
-   "texto": "Os mais pobres dos necessitados terão pasto, e os carentes repousarão seguros; mas a sua raiz, Filístia, eu a farei morrer de fome, e a fome matará o resto do seu povo.",
+   "texto": "Os mais pobres dos pobres terão pasto, e os necessitados repousarão seguros; mas a sua raiz, Filístia, eu a farei morrer de fome, e a fome matará o resto do seu povo.",
    "notas": [
     "Hebr.: Os primogênitos dos necessitados."
    ],
@@ -2399,7 +2399,7 @@
   {
    "capitulo": 15,
    "versiculo": 9,
-   "texto": "Pois as águas de Dimom estão cheias de sangue; e ainda trarei mais sobre Dimom: um leão para os que escaparem de Moabe e para o resto que ficar na terra.",
+   "texto": "Porque as águas de Dimom estão cheias de sangue; e ainda trarei mais sobre Dimom: um leão para os que escaparem de Moabe e para o resto que ficar na terra.",
    "notas": [
     "Em hebraico, Dimom lembra dam, “sangue”."
    ],
@@ -2579,7 +2579,7 @@
   {
    "capitulo": 17,
    "versiculo": 10,
-   "texto": "Pois você se esqueceu do Deus da sua salvação e não se lembrou da rocha que é o seu refúgio. Por isso, você planta jardins agradáveis e semeia mudas de um deus estranho.",
+   "texto": "Pois você se esqueceu do Deus da sua salvação e não se lembrou da rocha que é a sua defesa. Por isso, você planta jardins agradáveis e semeia mudas de um deus estranho.",
    "notas": [
     "Fala a Israel.",
     "Ou: mudas estrangeiras"
@@ -2649,7 +2649,7 @@
   {
    "capitulo": 18,
    "versiculo": 5,
-   "texto": "Pois, antes da colheita, quando a flor acaba e se torna uva que vai amadurecendo, ele cortará os brotos com podadeiras, arrancará os ramos e os levará embora.",
+   "texto": "Porque, antes da colheita, quando a flor acaba e se torna uva que vai amadurecendo, ele cortará os brotos com podadeiras, arrancará os ramos e os levará embora.",
    "notas": [],
    "referencias": []
   },
@@ -2748,7 +2748,7 @@
   {
    "capitulo": 19,
    "versiculo": 11,
-   "texto": "Os príncipes de Zoã não passam de tolos; os mais sábios conselheiros do faraó dão um conselho estúpido. Como vocês podem dizer ao faraó: “Sou filho de sábios, filho de reis antigos”?",
+   "texto": "Os príncipes de Zoã não passam de insensatos; os mais sábios conselheiros do faraó dão um conselho estúpido. Como vocês podem dizer ao faraó: “Sou filho de sábios, filho de reis antigos”?",
    "notas": [],
    "referencias": []
   },
@@ -2764,7 +2764,7 @@
   {
    "capitulo": 19,
    "versiculo": 13,
-   "texto": "Os príncipes de Zoã agem como tolos, os príncipes de Mênfis se iludem; os chefes das tribos desencaminham o Egito.",
+   "texto": "Os príncipes de Zoã agem como insensatos, os príncipes de Mênfis se iludem; os chefes das tribos desencaminham o Egito.",
    "notas": [],
    "referencias": []
   },
@@ -3021,7 +3021,7 @@
   {
    "capitulo": 21,
    "versiculo": 15,
-   "texto": "Pois eles fogem das espadas, da espada desembainhada, do arco armado e do peso da guerra.",
+   "texto": "Porque eles fogem das espadas, da espada desembainhada, do arco armado e do peso da guerra.",
    "notas": [],
    "referencias": []
   },
@@ -3532,7 +3532,7 @@
   {
    "capitulo": 25,
    "versiculo": 1,
-   "texto": "SENHOR, tu és o meu Deus; eu te exaltarei, agradecerei ao teu nome, pois fizeste maravilhas, planos de tempos distantes, com fidelidade firme.",
+   "texto": "SENHOR, tu és o meu Deus; eu te exaltarei, agradecerei ao teu nome, porque fizeste maravilhas, planos de tempos distantes, com fidelidade firme.",
    "notas": [],
    "referencias": []
   },
@@ -3553,7 +3553,7 @@
   {
    "capitulo": 25,
    "versiculo": 4,
-   "texto": "Pois tu foste refúgio para o necessitado, refúgio para o carente na sua aflição, abrigo contra a tempestade, sombra contra o calor. Pois o sopro dos tiranos é como tempestade contra o muro,",
+   "texto": "Pois tu foste defesa para o pobre, defesa para o necessitado na sua aflição, refúgio contra a tempestade, sombra contra o calor. Porque o sopro dos tiranos é como tempestade contra o muro,",
    "notas": [],
    "referencias": []
   },
@@ -3656,7 +3656,7 @@
   {
    "capitulo": 26,
    "versiculo": 6,
-   "texto": "Os pés a pisoteiam: os pés do pobre, os passos dos necessitados”.",
+   "texto": "Os pés a pisoteiam: os pés do aflito, os passos dos pobres”.",
    "notas": [],
    "referencias": []
   },
@@ -3951,7 +3951,7 @@
   {
    "capitulo": 28,
    "versiculo": 11,
-   "texto": "Pois é com lábios gaguejantes e em outra língua que Deus falará a este povo.",
+   "texto": "Sim, é com lábios gaguejantes e em outra língua que Deus falará a este povo.",
    "notas": [],
    "referencias": [
     "1 Coríntios 14:21"
@@ -4027,7 +4027,7 @@
   {
    "capitulo": 28,
    "versiculo": 21,
-   "texto": "Pois o SENHOR se levantará como no monte Perazim, vai se agitar como no vale de Gibeão, para fazer a sua obra, a sua estranha obra, para cumprir a sua tarefa, a sua tarefa incomum.",
+   "texto": "Porque o SENHOR se levantará como no monte Perazim, vai se agitar como no vale de Gibeão, para fazer a sua obra, a sua estranha obra, para cumprir a sua tarefa, a sua tarefa incomum.",
    "notas": [
     "Lugares de antigas vitórias de Deus a favor de Israel; agora ele luta contra o seu próprio povo."
    ],
@@ -4236,7 +4236,7 @@
   {
    "capitulo": 29,
    "versiculo": 19,
-   "texto": "Os humildes terão mais e mais alegria no SENHOR, e os carentes exultarão no Santo de Israel.",
+   "texto": "Os humildes terão mais e mais alegria no SENHOR, e os necessitados exultarão no Santo de Israel.",
    "notas": [],
    "referencias": []
   },
@@ -4583,7 +4583,7 @@
   {
    "capitulo": 31,
    "versiculo": 9,
-   "texto": "A sua rocha desaparecerá de terror, e os seus chefes se apavorarão diante da bandeira”, declara o SENHOR, que tem o seu fogo em Sião e a sua fornalha em Jerusalém.",
+   "texto": "O seu rochedo desaparecerá de terror, e os seus chefes se apavorarão diante da bandeira”, declara o SENHOR, que tem o seu fogo em Sião e a sua fornalha em Jerusalém.",
    "notas": [
     "Talvez o rei ou o deus da Assíria."
    ],
@@ -4599,7 +4599,7 @@
   {
    "capitulo": 32,
    "versiculo": 2,
-   "texto": "Cada um será como abrigo contra o vento e esconderijo contra o temporal, como ribeiros em terra seca, como a sombra de uma grande rocha em terra cansada.",
+   "texto": "Cada um será como abrigo contra o vento e esconderijo contra o temporal, como ribeiros em terra seca, como a sombra de um grande rochedo em terra cansada.",
    "notas": [],
    "referencias": []
   },
@@ -4634,7 +4634,7 @@
   {
    "capitulo": 32,
    "versiculo": 7,
-   "texto": "As armas do trapaceiro são más: ele planeja tramas para arruinar os pobres com palavras falsas, mesmo quando o carente defende o seu direito.",
+   "texto": "As armas do trapaceiro são más: ele planeja tramas para arruinar os pobres com palavras falsas, mesmo quando o necessitado defende o seu direito.",
    "notas": [],
    "referencias": []
   },
@@ -4849,7 +4849,7 @@
   {
    "capitulo": 33,
    "versiculo": 16,
-   "texto": "esse morará nas alturas; fortalezas de rocha serão o seu abrigo. O seu pão lhe será dado, a sua água não faltará.",
+   "texto": "esse morará nas alturas; fortalezas nos rochedos serão o seu alto abrigo. O seu pão lhe será dado, a sua água não faltará.",
    "notas": [],
    "referencias": []
   },
@@ -5763,7 +5763,7 @@
   {
    "capitulo": 39,
    "versiculo": 6,
-   "texto": "‘Vêm dias em que tudo o que há na sua casa, e tudo o que os seus pais acumularam até hoje, será levado para a Babilônia. Não sobrará nada’, diz o SENHOR.",
+   "texto": "‘Vêm dias em que tudo o que há na sua casa, e tudo o que os seus antepassados acumularam até hoje, será levado para a Babilônia. Não sobrará nada’, diz o SENHOR.",
    "notas": [],
    "referencias": []
   },
@@ -6143,7 +6143,7 @@
   {
    "capitulo": 41,
    "versiculo": 17,
-   "texto": "Os pobres e os carentes procuram água, e não há; a língua deles está seca de sede. Eu, o SENHOR, lhes responderei; eu, o Deus de Israel, não os abandonarei.",
+   "texto": "Os pobres e os necessitados procuram água, e não há; a língua deles está seca de sede. Eu, o SENHOR, lhes responderei; eu, o Deus de Israel, não os abandonarei.",
    "notas": [],
    "referencias": []
   },
@@ -7360,7 +7360,7 @@
   {
    "capitulo": 48,
    "versiculo": 19,
-   "texto": "A sua descendência seria como a areia, e os filhos saídos de você, como os grãos dela. O nome dessa descendência não seria eliminado nem destruído diante de mim”.",
+   "texto": "A sua descendência seria como a areia, e os filhos saídos de você, como os grãos dela. O nome dessa descendência não seria eliminado nem exterminado diante de mim”.",
    "notas": [],
    "referencias": []
   },
@@ -7762,7 +7762,7 @@
   {
    "capitulo": 51,
    "versiculo": 13,
-   "texto": "Você se esqueceu do SENHOR, que fez você, que estendeu os céus e fundou a terra. Sem parar, o dia todo, você treme de pavor da fúria do opressor, quando ele se prepara para destruir. Mas onde está a fúria do opressor?",
+   "texto": "Você se esqueceu do SENHOR, que fez você, que estendeu os céus e fundou a terra. Sem parar, o dia todo, você treme de pavor do furor do opressor, quando ele se prepara para destruir. Mas onde está o furor do opressor?",
    "notas": [],
    "referencias": []
   },
@@ -9383,7 +9383,7 @@
   {
    "capitulo": 64,
    "versiculo": 11,
-   "texto": "A nossa casa santa e esplêndida, onde os nossos pais te louvavam, foi consumida pelo fogo, e tudo o que tínhamos de precioso virou ruína.",
+   "texto": "A nossa casa santa e esplêndida, onde os nossos antepassados te louvavam, foi consumida pelo fogo, e tudo o que tínhamos de precioso virou ruína.",
    "notas": [],
    "referencias": []
   },
@@ -9445,7 +9445,7 @@
   {
    "capitulo": 65,
    "versiculo": 7,
-   "texto": "pelas culpas de vocês e, junto com elas, pelas culpas dos seus pais”, diz o SENHOR. “Porque queimaram incenso nos montes e me insultaram nas colinas, primeiro medirei no colo deles o pagamento pelo que fizeram.”",
+   "texto": "pelas culpas de vocês e, junto com elas, pelas culpas dos seus antepassados”, diz o SENHOR. “Porque queimaram incenso nos montes e me insultaram nas colinas, primeiro medirei no colo deles o pagamento pelo que fizeram.”",
    "notas": [
     "O hebraico passa de “eles” para “vocês” e logo volta a “eles”."
    ],
@@ -9606,7 +9606,7 @@
   {
    "capitulo": 66,
    "versiculo": 3,
-   "texto": "Quem mata um boi é como quem mata um homem; quem sacrifica um cordeiro, como quem quebra o pescoço de um cão; quem apresenta oferta de cereal, como quem oferece sangue de porco; quem queima incenso, como quem abençoa um ídolo. Eles também escolheram os seus próprios caminhos e têm prazer nas suas coisas detestáveis.",
+   "texto": "Quem mata um boi é como quem mata um homem; quem sacrifica um cordeiro, como quem quebra o pescoço de um cão; quem apresenta oferta de cereal, como quem oferece sangue de porco; quem queima incenso, como quem abençoa um ídolo. Eles também escolheram os seus próprios caminhos e têm prazer nas suas abominações.",
    "notas": [
     "O hebraico só põe os dois atos lado a lado: “Quem mata um boi, quem fere um homem”. Talvez as mesmas pessoas façam as duas coisas."
    ],
