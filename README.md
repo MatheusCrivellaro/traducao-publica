@@ -10,7 +10,7 @@ O nome diz o principal: o texto é público. É de todos e não tem dono.
 
 ### Antigo Testamento
 
-Em andamento: 30 de 39 livros.
+Em andamento: 31 de 39 livros.
 
 | Livro | Versão | Capítulos | Decisões |
 |---|---|---|---|
@@ -43,6 +43,7 @@ Em andamento: 30 de 39 livros.
 | **Amós** | 0.1 | [1](texto/amos/01.md) · [2](texto/amos/02.md) · [3](texto/amos/03.md) · [4](texto/amos/04.md) · [5](texto/amos/05.md) · [6](texto/amos/06.md) · [7](texto/amos/07.md) · [8](texto/amos/08.md) · [9](texto/amos/09.md) | [decisões](docs/amos/decisoes.md) |
 | **Obadias** | 0.1 | [1](texto/obadias/01.md) | [decisões](docs/obadias/decisoes.md) |
 | **Jonas** | 0.3 | [1](texto/jonas/01.md) · [2](texto/jonas/02.md) · [3](texto/jonas/03.md) · [4](texto/jonas/04.md) | [decisões](docs/jonas/decisoes.md) |
+| **Miqueias** | 0.1 | [1](texto/miqueias/01.md) · [2](texto/miqueias/02.md) · [3](texto/miqueias/03.md) · [4](texto/miqueias/04.md) · [5](texto/miqueias/05.md) · [6](texto/miqueias/06.md) · [7](texto/miqueias/07.md) | [decisões](docs/miqueias/decisoes.md) |
 | **Sofonias** | 0.1 | [1](texto/sofonias/01.md) · [2](texto/sofonias/02.md) · [3](texto/sofonias/03.md) | [decisões](docs/sofonias/decisoes.md) |
 
 ### Novo Testamento

@@ -1,0 +1,831 @@
+{
+ "traducao": "Tradução Pública",
+ "versao": "0.1",
+ "licenca": "CC0 1.0",
+ "idioma": "pt-BR",
+ "livro": "Miqueias",
+ "titulo": "Miqueias",
+ "versiculos": [
+  {
+   "capitulo": 1,
+   "versiculo": 1,
+   "texto": "A palavra do SENHOR que veio a Miqueias, de Moresete, nos dias de Jotão, Acaz e Ezequias, reis de Judá, e que ele recebeu em visão sobre Samaria e Jerusalém.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 2,
+   "texto": "Ouçam, todos os povos! Escute, terra, com tudo o que há em você! Que o Soberano SENHOR seja testemunha contra vocês, o Senhor, desde o seu santo templo.",
+   "notas": [],
+   "referencias": [
+    "1 Reis 22:28"
+   ]
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 3,
+   "texto": "Pois vejam: o SENHOR está saindo do seu lugar; ele descerá e pisará sobre as alturas da terra.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 4,
+   "texto": "Os montes derreterão debaixo dele, e os vales se racharão, como cera diante do fogo, como água despejada encosta abaixo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 5,
+   "texto": "Tudo isso pela rebeldia de Jacó, pelos pecados da casa de Israel. Qual é a rebeldia de Jacó? Não é Samaria? E quais são os lugares altos de Judá? Não é Jerusalém?",
+   "notas": [
+    "Locais de culto condenados pelos profetas."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 6,
+   "texto": "Farei de Samaria um montão de ruínas no campo, um lugar para plantar vinhas. Rolarei as suas pedras para o vale e deixarei à mostra os seus alicerces.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 7,
+   "texto": "Todas as suas imagens esculpidas serão despedaçadas, todos os seus pagamentos de prostituta serão queimados no fogo, e arrasarei todos os seus ídolos. Porque foi com pagamento de prostituta que ela os juntou, e pagamento de prostituta voltarão a ser.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 8,
+   "texto": "Por isso vou lamentar e gritar de dor, vou andar descalço e nu; farei um lamento como o dos chacais, um pranto como o dos avestruzes.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 9,
+   "texto": "Porque as feridas de Samaria não têm cura: chegaram até Judá, alcançaram a porta do meu povo, até Jerusalém.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 10,
+   "texto": "Não contem isso em Gate, não chorem de modo algum; em Bete-Leafra, role no pó.",
+   "notas": [
+    "Nos versículos 10 a 15, o profeta joga com o som dos nomes: Gate lembra o verbo “contar”; Leafra, “pó”; Zaanã, “sair”; Marote, “amargo”; Laquis, “cavalos”; Aczibe, “engano”; Maressa, “conquistador”."
+   ],
+   "referencias": [
+    "2 Samuel 1:20"
+   ]
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 11,
+   "texto": "Vão embora, moradores de Safir, nus e envergonhados. Os moradores de Zaanã não saíram. Bete-Ezel está em lamento; tira de vocês o seu apoio.",
+   "notas": [
+    "Hebraico incerto nesta última frase."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 12,
+   "texto": "Os moradores de Marote se contorcem, à espera do bem, porque da parte do SENHOR desceu o mal até a porta de Jerusalém.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 13,
+   "texto": "Atrelem o carro aos cavalos, moradores de Laquis! Laquis foi o começo do pecado para a filha de Sião, porque em você, Laquis, foram achadas as rebeldias de Israel.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 14,
+   "texto": "Por isso você dará um presente de despedida a Moresete-Gate. As casas de Aczibe serão um engano para os reis de Israel.",
+   "notas": [
+    "Em hebraico, uma só pessoa, no feminino: a filha de Sião ou a cidade de Laquis."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 15,
+   "texto": "Ainda trarei o conquistador contra vocês, moradores de Maressa. Até Adulão chegará a glória de Israel.",
+   "notas": [
+    "Perto dali Davi se escondeu quando fugia (1 Samuel 22:1)."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 16,
+   "texto": "Raspe a cabeça, corte o cabelo, pelos filhos que eram o seu prazer; alargue a sua calva como a do abutre, porque eles foram levados de você para o exílio.",
+   "notas": [
+    "Sinal de luto. O profeta fala a uma cidade como a uma mãe."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 1,
+   "texto": "Ai dos que planejam a maldade e tramam o mal nas suas camas! À luz da manhã, eles o praticam, porque têm o poder nas mãos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 2,
+   "texto": "Cobiçam campos e os roubam, cobiçam casas e as tomam; oprimem o homem e a sua casa, a pessoa e a sua herança.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 3,
+   "texto": "Por isso, assim diz o SENHOR: “Vejam: contra este clã eu planejo um mal do qual vocês não livrarão o pescoço; não andarão de cabeça erguida, porque será um tempo mau.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 4,
+   "texto": "Naquele dia, farão de vocês um provérbio e cantarão uma triste lamentação: ‘Fomos totalmente devastados! Ele passa a outros a porção do meu povo. Como a tira de mim! Reparte os nossos campos com infiéis!’”",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 5,
+   "texto": "Por isso, você não terá ninguém que estenda a corda de medir sobre um lote na assembleia do SENHOR.",
+   "notas": [
+    "Para receber a sua parte quando a terra for repartida por sorteio."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 6,
+   "texto": "“Não preguem!”, pregam eles. Se não pregarem essas coisas, a vergonha não se afastará.",
+   "notas": [
+    "Hebraico incerto. Ou: “Não se pregue sobre essas coisas! A vergonha não nos alcançará.”"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 7,
+   "texto": "Isso é coisa que se diga, casa de Jacó? O SENHOR perdeu a paciência? São estes os feitos dele? As minhas palavras não fazem bem a quem anda com retidão?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 8,
+   "texto": "Mas ontem mesmo o meu povo se levantou como inimigo. Vocês arrancam o manto, por cima da túnica, dos que passam confiantes, dos que voltam da guerra.",
+   "notas": [
+    "Hebraico incerto nas palavras sobre o manto e a túnica."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 9,
+   "texto": "Expulsam as mulheres do meu povo da casa que era o prazer delas; dos filhos pequenos delas tiram para sempre a honra que eu lhes dei.",
+   "notas": [
+    "Hebr.: a minha majestade."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 10,
+   "texto": "Levantem-se e vão embora, porque este não é o lugar de descanso! É por causa da impureza, que traz destruição, uma destruição terrível.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 11,
+   "texto": "Se um homem que anda atrás de vento e falsidade mentisse: “Vou pregar a você sobre vinho e bebida forte”, esse seria o pregador deste povo!",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 12,
+   "texto": "Com certeza reunirei você inteiro, Jacó; com certeza juntarei o resto de Israel. Vou pô-los juntos, como ovelhas no curral, como um rebanho no meio do seu pasto, no barulho de tanta gente.",
+   "notas": [
+    "Ou: como as ovelhas de Bozra"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 13,
+   "texto": "Aquele que abre a brecha subirá à frente deles; eles abrirão a brecha e passarão, sairão pela porta. O rei deles passará adiante deles, e o SENHOR irá na dianteira.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 1,
+   "texto": "E eu disse: “Ouçam, líderes de Jacó, chefes da casa de Israel! Não cabe a vocês conhecer a justiça?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 2,
+   "texto": "Vocês odeiam o bem e amam o mal, arrancam do povo a pele e dos seus ossos arrancam a carne.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 3,
+   "texto": "São eles que comem a carne do meu povo, lhe esfolam a pele, quebram os seus ossos e os cortam em pedaços, como para a panela, como carne dentro do caldeirão.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 4,
+   "texto": "Então clamarão ao SENHOR, mas ele não lhes responderá. Naquele tempo, esconderá deles o rosto, conforme o mal que fizeram”.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 5,
+   "texto": "Assim diz o SENHOR contra os profetas: “Eles fazem o meu povo se desviar. Quando os seus dentes têm o que morder, proclamam: ‘Paz!’; mas, contra quem não lhes põe nada na boca, declaram guerra santa.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 6,
+   "texto": "Por isso, para vocês haverá noite sem visão, haverá escuridão sem adivinhação. O sol se porá sobre os profetas, e o dia escurecerá sobre eles.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 7,
+   "texto": "Os que têm visões ficarão envergonhados, e os adivinhos, confundidos; todos eles cobrirão a boca, porque não há resposta de Deus”.",
+   "notas": [
+    "Hebr.: o bigode. Gesto de vergonha e de luto."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 8,
+   "texto": "Mas eu estou cheio de força, do Espírito do SENHOR, de justiça e de coragem, para declarar a Jacó a sua rebeldia e a Israel o seu pecado.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 9,
+   "texto": "Ouçam isto, líderes da casa de Jacó, chefes da casa de Israel, vocês que detestam a justiça e entortam tudo o que é reto,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 10,
+   "texto": "que constroem Sião com sangue e Jerusalém com injustiça!",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 11,
+   "texto": "Os líderes da cidade julgam por suborno, os seus sacerdotes ensinam por salário, e os seus profetas adivinham por dinheiro. E se apoiam no SENHOR, dizendo: “Não está o SENHOR no meio de nós? Nenhum mal virá sobre nós”.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 12,
+   "texto": "Por isso, por causa de vocês, Sião será arada como um campo, Jerusalém virará um montão de ruínas, e o monte da casa, um lugar alto no meio do mato.",
+   "notas": [
+    "Isto é, o monte do templo, a casa do SENHOR de 4:1."
+   ],
+   "referencias": [
+    "Jeremias 26:18"
+   ]
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 1,
+   "texto": "Nos últimos dias, o monte da casa do SENHOR estará firme no alto dos montes e será erguido acima das colinas. Povos correrão para ele;",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 2,
+   "texto": "muitas nações irão e dirão: “Venham, vamos subir ao monte do SENHOR, à casa do Deus de Jacó, para que ele nos ensine os seus caminhos, e nós andemos nas suas veredas”. Porque de Sião sairá a instrução, e de Jerusalém, a palavra do SENHOR.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 3,
+   "texto": "Ele julgará entre muitos povos e decidirá as causas de nações poderosas, até as mais distantes. Das suas espadas, eles forjarão arados, e das suas lanças, foices de podar. Nação não erguerá espada contra nação, nem aprenderão mais a guerra.",
+   "notas": [],
+   "referencias": [
+    "Isaías 2:2-4"
+   ]
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 4,
+   "texto": "Cada um se sentará debaixo da sua videira e debaixo da sua figueira, sem que ninguém o assuste. Pois a boca do SENHOR dos Exércitos falou.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 5,
+   "texto": "Porque todos os povos andam, cada um em nome do seu deus, mas nós andaremos em nome do SENHOR, nosso Deus, para todo o sempre.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 6,
+   "texto": "“Naquele dia”, declara o SENHOR, “reunirei as ovelhas que mancam, juntarei as que foram expulsas e aquelas a quem fiz mal.",
+   "notas": [
+    "O hebraico usa o feminino, sem dizer ovelhas: a imagem é a de um rebanho, como em 2:12."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 7,
+   "texto": "Das que mancam farei um resto, e das que foram levadas para longe, uma nação poderosa”. O SENHOR reinará sobre eles no monte Sião, desde agora e para sempre.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 8,
+   "texto": "E você, torre do rebanho, colina da filha de Sião, a você virá, a você chegará o antigo domínio, o reino da filha de Jerusalém.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 9,
+   "texto": "Agora, por que você grita tanto? Não há rei em você? O seu conselheiro pereceu, para que a dor tome você como toma a mulher que dá à luz?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 10,
+   "texto": "Contorça-se e faça força, filha de Sião, como a mulher que dá à luz! Porque agora você sairá da cidade e morará no campo; irá até a Babilônia. Ali você será livrada, ali o SENHOR a resgatará da mão dos seus inimigos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 11,
+   "texto": "Agora se reuniram contra você muitas nações, que dizem: “Seja ela profanada! Que os nossos olhos contemplem Sião!”",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 12,
+   "texto": "Mas elas não conhecem os planos do SENHOR nem entendem o seu propósito, pois ele as juntou como feixes na eira.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 13,
+   "texto": "Levante-se e debulhe, filha de Sião! Porque eu farei de ferro o seu chifre e farei de bronze os seus cascos, e você esmigalhará muitos povos. Consagrará ao SENHOR o lucro deles, e a riqueza deles, ao Senhor de toda a terra.",
+   "notas": [
+    "Ou: Consagrarei. O verbo indica entrega total, sem volta, ao SENHOR."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 1,
+   "texto": "Agora reúna as suas tropas, filha de tropas! Puseram cerco contra nós. Com a vara batem no rosto do juiz de Israel.",
+   "notas": [
+    "No hebraico, este versículo é 4:14, e os seguintes do capítulo 5 têm um número a menos.",
+    "Ou: Agora faça cortes no corpo, sinal de luto."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 2,
+   "texto": "E você, Belém Efrata, pequena para estar entre os clãs de Judá, de você me sairá aquele que governará em Israel. As suas origens são de outrora, dos tempos antigos.",
+   "notas": [],
+   "referencias": [
+    "Mateus 2:6"
+   ]
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 3,
+   "texto": "Por isso Deus os entregará até o tempo em que der à luz aquela que está em parto; e os irmãos dele que restarem voltarão para junto dos israelitas.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 4,
+   "texto": "Ele ficará de pé e será pastor com a força do SENHOR, com a majestade do nome do SENHOR, seu Deus. E eles terão morada segura, porque então ele será grande até os confins da terra.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 5,
+   "texto": "E ele será a paz. Quando a Assíria entrar na nossa terra e pisar nos nossos palácios, levantaremos contra ela sete pastores, oito líderes de homens.",
+   "notas": [
+    "Sete e oito: modo poético de dizer que haverá líderes de sobra."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 6,
+   "texto": "Eles pastorearão a terra da Assíria com a espada, a terra de Ninrode, dentro das suas portas. Ele nos livrará da Assíria quando ela entrar na nossa terra e pisar no nosso território.",
+   "notas": [
+    "Outro nome para a mesma região (Gênesis 10:8-12).",
+    "Ou: com a espada desembainhada"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 7,
+   "texto": "O resto de Jacó estará no meio de muitos povos, como orvalho da parte do SENHOR, como chuvas sobre a relva, que não espera por homem algum nem aguarda os seres humanos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 8,
+   "texto": "O resto de Jacó estará entre as nações, no meio de muitos povos, como leão entre os animais da floresta, como leão novo entre rebanhos de ovelhas: quando passa, pisoteia e despedaça, e ninguém pode livrar.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 9,
+   "texto": "Que a sua mão se erga contra os seus adversários, e todos os seus inimigos sejam eliminados!",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 10,
+   "texto": "“Naquele dia”, declara o SENHOR, “eliminarei do meio de você os seus cavalos e destruirei os seus carros de guerra.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 11,
+   "texto": "Eliminarei as cidades da sua terra e derrubarei todas as suas fortalezas.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 12,
+   "texto": "Eliminarei as feitiçarias das suas mãos, e você não terá adivinhos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 13,
+   "texto": "Eliminarei do meio de você as suas imagens esculpidas e as suas colunas sagradas, e você não se prostrará mais diante da obra das suas mãos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 14,
+   "texto": "Arrancarei do meio de você os seus postes sagrados e aniquilarei as suas cidades.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 15,
+   "texto": "Com ira e com furor, me vingarei das nações que não ouviram”.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 1,
+   "texto": "Ouçam o que o SENHOR diz: “Levante-se, defenda a sua causa diante dos montes, e que as colinas ouçam a sua voz!”",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 2,
+   "texto": "Ouçam, montes, a causa do SENHOR, e vocês, firmes alicerces da terra! Porque o SENHOR tem uma causa contra o seu povo, ele vai discutir com Israel:",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 3,
+   "texto": "“Meu povo, o que foi que eu lhe fiz? Em que cansei você? Responda-me!",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 4,
+   "texto": "Pois eu o tirei da terra do Egito e o libertei da casa da escravidão; enviei à sua frente Moisés, Arão e Miriã.",
+   "notas": [
+    "Em hebraico, tirei (hebr.: fiz subir) e cansei têm quase o mesmo som."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 5,
+   "texto": "Meu povo, lembre-se do que planejou Balaque, rei de Moabe, e do que lhe respondeu Balaão, filho de Beor; lembre-se do caminho de Sitim a Gilgal, para que reconheça os atos de justiça do SENHOR”.",
+   "notas": [
+    "A travessia do Jordão (Josué 3–4). Hebr.: apenas de Sitim a Gilgal."
+   ],
+   "referencias": [
+    "Números 22–24"
+   ]
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 6,
+   "texto": "Com que me apresentarei ao SENHOR e me curvarei diante do Deus das alturas? Devo me apresentar a ele com holocaustos, com bezerros de um ano?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 7,
+   "texto": "O SENHOR se agradará de milhares de carneiros, de dezenas de milhares de ribeiros de azeite? Devo dar o meu primogênito pela minha rebeldia, o fruto do meu corpo pelo meu pecado?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 8,
+   "texto": "Ele declarou a você, ser humano, o que é bom. E o que o SENHOR pede de você, senão praticar a justiça, amar a lealdade e andar humildemente com o seu Deus?",
+   "notas": [
+    "Hebr.: hesed, o amor leal de 7:18, 20."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 9,
+   "texto": "A voz do SENHOR clama à cidade, e quem é sábio reconhece o teu nome: “Escutem a vara e quem a designou!",
+   "notas": [
+    "Hebraico incerto no versículo todo. Algumas traduções antigas trazem teme o teu nome. Na linha seguinte, vara também pode ser tribo."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 10,
+   "texto": "Ainda há, na casa do ímpio, tesouros da impiedade e a maldita medida diminuída?",
+   "notas": [
+    "Hebr.: efa, medida de cerca de 22 litros, usada para cereais."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 11,
+   "texto": "Posso eu ter por inocente quem usa balança desonesta e bolsa de pesos falsos?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 12,
+   "texto": "Os ricos da cidade estão cheios de violência, os seus moradores falam mentira, e na boca deles a língua é engano.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 13,
+   "texto": "Também eu feri você com golpes que adoecem, devastando você por causa dos seus pecados.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 14,
+   "texto": "Você comerá, mas não se fartará; a fome ficará dentro de você. Guardará, mas nada salvará, e o que salvar entregarei à espada.",
+   "notas": [
+    "Hebraico incerto."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 15,
+   "texto": "Você semeará, mas não colherá; pisará azeitonas, mas não se ungirá com azeite; pisará uvas, mas não beberá vinho.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 16,
+   "texto": "Seguem-se os decretos de Onri e todas as práticas da casa de Acabe; vocês andam nos planos deles. Por isso farei de você um horror, e dos moradores da cidade, motivo de assobios; e vocês carregarão a vergonha do meu povo”.",
+   "notas": [
+    "Quem passava assobiava, em sinal de espanto e de zombaria."
+   ],
+   "referencias": [
+    "1 Reis 16:25-33"
+   ]
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 1,
+   "texto": "Ai de mim! Estou como quem chega depois da colheita das frutas de verão, depois da última cata das uvas: não há um cacho para comer, nem o figo novo que eu tanto desejo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 2,
+   "texto": "O fiel desapareceu da terra, não há ninguém reto entre os homens. Todos ficam de tocaia para derramar sangue; cada um caça o seu irmão com rede.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 3,
+   "texto": "As duas mãos servem para o mal, e o fazem bem: a autoridade exige, o juiz julga por pagamento, o poderoso fala do que deseja, e juntos eles tecem a trama.",
+   "notas": [
+    "Hebraico incerto em parte do versículo."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 4,
+   "texto": "O melhor deles é como um espinheiro, o mais reto, pior que uma cerca de espinhos. Chegou o dia que os vigias anunciaram a você, o dia do seu castigo; agora eles ficarão em confusão.",
+   "notas": [
+    "Os profetas. Hebr.: o dia dos seus vigias."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 5,
+   "texto": "Não acreditem no companheiro, não confiem no amigo; da mulher que dorme nos seus braços, guarde as portas da sua boca.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 6,
+   "texto": "Porque o filho despreza o pai, a filha se levanta contra a mãe, a nora, contra a sogra; os inimigos do homem são os da sua própria casa.",
+   "notas": [],
+   "referencias": [
+    "Mateus 10:35-36"
+   ]
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 7,
+   "texto": "Mas eu vigiarei, à espera do SENHOR, aguardarei o Deus que me salva; o meu Deus me ouvirá.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 8,
+   "texto": "Não se alegre à minha custa, minha inimiga! Se caí, eu me levanto; se estou sentada na escuridão, o SENHOR é a minha luz.",
+   "notas": [
+    "Quem fala é a cidade, Sião; a inimiga é a nação que a venceu."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 9,
+   "texto": "Suportarei a indignação do SENHOR, porque pequei contra ele, até que ele defenda a minha causa e faça valer o meu direito. Ele me fará sair para a luz, e eu verei a sua justiça.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 10,
+   "texto": "A minha inimiga verá, e a vergonha a cobrirá, ela que me dizia: “Onde está o SENHOR, o seu Deus?” Os meus olhos a contemplarão; agora ela será pisoteada como o barro das ruas.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 11,
+   "texto": "Vem o dia de construir os seus muros! Naquele dia, a fronteira irá para longe.",
+   "notas": [
+    "Agora a palavra é dirigida à cidade."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 12,
+   "texto": "Naquele dia, virão a você desde a Assíria e as cidades do Egito, do Egito até o Rio, de mar a mar e de monte a monte.",
+   "notas": [
+    "O Eufrates."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 13,
+   "texto": "Mas a terra ficará arrasada por causa dos seus moradores, como fruto dos feitos deles.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 14,
+   "texto": "Pastoreia o teu povo com o teu cajado, o rebanho da tua herança, que mora sozinho na floresta, no meio de campos férteis. Que eles pastem em Basã e em Gileade, como nos tempos antigos.",
+   "notas": [
+    "Ou: no meio do Carmelo"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 15,
+   "texto": "“Como nos dias em que você saiu da terra do Egito, eu lhe mostrarei maravilhas.”",
+   "notas": [
+    "Resposta de Deus à oração. Hebr.: mostrarei a ele, isto é, ao povo."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 16,
+   "texto": "As nações verão e se envergonharão de toda a sua força; porão a mão na boca, e os seus ouvidos ficarão surdos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 17,
+   "texto": "Lamberão o pó como a cobra, como os que se arrastam pela terra. Sairão tremendo das suas fortalezas; virão apavoradas ao SENHOR, nosso Deus, e terão medo de ti.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 18,
+   "texto": "Quem é Deus como tu, que perdoa a culpa e passa por cima da rebeldia do resto da sua herança? Ele não guarda para sempre a sua ira, porque tem prazer no amor leal.",
+   "notas": [
+    "O nome Miqueias quer dizer “Quem é como o SENHOR?”."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 19,
+   "texto": "Ele voltará a ter compaixão de nós, subjugará as nossas culpas. Tu lançarás nas profundezas do mar todos os pecados deles.",
+   "notas": [
+    "Do resto do povo (versículo 18). Algumas traduções antigas trazem os nossos pecados."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 20,
+   "texto": "Mostrarás a Jacó fidelidade, a Abraão, amor leal, como juraste aos nossos antepassados desde os dias de outrora.",
+   "notas": [],
+   "referencias": []
+  }
+ ]
+}

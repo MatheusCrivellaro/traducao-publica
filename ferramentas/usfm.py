@@ -98,7 +98,7 @@ joel 29-JOL Joel Joel 0.1
 amos 30-AMO Amós Amos 0.1
 obadias 31-OBA Obadias Obad 0.1
 jonas 32-JON Jonas Jonah 0.3
-miqueias 33-MIC Miqueias Mic -
+miqueias 33-MIC Miqueias Mic 0.1
 naum 34-NAM Naum Nah -
 habacuque 35-HAB Habacuque Hab -
 sofonias 36-ZEP Sofonias Zeph 0.1
