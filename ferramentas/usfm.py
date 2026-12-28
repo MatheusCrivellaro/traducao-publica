@@ -89,7 +89,7 @@ proverbios 20-PRO Provérbios Prov 0.2
 eclesiastes 21-ECC Eclesiastes Eccl 0.5
 cantico 22-SNG Cântico_dos_Cânticos Song 0.2
 isaias 23-ISA Isaías Isa 0.6
-jeremias 24-JER Jeremias Jer 0.1
+jeremias 24-JER Jeremias Jer 0.2
 lamentacoes 25-LAM Lamentações Lam 0.2
 ezequiel 26-EZK Ezequiel Ezek 0.2
 daniel 27-DAN Daniel Dan 0.3
