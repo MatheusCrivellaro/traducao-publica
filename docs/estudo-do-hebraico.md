@@ -113,3 +113,4 @@ O método foi testado em livros de estilos e épocas diferentes. Jonas, Isaías 
 | **2 Reis** | Ano de reinado: ordinal até dez, cardinal daí em diante. "Servo do senhor", dito a uma pessoa, soa como "servo do SENHOR": usar "seu servo". "Eis" que marca surpresa vira "de repente" ou "ali" |
 | **Ester** | Linguagem de decreto repete de propósito: a lista de verbos não é resumida. Palavra estrangeira que o próprio texto explica (*pur*) fica como está |
 | **Esdras** | Aramaico e hebraico no mesmo estilo. Em oração dita com "tu", "seu/sua" pode parecer "de Deus": usar "deles", "dela" |
+| **2 Crônicas** | Livro paralelo: igual onde o hebraico é igual, diferente onde ele muda. A forma escrita pode ser preferida à da margem, com nota |
