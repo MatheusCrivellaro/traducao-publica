@@ -1,6 +1,6 @@
 {
  "traducao": "Tradução Pública",
- "versao": "0.1",
+ "versao": "0.2",
  "licenca": "CC0 1.0",
  "idioma": "pt-BR",
  "livro": "Daniel",
@@ -253,7 +253,7 @@
   {
    "capitulo": 2,
    "versiculo": 13,
-   "texto": "O decreto saiu: os sábios seriam mortos. E procuraram Daniel e os seus companheiros para matá-los também.",
+   "texto": "O decreto saiu: os sábios seriam mortos. E procuraram Daniel e os seus companheiros para matá-los.",
    "notas": [],
    "referencias": []
   },
@@ -302,7 +302,7 @@
   {
    "capitulo": 2,
    "versiculo": 20,
-   "texto": "Ele disse: “Bendito seja o nome de Deus para todo o sempre, porque dele são a sabedoria e o poder.",
+   "texto": "Ele disse: “Bendito seja o nome de Deus de eternidade a eternidade, porque dele são a sabedoria e o poder.",
    "notas": [],
    "referencias": []
   },
@@ -323,7 +323,7 @@
   {
    "capitulo": 2,
    "versiculo": 23,
-   "texto": "A ti, Deus dos meus pais, eu agradeço e louvo, porque me deste sabedoria e poder, e agora me fizeste saber o que te pedimos: tu nos fizeste saber o que o rei pediu”.",
+   "texto": "A ti, ó Deus dos meus antepassados, eu agradeço e louvo, porque me deste sabedoria e poder, e agora me fizeste saber o que te pedimos: tu nos fizeste saber o que o rei pediu”.",
    "notas": [],
    "referencias": []
   },
@@ -1326,7 +1326,7 @@
   {
    "capitulo": 6,
    "versiculo": 13,
-   "texto": "Então disseram ao rei: “Daniel, um dos exilados de Judá, não dá importância ao senhor, ó rei, nem da proibição que o senhor assinou. Três vezes por dia, ele faz o seu pedido”.",
+   "texto": "Então disseram ao rei: “Daniel, um dos exilados de Judá, não dá importância ao senhor, ó rei, nem à proibição que o senhor assinou. Três vezes por dia, ele faz o seu pedido”.",
    "notas": [],
    "referencias": []
   },
@@ -1709,7 +1709,7 @@
   {
    "capitulo": 8,
    "versiculo": 6,
-   "texto": "Ele veio até o carneiro de dois chifres que eu tinha visto de pé diante do canal e correu contra ele com toda a fúria da sua força.",
+   "texto": "Ele veio até o carneiro de dois chifres que eu tinha visto de pé diante do canal e correu contra ele com todo o furor da sua força.",
    "notas": [],
    "referencias": []
   },
@@ -1892,7 +1892,7 @@
   {
    "capitulo": 9,
    "versiculo": 3,
-   "texto": "Voltei o rosto para Deus, o Senhor, para buscá-lo com orações e súplicas, com jejum, pano de saco e cinza.",
+   "texto": "Voltei o rosto para Deus, o Senhor, para procurá-lo com orações e súplicas, com jejum, pano de saco e cinza.",
    "notas": [
     "Tecido áspero, usado em sinal de luto ou arrependimento."
    ],
@@ -1952,7 +1952,7 @@
   {
    "capitulo": 9,
    "versiculo": 11,
-   "texto": "Todo Israel transgrediu a tua lei e se desviou, sem ouvir a tua voz. Por isso foram derramados sobre nós a maldição e o juramento escritos na lei de Moisés, servo de Deus, porque pecamos contra ele.",
+   "texto": "Todo o Israel transgrediu a tua lei e se desviou, sem ouvir a tua voz. E foram derramados sobre nós a maldição e o juramento escritos na lei de Moisés, servo de Deus, porque pecamos contra ele.",
    "notas": [],
    "referencias": [
     "Levítico 26:14-39; Deuteronômio 28:15-68"
@@ -1961,21 +1961,21 @@
   {
    "capitulo": 9,
    "versiculo": 12,
-   "texto": "Ele cumpriu as palavras que falou contra nós e contra os governantes que nos governavam, e trouxe sobre nós um grande mal. Debaixo de todo o céu nunca se fez nada igual ao que foi feito em Jerusalém.",
+   "texto": "Ele cumpriu as palavras que falou contra nós e contra os governantes que nos governavam, e trouxe sobre nós uma grande desgraça. Debaixo de todo o céu nunca se fez nada igual ao que foi feito em Jerusalém.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 13,
-   "texto": "Como está escrito na lei de Moisés, todo este mal veio sobre nós. Mas não buscamos o favor do SENHOR, nosso Deus: não deixamos a nossa maldade nem discernimos a tua verdade.",
+   "texto": "Como está escrito na lei de Moisés, toda esta desgraça veio sobre nós. Mas não buscamos o favor do SENHOR, nosso Deus: não deixamos a nossa maldade nem discernimos a tua verdade.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 14,
-   "texto": "O SENHOR ficou atento a este mal e o trouxe sobre nós, porque o SENHOR, nosso Deus, é justo em tudo o que faz. Mas nós não ouvimos a sua voz.",
+   "texto": "O SENHOR ficou atento a esta desgraça e a trouxe sobre nós, porque o SENHOR, nosso Deus, é justo em tudo o que faz. Mas nós não ouvimos a sua voz.",
    "notas": [],
    "referencias": []
   },
