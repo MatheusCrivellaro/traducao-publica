@@ -1,4 +1,4 @@
-\id AMO Tradução Pública, português do Brasil, versão 0.2, CC0 1.0
+\id AMO Tradução Pública, português do Brasil, versão 0.3, CC0 1.0
 \usfm 3.0
 \ide UTF-8
 \h Amós
@@ -103,9 +103,9 @@
 \q1 “Por três rebeldias de Judá,
 \q2 e por quatro, não voltarei atrás,
 \q1 porque rejeitaram a lei do SENHOR
-\q2 e não guardaram os seus decretos;
-\q1 e as mentiras\f + \fr 2.4 \ft Provavelmente os falsos deuses.\f* que os seus antepassados seguiram
-\q2 os fizeram se desviar.
+\q2 e não guardaram os seus decretos,
+\q1 desviados pelas mentiras\f + \fr 2.4 \ft Provavelmente os falsos deuses.\f*
+\q2 que os seus antepassados seguiram.
 \q1
 \v 5 Mandarei contra Judá um fogo
 \q2 que devorará os palácios de Jerusalém”.
@@ -147,7 +147,7 @@
 \q2 ‘Não profetizem!’
 \b
 \q1
-\v 13 Vejam: vou prensar vocês contra o chão,
+\v 13 Vejam, vou prensar vocês contra o chão,
 \q2 como faz uma carroça
 \q2 carregada de feixes.\f + \fr 2.13 \ft O sentido do verbo é incerto. Ou: \fqa vou gemer debaixo de vocês, como geme uma carroça carregada\ft .\f*
 \q1
@@ -176,14 +176,14 @@
 \v 3 Será que dois andam juntos
 \q2 sem terem combinado?
 \q1
-\v 4 Será que o leão ruge na floresta
+\v 4 O leão ruge na floresta
 \q2 sem ter uma presa?
-\q1 Será que o leão novo levanta a voz na toca
+\q1 O leão novo levanta a voz na toca
 \q2 sem ter apanhado nada?
 \q1
-\v 5 Será que o pássaro cai na armadilha no chão
+\v 5 O pássaro cai na armadilha no chão
 \q2 sem haver laço para ele?
-\q1 Será que a armadilha salta da terra
+\q1 A armadilha salta da terra
 \q2 sem apanhar coisa alguma?
 \q1
 \v 6 Se a trombeta toca na cidade,
@@ -193,14 +193,14 @@
 \p
 \v 7 Pois o Soberano SENHOR não faz coisa alguma sem revelar o seu segredo aos seus servos, os profetas.
 \q1
-\v 8 O leão rugiu:
-\q2 quem não terá medo?
-\q1 O Soberano SENHOR falou:
-\q2 quem não profetizará?
+\v 8 O leão rugiu.
+\q2 Quem não terá medo?
+\q1 O Soberano SENHOR falou.
+\q2 Quem não profetizará?
 \s1 A queda de Samaria
 \q1
 \v 9 “Proclamem sobre os palácios de Asdode
-\q2 e sobre os palácios da terra do Egito
+\q2 e sobre os da terra do Egito
 \q1 e digam: ‘Reúnam-se nos montes de Samaria;
 \q2 vejam os grandes tumultos no meio dela
 \q2 e a opressão que há ali dentro’.
@@ -211,8 +211,8 @@
 \q2 nos seus palácios”.
 \p
 \v 11 Por isso, assim diz o Soberano SENHOR:
-\q1 “Um inimigo cercará a terra;
-\q2 ele derrubará a sua força, Samaria,
+\q1 “Um inimigo cercará a terra
+\q2 e derrubará a sua força, Samaria,
 \q2 e os seus palácios serão saqueados”.
 \p
 \v 12 Assim diz o SENHOR:
@@ -278,9 +278,9 @@
 \v 7 “Também fui eu que lhes neguei a chuva
 \q2 quando ainda faltavam três meses para a colheita.
 \q1 Fiz chover sobre uma cidade,
-\q2 e sobre outra não fiz chover;
+\q2 e sobre outra não;
 \q1 um campo recebia chuva,
-\q2 e o outro, sem chuva, secava.
+\q2 e o outro, sem ela, secava.
 \q1
 \v 8 Duas ou três cidades cambaleavam até outra cidade
 \q2 para beber água, e não se saciavam;
@@ -289,9 +289,9 @@
 \b
 \q1
 \v 9 “Feri vocês com seca nas plantações e com ferrugem.
-\q2 Muitas vezes os seus pomares e as suas vinhas,
-\q1 as suas figueiras e as suas oliveiras
-\q2 o gafanhoto devorou;
+\q2 Muitas vezes o gafanhoto devorou
+\q1 os seus pomares e vinhas,
+\q2 as suas figueiras e oliveiras;
 \q1 mas vocês não voltaram para mim”,
 \q2 declara o SENHOR.
 \b
@@ -317,16 +317,16 @@
 \q2 prepare-se, Israel, para encontrar o seu Deus!”
 \b
 \q1
-\v 13 Pois aqui está aquele que forma os montes
+\v 13 Pois é ele que forma os montes
 \q2 e cria o vento,
 \q2 que revela ao ser humano o seu pensamento,\f + \fr 4.13 \ft Pode ser o pensamento de Deus ou o do ser humano.\f*
 \q1 que faz do amanhecer trevas
-\q2 e pisa as alturas da terra:
+\q2 e pisa as alturas da terra.
 \q2 SENHOR, Deus dos Exércitos, é o nome dele.
 \c 5
 \s1 Lamento e convite: “Busquem-me e vivam”
 \p
-\v 1 Ouçam esta palavra que eu entoo sobre vocês, um lamento, casa de Israel:
+\v 1 Ouçam, casa de Israel, esta palavra, o lamento que eu entoo sobre vocês:
 \q1
 \v 2 Caiu e não se levantará mais
 \q2 a virgem Israel;
@@ -349,38 +349,38 @@
 \q2 e Betel se tornará nada”.\f + \fr 5.5 \ft Em hebraico, \fqa Gilgal \ft tem o som de “ir para o exílio” (\fqa galoh yigleh\ft ). \fqa Betel \ft significa “casa de Deus”; “nada” é \fqa áven\ft , que também quer dizer “maldade”.\f*
 \q1
 \v 6 Busquem o SENHOR e vivam,
-\q2 para que ele não avance como fogo contra a casa de José,\f + \fr 5.6 \ft O reino do norte, onde ficavam as tribos dos filhos de José, Efraim e Manassés.\f*
-\q1 fogo que a devore
+\q2 para que ele não avance como fogo contra a casa de José\f + \fr 5.6 \ft O reino do norte, onde ficavam as tribos dos filhos de José, Efraim e Manassés.\f*
+\q1 e a devore,
 \q2 sem haver em Betel quem o apague.
 \b
 \q1
 \v 7 Eles transformam o direito em absinto\f + \fr 5.7 \ft Planta muito amarga.\f*
 \q2 e lançam por terra a justiça!
 \q1
-\v 8 Aquele que fez as Plêiades e o Órion,
-\q2 que transforma a sombra da morte em manhã
+\v 8 Foi ele que fez as Plêiades e o Órion.
+\q2 Ele transforma a sombra da morte em manhã
 \q2 e escurece o dia em noite,
-\q1 que chama as águas do mar
-\q2 e as derrama sobre a face da terra:
+\q1 chama as águas do mar
+\q2 e as derrama sobre a face da terra.
 \q2 SENHOR é o nome dele.
 \q1
-\v 9 Ele faz a devastação cair num relâmpago\f + \fr 5.9 \ft O sentido do verbo é incerto.\f* sobre o forte,
-\q2 e a devastação chega à fortaleza.
+\v 9 Ele faz a devastação cair num relâmpago\f + \fr 5.9 \ft O sentido do verbo é incerto.\f* sobre o forte
+\q2 e chegar à fortaleza.
 \s1 Justiça na porta da cidade
 \q1
 \v 10 Eles odeiam quem defende a causa na porta da cidade\f + \fr 5.10 \ft Onde se julgavam as causas.\f*
 \q2 e abominam quem fala com integridade.
 \q1
-\v 11 Por isso, já que vocês pisoteiam o pobre
-\q2 e cobram dele tributo de trigo,
-\q1 vocês construíram casas de pedra lavrada,
-\q2 mas não morarão nelas;
-\q1 plantaram belas vinhas,
-\q2 mas não beberão o vinho delas.
+\v 11 Vocês pisoteiam o pobre
+\q2 e cobram dele tributo de trigo.
+\q1 Por isso não morarão
+\q2 nas casas de pedra lavrada que construíram
+\q1 nem beberão o vinho
+\q2 das belas vinhas que plantaram.
 \q1
 \v 12 Pois eu sei que são muitas as suas rebeldias
-\q2 e enormes os seus pecados:
-\q1 vocês oprimem o justo, aceitam suborno
+\q2 e enormes os seus pecados.
+\q1 Vocês oprimem o justo, aceitam suborno
 \q2 e, na porta da cidade, empurram os necessitados para fora.
 \q1
 \v 13 Por isso, quem é prudente se cala nesse tempo,
@@ -388,13 +388,13 @@
 \b
 \q1
 \v 14 Busquem o bem, e não o mal,
-\q2 para que vivam;
+\q2 para que vivam,
 \q1 e assim o SENHOR, o Deus dos Exércitos,
 \q2 estará com vocês, como vocês dizem.
 \q1
-\v 15 Odeiem o mal e amem o bem,
-\q2 estabeleçam o direito na porta da cidade;
-\q1 talvez o SENHOR, o Deus dos Exércitos,
+\v 15 Odeiem o mal, amem o bem
+\q2 e estabeleçam o direito na porta da cidade.
+\q1 Talvez o SENHOR, o Deus dos Exércitos,
 \q2 tenha misericórdia do resto de José.
 \p
 \v 16 Por isso, assim diz o SENHOR, o Deus dos Exércitos, o Senhor:
@@ -417,8 +417,8 @@
 \q1 entra em casa, apoia a mão na parede,
 \q2 e a serpente o morde.
 \q1
-\v 20 Não será o dia do SENHOR escuridão, e não luz?
-\q2 Noite densa, sem claridade alguma?
+\v 20 O dia do SENHOR não será escuridão, e não luz,
+\q2 noite densa, sem claridade alguma?
 \s1 Festas sem justiça
 \q1
 \v 21 “Eu odeio, eu rejeito as suas festas;
@@ -444,7 +444,7 @@
 \q2 imagens que vocês fizeram para si.
 \q1
 \v 27 E eu os levarei para o exílio, além de Damasco”,\x - \xo 5.27 \xt Atos 7:42-43\x*
-\q2 diz o SENHOR; Deus dos Exércitos é o nome dele.
+\q2 diz o SENHOR, cujo nome é Deus dos Exércitos.
 \c 6
 \s1 Ai dos que vivem tranquilos
 \q1
@@ -454,8 +454,8 @@
 \q2 a quem a casa de Israel recorre!
 \q1
 \v 2 Passem a Calné e vejam;
-\q2 de lá vão à grande Hamate;
-\q2 depois desçam a Gate dos filisteus.
+\q2 de lá vão à grande Hamate
+\q2 e depois desçam a Gate dos filisteus.
 \q1 São elas melhores que estes reinos?\f + \fr 6.2 \ft Judá e Israel.\f*
 \q2 O território delas é maior que o de vocês?
 \q1
@@ -464,12 +464,12 @@
 \b
 \q1
 \v 4 Deitam-se em camas de marfim
-\q2 e se esparramam nos seus leitos;
+\q2 e se esparramam nos seus leitos,
 \q1 comem cordeiros do rebanho
-\q2 e bezerros tirados do curral de engorda;
+\q2 e bezerros tirados do curral de engorda,
 \q1
 \v 5 cantarolam\f + \fr 6.5 \ft O sentido do verbo é incerto.\f* ao som da harpa
-\q2 e, como Davi, inventam para si instrumentos de música;
+\q2 e, como Davi, inventam instrumentos de música,
 \q1
 \v 6 bebem vinho em bacias
 \q2 e se ungem com os primeiros óleos,\f + \fr 6.6 \ft Os de melhor qualidade.\f*
@@ -486,11 +486,11 @@
 \q2 entregarei a cidade e tudo o que há nela”.
 \p
 \v 9 Se restarem dez homens numa mesma casa, eles morrerão.
-\v 10 Um parente, o que vai queimar o corpo,\f + \fr 6.10 \ft O sentido da palavra é incerto. Queimar os mortos não era costume em Israel; talvez se trate de incenso queimado em honra do morto.\f* carregará o morto para tirar os ossos da casa. Ele dirá a quem estiver no fundo da casa: “Ainda há alguém com você?”. O outro responderá: “Ninguém”. E ele dirá: “Silêncio! Não se deve mencionar o nome do SENHOR”.
+\v 10 Um parente, o que vai queimar o corpo,\f + \fr 6.10 \ft O sentido da palavra é incerto. Queimar os mortos não era costume em Israel; talvez se trate de incenso queimado em honra do morto.\f* carregará o morto para tirar os ossos da casa e perguntará a quem estiver no fundo dela: “Ainda há alguém com você?” O outro responderá: “Ninguém”. E ele dirá: “Silêncio! Não se deve mencionar o nome do SENHOR”.
 \q1
-\v 11 Pois vejam: o SENHOR dá a ordem,
-\q2 e a casa grande ele quebrará em pedaços,
-\q2 e a casa pequena, em estilhaços.
+\v 11 Pois vejam, o SENHOR dá a ordem
+\q2 e quebrará a casa grande em pedaços
+\q2 e a pequena em estilhaços.
 \b
 \q1
 \v 12 Será que cavalos correm sobre rochas?
@@ -510,25 +510,25 @@
 \c 7
 \s1 Os gafanhotos, o fogo e o prumo
 \p
-\v 1 O Soberano SENHOR me mostrou isto: ele formava gafanhotos quando a erva tardia começava a brotar. Era a erva que vem depois do corte do rei.\f + \fr 7.1 \ft O primeiro corte, ao que parece, era reservado ao rei.\f*
-\v 2 Quando eles acabaram de devorar a vegetação da terra, eu disse: “Soberano SENHOR, perdoa, por favor! Como Jacó ficará de pé? Pois ele é pequeno”.
+\v 1 O Soberano SENHOR me mostrou isto: ele formava gafanhotos quando a erva tardia começava a brotar, a que vem depois do corte do rei.\f + \fr 7.1 \ft O primeiro corte, ao que parece, era reservado ao rei.\f*
+\v 2 Quando eles acabaram de devorar a vegetação da terra, eu disse: “Soberano SENHOR, perdoa, por favor! Como Jacó ficará de pé? Ele é pequeno”.
 \p
 \v 3 O SENHOR se arrependeu disso. “Não acontecerá”, disse o SENHOR.
 \p
-\v 4 O Soberano SENHOR me mostrou isto: ele, o Soberano SENHOR, chamava o fogo para julgar. O fogo devorou o grande abismo e devorava os campos.
-\v 5 Eu disse: “Soberano SENHOR, detém-te, por favor! Como Jacó ficará de pé? Pois ele é pequeno”.
+\v 4 O Soberano SENHOR me mostrou isto: ele chamava o fogo para julgar. O fogo devorou o grande abismo e ia devorando os campos.
+\v 5 Eu disse: “Soberano SENHOR, detém-te, por favor! Como Jacó ficará de pé? Ele é pequeno”.
 \p
 \v 6 O SENHOR se arrependeu disso. “Isso também não acontecerá”, disse o Soberano SENHOR.
 \p
 \v 7 Ele me mostrou isto: o Senhor estava de pé sobre um muro feito a prumo, com um prumo\f + \fr 7.7 \ft Peso preso a um fio, para ver se a parede está reta. A palavra hebraica só aparece aqui; também pode ser \fqa estanho\ft .\f* na mão.
-\v 8 O SENHOR me disse: “O que você está vendo, Amós?”.
-\p Respondi: “Um prumo”.
-\p O Senhor disse:
+\v 8 O SENHOR me perguntou: “O que você está vendo, Amós?”
+\p “Um prumo”, respondi.
+\p Então o Senhor disse:
 \q1 “Vou pôr um prumo no meio do meu povo, Israel;
 \q2 não o pouparei mais.\f + \fr 7.8 \ft Hebr.: \fqa não passarei mais por ele\ft .\f*
 \q1
 \v 9 Os lugares altos de Isaque serão arrasados,
-\q2 e os santuários de Israel ficarão em ruínas;
+\q2 os santuários de Israel ficarão em ruínas,
 \q1 e eu me levantarei com a espada
 \q2 contra a casa de Jeroboão”.
 \s1 Amós e o sacerdote Amazias
@@ -536,12 +536,12 @@
 \v 10 Amazias, o sacerdote de Betel, mandou dizer a Jeroboão, rei de Israel: “Amós conspirou contra o senhor no meio da casa de Israel. O país não consegue suportar todas as palavras dele.
 \v 11 Pois assim diz Amós: ‘Jeroboão morrerá à espada, e Israel com certeza irá para o exílio, longe da sua terra’”.
 \p
-\v 12 Amazias disse a Amós: “Vidente, vá embora! Fuja para a terra de Judá, coma lá o seu pão e lá profetize.
+\v 12 Amazias disse a Amós: “Vidente, vá embora! Fuja para a terra de Judá, coma lá o seu pão e profetize por lá.
 \v 13 Mas em Betel não profetize mais, porque é santuário do rei e templo do reino”.
 \p
 \v 14 Amós respondeu a Amazias: “Eu não sou\f + \fr 7.14 \ft Ou: \fqa não era\f* profeta nem filho de profeta,\f + \fr 7.14 \ft Isto é, membro de um grupo de profetas.\f* mas criador de gado e cultivador de figueiras-bravas.
-\v 15 O SENHOR me tirou de trás do rebanho, e o SENHOR me disse: ‘Vá, profetize ao meu povo, Israel’.
-\v 16 Agora, pois, ouça a palavra do SENHOR. Você diz: ‘Não profetize contra Israel nem pregue contra a casa de Isaque’.
+\v 15 Mas o SENHOR me tirou de trás do rebanho e me disse: ‘Vá, profetize ao meu povo, Israel’.
+\v 16 Agora ouça a palavra do SENHOR. Você diz: ‘Não profetize contra Israel nem pregue contra a casa de Isaque’.
 \v 17 Por isso, assim diz o SENHOR:
 \q1 ‘A sua mulher se prostituirá na cidade,
 \q2 os seus filhos e as suas filhas cairão à espada,
@@ -552,9 +552,9 @@
 \s1 O cesto de frutas de verão
 \p
 \v 1 O Soberano SENHOR me mostrou isto: um cesto de frutas de verão.
-\v 2 Ele disse: “O que você está vendo, Amós?”.
-\p Respondi: “Um cesto de frutas de verão”.
-\p O SENHOR me disse:
+\v 2 Ele perguntou: “O que você está vendo, Amós?”
+\p “Um cesto de frutas de verão”, respondi.
+\p Então o SENHOR me disse:
 \q1 “Chegou o fim\f + \fr 8.2 \ft Em hebraico, \fqa qayits\ft , “frutas de verão”, e \fqa qets\ft , “fim”, têm sons parecidos.\f* para o meu povo, Israel;
 \q2 não o pouparei mais.
 \q1
@@ -571,11 +571,11 @@
 \q2 para vendermos cereal,
 \q1 e o sábado,
 \q2 para pormos o trigo à venda?
-\q1 Vamos diminuir o efa, aumentar o siclo\f + \fr 8.5 \ft O efa, medida de cereal, tinha cerca de 22 litros; o siclo, peso usado para a prata do comprador, uns 11 gramas.\f*
-\q2 e enganar com balanças falsas;
+\q1 Vamos diminuir o efa, aumentar o siclo,\f + \fr 8.5 \ft O efa, medida de cereal, tinha cerca de 22 litros; o siclo, peso usado para a prata do comprador, uns 11 gramas.\f*
+\q2 enganar com balanças falsas,
 \q1
-\v 6 vamos comprar os pobres por prata
-\q2 e o necessitado por um par de sandálias,
+\v 6 comprar os pobres por prata
+\q2 e o necessitado por um par de sandálias
 \q2 e vender o refugo do trigo”.
 \b
 \q1
@@ -601,21 +601,21 @@
 \s1 Fome da palavra do SENHOR
 \q1
 \v 11 “Vêm dias”, declara o Soberano SENHOR,
-\q2 “em que mandarei fome sobre a terra:
+\q2 “em que mandarei fome sobre a terra,
 \q1 não fome de pão nem sede de água,
 \q2 mas de ouvir as palavras do SENHOR.
 \q1
 \v 12 Cambalearão de mar a mar
 \q2 e andarão sem rumo do norte ao leste,
 \q1 procurando a palavra do SENHOR,
-\q2 e não a encontrarão.
+\q2 mas não a encontrarão.
 \q1
 \v 13 Naquele dia, desmaiarão de sede
 \q2 as belas virgens e os jovens,
 \q1
 \v 14 os que juram pela culpa de Samaria\f + \fr 8.14 \ft Provavelmente um ídolo.\f*
-\q2 e dizem: ‘Tão certo como vive o seu deus, ó Dã’,\f + \fr 8.14 \ft Um dos santuários do reino do norte. Ver 1 Reis 12:28-30.\f*
-\q2 e: ‘Tão certo como vive o caminho de Berseba’.\f + \fr 8.14 \ft Talvez o caminho dos peregrinos ou o título de um deus.\f*
+\q2 e dizem: ‘Tão certo como vive o seu deus, ó Dã’\f + \fr 8.14 \ft Um dos santuários do reino do norte. Ver 1 Reis 12:28-30.\f*
+\q2 ou ‘Tão certo como vive o caminho de Berseba’.\f + \fr 8.14 \ft Talvez o caminho dos peregrinos ou o título de um deus.\f*
 \q1 Eles cairão
 \q2 e não se levantarão mais”.
 \c 9
@@ -625,9 +625,9 @@
 \q1 “Bata no alto das colunas,
 \q2 e as soleiras tremerão;
 \q1 quebre-as sobre a cabeça de todos.
-\q2 Os últimos deles eu matarei à espada;
-\q1 nenhum deles conseguirá fugir,
-\q2 nenhum deles escapará.
+\q2 Matarei à espada os últimos deles;
+\q1 nenhum conseguirá fugir,
+\q2 nenhum escapará.
 \b
 \q1
 \v 2 Ainda que cavem até o mundo dos mortos,\f + \fr 9.2 \ft Hebr.: \fqa Sheol\ft .\f*
@@ -652,10 +652,10 @@
 \q1 toda ela sobe como o Nilo
 \q2 e baixa como o Nilo do Egito.
 \q1
-\v 6 Ele constrói no céu os seus aposentos
-\q2 e firma a sua abóbada sobre a terra;
-\q1 ele chama as águas do mar
-\q2 e as derrama sobre a face da terra:
+\v 6 Ele constrói os seus aposentos no céu
+\q2 e firma a sua abóbada sobre a terra,
+\q1 chama as águas do mar
+\q2 e as derrama sobre a face da terra.
 \q2 SENHOR é o nome dele.
 \b
 \q1
@@ -665,14 +665,14 @@
 \q2 os filisteus, de Caftor,\f + \fr 9.7 \ft Provavelmente a ilha de Creta.\f*
 \q2 e os arameus, de Quir?
 \q1
-\v 8 Vejam: os olhos do Soberano SENHOR
+\v 8 Vejam, os olhos do Soberano SENHOR
 \q2 estão sobre o reino pecador.
 \q1 Eu o destruirei da face da terra,
 \q2 mas não destruirei por completo a casa de Jacó”,
 \q2 declara o SENHOR.
 \q1
-\v 9 “Pois vejam: vou dar a ordem
-\q2 e sacudirei a casa de Israel entre todas as nações,
+\v 9 “Pois vou dar a ordem
+\q2 e sacudir a casa de Israel entre todas as nações,
 \q1 como se sacode o cereal na peneira,
 \q2 e nem uma pedrinha cairá no chão.
 \q1
@@ -699,12 +699,12 @@
 \q1 os montes gotejarão vinho novo,
 \q2 e todas as colinas se derreterão.\x - \xo 9.13 \xt Joel 3:18\x*
 \q1
-\v 14 Mudarei a sorte do meu povo, Israel:
-\q2 eles reconstruirão as cidades arrasadas e morarão nelas;
-\q1 plantarão vinhas e beberão o seu vinho;
+\v 14 Mudarei a sorte do meu povo, Israel.
+\q2 Eles reconstruirão as cidades arrasadas e morarão nelas,
+\q1 plantarão vinhas e beberão o seu vinho,
 \q2 cultivarão pomares e comerão os seus frutos.
 \q1
 \v 15 Eu os plantarei na sua terra,
 \q2 e nunca mais serão arrancados
-\q2 da sua terra, a terra que lhes dei”,
+\q2 da sua terra, a que eu lhes dei”,
 \q2 diz o SENHOR, o seu Deus.

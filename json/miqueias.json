@@ -1,6 +1,6 @@
 {
  "traducao": "Tradução Pública",
- "versao": "0.1",
+ "versao": "0.2",
  "licenca": "CC0 1.0",
  "idioma": "pt-BR",
  "livro": "Miqueias",
@@ -25,7 +25,7 @@
   {
    "capitulo": 1,
    "versiculo": 3,
-   "texto": "Pois vejam: o SENHOR está saindo do seu lugar; ele descerá e pisará sobre as alturas da terra.",
+   "texto": "Vejam, o SENHOR está saindo do seu lugar; ele descerá e pisará as alturas da terra.",
    "notas": [],
    "referencias": []
   },
@@ -55,21 +55,21 @@
   {
    "capitulo": 1,
    "versiculo": 7,
-   "texto": "Todas as suas imagens esculpidas serão despedaçadas, todos os seus pagamentos de prostituta serão queimados no fogo, e arrasarei todos os seus ídolos. Porque foi com pagamento de prostituta que ela os juntou, e pagamento de prostituta voltarão a ser.",
+   "texto": "Todas as suas imagens esculpidas serão despedaçadas, todos os seus pagamentos de prostituta serão queimados no fogo, e arrasarei todos os seus ídolos. Foi com pagamento de prostituta que ela os juntou, e pagamento de prostituta voltarão a ser.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 8,
-   "texto": "Por isso vou lamentar e gritar de dor, vou andar descalço e nu; farei um lamento como o dos chacais, um pranto como o dos avestruzes.",
+   "texto": "Por isso vou lamentar e gritar de dor, vou andar descalço e nu, com um lamento como o dos chacais, um pranto como o dos avestruzes,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 9,
-   "texto": "Porque as feridas de Samaria não têm cura: chegaram até Judá, alcançaram a porta do meu povo, até Jerusalém.",
+   "texto": "porque as feridas de Samaria não têm cura. Elas chegaram até Judá, alcançaram a porta do meu povo, até Jerusalém.",
    "notas": [],
    "referencias": []
   },
@@ -103,7 +103,7 @@
   {
    "capitulo": 1,
    "versiculo": 13,
-   "texto": "Atrelem o carro aos cavalos, moradores de Laquis! Laquis foi o começo do pecado para a filha de Sião, porque em você, Laquis, foram achadas as rebeldias de Israel.",
+   "texto": "Atrelem o carro aos cavalos, moradores de Laquis! Ela foi o começo do pecado para a filha de Sião, porque em você, Laquis, foram achadas as rebeldias de Israel.",
    "notas": [],
    "referencias": []
   },
@@ -151,7 +151,7 @@
   {
    "capitulo": 2,
    "versiculo": 3,
-   "texto": "Por isso, assim diz o SENHOR: “Vejam: contra este clã eu planejo um mal do qual vocês não livrarão o pescoço; não andarão de cabeça erguida, porque será um tempo mau.",
+   "texto": "Por isso, assim diz o SENHOR: “Vejam, contra este clã eu planejo um mal do qual vocês não livrarão o pescoço. Não andarão de cabeça erguida, porque será um tempo mau.",
    "notas": [],
    "referencias": []
   },
@@ -199,7 +199,7 @@
   {
    "capitulo": 2,
    "versiculo": 9,
-   "texto": "Expulsam as mulheres do meu povo da casa que era o prazer delas; dos filhos pequenos delas tiram para sempre a honra que eu lhes dei.",
+   "texto": "Expulsam as mulheres do meu povo da casa que era o prazer delas e, dos filhos pequenos delas, tiram para sempre a honra que eu lhes dei.",
    "notas": [
     "Hebr.: a minha majestade."
    ],
@@ -231,7 +231,7 @@
   {
    "capitulo": 2,
    "versiculo": 13,
-   "texto": "Aquele que abre a brecha subirá à frente deles; eles abrirão a brecha e passarão, sairão pela porta. O rei deles passará adiante deles, e o SENHOR irá na dianteira.",
+   "texto": "Aquele que abre a brecha subirá à frente deles; eles abrirão a brecha, passarão e sairão pela porta. O seu rei passará adiante deles, e o SENHOR irá na dianteira.",
    "notas": [],
    "referencias": []
   },
@@ -245,7 +245,7 @@
   {
    "capitulo": 3,
    "versiculo": 2,
-   "texto": "Vocês odeiam o bem e amam o mal, arrancam do povo a pele e dos seus ossos arrancam a carne.",
+   "texto": "Vocês odeiam o bem e amam o mal, do povo arrancam a pele e dos ossos, a carne.",
    "notas": [],
    "referencias": []
   },
@@ -351,14 +351,14 @@
   {
    "capitulo": 4,
    "versiculo": 4,
-   "texto": "Cada um se sentará debaixo da sua videira e debaixo da sua figueira, sem que ninguém o assuste. Pois a boca do SENHOR dos Exércitos falou.",
+   "texto": "Cada um se sentará debaixo da sua videira e da sua figueira, sem que ninguém o assuste, pois a boca do SENHOR dos Exércitos falou.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 5,
-   "texto": "Porque todos os povos andam, cada um em nome do seu deus, mas nós andaremos em nome do SENHOR, nosso Deus, para todo o sempre.",
+   "texto": "Todos os povos andam, cada um em nome do seu deus, mas nós andaremos em nome do SENHOR, nosso Deus, para todo o sempre.",
    "notas": [],
    "referencias": []
   },
@@ -395,14 +395,14 @@
   {
    "capitulo": 4,
    "versiculo": 10,
-   "texto": "Contorça-se e faça força, filha de Sião, como a mulher que dá à luz! Porque agora você sairá da cidade e morará no campo; irá até a Babilônia. Ali você será livrada, ali o SENHOR a resgatará da mão dos seus inimigos.",
+   "texto": "Contorça-se e faça força, filha de Sião, como a mulher que dá à luz, porque agora você sairá da cidade, morará no campo e irá até a Babilônia. Ali você será libertada, ali o SENHOR a resgatará da mão dos seus inimigos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 11,
-   "texto": "Agora se reuniram contra você muitas nações, que dizem: “Seja ela profanada! Que os nossos olhos contemplem Sião!”",
+   "texto": "Agora se reuniram contra você muitas nações, que dizem: “Que ela seja profanada! Que os nossos olhos contemplem Sião!”",
    "notas": [],
    "referencias": []
   },
@@ -416,7 +416,7 @@
   {
    "capitulo": 4,
    "versiculo": 13,
-   "texto": "Levante-se e debulhe, filha de Sião! Porque eu farei de ferro o seu chifre e farei de bronze os seus cascos, e você esmigalhará muitos povos. Consagrará ao SENHOR o lucro deles, e a riqueza deles, ao Senhor de toda a terra.",
+   "texto": "Levante-se e debulhe, filha de Sião! Eu farei de ferro o seu chifre e de bronze os seus cascos, e você esmigalhará muitos povos. Consagrará ao SENHOR o lucro deles, e a riqueza deles, ao Senhor de toda a terra.",
    "notas": [
     "Ou: Consagrarei. O verbo indica entrega total, sem volta, ao SENHOR."
    ],
@@ -444,7 +444,7 @@
   {
    "capitulo": 5,
    "versiculo": 3,
-   "texto": "Por isso Deus os entregará até o tempo em que der à luz aquela que está em parto; e os irmãos dele que restarem voltarão para junto dos israelitas.",
+   "texto": "Por isso Deus os entregará até que dê à luz aquela que está em trabalho de parto; e os irmãos dele que restarem voltarão para junto dos israelitas.",
    "notas": [],
    "referencias": []
   },
@@ -484,7 +484,7 @@
   {
    "capitulo": 5,
    "versiculo": 8,
-   "texto": "O resto de Jacó estará entre as nações, no meio de muitos povos, como leão entre os animais da floresta, como leão novo entre rebanhos de ovelhas: quando passa, pisoteia e despedaça, e ninguém pode livrar.",
+   "texto": "O resto de Jacó estará entre as nações, no meio de muitos povos, como leão entre os animais da floresta, como leão novo entre rebanhos de ovelhas, que passa, pisoteia e despedaça, e ninguém pode livrar.",
    "notas": [],
    "referencias": []
   },
@@ -547,7 +547,7 @@
   {
    "capitulo": 6,
    "versiculo": 2,
-   "texto": "Ouçam, montes, a causa do SENHOR, e vocês, firmes alicerces da terra! Porque o SENHOR tem uma causa contra o seu povo, ele vai discutir com Israel:",
+   "texto": "Ouçam, montes, a causa do SENHOR, e vocês, firmes alicerces da terra! O SENHOR tem uma causa contra o seu povo e vai discutir com Israel.",
    "notas": [],
    "referencias": []
   },
@@ -561,7 +561,7 @@
   {
    "capitulo": 6,
    "versiculo": 4,
-   "texto": "Pois eu o tirei da terra do Egito e o libertei da casa da escravidão; enviei à sua frente Moisés, Arão e Miriã.",
+   "texto": "Eu o tirei da terra do Egito, o libertei da casa da escravidão e enviei à sua frente Moisés, Arão e Miriã.",
    "notas": [
     "Em hebraico, tirei (hebr.: fiz subir) e cansei têm quase o mesmo som."
    ],
@@ -636,7 +636,7 @@
   {
    "capitulo": 6,
    "versiculo": 13,
-   "texto": "Também eu feri você com golpes que adoecem, devastando você por causa dos seus pecados.",
+   "texto": "Também eu feri você com golpes que adoecem e o devastei por causa dos seus pecados.",
    "notas": [],
    "referencias": []
   },
@@ -659,7 +659,7 @@
   {
    "capitulo": 6,
    "versiculo": 16,
-   "texto": "Seguem-se os decretos de Onri e todas as práticas da casa de Acabe; vocês andam nos planos deles. Por isso farei de você um horror, e dos moradores da cidade, motivo de assobios; e vocês carregarão a vergonha do meu povo”.",
+   "texto": "Seguem-se os decretos de Onri e todas as práticas da casa de Acabe, e vocês andam nos planos deles. Por isso farei de você um horror e, dos moradores da cidade, motivo de assobios, e vocês carregarão a vergonha do meu povo”.",
    "notas": [
     "Quem passava assobiava, em sinal de espanto e de zombaria."
    ],
@@ -670,21 +670,21 @@
   {
    "capitulo": 7,
    "versiculo": 1,
-   "texto": "Ai de mim! Estou como quem chega depois da colheita das frutas de verão, depois da última cata das uvas: não há um cacho para comer, nem o figo novo que eu tanto desejo.",
+   "texto": "Ai de mim! Estou como quem chega depois da colheita das frutas de verão, depois da última cata das uvas. Não há um cacho para comer, nem o figo novo que eu tanto desejo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 2,
-   "texto": "O fiel desapareceu da terra, não há ninguém reto entre os homens. Todos ficam de tocaia para derramar sangue; cada um caça o seu irmão com rede.",
+   "texto": "O fiel desapareceu da terra, não há ninguém reto entre os homens. Todos ficam de tocaia para derramar sangue, e cada um caça o seu irmão com rede.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 3,
-   "texto": "As duas mãos servem para o mal, e o fazem bem: a autoridade exige, o juiz julga por pagamento, o poderoso fala do que deseja, e juntos eles tecem a trama.",
+   "texto": "As duas mãos servem para o mal, e o fazem bem. A autoridade exige, o juiz julga por pagamento, o poderoso fala do que deseja, e juntos eles tecem a trama.",
    "notas": [
     "Hebraico incerto em parte do versículo."
    ],
@@ -693,7 +693,7 @@
   {
    "capitulo": 7,
    "versiculo": 4,
-   "texto": "O melhor deles é como um espinheiro, o mais reto, pior que uma cerca de espinhos. Chegou o dia que os vigias anunciaram a você, o dia do seu castigo; agora eles ficarão em confusão.",
+   "texto": "O melhor deles é como um espinheiro, e o mais reto, pior que uma cerca de espinhos. Chegou o dia que os vigias anunciaram a você, o dia do seu castigo. Agora eles ficarão em confusão.",
    "notas": [
     "Os profetas. Hebr.: o dia dos seus vigias."
    ],
@@ -709,7 +709,7 @@
   {
    "capitulo": 7,
    "versiculo": 6,
-   "texto": "Porque o filho despreza o pai, a filha se levanta contra a mãe, a nora, contra a sogra; os inimigos do homem são os da sua própria casa.",
+   "texto": "Porque o filho despreza o pai, a filha se levanta contra a mãe, e a nora, contra a sogra; os inimigos do homem são os da sua própria casa.",
    "notas": [],
    "referencias": [
     "Mateus 10:35-36"
@@ -718,7 +718,7 @@
   {
    "capitulo": 7,
    "versiculo": 7,
-   "texto": "Mas eu vigiarei, à espera do SENHOR, aguardarei o Deus que me salva; o meu Deus me ouvirá.",
+   "texto": "Mas eu vigiarei, à espera do SENHOR, aguardarei o Deus que me salva. O meu Deus me ouvirá.",
    "notas": [],
    "referencias": []
   },
@@ -782,7 +782,7 @@
   {
    "capitulo": 7,
    "versiculo": 15,
-   "texto": "“Como nos dias em que você saiu da terra do Egito, eu lhe mostrarei maravilhas.”",
+   "texto": "“Como nos dias em que você saiu da terra do Egito, eu lhe mostrarei maravilhas”.",
    "notas": [
     "Resposta de Deus à oração. Hebr.: mostrarei a ele, isto é, ao povo."
    ],
@@ -798,7 +798,7 @@
   {
    "capitulo": 7,
    "versiculo": 17,
-   "texto": "Lamberão o pó como a cobra, como os que se arrastam pela terra. Sairão tremendo das suas fortalezas; virão apavoradas ao SENHOR, nosso Deus, e terão medo de ti.",
+   "texto": "Lamberão o pó como a cobra, como os que se arrastam pela terra. Sairão tremendo das suas fortalezas, virão apavoradas ao SENHOR, nosso Deus, e terão medo de ti.",
    "notas": [],
    "referencias": []
   },
@@ -807,14 +807,14 @@
    "versiculo": 18,
    "texto": "Quem é Deus como tu, que perdoa a culpa e passa por cima da rebeldia do resto da sua herança? Ele não guarda para sempre a sua ira, porque tem prazer no amor leal.",
    "notas": [
-    "O nome Miqueias quer dizer “Quem é como o SENHOR?”."
+    "O nome Miqueias quer dizer “Quem é como o SENHOR?”"
    ],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 19,
-   "texto": "Ele voltará a ter compaixão de nós, subjugará as nossas culpas. Tu lançarás nas profundezas do mar todos os pecados deles.",
+   "texto": "Ele voltará a ter compaixão de nós e subjugará as nossas culpas. Tu lançarás nas profundezas do mar todos os pecados deles.",
    "notas": [
     "Do resto do povo (versículo 18). Algumas traduções antigas trazem os nossos pecados."
    ],

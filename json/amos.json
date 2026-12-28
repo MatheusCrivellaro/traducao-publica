@@ -1,6 +1,6 @@
 {
  "traducao": "Tradução Pública",
- "versao": "0.2",
+ "versao": "0.3",
  "licenca": "CC0 1.0",
  "idioma": "pt-BR",
  "livro": "Amós",
@@ -156,7 +156,7 @@
   {
    "capitulo": 2,
    "versiculo": 4,
-   "texto": "Assim diz o SENHOR: “Por três rebeldias de Judá, e por quatro, não voltarei atrás, porque rejeitaram a lei do SENHOR e não guardaram os seus decretos; e as mentiras que os seus antepassados seguiram os fizeram se desviar.",
+   "texto": "Assim diz o SENHOR: “Por três rebeldias de Judá, e por quatro, não voltarei atrás, porque rejeitaram a lei do SENHOR e não guardaram os seus decretos, desviados pelas mentiras que os seus antepassados seguiram.",
    "notas": [
     "Provavelmente os falsos deuses."
    ],
@@ -231,7 +231,7 @@
   {
    "capitulo": 2,
    "versiculo": 13,
-   "texto": "Vejam: vou prensar vocês contra o chão, como faz uma carroça carregada de feixes.",
+   "texto": "Vejam, vou prensar vocês contra o chão, como faz uma carroça carregada de feixes.",
    "notas": [
     "O sentido do verbo é incerto. Ou: vou gemer debaixo de vocês, como geme uma carroça carregada."
    ],
@@ -284,14 +284,14 @@
   {
    "capitulo": 3,
    "versiculo": 4,
-   "texto": "Será que o leão ruge na floresta sem ter uma presa? Será que o leão novo levanta a voz na toca sem ter apanhado nada?",
+   "texto": "O leão ruge na floresta sem ter uma presa? O leão novo levanta a voz na toca sem ter apanhado nada?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 5,
-   "texto": "Será que o pássaro cai na armadilha no chão sem haver laço para ele? Será que a armadilha salta da terra sem apanhar coisa alguma?",
+   "texto": "O pássaro cai na armadilha no chão sem haver laço para ele? A armadilha salta da terra sem apanhar coisa alguma?",
    "notas": [],
    "referencias": []
   },
@@ -312,14 +312,14 @@
   {
    "capitulo": 3,
    "versiculo": 8,
-   "texto": "O leão rugiu: quem não terá medo? O Soberano SENHOR falou: quem não profetizará?",
+   "texto": "O leão rugiu. Quem não terá medo? O Soberano SENHOR falou. Quem não profetizará?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 9,
-   "texto": "“Proclamem sobre os palácios de Asdode e sobre os palácios da terra do Egito e digam: ‘Reúnam-se nos montes de Samaria; vejam os grandes tumultos no meio dela e a opressão que há ali dentro’.",
+   "texto": "“Proclamem sobre os palácios de Asdode e sobre os da terra do Egito e digam: ‘Reúnam-se nos montes de Samaria; vejam os grandes tumultos no meio dela e a opressão que há ali dentro’.",
    "notas": [],
    "referencias": []
   },
@@ -333,7 +333,7 @@
   {
    "capitulo": 3,
    "versiculo": 11,
-   "texto": "Por isso, assim diz o Soberano SENHOR: “Um inimigo cercará a terra; ele derrubará a sua força, Samaria, e os seus palácios serão saqueados”.",
+   "texto": "Por isso, assim diz o Soberano SENHOR: “Um inimigo cercará a terra e derrubará a sua força, Samaria, e os seus palácios serão saqueados”.",
    "notas": [],
    "referencias": []
   },
@@ -427,7 +427,7 @@
   {
    "capitulo": 4,
    "versiculo": 7,
-   "texto": "“Também fui eu que lhes neguei a chuva quando ainda faltavam três meses para a colheita. Fiz chover sobre uma cidade, e sobre outra não fiz chover; um campo recebia chuva, e o outro, sem chuva, secava.",
+   "texto": "“Também fui eu que lhes neguei a chuva quando ainda faltavam três meses para a colheita. Fiz chover sobre uma cidade, e sobre outra não; um campo recebia chuva, e o outro, sem ela, secava.",
    "notas": [],
    "referencias": []
   },
@@ -441,7 +441,7 @@
   {
    "capitulo": 4,
    "versiculo": 9,
-   "texto": "“Feri vocês com seca nas plantações e com ferrugem. Muitas vezes os seus pomares e as suas vinhas, as suas figueiras e as suas oliveiras o gafanhoto devorou; mas vocês não voltaram para mim”, declara o SENHOR.",
+   "texto": "“Feri vocês com seca nas plantações e com ferrugem. Muitas vezes o gafanhoto devorou os seus pomares e vinhas, as suas figueiras e oliveiras; mas vocês não voltaram para mim”, declara o SENHOR.",
    "notas": [],
    "referencias": []
   },
@@ -471,7 +471,7 @@
   {
    "capitulo": 4,
    "versiculo": 13,
-   "texto": "Pois aqui está aquele que forma os montes e cria o vento, que revela ao ser humano o seu pensamento, que faz do amanhecer trevas e pisa as alturas da terra: SENHOR, Deus dos Exércitos, é o nome dele.",
+   "texto": "Pois é ele que forma os montes e cria o vento, que revela ao ser humano o seu pensamento, que faz do amanhecer trevas e pisa as alturas da terra. SENHOR, Deus dos Exércitos, é o nome dele.",
    "notas": [
     "Pode ser o pensamento de Deus ou o do ser humano."
    ],
@@ -480,7 +480,7 @@
   {
    "capitulo": 5,
    "versiculo": 1,
-   "texto": "Ouçam esta palavra que eu entoo sobre vocês, um lamento, casa de Israel:",
+   "texto": "Ouçam, casa de Israel, esta palavra, o lamento que eu entoo sobre vocês:",
    "notas": [],
    "referencias": []
   },
@@ -517,7 +517,7 @@
   {
    "capitulo": 5,
    "versiculo": 6,
-   "texto": "Busquem o SENHOR e vivam, para que ele não avance como fogo contra a casa de José, fogo que a devore sem haver em Betel quem o apague.",
+   "texto": "Busquem o SENHOR e vivam, para que ele não avance como fogo contra a casa de José e a devore, sem haver em Betel quem o apague.",
    "notas": [
     "O reino do norte, onde ficavam as tribos dos filhos de José, Efraim e Manassés."
    ],
@@ -535,14 +535,14 @@
   {
    "capitulo": 5,
    "versiculo": 8,
-   "texto": "Aquele que fez as Plêiades e o Órion, que transforma a sombra da morte em manhã e escurece o dia em noite, que chama as águas do mar e as derrama sobre a face da terra: SENHOR é o nome dele.",
+   "texto": "Foi ele que fez as Plêiades e o Órion. Ele transforma a sombra da morte em manhã e escurece o dia em noite, chama as águas do mar e as derrama sobre a face da terra. SENHOR é o nome dele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 9,
-   "texto": "Ele faz a devastação cair num relâmpago sobre o forte, e a devastação chega à fortaleza.",
+   "texto": "Ele faz a devastação cair num relâmpago sobre o forte e chegar à fortaleza.",
    "notas": [
     "O sentido do verbo é incerto."
    ],
@@ -560,14 +560,14 @@
   {
    "capitulo": 5,
    "versiculo": 11,
-   "texto": "Por isso, já que vocês pisoteiam o pobre e cobram dele tributo de trigo, vocês construíram casas de pedra lavrada, mas não morarão nelas; plantaram belas vinhas, mas não beberão o vinho delas.",
+   "texto": "Vocês pisoteiam o pobre e cobram dele tributo de trigo. Por isso não morarão nas casas de pedra lavrada que construíram nem beberão o vinho das belas vinhas que plantaram.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 12,
-   "texto": "Pois eu sei que são muitas as suas rebeldias e enormes os seus pecados: vocês oprimem o justo, aceitam suborno e, na porta da cidade, empurram os necessitados para fora.",
+   "texto": "Pois eu sei que são muitas as suas rebeldias e enormes os seus pecados. Vocês oprimem o justo, aceitam suborno e, na porta da cidade, empurram os necessitados para fora.",
    "notas": [],
    "referencias": []
   },
@@ -581,14 +581,14 @@
   {
    "capitulo": 5,
    "versiculo": 14,
-   "texto": "Busquem o bem, e não o mal, para que vivam; e assim o SENHOR, o Deus dos Exércitos, estará com vocês, como vocês dizem.",
+   "texto": "Busquem o bem, e não o mal, para que vivam, e assim o SENHOR, o Deus dos Exércitos, estará com vocês, como vocês dizem.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 15,
-   "texto": "Odeiem o mal e amem o bem, estabeleçam o direito na porta da cidade; talvez o SENHOR, o Deus dos Exércitos, tenha misericórdia do resto de José.",
+   "texto": "Odeiem o mal, amem o bem e estabeleçam o direito na porta da cidade. Talvez o SENHOR, o Deus dos Exércitos, tenha misericórdia do resto de José.",
    "notas": [],
    "referencias": []
   },
@@ -623,7 +623,7 @@
   {
    "capitulo": 5,
    "versiculo": 20,
-   "texto": "Não será o dia do SENHOR escuridão, e não luz? Noite densa, sem claridade alguma?",
+   "texto": "O dia do SENHOR não será escuridão, e não luz, noite densa, sem claridade alguma?",
    "notas": [],
    "referencias": []
   },
@@ -677,7 +677,7 @@
   {
    "capitulo": 5,
    "versiculo": 27,
-   "texto": "E eu os levarei para o exílio, além de Damasco”, diz o SENHOR; Deus dos Exércitos é o nome dele.",
+   "texto": "E eu os levarei para o exílio, além de Damasco”, diz o SENHOR, cujo nome é Deus dos Exércitos.",
    "notas": [],
    "referencias": [
     "Atos 7:42-43"
@@ -693,7 +693,7 @@
   {
    "capitulo": 6,
    "versiculo": 2,
-   "texto": "Passem a Calné e vejam; de lá vão à grande Hamate; depois desçam a Gate dos filisteus. São elas melhores que estes reinos? O território delas é maior que o de vocês?",
+   "texto": "Passem a Calné e vejam; de lá vão à grande Hamate e depois desçam a Gate dos filisteus. São elas melhores que estes reinos? O território delas é maior que o de vocês?",
    "notas": [
     "Judá e Israel."
    ],
@@ -709,14 +709,14 @@
   {
    "capitulo": 6,
    "versiculo": 4,
-   "texto": "Deitam-se em camas de marfim e se esparramam nos seus leitos; comem cordeiros do rebanho e bezerros tirados do curral de engorda;",
+   "texto": "Deitam-se em camas de marfim e se esparramam nos seus leitos, comem cordeiros do rebanho e bezerros tirados do curral de engorda,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 5,
-   "texto": "cantarolam ao som da harpa e, como Davi, inventam para si instrumentos de música;",
+   "texto": "cantarolam ao som da harpa e, como Davi, inventam instrumentos de música,",
    "notas": [
     "O sentido do verbo é incerto."
    ],
@@ -755,7 +755,7 @@
   {
    "capitulo": 6,
    "versiculo": 10,
-   "texto": "Um parente, o que vai queimar o corpo, carregará o morto para tirar os ossos da casa. Ele dirá a quem estiver no fundo da casa: “Ainda há alguém com você?”. O outro responderá: “Ninguém”. E ele dirá: “Silêncio! Não se deve mencionar o nome do SENHOR”.",
+   "texto": "Um parente, o que vai queimar o corpo, carregará o morto para tirar os ossos da casa e perguntará a quem estiver no fundo dela: “Ainda há alguém com você?” O outro responderá: “Ninguém”. E ele dirá: “Silêncio! Não se deve mencionar o nome do SENHOR”.",
    "notas": [
     "O sentido da palavra é incerto. Queimar os mortos não era costume em Israel; talvez se trate de incenso queimado em honra do morto."
    ],
@@ -764,7 +764,7 @@
   {
    "capitulo": 6,
    "versiculo": 11,
-   "texto": "Pois vejam: o SENHOR dá a ordem, e a casa grande ele quebrará em pedaços, e a casa pequena, em estilhaços.",
+   "texto": "Pois vejam, o SENHOR dá a ordem e quebrará a casa grande em pedaços e a pequena em estilhaços.",
    "notas": [],
    "referencias": []
   },
@@ -798,7 +798,7 @@
   {
    "capitulo": 7,
    "versiculo": 1,
-   "texto": "O Soberano SENHOR me mostrou isto: ele formava gafanhotos quando a erva tardia começava a brotar. Era a erva que vem depois do corte do rei.",
+   "texto": "O Soberano SENHOR me mostrou isto: ele formava gafanhotos quando a erva tardia começava a brotar, a que vem depois do corte do rei.",
    "notas": [
     "O primeiro corte, ao que parece, era reservado ao rei."
    ],
@@ -807,7 +807,7 @@
   {
    "capitulo": 7,
    "versiculo": 2,
-   "texto": "Quando eles acabaram de devorar a vegetação da terra, eu disse: “Soberano SENHOR, perdoa, por favor! Como Jacó ficará de pé? Pois ele é pequeno”.",
+   "texto": "Quando eles acabaram de devorar a vegetação da terra, eu disse: “Soberano SENHOR, perdoa, por favor! Como Jacó ficará de pé? Ele é pequeno”.",
    "notas": [],
    "referencias": []
   },
@@ -821,14 +821,14 @@
   {
    "capitulo": 7,
    "versiculo": 4,
-   "texto": "O Soberano SENHOR me mostrou isto: ele, o Soberano SENHOR, chamava o fogo para julgar. O fogo devorou o grande abismo e devorava os campos.",
+   "texto": "O Soberano SENHOR me mostrou isto: ele chamava o fogo para julgar. O fogo devorou o grande abismo e ia devorando os campos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 5,
-   "texto": "Eu disse: “Soberano SENHOR, detém-te, por favor! Como Jacó ficará de pé? Pois ele é pequeno”.",
+   "texto": "Eu disse: “Soberano SENHOR, detém-te, por favor! Como Jacó ficará de pé? Ele é pequeno”.",
    "notas": [],
    "referencias": []
   },
@@ -851,7 +851,7 @@
   {
    "capitulo": 7,
    "versiculo": 8,
-   "texto": "O SENHOR me disse: “O que você está vendo, Amós?”. Respondi: “Um prumo”. O Senhor disse: “Vou pôr um prumo no meio do meu povo, Israel; não o pouparei mais.",
+   "texto": "O SENHOR me perguntou: “O que você está vendo, Amós?” “Um prumo”, respondi. Então o Senhor disse: “Vou pôr um prumo no meio do meu povo, Israel; não o pouparei mais.",
    "notas": [
     "Hebr.: não passarei mais por ele."
    ],
@@ -860,7 +860,7 @@
   {
    "capitulo": 7,
    "versiculo": 9,
-   "texto": "Os lugares altos de Isaque serão arrasados, e os santuários de Israel ficarão em ruínas; e eu me levantarei com a espada contra a casa de Jeroboão”.",
+   "texto": "Os lugares altos de Isaque serão arrasados, os santuários de Israel ficarão em ruínas, e eu me levantarei com a espada contra a casa de Jeroboão”.",
    "notas": [],
    "referencias": []
   },
@@ -881,7 +881,7 @@
   {
    "capitulo": 7,
    "versiculo": 12,
-   "texto": "Amazias disse a Amós: “Vidente, vá embora! Fuja para a terra de Judá, coma lá o seu pão e lá profetize.",
+   "texto": "Amazias disse a Amós: “Vidente, vá embora! Fuja para a terra de Judá, coma lá o seu pão e profetize por lá.",
    "notas": [],
    "referencias": []
   },
@@ -905,14 +905,14 @@
   {
    "capitulo": 7,
    "versiculo": 15,
-   "texto": "O SENHOR me tirou de trás do rebanho, e o SENHOR me disse: ‘Vá, profetize ao meu povo, Israel’.",
+   "texto": "Mas o SENHOR me tirou de trás do rebanho e me disse: ‘Vá, profetize ao meu povo, Israel’.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 16,
-   "texto": "Agora, pois, ouça a palavra do SENHOR. Você diz: ‘Não profetize contra Israel nem pregue contra a casa de Isaque’.",
+   "texto": "Agora ouça a palavra do SENHOR. Você diz: ‘Não profetize contra Israel nem pregue contra a casa de Isaque’.",
    "notas": [],
    "referencias": []
   },
@@ -933,7 +933,7 @@
   {
    "capitulo": 8,
    "versiculo": 2,
-   "texto": "Ele disse: “O que você está vendo, Amós?”. Respondi: “Um cesto de frutas de verão”. O SENHOR me disse: “Chegou o fim para o meu povo, Israel; não o pouparei mais.",
+   "texto": "Ele perguntou: “O que você está vendo, Amós?” “Um cesto de frutas de verão”, respondi. Então o SENHOR me disse: “Chegou o fim para o meu povo, Israel; não o pouparei mais.",
    "notas": [
     "Em hebraico, qayits, “frutas de verão”, e qets, “fim”, têm sons parecidos."
    ],
@@ -958,7 +958,7 @@
   {
    "capitulo": 8,
    "versiculo": 5,
-   "texto": "e dizem: “Quando passará a lua nova, para vendermos cereal, e o sábado, para pormos o trigo à venda? Vamos diminuir o efa, aumentar o siclo e enganar com balanças falsas;",
+   "texto": "e dizem: “Quando passará a lua nova, para vendermos cereal, e o sábado, para pormos o trigo à venda? Vamos diminuir o efa, aumentar o siclo, enganar com balanças falsas,",
    "notas": [
     "A festa do primeiro dia de cada mês, em que não se trabalhava, como no sábado.",
     "O efa, medida de cereal, tinha cerca de 22 litros; o siclo, peso usado para a prata do comprador, uns 11 gramas."
@@ -968,7 +968,7 @@
   {
    "capitulo": 8,
    "versiculo": 6,
-   "texto": "vamos comprar os pobres por prata e o necessitado por um par de sandálias, e vender o refugo do trigo”.",
+   "texto": "comprar os pobres por prata e o necessitado por um par de sandálias e vender o refugo do trigo”.",
    "notas": [],
    "referencias": []
   },
@@ -1007,14 +1007,14 @@
   {
    "capitulo": 8,
    "versiculo": 11,
-   "texto": "“Vêm dias”, declara o Soberano SENHOR, “em que mandarei fome sobre a terra: não fome de pão nem sede de água, mas de ouvir as palavras do SENHOR.",
+   "texto": "“Vêm dias”, declara o Soberano SENHOR, “em que mandarei fome sobre a terra, não fome de pão nem sede de água, mas de ouvir as palavras do SENHOR.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 12,
-   "texto": "Cambalearão de mar a mar e andarão sem rumo do norte ao leste, procurando a palavra do SENHOR, e não a encontrarão.",
+   "texto": "Cambalearão de mar a mar e andarão sem rumo do norte ao leste, procurando a palavra do SENHOR, mas não a encontrarão.",
    "notas": [],
    "referencias": []
   },
@@ -1028,7 +1028,7 @@
   {
    "capitulo": 8,
    "versiculo": 14,
-   "texto": "os que juram pela culpa de Samaria e dizem: ‘Tão certo como vive o seu deus, ó Dã’, e: ‘Tão certo como vive o caminho de Berseba’. Eles cairão e não se levantarão mais”.",
+   "texto": "os que juram pela culpa de Samaria e dizem: ‘Tão certo como vive o seu deus, ó Dã’ ou ‘Tão certo como vive o caminho de Berseba’. Eles cairão e não se levantarão mais”.",
    "notas": [
     "Provavelmente um ídolo.",
     "Um dos santuários do reino do norte. Ver 1 Reis 12:28-30.",
@@ -1039,7 +1039,7 @@
   {
    "capitulo": 9,
    "versiculo": 1,
-   "texto": "Vi o Senhor de pé junto ao altar. Ele disse: “Bata no alto das colunas, e as soleiras tremerão; quebre-as sobre a cabeça de todos. Os últimos deles eu matarei à espada; nenhum deles conseguirá fugir, nenhum deles escapará.",
+   "texto": "Vi o Senhor de pé junto ao altar. Ele disse: “Bata no alto das colunas, e as soleiras tremerão; quebre-as sobre a cabeça de todos. Matarei à espada os últimos deles; nenhum conseguirá fugir, nenhum escapará.",
    "notas": [],
    "referencias": []
   },
@@ -1076,7 +1076,7 @@
   {
    "capitulo": 9,
    "versiculo": 6,
-   "texto": "Ele constrói no céu os seus aposentos e firma a sua abóbada sobre a terra; ele chama as águas do mar e as derrama sobre a face da terra: SENHOR é o nome dele.",
+   "texto": "Ele constrói os seus aposentos no céu e firma a sua abóbada sobre a terra, chama as águas do mar e as derrama sobre a face da terra. SENHOR é o nome dele.",
    "notas": [],
    "referencias": []
   },
@@ -1093,14 +1093,14 @@
   {
    "capitulo": 9,
    "versiculo": 8,
-   "texto": "Vejam: os olhos do Soberano SENHOR estão sobre o reino pecador. Eu o destruirei da face da terra, mas não destruirei por completo a casa de Jacó”, declara o SENHOR.",
+   "texto": "Vejam, os olhos do Soberano SENHOR estão sobre o reino pecador. Eu o destruirei da face da terra, mas não destruirei por completo a casa de Jacó”, declara o SENHOR.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 9,
-   "texto": "“Pois vejam: vou dar a ordem e sacudirei a casa de Israel entre todas as nações, como se sacode o cereal na peneira, e nem uma pedrinha cairá no chão.",
+   "texto": "“Pois vou dar a ordem e sacudir a casa de Israel entre todas as nações, como se sacode o cereal na peneira, e nem uma pedrinha cairá no chão.",
    "notas": [],
    "referencias": []
   },
@@ -1141,14 +1141,14 @@
   {
    "capitulo": 9,
    "versiculo": 14,
-   "texto": "Mudarei a sorte do meu povo, Israel: eles reconstruirão as cidades arrasadas e morarão nelas; plantarão vinhas e beberão o seu vinho; cultivarão pomares e comerão os seus frutos.",
+   "texto": "Mudarei a sorte do meu povo, Israel. Eles reconstruirão as cidades arrasadas e morarão nelas, plantarão vinhas e beberão o seu vinho, cultivarão pomares e comerão os seus frutos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 15,
-   "texto": "Eu os plantarei na sua terra, e nunca mais serão arrancados da sua terra, a terra que lhes dei”, diz o SENHOR, o seu Deus.",
+   "texto": "Eu os plantarei na sua terra, e nunca mais serão arrancados da sua terra, a que eu lhes dei”, diz o SENHOR, o seu Deus.",
    "notas": [],
    "referencias": []
   }

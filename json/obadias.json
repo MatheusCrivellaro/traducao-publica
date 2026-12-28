@@ -1,6 +1,6 @@
 {
  "traducao": "Tradução Pública",
- "versao": "0.1",
+ "versao": "0.2",
  "licenca": "CC0 1.0",
  "idioma": "pt-BR",
  "livro": "Obadias",
@@ -20,7 +20,7 @@
   {
    "capitulo": 1,
    "versiculo": 2,
-   "texto": "“Veja: farei você pequeno entre as nações; você será muito desprezado.",
+   "texto": "“Veja, farei você pequeno entre as nações, e você será muito desprezado.",
    "notas": [],
    "referencias": []
   },
@@ -43,7 +43,7 @@
   {
    "capitulo": 1,
    "versiculo": 5,
-   "texto": "“Se ladrões viessem a você, se viessem assaltantes de noite — como você foi destruído! —, não roubariam só o que lhes basta? Se colhedores de uvas viessem a você, não deixariam os últimos frutos?",
+   "texto": "“Como você foi destruído! Se ladrões viessem a você, ou assaltantes de noite, não roubariam só o que lhes basta? Se viessem colhedores de uvas, não deixariam os últimos frutos?",
    "notas": [],
    "referencias": [
     "Jeremias 49:9-10"
@@ -59,7 +59,7 @@
   {
    "capitulo": 1,
    "versiculo": 7,
-   "texto": "Todos os seus aliados empurraram você até a fronteira; os seus amigos enganaram e venceram você; os que comem do seu pão armaram uma cilada debaixo dos seus pés. Não há nele entendimento.",
+   "texto": "Todos os seus aliados o empurraram até a fronteira; os seus amigos o enganaram e venceram; os que comem do seu pão armaram uma cilada debaixo dos seus pés. Não há nele entendimento.",
    "notas": [
     "Hebr.: os homens da sua paz.",
     "O sentido desta frase é incerto.",
@@ -110,7 +110,7 @@
   {
    "capitulo": 1,
    "versiculo": 13,
-   "texto": "Não entre pela porta do meu povo no dia da calamidade deles. Não fique olhando, também você, o mal dele no dia da calamidade dele. Não estenda a mão para a riqueza dele no dia da calamidade dele.",
+   "texto": "Não entre pela porta do meu povo no dia da calamidade. Não fique olhando, também você, o mal dele no dia da calamidade. Não estenda a mão para a riqueza dele no dia da calamidade.",
    "notas": [
     "Em hebraico, calamidade (ed) lembra Edom."
    ],
@@ -119,7 +119,7 @@
   {
    "capitulo": 1,
    "versiculo": 14,
-   "texto": "Não fique parado na encruzilhada para eliminar os que escaparem. Não entregue os sobreviventes dele no dia da aflição.",
+   "texto": "Não fique parado na encruzilhada para eliminar os que escaparem. Não entregue os sobreviventes no dia da aflição.",
    "notas": [],
    "referencias": []
   },
@@ -133,7 +133,7 @@
   {
    "capitulo": 1,
    "versiculo": 16,
-   "texto": "Pois, como vocês beberam no meu santo monte, todas as nações beberão sem parar; beberão e engolirão e serão como se nunca tivessem existido.",
+   "texto": "Como vocês beberam no meu santo monte, todas as nações beberão sem parar; beberão e engolirão e serão como se nunca tivessem existido.",
    "notas": [
     "Beber o cálice é imagem do castigo de Deus. Vocês pode ser o povo de Judá, que já o sofreu, ou os edomitas, que festejaram em Jerusalém."
    ],
@@ -142,7 +142,7 @@
   {
    "capitulo": 1,
    "versiculo": 17,
-   "texto": "Mas no monte Sião haverá quem escape, e o monte será santo; a casa de Jacó tomará posse das suas propriedades.",
+   "texto": "Mas no monte Sião haverá quem escape, e o monte será santo, e a casa de Jacó tomará posse das suas propriedades.",
    "notas": [
     "Com outras vogais, como em algumas traduções antigas: daqueles que a despojaram."
    ],
@@ -160,7 +160,7 @@
   {
    "capitulo": 1,
    "versiculo": 19,
-   "texto": "Os do Neguebe tomarão posse do monte de Esaú, e os da Sefelá, da terra dos filisteus. Tomarão posse dos campos de Efraim e dos campos de Samaria, e Benjamim tomará posse de Gileade.",
+   "texto": "Os do Neguebe tomarão posse do monte de Esaú, e os da Sefelá, da terra dos filisteus. Também tomarão posse dos campos de Efraim e de Samaria, e Benjamim, de Gileade.",
    "notas": [
     "O sul de Judá.",
     "As colinas a oeste de Judá."
@@ -170,7 +170,7 @@
   {
    "capitulo": 1,
    "versiculo": 20,
-   "texto": "Os exilados desta tropa de israelitas tomarão posse do que é dos cananeus, até Sarepta; e os exilados de Jerusalém que estão em Sefarade tomarão posse das cidades do Neguebe.",
+   "texto": "Os exilados desta tropa de israelitas tomarão posse do que é dos cananeus, até Sarepta, e os exilados de Jerusalém que estão em Sefarade tomarão posse das cidades do Neguebe.",
    "notas": [
     "Cidade fenícia, ao norte de Israel. O hebraico da primeira parte do versículo é difícil. Ou: os exilados israelitas que estão entre os cananeus, até Sarepta.",
     "Lugar incerto, talvez Sardes, na atual Turquia."

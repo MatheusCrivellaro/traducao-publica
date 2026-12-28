@@ -1,6 +1,6 @@
 {
  "traducao": "Tradução Pública",
- "versao": "0.1",
+ "versao": "0.2",
  "licenca": "CC0 1.0",
  "idioma": "pt-BR",
  "livro": "Joel",
@@ -23,7 +23,7 @@
   {
    "capitulo": 1,
    "versiculo": 3,
-   "texto": "Contem isto aos seus filhos, e os seus filhos, aos filhos deles, e os filhos deles, à geração seguinte.",
+   "texto": "Contem isto aos seus filhos; que os seus filhos contem aos deles, e estes, à geração seguinte.",
    "notas": [],
    "referencias": []
   },
@@ -39,14 +39,14 @@
   {
    "capitulo": 1,
    "versiculo": 5,
-   "texto": "Acordem, bêbados, e chorem! Gritem de dor, todos os que bebem vinho, por causa do vinho novo, pois ele foi tirado da boca de vocês.",
+   "texto": "Acordem, bêbados, e chorem! Gritem de dor, todos os que bebem vinho, por causa do vinho novo, que foi tirado da boca de vocês.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 6,
-   "texto": "Pois uma nação subiu contra a minha terra, forte e sem número; os seus dentes são dentes de leão, ela tem presas de leoa.",
+   "texto": "Uma nação subiu contra a minha terra, forte e sem número, com dentes de leão e presas de leoa.",
    "notas": [],
    "referencias": []
   },
@@ -71,7 +71,7 @@
   {
    "capitulo": 1,
    "versiculo": 9,
-   "texto": "A oferta de cereal e a oferta de bebida foram tiradas da casa do SENHOR. Estão de luto os sacerdotes, os ministros do SENHOR.",
+   "texto": "A oferta de cereal e a de bebida foram tiradas da casa do SENHOR. Estão de luto os sacerdotes, os ministros do SENHOR.",
    "notas": [],
    "referencias": []
   },
@@ -94,28 +94,28 @@
   {
    "capitulo": 1,
    "versiculo": 12,
-   "texto": "A videira secou, a figueira murchou; a romãzeira, a palmeira e a macieira, todas as árvores do campo secaram. Sim, a alegria secou entre as pessoas.",
+   "texto": "A videira secou, a figueira murchou; a romãzeira, a palmeira e a macieira, todas as árvores do campo secaram. E a alegria secou entre as pessoas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 13,
-   "texto": "Vistam pano de saco e lamentem-se, sacerdotes; gritem de dor, ministros do altar! Venham, passem a noite em pano de saco, ministros do meu Deus, pois a casa do Deus de vocês ficou sem oferta de cereal e sem oferta de bebida.",
+   "texto": "Vistam pano de saco e lamentem-se, sacerdotes; gritem de dor, ministros do altar! Venham, passem a noite em pano de saco, ministros do meu Deus, pois a casa do Deus de vocês ficou sem oferta de cereal e de bebida.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 14,
-   "texto": "Consagrem um jejum, convoquem uma assembleia solene; reúnam os anciãos e todos os moradores da terra na casa do SENHOR, o seu Deus, e clamem ao SENHOR.",
+   "texto": "Consagrem um jejum, convoquem uma assembleia solene; reúnam os anciãos e todos os moradores da terra na casa do SENHOR, o seu Deus, e clamem a ele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 15,
-   "texto": "Ai, que dia! Pois o dia do SENHOR está perto; vem como devastação da parte do Todo-Poderoso.",
+   "texto": "Ai, que dia! Está perto o dia do SENHOR, que vem como devastação da parte do Todo-Poderoso.",
    "notas": [
     "Em hebraico, devastação (shod) lembra Todo-Poderoso (Shaddai)."
    ],
@@ -142,7 +142,7 @@
   {
    "capitulo": 1,
    "versiculo": 18,
-   "texto": "Como geme o gado! As manadas de bois vagam confusas, porque não há pasto para elas; também os rebanhos de ovelhas sofrem.",
+   "texto": "Como geme o gado! As manadas de bois vagam confusas, porque não há pasto para elas, e também os rebanhos de ovelhas sofrem.",
    "notas": [],
    "referencias": []
   },
@@ -163,14 +163,14 @@
   {
    "capitulo": 2,
    "versiculo": 1,
-   "texto": "Toquem a trombeta em Sião, deem o alarme no meu santo monte! Tremam todos os moradores da terra, pois o dia do SENHOR vem, sim, está perto:",
+   "texto": "Toquem a trombeta em Sião, deem o alarme no meu santo monte! Tremam todos os moradores da terra, pois o dia do SENHOR vem, já está perto,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 2,
-   "texto": "dia de escuridão e de noite densa, dia de nuvens e de trevas. Como a aurora, se estende sobre os montes um povo grande e forte. Igual a ele nunca houve, desde os tempos antigos, nem haverá depois dele, pelos anos de todas as gerações.",
+   "texto": "dia de escuridão e de noite densa, dia de nuvens e de trevas. Como a aurora, se estende sobre os montes um povo grande e forte. Igual a ele nunca houve, desde os tempos antigos, nem haverá depois dele, por todas as gerações.",
    "notas": [],
    "referencias": [
     "Sofonias 1:15"
@@ -202,7 +202,7 @@
   {
    "capitulo": 2,
    "versiculo": 6,
-   "texto": "Diante deles, os povos se contorcem, todos os rostos perdem a cor.",
+   "texto": "Diante deles, os povos se contorcem, e todos os rostos perdem a cor.",
    "notas": [
     "O sentido do hebraico é incerto. Ou: ficam em brasa."
    ],
@@ -241,7 +241,7 @@
   {
    "capitulo": 2,
    "versiculo": 11,
-   "texto": "O SENHOR levanta a voz à frente do seu exército, pois é imenso o seu acampamento, e é forte quem cumpre a sua palavra. Pois grande é o dia do SENHOR, e muito terrível! Quem o suportará?",
+   "texto": "O SENHOR levanta a voz à frente do seu exército. É imenso o seu acampamento, e é forte quem cumpre a sua palavra. Pois grande é o dia do SENHOR, e muito terrível! Quem o suportará?",
    "notas": [],
    "referencias": []
   },
@@ -264,7 +264,7 @@
   {
    "capitulo": 2,
    "versiculo": 14,
-   "texto": "Quem sabe ele volte atrás e se arrependa e deixe depois de si uma bênção: oferta de cereal e oferta de bebida para o SENHOR, o seu Deus.",
+   "texto": "Quem sabe ele volte atrás e se arrependa e deixe depois de si uma bênção, a oferta de cereal e a de bebida para o SENHOR, o seu Deus.",
    "notas": [],
    "referencias": [
     "Jonas 3:9"
@@ -303,14 +303,14 @@
   {
    "capitulo": 2,
    "versiculo": 19,
-   "texto": "O SENHOR respondeu ao seu povo: “Vejam: vou lhes enviar o cereal, o vinho novo e o azeite, e vocês ficarão satisfeitos; e não os entregarei mais à humilhação entre as nações.",
+   "texto": "Ele respondeu ao seu povo: “Vejam, vou lhes enviar o cereal, o vinho novo e o azeite, e vocês ficarão satisfeitos. Não os entregarei mais à humilhação entre as nações.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 20,
-   "texto": "Afastarei de vocês o inimigo do norte e o expulsarei para uma terra seca e desolada: a sua vanguarda, para o mar do leste, e a sua retaguarda, para o mar do oeste. O seu mau cheiro subirá, subirá o seu fedor, porque ele fez grandes coisas”.",
+   "texto": "Afastarei de vocês o inimigo do norte e o expulsarei para uma terra seca e desolada, a vanguarda para o mar do leste, e a retaguarda para o mar do oeste. O seu mau cheiro subirá, subirá o seu fedor, porque ele fez grandes coisas”.",
    "notas": [
     "Hebr.: o do norte. Pode ser a nuvem de gafanhotos ou um exército.",
     "O mar Morto.",
@@ -329,14 +329,14 @@
   {
    "capitulo": 2,
    "versiculo": 22,
-   "texto": "Não tenham medo, animais do campo, pois as pastagens do deserto reverdeceram, pois a árvore deu o seu fruto, a figueira e a videira deram a sua riqueza.",
+   "texto": "Não tenham medo, animais do campo, pois as pastagens do deserto reverdeceram, as árvores deram o seu fruto, e a figueira e a videira, a sua riqueza.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 23,
-   "texto": "E vocês, filhos de Sião, exultem e se alegrem no SENHOR, o seu Deus, pois ele lhes deu a chuva do outono, conforme a justiça; fez cair para vocês a chuva, a do outono e a da primavera, como antes.",
+   "texto": "E vocês, filhos de Sião, exultem e se alegrem no SENHOR, o seu Deus, porque ele lhes deu a chuva do outono, conforme a justiça, e fez cair para vocês a chuva, a do outono e a da primavera, como antes.",
    "notas": [
     "Ou: na medida certa. A palavra traduzida por chuva do outono também pode significar “mestre”; daí a outra leitura: o mestre da justiça.",
     "Assim em algumas traduções antigas. Hebr.: no primeiro, talvez no primeiro mês."
@@ -353,21 +353,21 @@
   {
    "capitulo": 2,
    "versiculo": 25,
-   "texto": "Restituirei a vocês os anos que o gafanhoto migratório comeu, e o saltador, a lagarta e o cortador, o meu grande exército, que enviei contra vocês.",
+   "texto": "Restituirei a vocês os anos devorados pelo gafanhoto migratório, pelo saltador, pela lagarta e pelo cortador, o meu grande exército, que enviei contra vocês.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 26,
-   "texto": "Vocês comerão à vontade e ficarão satisfeitos e louvarão o nome do SENHOR, o seu Deus, que fez maravilhas por vocês; e o meu povo nunca será envergonhado.",
+   "texto": "Vocês comerão à vontade, ficarão satisfeitos e louvarão o nome do SENHOR, o seu Deus, que fez maravilhas por vocês. E o meu povo nunca será envergonhado.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 27,
-   "texto": "Vocês saberão que eu estou no meio de Israel, que eu sou o SENHOR, o seu Deus, e não há outro; e o meu povo nunca será envergonhado.",
+   "texto": "Vocês saberão que eu estou no meio de Israel, que eu sou o SENHOR, o seu Deus, e não há outro. E o meu povo nunca será envergonhado.",
    "notas": [],
    "referencias": []
   },
@@ -384,7 +384,7 @@
   {
    "capitulo": 2,
    "versiculo": 29,
-   "texto": "Até sobre os escravos e sobre as escravas derramarei o meu Espírito naqueles dias.",
+   "texto": "Até sobre os escravos e as escravas derramarei o meu Espírito naqueles dias.",
    "notas": [],
    "referencias": []
   },
@@ -414,7 +414,7 @@
   {
    "capitulo": 3,
    "versiculo": 1,
-   "texto": "“Pois vejam: naqueles dias e naquele tempo, quando eu mudar a sorte de Judá e de Jerusalém,",
+   "texto": "“Vejam, naqueles dias e naquele tempo, quando eu mudar a sorte de Judá e de Jerusalém,",
    "notas": [
     "Ou: trouxer de volta os cativos de Judá e de Jerusalém"
    ],
@@ -439,14 +439,14 @@
   {
    "capitulo": 3,
    "versiculo": 4,
-   "texto": "E vocês, Tiro e Sidom e todas as regiões da Filístia, o que vocês têm contra mim? Estão me retribuindo alguma coisa? Se estão me retribuindo, bem depressa farei a retribuição de vocês cair de volta sobre a sua cabeça.",
+   "texto": "E vocês, Tiro e Sidom e todas as regiões da Filístia, o que vocês têm contra mim? Estão me retribuindo alguma coisa? Se é isso, bem depressa farei a retribuição de vocês cair de volta sobre a sua cabeça.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 5,
-   "texto": "Pois vocês tomaram a minha prata e o meu ouro e levaram para os seus templos os meus belos tesouros.",
+   "texto": "Vocês tomaram a minha prata e o meu ouro e levaram para os seus templos os meus belos tesouros.",
    "notas": [
     "Ou: palácios"
    ],
@@ -455,14 +455,14 @@
   {
    "capitulo": 3,
    "versiculo": 6,
-   "texto": "Venderam aos gregos o povo de Judá e o povo de Jerusalém, para afastá-los do território deles.",
+   "texto": "Venderam aos gregos o povo de Judá e o de Jerusalém, para afastá-los do território deles.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 7,
-   "texto": "Vejam: vou despertá-los e tirá-los do lugar para onde vocês os venderam e farei a retribuição de vocês cair de volta sobre a sua cabeça.",
+   "texto": "Vejam, vou despertá-los e tirá-los do lugar para onde vocês os venderam e farei a retribuição de vocês cair de volta sobre a sua cabeça.",
    "notas": [],
    "referencias": []
   },
@@ -512,7 +512,7 @@
   {
    "capitulo": 3,
    "versiculo": 13,
-   "texto": "Passem a foice, pois a colheita está madura! Venham, pisem as uvas, pois o lagar está cheio! Os tanques transbordam, pois é grande a maldade das nações.",
+   "texto": "Passem a foice, porque a colheita está madura! Venham, pisem as uvas, pois o lagar está cheio! Os tanques transbordam, porque é grande a maldade das nações.",
    "notas": [
     "Ou: desçam"
    ],
@@ -537,7 +537,7 @@
   {
    "capitulo": 3,
    "versiculo": 16,
-   "texto": "O SENHOR ruge de Sião, de Jerusalém levanta a voz; os céus e a terra se abalam. Mas o SENHOR é refúgio para o seu povo, fortaleza para os israelitas.",
+   "texto": "O SENHOR ruge de Sião, de Jerusalém levanta a voz, e os céus e a terra se abalam. Mas o SENHOR é refúgio para o seu povo, fortaleza para os israelitas.",
    "notas": [],
    "referencias": [
     "Amós 1:2"

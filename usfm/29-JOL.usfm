@@ -1,4 +1,4 @@
-\id JOL Tradução Pública, português do Brasil, versão 0.1, CC0 1.0
+\id JOL Tradução Pública, português do Brasil, versão 0.2, CC0 1.0
 \usfm 3.0
 \ide UTF-8
 \h Joel
@@ -16,9 +16,9 @@
 \q1 Já aconteceu coisa assim nos dias de vocês
 \q2 ou nos dias dos seus antepassados?
 \q1
-\v 3 Contem isto aos seus filhos,
-\q2 e os seus filhos, aos filhos deles,
-\q2 e os filhos deles, à geração seguinte.
+\v 3 Contem isto aos seus filhos;
+\q2 que os seus filhos contem aos deles,
+\q2 e estes, à geração seguinte.
 \b
 \q1
 \v 4 O que o gafanhoto cortador deixou,
@@ -32,12 +32,12 @@
 \v 5 Acordem, bêbados, e chorem!
 \q2 Gritem de dor, todos os que bebem vinho,
 \q1 por causa do vinho novo,
-\q2 pois ele foi tirado da boca de vocês.
+\q2 que foi tirado da boca de vocês.
 \q1
-\v 6 Pois uma nação subiu contra a minha terra,
-\q2 forte e sem número;
-\q1 os seus dentes são dentes de leão,
-\q2 ela tem presas de leoa.
+\v 6 Uma nação subiu contra a minha terra,
+\q2 forte e sem número,
+\q1 com dentes de leão
+\q2 e presas de leoa.
 \q1
 \v 7 Devastou a minha videira
 \q2 e despedaçou a minha figueira;
@@ -48,7 +48,7 @@
 \v 8 Lamente\f + \fr 1.8 \ft O hebraico fala a uma mulher, provavelmente a terra ou Jerusalém.\f* como uma virgem vestida de pano de saco\f + \fr 1.8 \ft Tecido áspero, usado em sinal de luto.\f*
 \q2 pelo marido da sua juventude.\f + \fr 1.8 \ft O noivado já tinha força de casamento.\f*
 \q1
-\v 9 A oferta de cereal e a oferta de bebida
+\v 9 A oferta de cereal e a de bebida
 \q2 foram tiradas da casa do SENHOR.
 \q1 Estão de luto os sacerdotes,
 \q2 os ministros do SENHOR.
@@ -69,7 +69,7 @@
 \q2 a figueira murchou;
 \q1 a romãzeira, a palmeira e a macieira,
 \q2 todas as árvores do campo secaram.
-\q1 Sim, a alegria secou
+\q1 E a alegria secou
 \q2 entre as pessoas.
 \s1 Chamado ao jejum e à oração
 \q1
@@ -77,20 +77,20 @@
 \q2 gritem de dor, ministros do altar!
 \q1 Venham, passem a noite em pano de saco,
 \q2 ministros do meu Deus,
-\q1 pois a casa do Deus de vocês ficou
-\q2 sem oferta de cereal e sem oferta de bebida.
+\q1 pois a casa do Deus de vocês
+\q2 ficou sem oferta de cereal e de bebida.
 \q1
 \v 14 Consagrem um jejum,
 \q2 convoquem uma assembleia solene;
 \q1 reúnam os anciãos
 \q2 e todos os moradores da terra
 \q1 na casa do SENHOR, o seu Deus,
-\q2 e clamem ao SENHOR.
+\q2 e clamem a ele.
 \b
 \q1
 \v 15 Ai, que dia!
-\q2 Pois o dia do SENHOR está perto;
-\q2 vem como devastação da parte do Todo-Poderoso.\f + \fr 1.15 \ft Em hebraico, \fqa devastação \ft (\fqa shod\ft ) lembra \fqa Todo-Poderoso \ft (\fqa Shaddai\ft ).\f*\x - \xo 1.15 \xt Isaías 13:6\x*
+\q2 Está perto o dia do SENHOR,
+\q2 que vem como devastação da parte do Todo-Poderoso.\f + \fr 1.15 \ft Em hebraico, \fqa devastação \ft (\fqa shod\ft ) lembra \fqa Todo-Poderoso \ft (\fqa Shaddai\ft ).\f*\x - \xo 1.15 \xt Isaías 13:6\x*
 \q1
 \v 16 Não foi tirado o alimento
 \q2 diante dos nossos olhos,
@@ -104,8 +104,8 @@
 \q1
 \v 18 Como geme o gado!
 \q2 As manadas de bois vagam confusas,
-\q1 porque não há pasto para elas;
-\q2 também os rebanhos de ovelhas sofrem.
+\q1 porque não há pasto para elas,
+\q2 e também os rebanhos de ovelhas sofrem.
 \b
 \q1
 \v 19 A ti, SENHOR, eu clamo,
@@ -122,7 +122,7 @@
 \q2 deem o alarme no meu santo monte!
 \q1 Tremam todos os moradores da terra,
 \q2 pois o dia do SENHOR vem,
-\q2 sim, está perto:
+\q2 já está perto,
 \q1
 \v 2 dia de escuridão e de noite densa,
 \q2 dia de nuvens e de trevas.\x - \xo 2.2 \xt Sofonias 1:15\x*
@@ -130,7 +130,7 @@
 \q2 um povo grande e forte.
 \q1 Igual a ele nunca houve, desde os tempos antigos,
 \q2 nem haverá depois dele,
-\q2 pelos anos de todas as gerações.
+\q2 por todas as gerações.
 \b
 \q1
 \v 3 Diante dele, o fogo devora;
@@ -150,7 +150,7 @@
 \q2 em ordem de batalha.
 \q1
 \v 6 Diante deles, os povos se contorcem,
-\q2 todos os rostos perdem a cor.\f + \fr 2.6 \ft O sentido do hebraico é incerto. Ou: \fqa ficam em brasa\ft .\f*
+\q2 e todos os rostos perdem a cor.\f + \fr 2.6 \ft O sentido do hebraico é incerto. Ou: \fqa ficam em brasa\ft .\f*
 \b
 \q1
 \v 7 Correm como guerreiros,
@@ -175,8 +175,8 @@
 \q2 e as estrelas recolhem o seu brilho.
 \q1
 \v 11 O SENHOR levanta a voz
-\q2 à frente do seu exército,
-\q1 pois é imenso o seu acampamento,
+\q2 à frente do seu exército.
+\q1 É imenso o seu acampamento,
 \q2 e é forte quem cumpre a sua palavra.
 \q1 Pois grande é o dia do SENHOR,
 \q2 e muito terrível!
@@ -195,8 +195,8 @@
 \q2 e se arrepende do mal.\x - \xo 2.13 \xt Êxodo 34:6; Jonas 4:2\x*
 \q1
 \v 14 Quem sabe ele volte atrás e se arrependa\x - \xo 2.14 \xt Jonas 3:9\x*
-\q2 e deixe depois de si uma bênção:
-\q1 oferta de cereal e oferta de bebida
+\q2 e deixe depois de si uma bênção,
+\q1 a oferta de cereal e a de bebida
 \q2 para o SENHOR, o seu Deus.
 \b
 \q1
@@ -224,17 +224,17 @@
 \v 18 Então o SENHOR teve zelo pela sua terra
 \q2 e teve pena do seu povo.
 \q1
-\v 19 O SENHOR respondeu ao seu povo:
-\q1 “Vejam: vou lhes enviar
+\v 19 Ele respondeu ao seu povo:
+\q1 “Vejam, vou lhes enviar
 \q2 o cereal, o vinho novo e o azeite,
-\q2 e vocês ficarão satisfeitos;
-\q1 e não os entregarei mais
+\q2 e vocês ficarão satisfeitos.
+\q1 Não os entregarei mais
 \q2 à humilhação entre as nações.
 \q1
 \v 20 Afastarei de vocês o inimigo do norte\f + \fr 2.20 \ft Hebr.: \fqa o do norte\ft . Pode ser a nuvem de gafanhotos ou um exército.\f*
-\q2 e o expulsarei para uma terra seca e desolada:
-\q1 a sua vanguarda, para o mar do leste,\f + \fr 2.20 \ft O mar Morto.\f*
-\q2 e a sua retaguarda, para o mar do oeste.\f + \fr 2.20 \ft O mar Mediterrâneo.\f*
+\q2 e o expulsarei para uma terra seca e desolada,
+\q1 a vanguarda para o mar do leste,\f + \fr 2.20 \ft O mar Morto.\f*
+\q2 e a retaguarda para o mar do oeste.\f + \fr 2.20 \ft O mar Mediterrâneo.\f*
 \q1 O seu mau cheiro subirá,
 \q2 subirá o seu fedor,
 \q2 porque ele fez grandes coisas”.\f + \fr 2.20 \ft Aqui, com arrogância. O versículo 21 responde com as mesmas palavras, ditas do SENHOR.\f*
@@ -246,14 +246,14 @@
 \q1
 \v 22 Não tenham medo, animais do campo,
 \q2 pois as pastagens do deserto reverdeceram,
-\q1 pois a árvore deu o seu fruto,
-\q2 a figueira e a videira deram a sua riqueza.
+\q1 as árvores deram o seu fruto,
+\q2 e a figueira e a videira, a sua riqueza.
 \q1
 \v 23 E vocês, filhos de Sião, exultem
 \q2 e se alegrem no SENHOR, o seu Deus,
-\q1 pois ele lhes deu
-\q2 a chuva do outono, conforme a justiça;\f + \fr 2.23 \ft Ou: \fqa na medida certa\ft . A palavra traduzida por \fqa chuva do outono \ft também pode significar “mestre”; daí a outra leitura: \fqa o mestre da justiça\ft .\f*
-\q1 fez cair para vocês a chuva,
+\q1 porque ele lhes deu
+\q2 a chuva do outono, conforme a justiça,\f + \fr 2.23 \ft Ou: \fqa na medida certa\ft . A palavra traduzida por \fqa chuva do outono \ft também pode significar “mestre”; daí a outra leitura: \fqa o mestre da justiça\ft .\f*
+\q1 e fez cair para vocês a chuva,
 \q2 a do outono e a da primavera, como antes.\f + \fr 2.23 \ft Assim em algumas traduções antigas. Hebr.: \fqa no primeiro\ft , talvez \fqa no primeiro mês\ft .\f*
 \q1
 \v 24 As eiras se encherão de grãos,
@@ -261,20 +261,20 @@
 \b
 \q1
 \v 25 Restituirei a vocês os anos
-\q2 que o gafanhoto migratório comeu,
-\q1 e o saltador, a lagarta e o cortador,
+\q2 devorados pelo gafanhoto migratório,
+\q1 pelo saltador, pela lagarta e pelo cortador,
 \q2 o meu grande exército,
 \q2 que enviei contra vocês.
 \q1
-\v 26 Vocês comerão à vontade e ficarão satisfeitos
+\v 26 Vocês comerão à vontade, ficarão satisfeitos
 \q2 e louvarão o nome do SENHOR, o seu Deus,
-\q2 que fez maravilhas por vocês;
-\q1 e o meu povo nunca será envergonhado.
+\q2 que fez maravilhas por vocês.
+\q1 E o meu povo nunca será envergonhado.
 \q1
 \v 27 Vocês saberão que eu estou no meio de Israel,
 \q2 que eu sou o SENHOR, o seu Deus,
-\q2 e não há outro;
-\q1 e o meu povo nunca será envergonhado.
+\q2 e não há outro.
+\q1 E o meu povo nunca será envergonhado.
 \s1 O Espírito derramado sobre todos
 \q1
 \v 28 Depois disso,\f + \fr 2.28 \ft Em hebraico, 2:28-32 forma o capítulo 3, e o nosso capítulo 3 é o 4.\f*
@@ -283,7 +283,7 @@
 \q2 os seus velhos terão sonhos,
 \q2 e os seus jovens terão visões.
 \q1
-\v 29 Até sobre os escravos e sobre as escravas
+\v 29 Até sobre os escravos e as escravas
 \q2 derramarei o meu Espírito naqueles dias.
 \b
 \q1
@@ -305,7 +305,7 @@
 \c 3
 \s1 O julgamento das nações
 \q1
-\v 1 “Pois vejam: naqueles dias e naquele tempo,
+\v 1 “Vejam, naqueles dias e naquele tempo,
 \q2 quando eu mudar a sorte de Judá e de Jerusalém,\f + \fr 3.1 \ft Ou: \fqa trouxer de volta os cativos de Judá e de Jerusalém\f*
 \q1
 \v 2 ajuntarei todas as nações
@@ -324,19 +324,19 @@
 \q2 e todas as regiões da Filístia,
 \q2 o que vocês têm contra mim?
 \q1 Estão me retribuindo alguma coisa?
-\q2 Se estão me retribuindo,
-\q1 bem depressa farei a retribuição de vocês
+\q2 Se é isso, bem depressa
+\q1 farei a retribuição de vocês
 \q2 cair de volta sobre a sua cabeça.
 \q1
-\v 5 Pois vocês tomaram a minha prata e o meu ouro
+\v 5 Vocês tomaram a minha prata e o meu ouro
 \q2 e levaram para os seus templos\f + \fr 3.5 \ft Ou: \fqa palácios\f*
 \q2 os meus belos tesouros.
 \q1
 \v 6 Venderam aos gregos
-\q2 o povo de Judá e o povo de Jerusalém,
+\q2 o povo de Judá e o de Jerusalém,
 \q2 para afastá-los do território deles.
 \q1
-\v 7 Vejam: vou despertá-los e tirá-los do lugar
+\v 7 Vejam, vou despertá-los e tirá-los do lugar
 \q2 para onde vocês os venderam
 \q1 e farei a retribuição de vocês
 \q2 cair de volta sobre a sua cabeça.
@@ -370,11 +370,11 @@
 \q2 todas as nações ao redor.
 \q1
 \v 13 Passem a foice,
-\q2 pois a colheita está madura!
+\q2 porque a colheita está madura!
 \q1 Venham, pisem as uvas,\f + \fr 3.13 \ft Ou: \fqa desçam\f*
 \q2 pois o lagar está cheio!
 \q1 Os tanques transbordam,
-\q2 pois é grande a maldade das nações.\x - \xo 3.13 \xt Apocalipse 14:14-20\x*
+\q2 porque é grande a maldade das nações.\x - \xo 3.13 \xt Apocalipse 14:14-20\x*
 \b
 \q1
 \v 14 Multidões, multidões
@@ -386,8 +386,8 @@
 \q2 e as estrelas recolhem o seu brilho.
 \q1
 \v 16 O SENHOR ruge de Sião,
-\q2 de Jerusalém levanta a voz;\x - \xo 3.16 \xt Amós 1:2\x*
-\q2 os céus e a terra se abalam.
+\q2 de Jerusalém levanta a voz,\x - \xo 3.16 \xt Amós 1:2\x*
+\q2 e os céus e a terra se abalam.
 \q1 Mas o SENHOR é refúgio para o seu povo,
 \q2 fortaleza para os israelitas.
 \s1 Judá e Jerusalém para sempre

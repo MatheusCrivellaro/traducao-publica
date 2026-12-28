@@ -1,6 +1,6 @@
 {
  "traducao": "Tradução Pública",
- "versao": "0.1",
+ "versao": "0.2",
  "licenca": "CC0 1.0",
  "idioma": "pt-BR",
  "livro": "Oseias",
@@ -9,14 +9,14 @@
   {
    "capitulo": 1,
    "versiculo": 1,
-   "texto": "A palavra do SENHOR que veio a Oseias, filho de Beeri, nos dias de Uzias, Jotão, Acaz e Ezequias, reis de Judá, e nos dias de Jeroboão, filho de Joás, rei de Israel.",
+   "texto": "A palavra do SENHOR que veio a Oseias, filho de Beeri, nos dias de Uzias, Jotão, Acaz e Ezequias, reis de Judá, e de Jeroboão, filho de Joás, rei de Israel.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 2,
-   "texto": "Começo do que o SENHOR falou por meio de Oseias. O SENHOR disse a Oseias: “Vá, tome para você uma mulher de prostituição e filhos de prostituição, porque a terra se entrega à prostituição e deixa de seguir o SENHOR”.",
+   "texto": "Quando o SENHOR começou a falar por meio de Oseias, disse a ele: “Vá, tome para você uma mulher de prostituição e filhos de prostituição, porque a terra se entrega à prostituição e deixa de seguir o SENHOR”.",
    "notas": [
     "Pode ser uma prostituta ou uma mulher que seria infiel."
    ],
@@ -25,7 +25,7 @@
   {
    "capitulo": 1,
    "versiculo": 3,
-   "texto": "Ele foi e tomou por mulher Gômer, filha de Diblaim. Ela engravidou e lhe deu um filho.",
+   "texto": "Oseias foi e tomou por mulher Gômer, filha de Diblaim, que engravidou e lhe deu um filho.",
    "notas": [],
    "referencias": []
   },
@@ -48,7 +48,7 @@
   {
    "capitulo": 1,
    "versiculo": 6,
-   "texto": "Ela engravidou de novo e deu à luz uma filha. Deus disse a Oseias: “Dê a ela o nome de Lo-Ruama, porque não continuarei a ter compaixão da casa de Israel, a ponto de lhe perdoar.",
+   "texto": "Gômer engravidou de novo e deu à luz uma filha. Deus disse a Oseias: “Dê a ela o nome de Lo-Ruama, porque já não terei compaixão da casa de Israel, a ponto de lhe perdoar.",
    "notas": [
     "Quer dizer “não recebeu compaixão”.",
     "Ou: mas com certeza os levarei embora"
@@ -58,7 +58,7 @@
   {
    "capitulo": 1,
    "versiculo": 7,
-   "texto": "Mas terei compaixão da casa de Judá e os salvarei pelo SENHOR, seu Deus. Não os salvarei por arco, espada ou guerra, nem por cavalos ou cavaleiros”.",
+   "texto": "Mas terei compaixão da casa de Judá e os salvarei pelo SENHOR, seu Deus, e não por arco, espada ou guerra, nem por cavalos ou cavaleiros”.",
    "notas": [],
    "referencias": []
   },
@@ -82,7 +82,7 @@
   {
    "capitulo": 1,
    "versiculo": 10,
-   "texto": "Mas o número dos israelitas será como a areia do mar, que não se pode medir nem contar. E, no lugar onde lhes foi dito: “Vocês não são meu povo”, lhes será dito: “Filhos do Deus vivo”.",
+   "texto": "Mas o número dos israelitas será como a areia do mar, que não se pode medir nem contar. E, no lugar onde lhes foi dito “Vocês não são meu povo”, será dito “Vocês são filhos do Deus vivo”.",
    "notas": [
     "No hebraico, este versículo é 2:1, e os do capítulo 2 têm dois números a mais."
    ],
@@ -93,7 +93,7 @@
   {
    "capitulo": 1,
    "versiculo": 11,
-   "texto": "O povo de Judá e o povo de Israel se reunirão, nomearão para si um só chefe e subirão da terra, porque grande será o dia de Jezreel.",
+   "texto": "O povo de Judá e o de Israel se reunirão, nomearão para si um só chefe e subirão da terra, porque grande será o dia de Jezreel.",
    "notas": [
     "Talvez a terra do exílio. Ou: tomarão posse da terra."
    ],
@@ -119,7 +119,7 @@
   {
    "capitulo": 2,
    "versiculo": 3,
-   "texto": "Senão, eu tirarei a roupa dela e a deixarei nua como no dia em que nasceu. Farei dela um deserto, farei dela uma terra seca e a matarei de sede.",
+   "texto": "Senão, eu tirarei a roupa dela e a deixarei nua como no dia em que nasceu. Farei dela um deserto, uma terra seca, e a matarei de sede.",
    "notas": [],
    "referencias": []
   },
@@ -133,21 +133,21 @@
   {
    "capitulo": 2,
    "versiculo": 5,
-   "texto": "Pois a mãe deles se prostituiu, aquela que os concebeu fez o que envergonha. Ela disse: ‘Irei atrás dos meus amantes, que me dão o meu pão e a minha água, a minha lã e o meu linho, o meu azeite e a minha bebida’.",
+   "texto": "A mãe deles se prostituiu, aquela que os concebeu fez o que envergonha. Ela disse: ‘Irei atrás dos meus amantes, que me dão o meu pão e a minha água, a minha lã e o meu linho, o meu azeite e a minha bebida’.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 6,
-   "texto": "Por isso vou fechar com espinhos o seu caminho; levantarei um muro contra ela, e ela não achará as suas trilhas.",
+   "texto": "Por isso vou fechar com espinhos o seu caminho e cercá-la com um muro, e ela não achará as suas trilhas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 7,
-   "texto": "Correrá atrás dos seus amantes, mas não os alcançará; vai procurá-los, mas não os achará. Então dirá: ‘Vou voltar para o meu primeiro marido, porque eu estava melhor do que agora’.",
+   "texto": "Correrá atrás dos amantes, mas não os alcançará; vai procurá-los, mas não os achará. Então dirá: ‘Vou voltar para o meu primeiro marido, porque naquele tempo eu estava melhor do que agora’.",
    "notas": [],
    "referencias": []
   },
@@ -170,21 +170,21 @@
   {
    "capitulo": 2,
    "versiculo": 10,
-   "texto": "Agora descobrirei a vergonha dela diante dos olhos dos seus amantes, e ninguém a livrará da minha mão.",
+   "texto": "Agora descobrirei a vergonha dela aos olhos dos seus amantes, e ninguém a livrará da minha mão.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 11,
-   "texto": "Farei cessar toda a sua alegria: as suas festas, luas novas e sábados e todas as suas celebrações.",
+   "texto": "Farei cessar toda a sua alegria, as suas festas, luas novas e sábados, todas as suas celebrações.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 12,
-   "texto": "Devastarei a sua videira e a sua figueira, das quais ela disse: ‘São o pagamento que os meus amantes me deram’. Farei delas um matagal, e os animais do campo as devorarão.",
+   "texto": "Devastarei a sua videira e a sua figueira, das quais ela disse: ‘São o pagamento que recebi dos meus amantes’. Farei delas um matagal, e os animais do campo as devorarão.",
    "notas": [],
    "referencias": []
   },
@@ -198,7 +198,7 @@
   {
    "capitulo": 2,
    "versiculo": 14,
-   "texto": "“Por isso vou atraí-la: eu a levarei para o deserto e falarei ao seu coração.",
+   "texto": "“Por isso vou atraí-la, levá-la para o deserto e falar ao seu coração.",
    "notas": [],
    "referencias": []
   },
@@ -230,7 +230,7 @@
   {
    "capitulo": 2,
    "versiculo": 18,
-   "texto": "Naquele dia, farei uma aliança em favor dos israelitas com os animais do campo, com as aves do céu e com os bichos que rastejam pelo chão. Quebrarei o arco e a espada, acabarei com a guerra na terra e farei que eles se deitem em segurança.",
+   "texto": "Naquele dia, farei uma aliança em favor dos israelitas com os animais do campo, com as aves do céu e com os bichos que rastejam pelo chão. Quebrarei o arco e a espada, acabarei com a guerra na terra e os farei repousar em segurança.",
    "notas": [
     "Hebr.: em favor deles.",
     "Hebr.: Arco, espada e guerra quebrarei da terra."
@@ -317,21 +317,21 @@
   {
    "capitulo": 3,
    "versiculo": 5,
-   "texto": "Depois os israelitas voltarão e procurarão o SENHOR, seu Deus, e Davi, seu rei. Nos últimos dias, virão tremendo ao SENHOR e à sua bondade.",
+   "texto": "Depois voltarão e procurarão o SENHOR, seu Deus, e Davi, seu rei. Nos últimos dias, virão tremendo ao SENHOR e à sua bondade.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 1,
-   "texto": "Ouçam a palavra do SENHOR, israelitas, porque o SENHOR tem uma acusação contra os moradores da terra: não há fidelidade nem amor leal nem conhecimento de Deus na terra.",
+   "texto": "Ouçam a palavra do SENHOR, israelitas! Ele tem uma acusação contra os moradores da terra, porque nela não há fidelidade nem amor leal nem conhecimento de Deus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 2,
-   "texto": "Amaldiçoam, mentem, matam, roubam, cometem adultério; ultrapassam os limites, e sangue derramado se junta a sangue derramado.",
+   "texto": "Amaldiçoam, mentem e matam, roubam e cometem adultério. Passam de todos os limites, e sangue derramado se junta a sangue derramado.",
    "notas": [],
    "referencias": []
   },
@@ -354,14 +354,14 @@
   {
    "capitulo": 4,
    "versiculo": 5,
-   "texto": "Você tropeçará de dia, e com você também o profeta tropeçará de noite; e eu destruirei a sua mãe.",
+   "texto": "Você tropeçará de dia, e de noite também o profeta tropeçará com você, e eu destruirei a sua mãe.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 6,
-   "texto": "O meu povo é destruído por falta de conhecimento. Porque você rejeitou o conhecimento, eu rejeito você como meu sacerdote; você se esqueceu da lei do seu Deus, e eu também me esquecerei dos seus filhos.",
+   "texto": "O meu povo é destruído por falta de conhecimento. Como você rejeitou o conhecimento, eu o rejeito como meu sacerdote; você se esqueceu da lei do seu Deus, e eu também me esquecerei dos seus filhos.",
    "notas": [],
    "referencias": []
   },
@@ -386,14 +386,14 @@
   {
    "capitulo": 4,
    "versiculo": 9,
-   "texto": "O que acontecer ao povo acontecerá ao sacerdote: eu o castigarei pelos seus caminhos e lhe retribuirei pelas suas ações.",
+   "texto": "O que acontecer ao povo acontecerá ao sacerdote. Eu o castigarei pelos seus caminhos e lhe retribuirei pelas suas ações.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 10,
-   "texto": "Eles comerão, mas não ficarão satisfeitos; eles se prostituirão, mas não se multiplicarão, porque abandonaram o SENHOR e deixaram de lhe obedecer.",
+   "texto": "Comerão, mas não ficarão satisfeitos; eles se prostituirão, mas não se multiplicarão, porque abandonaram o SENHOR e deixaram de lhe obedecer.",
    "notas": [
     "Outros ligam esta linha ao versículo seguinte: abandonaram o SENHOR para se dedicar à prostituição."
    ],
@@ -411,21 +411,21 @@
   {
    "capitulo": 4,
    "versiculo": 12,
-   "texto": "O meu povo consulta um pedaço de madeira, e a sua vara lhe dá resposta. Pois um espírito de prostituição o desviou; eles se prostituíram e abandonaram o seu Deus.",
+   "texto": "O meu povo consulta um pedaço de madeira, e a sua vara lhe dá resposta, porque o desviou um espírito de prostituição. Eles se prostituíram e abandonaram o seu Deus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 13,
-   "texto": "Oferecem sacrifícios no alto dos montes e queimam incenso nas colinas, debaixo do carvalho, do álamo e do terebinto, porque a sombra deles é boa. Por isso as filhas de vocês se prostituem, e as noras de vocês cometem adultério.",
+   "texto": "Oferecem sacrifícios no alto dos montes e queimam incenso nas colinas, debaixo do carvalho, do álamo e do terebinto, porque ali a sombra é boa. Por isso as filhas de vocês se prostituem, e as noras cometem adultério.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 14,
-   "texto": "Não castigarei as filhas de vocês por se prostituírem, nem as noras de vocês por cometerem adultério, porque os próprios homens se afastam com as prostitutas e oferecem sacrifícios com as prostitutas cultuais. Um povo sem entendimento se arruína.",
+   "texto": "Não castigarei as filhas de vocês por se prostituírem, nem as noras por cometerem adultério, porque os próprios homens se retiram com prostitutas e oferecem sacrifícios com prostitutas cultuais. Um povo sem entendimento se arruína.",
    "notas": [
     "Hebr.: eles mesmos."
    ],
@@ -443,7 +443,7 @@
   {
    "capitulo": 4,
    "versiculo": 16,
-   "texto": "Pois Israel é teimoso como uma vaca teimosa. Será que agora o SENHOR os apascentará como a um cordeiro em campo aberto?",
+   "texto": "Israel empaca como uma vaca teimosa. Será que agora o SENHOR os apascentará como a um cordeiro em campo aberto?",
    "notas": [
     "O hebraico não marca a pergunta. Ou: Agora o SENHOR os apascentará como a um cordeiro em campo aberto."
    ],
@@ -452,7 +452,7 @@
   {
    "capitulo": 4,
    "versiculo": 17,
-   "texto": "Efraim se aliou aos ídolos: deixe-o!",
+   "texto": "Efraim se aliou aos ídolos. Deixe-o!",
    "notas": [
     "A tribo principal do reino do norte; nos profetas, outro nome de Israel."
    ],
@@ -477,14 +477,14 @@
   {
    "capitulo": 5,
    "versiculo": 1,
-   "texto": "Ouçam isto, sacerdotes! Preste atenção, casa de Israel! Escute, casa do rei! Pois o julgamento é para vocês, porque vocês foram um laço em Mispa, uma rede estendida sobre o Tabor.",
+   "texto": "Ouçam isto, sacerdotes! Preste atenção, casa de Israel! Escute, casa do rei! O julgamento é para vocês, porque foram um laço em Mispa, uma rede estendida sobre o Tabor.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 2,
-   "texto": "Os que se desviaram foram fundo na matança, mas eu serei a disciplina de todos eles.",
+   "texto": "Os que se desviaram foram fundo na matança, mas eu disciplinarei todos eles.",
    "notas": [
     "Hebraico incerto. Outros, com mudança de letras: Cavaram fundo a cova em Sitim."
    ],
@@ -493,7 +493,7 @@
   {
    "capitulo": 5,
    "versiculo": 3,
-   "texto": "Eu conheço Efraim, e Israel não está escondido de mim. Pois agora, Efraim, você se prostituiu; Israel se tornou impuro.",
+   "texto": "Eu conheço Efraim, e Israel não está escondido de mim. Agora você se prostituiu, Efraim, e Israel se tornou impuro.",
    "notas": [],
    "referencias": []
   },
@@ -507,14 +507,14 @@
   {
    "capitulo": 5,
    "versiculo": 5,
-   "texto": "O orgulho de Israel testemunha contra ele. Israel e Efraim tropeçam na sua culpa, e também Judá tropeça com eles.",
+   "texto": "O orgulho de Israel testemunha contra ele. Israel e Efraim tropeçam na sua culpa, e Judá também tropeça com eles.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 6,
-   "texto": "Com as suas ovelhas e os seus bois, irão procurar o SENHOR, mas não o acharão: ele se afastou deles.",
+   "texto": "Com as suas ovelhas e os seus bois, irão procurar o SENHOR, mas não o acharão. Ele se afastou deles.",
    "notas": [],
    "referencias": []
   },
@@ -546,7 +546,7 @@
   {
    "capitulo": 5,
    "versiculo": 10,
-   "texto": "Os príncipes de Judá se tornaram como os que mudam de lugar o marco de divisa; sobre eles derramarei a minha fúria como água.",
+   "texto": "Os príncipes de Judá agem como quem muda de lugar o marco de divisa, e sobre eles derramarei a minha fúria como água.",
    "notas": [],
    "referencias": []
   },
@@ -569,7 +569,7 @@
   {
    "capitulo": 5,
    "versiculo": 13,
-   "texto": "Efraim viu a sua doença, e Judá, a sua ferida. Então Efraim foi à Assíria e mandou mensageiros ao grande rei. Mas ele não poderá curar vocês nem sarar a sua ferida.",
+   "texto": "Efraim viu a sua doença, e Judá, a sua ferida. Então Efraim foi à Assíria e mandou mensageiros ao grande rei, mas ele não poderá curar vocês nem sarar a sua ferida.",
    "notas": [
     "Hebr.: ao rei Yareb, palavra de sentido incerto: um título ou um nome. Também em 10:6."
    ],
@@ -578,7 +578,7 @@
   {
    "capitulo": 5,
    "versiculo": 14,
-   "texto": "Pois eu serei como um leão para Efraim, como um leão novo para a casa de Judá. Eu, eu mesmo despedaçarei e irei embora; levarei a presa, e não haverá quem a livre.",
+   "texto": "Pois eu serei como um leão para Efraim, como um leão novo para a casa de Judá. Eu, eu mesmo, despedaçarei e irei embora; levarei a presa, e ninguém a livrará.",
    "notas": [],
    "referencias": []
   },
@@ -592,7 +592,7 @@
   {
    "capitulo": 6,
    "versiculo": 1,
-   "texto": "“Venham, vamos voltar para o SENHOR! Pois ele nos despedaçou, mas vai nos curar; ele nos feriu, mas vai nos enfaixar.",
+   "texto": "“Venham, vamos voltar para o SENHOR! Ele nos despedaçou, mas vai nos curar; ele nos feriu, mas vai enfaixar as nossas feridas.",
    "notas": [
     "O povo fala nos versículos 1 a 3."
    ],
@@ -608,7 +608,7 @@
   {
    "capitulo": 6,
    "versiculo": 3,
-   "texto": "Vamos conhecer, vamos nos empenhar em conhecer o SENHOR. A sua vinda é certa como a aurora. Ele virá a nós como a chuva, como a chuva da primavera, que rega a terra.”",
+   "texto": "Vamos conhecer, vamos nos empenhar em conhecer o SENHOR. A sua vinda é certa como a aurora. Ele virá a nós como a chuva, como a chuva da primavera, que rega a terra”.",
    "notas": [],
    "referencias": []
   },
@@ -622,7 +622,7 @@
   {
    "capitulo": 6,
    "versiculo": 5,
-   "texto": "Por isso eu os cortei por meio dos profetas, eu os matei com as palavras da minha boca, e o meu juízo sai como a luz.",
+   "texto": "Por isso eu os cortei por meio dos profetas e os matei com as palavras da minha boca, e o meu juízo sai como a luz.",
    "notas": [
     "Leitura da Septuaginta, com outra divisão das letras. Hebr.: e os seus juízos, a luz sai."
    ],
@@ -658,14 +658,14 @@
   {
    "capitulo": 6,
    "versiculo": 9,
-   "texto": "Como salteadores à espera de alguém, um bando de sacerdotes mata no caminho de Siquém; sim, praticam depravação.",
+   "texto": "Como salteadores à espera de alguém, um bando de sacerdotes mata no caminho de Siquém. O que eles praticam é depravação.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 10,
-   "texto": "Na casa de Israel vi uma coisa horrível: ali Efraim se prostitui, Israel se tornou impuro.",
+   "texto": "Na casa de Israel vi uma coisa horrível. Ali Efraim se prostitui, e Israel se tornou impuro.",
    "notas": [
     "Hebr.: ali está a prostituição de Efraim."
    ],
@@ -681,21 +681,21 @@
   {
    "capitulo": 7,
    "versiculo": 1,
-   "texto": "Quando vou curar Israel, aparecem a culpa de Efraim e as maldades de Samaria. Pois praticam a falsidade: o ladrão entra, o bando assalta lá fora.",
+   "texto": "Quando vou curar Israel, aparecem a culpa de Efraim e as maldades de Samaria, porque eles praticam a falsidade. O ladrão entra, e o bando assalta lá fora.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 2,
-   "texto": "Eles não dizem ao próprio coração que eu me lembro de toda a sua maldade. Agora as suas ações os cercam; elas estão diante do meu rosto.",
+   "texto": "Não lhes passa pelo coração que eu me lembro de toda a sua maldade. Agora as suas ações os cercam e estão diante do meu rosto.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 3,
-   "texto": "Com a sua maldade alegram o rei; com as suas mentiras, os príncipes.",
+   "texto": "Com a sua maldade alegram o rei e, com as suas mentiras, os príncipes.",
    "notas": [],
    "referencias": []
   },
@@ -757,14 +757,14 @@
   {
    "capitulo": 7,
    "versiculo": 11,
-   "texto": "Efraim é como uma pomba ingênua e sem juízo: chamam o Egito, vão para a Assíria.",
+   "texto": "Efraim é como uma pomba ingênua e sem juízo. Eles chamam o Egito, vão para a Assíria.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 12,
-   "texto": "Quando forem, estenderei sobre eles a minha rede; eu os farei cair como aves do céu. Vou discipliná-los, como foi anunciado à sua comunidade.",
+   "texto": "Quando forem, estenderei sobre eles a minha rede e os farei cair como aves do céu. Vou discipliná-los, como foi anunciado à sua comunidade.",
    "notas": [
     "Hebr.: conforme a notícia à sua comunidade. O sentido exato é incerto."
    ],
@@ -773,7 +773,7 @@
   {
    "capitulo": 7,
    "versiculo": 13,
-   "texto": "Ai deles, porque fugiram de mim! Destruição para eles, porque se rebelaram contra mim! Eu os libertaria, mas eles falam mentiras contra mim.",
+   "texto": "Ai deles, que fugiram de mim! Destruição para eles, que se rebelaram contra mim! Eu os libertaria, mas eles falam mentiras a meu respeito.",
    "notas": [],
    "referencias": []
   },
@@ -796,7 +796,7 @@
   {
    "capitulo": 7,
    "versiculo": 16,
-   "texto": "Voltam, mas não para o alto; são como um arco frouxo. Os seus príncipes cairão à espada por causa da insolência da sua língua; por isso zombarão deles na terra do Egito.",
+   "texto": "Voltam, mas não para o alto; são como um arco frouxo. Os seus príncipes cairão à espada por causa da sua língua insolente, e por isso zombarão deles na terra do Egito.",
    "notas": [
     "Hebraico incerto. Ou: não para o Altíssimo."
    ],
@@ -821,21 +821,21 @@
   {
    "capitulo": 8,
    "versiculo": 3,
-   "texto": "Israel rejeitou o bem; o inimigo o perseguirá.",
+   "texto": "Israel rejeitou o bem, e o inimigo o perseguirá.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 4,
-   "texto": "Eles fizeram reis, mas não da minha parte; nomearam príncipes, mas eu não soube. Com a sua prata e o seu ouro fizeram ídolos para si, para a sua própria ruína.",
+   "texto": "Eles fizeram reis, mas isso não veio de mim; nomearam príncipes sem que eu soubesse. Com a sua prata e o seu ouro fizeram ídolos, para a sua própria ruína.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 5,
-   "texto": "Samaria, o seu bezerro foi rejeitado! A minha ira se acendeu contra eles. Até quando serão incapazes de pureza?",
+   "texto": "Samaria, o seu bezerro foi rejeitado! A minha ira se acendeu contra eles. Até quando não conseguirão ser puros?",
    "notas": [
     "Hebr.: Ele rejeitou o seu bezerro. Sobre os bezerros de Israel, ver 1 Reis 12:28."
    ],
@@ -844,35 +844,35 @@
   {
    "capitulo": 8,
    "versiculo": 6,
-   "texto": "Pois o bezerro vem de Israel; um artesão o fez, e ele não é Deus. Sim, o bezerro de Samaria ficará em pedaços.",
+   "texto": "Pois o bezerro vem de Israel. Foi um artesão que o fez, e ele não é Deus. O bezerro de Samaria ficará em pedaços.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 7,
-   "texto": "Pois semeiam vento e colherão tempestade. O cereal em pé não tem espiga, não dará farinha; se por acaso der, estrangeiros a engolirão.",
+   "texto": "Eles semeiam vento e colherão tempestade. O cereal em pé não tem espiga e não dará farinha; se por acaso der, estrangeiros a engolirão.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 8,
-   "texto": "Israel foi engolido; agora está entre as nações como um vaso que ninguém quer.",
+   "texto": "Israel foi engolido e agora está entre as nações como um vaso que ninguém quer.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 9,
-   "texto": "Pois eles subiram à Assíria como um jumento selvagem que anda sozinho; Efraim pagou por amantes.",
+   "texto": "Eles subiram à Assíria como um jumento selvagem que anda sozinho; Efraim pagou por amantes.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 10,
-   "texto": "Mesmo que paguem amantes entre as nações, agora eu os reunirei; e em pouco tempo sofrerão sob o peso do rei dos príncipes.",
+   "texto": "Mesmo que paguem amantes entre as nações, agora eu os reunirei, e em pouco tempo sofrerão sob o peso do rei dos príncipes.",
    "notas": [
     "Talvez um título do rei da Assíria. O hebraico das duas últimas linhas é incerto."
    ],
@@ -881,7 +881,7 @@
   {
    "capitulo": 8,
    "versiculo": 11,
-   "texto": "Pois Efraim multiplicou altares para pecar; os altares lhe serviram para pecar.",
+   "texto": "Efraim multiplicou altares para pecar, e os altares lhe serviram para pecar.",
    "notas": [],
    "referencias": []
   },
@@ -895,16 +895,16 @@
   {
    "capitulo": 8,
    "versiculo": 13,
-   "texto": "Os sacrifícios que me oferecem, eles os oferecem e comem a carne, mas o SENHOR não se agrada deles. Agora ele se lembrará da culpa deles e castigará os seus pecados: eles voltarão para o Egito.",
+   "texto": "Eles me oferecem sacrifícios e comem a carne, mas o SENHOR não os aceita. Agora ele se lembrará da culpa deles e castigará os seus pecados, e eles voltarão para o Egito.",
    "notas": [
-    "É incerto o sentido da palavra traduzida por que me oferecem."
+    "É incerto o sentido da palavra hebraica que acompanha sacrifícios."
    ],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 14,
-   "texto": "Israel se esqueceu de quem o fez e construiu templos; Judá multiplicou cidades fortificadas. Mas mandarei fogo contra as suas cidades, e o fogo devorará os seus palácios.",
+   "texto": "Israel se esqueceu de quem o fez e construiu templos; Judá multiplicou cidades fortificadas. Mas mandarei contra as suas cidades um fogo que devorará os seus palácios.",
    "notas": [
     "Ou: palácios"
    ],
@@ -913,7 +913,7 @@
   {
    "capitulo": 9,
    "versiculo": 1,
-   "texto": "Não se alegre, Israel, a ponto de exultar, como os povos! Pois você se prostituiu e abandonou o seu Deus; amou o pagamento da prostituição em todas as eiras de cereal.",
+   "texto": "Não se alegre, Israel, não exulte como os povos, porque você se prostituiu e abandonou o seu Deus, amou o pagamento da prostituição em todas as eiras de cereal.",
    "notas": [],
    "referencias": []
   },
@@ -927,14 +927,14 @@
   {
    "capitulo": 9,
    "versiculo": 3,
-   "texto": "Não morarão na terra do SENHOR: Efraim voltará para o Egito, e na Assíria comerão comida impura.",
+   "texto": "Não morarão na terra do SENHOR. Efraim voltará para o Egito, e na Assíria comerão comida impura.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 4,
-   "texto": "Não derramarão vinho ao SENHOR, e os seus sacrifícios não lhe agradarão. Serão para eles como pão de luto: todos os que comerem dele ficarão impuros. Pois o pão deles servirá para a sua própria fome; não entrará na casa do SENHOR.",
+   "texto": "Não derramarão vinho ao SENHOR, e os seus sacrifícios não lhe agradarão. Serão para eles como pão de luto, que deixa impuros todos os que o comem. O pão deles servirá para a sua própria fome e não entrará na casa do SENHOR.",
    "notas": [
     "Pão da casa em que há um morto, considerado impuro."
    ],
@@ -950,7 +950,7 @@
   {
    "capitulo": 9,
    "versiculo": 6,
-   "texto": "Pois vejam: eles fugiram da destruição; o Egito os ajuntará, Mênfis os sepultará. Urtigas herdarão os seus tesouros de prata; espinhos crescerão nas suas tendas.",
+   "texto": "Vejam, eles fugiram da destruição; o Egito os ajuntará, e Mênfis os sepultará. Urtigas herdarão os seus tesouros de prata, e espinhos crescerão nas suas tendas.",
    "notas": [],
    "referencias": []
   },
@@ -975,7 +975,7 @@
   {
    "capitulo": 9,
    "versiculo": 9,
-   "texto": "Eles foram fundo na corrupção, como nos dias de Gibeá. Deus se lembrará da culpa deles, castigará os seus pecados.",
+   "texto": "Eles foram fundo na corrupção, como nos dias de Gibeá. Deus se lembrará da culpa deles e castigará os seus pecados.",
    "notas": [
     "Ver Juízes 19–21."
    ],
@@ -984,7 +984,7 @@
   {
    "capitulo": 9,
    "versiculo": 10,
-   "texto": "Como uvas no deserto, achei Israel; como os primeiros figos da figueira, vi os antepassados de vocês. Mas eles foram a Baal-Peor, se consagraram à Vergonha e se tornaram abomináveis como aquilo que amavam.",
+   "texto": "Achei Israel como quem acha uvas no deserto; vi os antepassados de vocês como os primeiros figos da figueira. Mas eles foram a Baal-Peor, se consagraram à Vergonha e se tornaram abomináveis como aquilo que amavam.",
    "notas": [
     "Nome de desprezo para Baal."
    ],
@@ -995,21 +995,21 @@
   {
    "capitulo": 9,
    "versiculo": 11,
-   "texto": "A glória de Efraim voará como um pássaro: não haverá parto, nem gravidez, nem concepção.",
+   "texto": "A glória de Efraim voará como um pássaro. Não haverá parto, nem gravidez, nem concepção.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 12,
-   "texto": "Mesmo que criem os seus filhos, eu os tirarei deles, até não restar ninguém. Sim, ai deles também quando eu me afastar deles!",
+   "texto": "Mesmo que criem os seus filhos, eu os tirarei deles, até não restar ninguém. Ai deles também quando eu me afastar!",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 13,
-   "texto": "Efraim, como eu vi, era como Tiro, plantada num belo lugar; mas Efraim terá de levar os seus filhos ao matador.",
+   "texto": "Efraim, como eu vi, era como Tiro, plantada num belo lugar, mas terá de levar os seus filhos ao matador.",
    "notas": [
     "O hebraico destas duas linhas é incerto. Septuaginta: Efraim, como eu vi, entregou os seus filhos como caça."
    ],
@@ -1025,7 +1025,7 @@
   {
    "capitulo": 9,
    "versiculo": 15,
-   "texto": "Toda a maldade deles está em Gilgal; foi ali que passei a odiá-los. Por causa da maldade das suas ações, eu os expulsarei da minha casa. Não os amarei mais; todos os seus príncipes são teimosos.",
+   "texto": "Toda a maldade deles está em Gilgal; foi ali que passei a odiá-los. Por causa das suas más ações, eu os expulsarei da minha casa. Não os amarei mais; todos os seus príncipes são teimosos.",
    "notas": [],
    "referencias": []
   },
@@ -1041,7 +1041,7 @@
   {
    "capitulo": 9,
    "versiculo": 17,
-   "texto": "O meu Deus os rejeitará, porque não o ouviram; andarão errantes entre as nações.",
+   "texto": "O meu Deus os rejeitará, porque não o ouviram, e eles andarão errantes entre as nações.",
    "notas": [],
    "referencias": []
   },
@@ -1065,21 +1065,21 @@
   {
    "capitulo": 10,
    "versiculo": 3,
-   "texto": "Pois agora dirão: “Não temos rei, porque não tememos o SENHOR. E o rei, o que faria por nós?”",
+   "texto": "Agora dirão: “Não temos rei, porque não tememos o SENHOR. E o rei, o que faria por nós?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 4,
-   "texto": "Eles falam por falar, juram em falso, fazem alianças; e o direito brota como erva venenosa nos sulcos do campo.",
+   "texto": "Falam por falar, juram em falso, fazem alianças, e o direito brota como erva venenosa nos sulcos do campo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 5,
-   "texto": "Os moradores de Samaria tremem pelo bezerro de Bete-Áven. Por ele está de luto o seu povo, e também os seus sacerdotes, que exultavam por ele, pela sua glória, porque ela foi levada embora para o exílio.",
+   "texto": "Os moradores de Samaria tremem pelo bezerro de Bete-Áven. O seu povo está de luto por ele, e também os sacerdotes, que exultavam com a sua glória, porque ela foi levada para o exílio.",
    "notas": [
     "Leitura da Septuaginta. Hebr.: pelas bezerras, mas a frase continua no singular. Sobre Bete-Áven, ver 4:15."
    ],
@@ -1095,7 +1095,7 @@
   {
    "capitulo": 10,
    "versiculo": 7,
-   "texto": "Samaria será destruída; o seu rei será como um graveto na superfície da água.",
+   "texto": "Samaria será destruída, e o seu rei será como um graveto na superfície da água.",
    "notas": [],
    "referencias": []
   },
@@ -1129,7 +1129,7 @@
   {
    "capitulo": 10,
    "versiculo": 11,
-   "texto": "Efraim é uma novilha ensinada, que gosta de debulhar; e eu poupei o seu belo pescoço. Vou atrelar Efraim; Judá vai arar, Jacó vai quebrar os torrões.",
+   "texto": "Efraim é uma novilha ensinada, que gosta de debulhar, e eu poupei o seu belo pescoço. Vou atrelar Efraim; Judá vai arar, e Jacó vai quebrar os torrões.",
    "notas": [
     "Hebr.: passei sobre o seu belo pescoço. Ou: pus o jugo sobre o seu belo pescoço."
    ],
@@ -1161,7 +1161,7 @@
   {
    "capitulo": 10,
    "versiculo": 15,
-   "texto": "Assim Betel fez a vocês, por causa da sua enorme maldade. Ao amanhecer, o rei de Israel será totalmente destruído.",
+   "texto": "Foi isso que Betel fez a vocês, por causa da sua enorme maldade. Ao amanhecer, o rei de Israel será totalmente destruído.",
    "notas": [],
    "referencias": []
   },
@@ -1186,14 +1186,14 @@
   {
    "capitulo": 11,
    "versiculo": 3,
-   "texto": "Mas fui eu que ensinei Efraim a andar, tomando-os nos braços; e eles não souberam que eu os curava.",
+   "texto": "Mas fui eu que ensinei Efraim a andar, tomando-os nos braços, e eles não souberam que eu os curava.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 4,
-   "texto": "Eu os puxava com cordas humanas, com laços de amor; eu era para eles como quem levanta o jugo que está sobre o queixo; eu me inclinava e lhes dava de comer.",
+   "texto": "Eu os puxava com cordas humanas, com laços de amor; era para eles como quem levanta o jugo que está sobre o queixo, e me inclinava e lhes dava de comer.",
    "notas": [
     "Hebraico incerto. Outros, com outras vogais: como quem ergue uma criança até o rosto."
    ],
@@ -1220,7 +1220,7 @@
   {
    "capitulo": 11,
    "versiculo": 7,
-   "texto": "O meu povo insiste na infidelidade a mim; é chamado para o alto, mas ninguém se levanta.",
+   "texto": "O meu povo insiste em ser infiel a mim; é chamado para o alto, mas ninguém se levanta.",
    "notas": [
     "O hebraico destas duas linhas é incerto. Outros: clamam ao Altíssimo, mas ele não os levanta."
    ],
@@ -1229,7 +1229,7 @@
   {
    "capitulo": 11,
    "versiculo": 8,
-   "texto": "Como poderia eu entregar você, Efraim? Como abandonar você, Israel? Como tratar você como Admá, deixar você igual a Zeboim? O meu coração se revira dentro de mim, toda a minha compaixão se acende.",
+   "texto": "Como poderia eu entregá-lo, Efraim? Como abandoná-lo, Israel? Como torná-lo igual a Admá e deixá-lo como Zeboim? O meu coração se revira dentro de mim, e toda a minha compaixão se acende.",
    "notas": [
     "Cidades destruídas com Sodoma e Gomorra (Deuteronômio 29:23)."
    ],
@@ -1238,7 +1238,7 @@
   {
    "capitulo": 11,
    "versiculo": 9,
-   "texto": "Não executarei o ardor da minha ira, não voltarei a destruir Efraim. Pois eu sou Deus, e não homem, o Santo no meio de você; não virei com furor.",
+   "texto": "Não darei vazão ao ardor da minha ira nem voltarei a destruir Efraim, porque eu sou Deus, e não homem, o Santo no meio de você, e não virei com furor.",
    "notas": [
     "O sentido da palavra hebraica é incerto. Ou: não entrarei na cidade."
    ],
@@ -1247,7 +1247,7 @@
   {
    "capitulo": 11,
    "versiculo": 10,
-   "texto": "Eles andarão atrás do SENHOR, e ele rugirá como um leão. Quando ele rugir, os filhos virão tremendo do ocidente.",
+   "texto": "Eles andarão atrás do SENHOR, que rugirá como um leão. Quando ele rugir, os filhos virão tremendo do ocidente.",
    "notas": [],
    "referencias": []
   },
@@ -1271,7 +1271,7 @@
   {
    "capitulo": 12,
    "versiculo": 1,
-   "texto": "Efraim se alimenta de vento e corre atrás do vento leste; o dia todo multiplica mentira e destruição. Fazem aliança com a Assíria, e o azeite é levado ao Egito.",
+   "texto": "Efraim se alimenta de vento e corre atrás do vento leste; o dia todo multiplica mentira e destruição. Fazem aliança com a Assíria e levam azeite para o Egito.",
    "notas": [],
    "referencias": []
   },
@@ -1331,7 +1331,7 @@
   {
    "capitulo": 12,
    "versiculo": 8,
-   "texto": "Efraim diz: “De fato, fiquei rico! Encontrei fortuna para mim. Em todo o meu trabalho, não acharão em mim culpa que seja pecado”.",
+   "texto": "Efraim diz: “De fato, fiquei rico, fiz fortuna. Em todo o meu trabalho, não acharão em mim culpa que seja pecado”.",
    "notas": [],
    "referencias": []
   },
@@ -1347,7 +1347,7 @@
   {
    "capitulo": 12,
    "versiculo": 10,
-   "texto": "Falei aos profetas, multipliquei as visões e, por meio dos profetas, falei em comparações.",
+   "texto": "Falei aos profetas, multipliquei as visões e, por meio deles, falei em comparações.",
    "notas": [],
    "referencias": []
   },
@@ -1397,7 +1397,7 @@
   {
    "capitulo": 13,
    "versiculo": 2,
-   "texto": "E agora continuam a pecar: fizeram para si uma imagem fundida, ídolos da sua prata, segundo a sua habilidade, tudo trabalho de artesãos. A respeito deles se diz: “Os que sacrificam pessoas beijam bezerros!”",
+   "texto": "E agora continuam a pecar. Fizeram para si uma imagem fundida, ídolos da sua prata, segundo a sua habilidade, tudo trabalho de artesãos. A respeito deles se diz: “Os que sacrificam pessoas beijam bezerros!”",
    "notas": [
     "Ou: As pessoas que oferecem sacrifícios"
    ],
@@ -1427,21 +1427,21 @@
   {
    "capitulo": 13,
    "versiculo": 6,
-   "texto": "Quando tiveram pasto, ficaram satisfeitos; ficaram satisfeitos, e o seu coração se exaltou; por isso se esqueceram de mim.",
+   "texto": "Quando tiveram pasto, ficaram satisfeitos; satisfeitos, encheram o coração de orgulho, e por isso se esqueceram de mim.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 7,
-   "texto": "Então serei para eles como um leão; como um leopardo, ficarei à espreita no caminho.",
+   "texto": "Então serei para eles como um leão e, como um leopardo, ficarei à espreita no caminho.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 8,
-   "texto": "Eu os atacarei como uma ursa que perdeu os filhotes e abrirei à força o peito deles. Ali os devorarei como uma leoa; os animais do campo os rasgarão.",
+   "texto": "Eu os atacarei como uma ursa que perdeu os filhotes e lhes abrirei o peito à força. Ali os devorarei como uma leoa, e os animais do campo os rasgarão.",
    "notas": [
     "Hebr.: rasgarei o que fecha o coração deles."
    ],
@@ -1484,7 +1484,7 @@
   {
    "capitulo": 13,
    "versiculo": 13,
-   "texto": "Chegam para ele as dores do parto, mas ele é um filho sem sabedoria: chegou a hora, e ele não se apresenta na abertura do ventre.",
+   "texto": "Chegam para ele as dores do parto, mas ele é um filho sem sabedoria, que na hora certa não se apresenta na abertura do ventre.",
    "notas": [],
    "referencias": []
   },
@@ -1504,7 +1504,7 @@
   {
    "capitulo": 13,
    "versiculo": 15,
-   "texto": "Ainda que Efraim dê fruto entre os irmãos, virá o vento leste, vento do SENHOR, que sobe do deserto. A sua fonte secará, o seu manancial ficará seco; esse vento saqueará o tesouro, todos os objetos preciosos.",
+   "texto": "Ainda que Efraim dê fruto entre os irmãos, virá o vento leste, vento do SENHOR, que sobe do deserto. A sua fonte secará, o seu manancial ficará seco, e esse vento saqueará o tesouro, com todos os objetos preciosos.",
    "notas": [
     "Leitura da Septuaginta. Hebr.: Ainda que ele seja filho de irmãos e dê fruto. Dar fruto lembra o nome Efraim."
    ],
@@ -1513,7 +1513,7 @@
   {
    "capitulo": 13,
    "versiculo": 16,
-   "texto": "Samaria pagará pela culpa, porque se revoltou contra o seu Deus. Eles cairão à espada; as suas crianças serão despedaçadas, e as suas grávidas terão o ventre rasgado.",
+   "texto": "Samaria pagará pela culpa, porque se revoltou contra o seu Deus. Eles cairão à espada, as suas crianças serão despedaçadas, e as suas grávidas terão o ventre rasgado.",
    "notas": [
     "No hebraico, este versículo é 14:1, e os do capítulo 14 têm um número a mais."
    ],
@@ -1547,14 +1547,14 @@
   {
    "capitulo": 14,
    "versiculo": 4,
-   "texto": "Curarei a infidelidade deles, eu os amarei de boa vontade, porque a minha ira voltou atrás e os deixou.",
+   "texto": "Curarei a infidelidade deles e os amarei de boa vontade, porque a minha ira se afastou deles.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 5,
-   "texto": "Serei como o orvalho para Israel; ele florescerá como o lírio e lançará raízes como o Líbano.",
+   "texto": "Serei como o orvalho para Israel, que florescerá como o lírio e lançará raízes como o Líbano.",
    "notas": [
     "Isto é, como os cedros ou os montes do Líbano."
    ],
@@ -1563,7 +1563,7 @@
   {
    "capitulo": 14,
    "versiculo": 6,
-   "texto": "Os seus ramos novos se estenderão; o seu esplendor será como o da oliveira, e o seu perfume, como o do Líbano.",
+   "texto": "Os seus ramos novos se estenderão, o seu esplendor será como o da oliveira, e o seu perfume, como o do Líbano.",
    "notas": [],
    "referencias": []
   },
@@ -1587,7 +1587,7 @@
   {
    "capitulo": 14,
    "versiculo": 9,
-   "texto": "Quem é sábio, entenda estas coisas; quem tem entendimento, venha a conhecê-las. Pois os caminhos do SENHOR são retos: os justos andam neles, mas os rebeldes tropeçam neles.",
+   "texto": "Quem é sábio, entenda estas coisas; quem tem entendimento, venha a conhecê-las. Pois os caminhos do SENHOR são retos, e os justos andam neles, mas neles os rebeldes tropeçam.",
    "notas": [],
    "referencias": []
   }
