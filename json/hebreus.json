@@ -1,0 +1,2409 @@
+{
+ "traducao": "Tradução Livre",
+ "versao": "0.1",
+ "licenca": "CC0 1.0",
+ "idioma": "pt-BR",
+ "livro": "Hebreus",
+ "titulo": "Carta aos Hebreus",
+ "versiculos": [
+  {
+   "capitulo": 1,
+   "versiculo": 1,
+   "texto": "No passado, Deus falou muitas vezes e de muitas maneiras aos nossos antepassados, por meio dos profetas.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 2,
+   "texto": "Nestes últimos dias, ele nos falou pelo Filho, a quem constituiu herdeiro de todas as coisas e por meio de quem também fez o universo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 3,
+   "texto": "O Filho é o brilho da glória de Deus e a marca exata do seu ser, e sustenta todas as coisas pela sua palavra poderosa. Depois de fazer por si mesmo a purificação dos pecados, ele se sentou à direita da Majestade, nas alturas.",
+   "notas": [
+    "Muitos manuscritos não trazem por si mesmo."
+   ],
+   "referencias": [
+    "Salmo 110:1"
+   ]
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 4,
+   "texto": "Assim, tornou-se tão superior aos anjos quanto o nome que herdou é mais excelente do que o deles.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 5,
+   "texto": "Pois a qual dos anjos Deus disse alguma vez: “Você é meu Filho; hoje eu gerei você”? E ainda: “Eu serei para ele um Pai, e ele será para mim um Filho”?",
+   "notas": [],
+   "referencias": [
+    "Salmo 2:7",
+    "2 Samuel 7:14"
+   ]
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 6,
+   "texto": "E, quando traz de novo o Primogênito ao mundo, ele diz: “E que todos os anjos de Deus o adorem”.",
+   "notas": [
+    "Ou: E ainda, quando traz o Primogênito ao mundo"
+   ],
+   "referencias": [
+    "Deuteronômio 32:43"
+   ]
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 7,
+   "texto": "Sobre os anjos, ele diz: “Ele faz dos seus anjos ventos e dos seus servidores, chamas de fogo”.",
+   "notas": [
+    "Ou: espíritos"
+   ],
+   "referencias": [
+    "Salmo 104:4"
+   ]
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 8,
+   "texto": "Mas, sobre o Filho: “O teu trono, ó Deus, é para todo o sempre, e o cetro da retidão é o cetro do teu Reino.",
+   "notas": [
+    "Ou: Deus é o teu trono",
+    "Alguns manuscritos: do seu Reino"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 9,
+   "texto": "Amaste a justiça e odiaste a maldade. Por isso Deus, o teu Deus, te ungiu com óleo de alegria, mais do que aos teus companheiros”.",
+   "notas": [
+    "Ou: Por isso, ó Deus, o teu Deus"
+   ],
+   "referencias": [
+    "Salmo 45:6-7"
+   ]
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 10,
+   "texto": "E: “No princípio, Senhor, tu lançaste os alicerces da terra, e os céus são obra das tuas mãos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 11,
+   "texto": "Eles deixarão de existir, mas tu permaneces. Todos ficarão velhos como uma roupa.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 12,
+   "texto": "Tu os enrolarás como um manto, e, como uma roupa, eles serão trocados. Mas tu és o mesmo, e os teus anos nunca terão fim”.",
+   "notas": [],
+   "referencias": [
+    "Salmo 102:25-27"
+   ]
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 13,
+   "texto": "E a qual dos anjos ele disse alguma vez: “Sente-se à minha direita, até que eu ponha os seus inimigos como apoio para os seus pés”?",
+   "notas": [],
+   "referencias": [
+    "Salmo 110:1"
+   ]
+  },
+  {
+   "capitulo": 1,
+   "versiculo": 14,
+   "texto": "Não são todos eles espíritos que servem, enviados para o serviço dos que vão herdar a salvação?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 1,
+   "texto": "Por isso devemos prestar ainda mais atenção ao que ouvimos, para não sermos levados pela corrente.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 2,
+   "texto": "Pois, se a palavra falada por meio de anjos foi firme, e toda transgressão e desobediência recebeu o castigo justo,",
+   "notas": [
+    "A lei dada no Sinai. Ver Atos 7:53 e Gálatas 3:19."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 3,
+   "texto": "como escaparemos nós, se não dermos importância a uma salvação tão grande? Ela começou a ser falada por meio do Senhor e nos foi confirmada pelos que a ouviram.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 4,
+   "texto": "Também Deus deu testemunho com eles, por meio de sinais, prodígios e vários milagres, e distribuindo o Espírito Santo conforme a sua vontade.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 5,
+   "texto": "Pois não foi a anjos que Deus sujeitou o mundo que virá, do qual estamos falando.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 6,
+   "texto": "Alguém testemunhou em certo lugar: “O que é o homem, para que te lembres dele, ou o filho do homem, para que cuides dele?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 7,
+   "texto": "Tu o fizeste, por um pouco, menor do que os anjos, de glória e de honra o coroaste",
+   "notas": [
+    "Ou: um pouco",
+    "Alguns manuscritos acrescentam: e o puseste sobre as obras das tuas mãos"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 8,
+   "texto": "e sujeitaste tudo debaixo dos seus pés”. Pois, ao sujeitar tudo, Deus não deixou nada que não lhe fosse sujeito. Mas agora ainda não vemos tudo sujeito a ele.",
+   "notas": [],
+   "referencias": [
+    "Salmo 8:4-6"
+   ]
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 9,
+   "texto": "Vemos, porém, aquele que foi feito, por um pouco, menor do que os anjos: Jesus, coroado de glória e de honra por causa do sofrimento da morte, para que, pela graça de Deus, ele provasse a morte por todos.",
+   "notas": [
+    "Alguns poucos manuscritos: sem Deus"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 10,
+   "texto": "Pois era próprio que Deus, para quem e por meio de quem tudo existe, ao levar muitos filhos à glória, tornasse perfeito, por meio de sofrimentos, o Líder da salvação deles.",
+   "notas": [
+    "Ou: Autor, isto é, aquele que vai à frente e abre o caminho"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 11,
+   "texto": "De fato, tanto aquele que santifica como os que são santificados têm todos uma só origem. Por isso ele não se envergonha de chamá-los de irmãos,",
+   "notas": [
+    "Gr.: são todos de um só"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 12,
+   "texto": "dizendo: “Anunciarei o teu nome aos meus irmãos; no meio da igreja cantarei louvores a ti”.",
+   "notas": [
+    "Ou: da assembleia"
+   ],
+   "referencias": [
+    "Salmo 22:22"
+   ]
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 13,
+   "texto": "E ainda: “Eu porei nele a minha confiança”. E ainda: “Aqui estou eu, com os filhos que Deus me deu”.",
+   "notas": [],
+   "referencias": [
+    "Isaías 8:17",
+    "Isaías 8:18"
+   ]
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 14,
+   "texto": "Portanto, como os filhos têm em comum a carne e o sangue, ele também participou igualmente das mesmas coisas, para que, por meio da morte, tirasse o poder daquele que tem o domínio da morte, isto é, o Diabo,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 15,
+   "texto": "e libertasse os que, por medo da morte, estavam sujeitos à escravidão durante toda a vida.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 16,
+   "texto": "Pois é claro que não é a anjos que ele socorre, mas à descendência de Abraão.",
+   "notas": [
+    "Gr.: segura, como quem pega alguém pela mão"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 17,
+   "texto": "Por isso era preciso que ele se tornasse em tudo semelhante aos irmãos, para ser um sumo sacerdote misericordioso e fiel nas coisas que se referem a Deus, a fim de fazer expiação pelos pecados do povo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 2,
+   "versiculo": 18,
+   "texto": "Pois, como ele mesmo sofreu quando foi tentado, pode ajudar os que são tentados.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 1,
+   "texto": "Por isso, santos irmãos, que participam do chamado celestial, pensem em Jesus, o apóstolo e sumo sacerdote que confessamos.",
+   "notas": [
+    "Gr.: da nossa confissão"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 2,
+   "texto": "Ele foi fiel àquele que o constituiu, assim como também Moisés foi fiel na casa de Deus.",
+   "notas": [
+    "Muitos manuscritos: em toda a"
+   ],
+   "referencias": [
+    "Números 12:7"
+   ]
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 3,
+   "texto": "Pois Jesus foi considerado digno de maior glória do que Moisés, assim como quem constrói uma casa tem mais honra do que a própria casa.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 4,
+   "texto": "Porque toda casa é construída por alguém, mas quem construiu todas as coisas é Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 5,
+   "texto": "Moisés foi fiel como servo em toda a casa de Deus, para dar testemunho das coisas que seriam ditas.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 6,
+   "texto": "Mas Cristo é fiel como Filho, à frente da casa de Deus. E nós somos essa casa, se mantivermos firmes a confiança e o orgulho da esperança.",
+   "notas": [
+    "Muitos manuscritos acrescentam: até o fim"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 7,
+   "texto": "Por isso, como diz o Espírito Santo: “Hoje, se vocês ouvirem a voz dele,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 8,
+   "texto": "não endureçam o coração, como na rebelião, no dia da provação no deserto,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 9,
+   "texto": "onde os antepassados de vocês me puseram à prova e me testaram, e viram as minhas obras",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 10,
+   "texto": "durante quarenta anos. Por isso fiquei indignado com essa geração e disse: ‘O coração deles sempre se desvia, e eles não conheceram os meus caminhos’.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 11,
+   "texto": "Então, na minha ira, jurei: ‘Eles não entrarão no meu descanso’”.",
+   "notas": [],
+   "referencias": [
+    "Salmo 95:7-11"
+   ]
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 12,
+   "texto": "Cuidado, irmãos, para que ninguém entre vocês tenha um coração mau e sem fé, que se afaste do Deus vivo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 13,
+   "texto": "Pelo contrário, encorajem uns aos outros todos os dias, enquanto se diz “hoje”, para que nenhum de vocês fique endurecido pelo engano do pecado.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 14,
+   "texto": "Pois nos tornamos participantes de Cristo, se mantivermos firme até o fim a certeza que tivemos no começo.",
+   "notas": [
+    "Ou: companheiros de Cristo"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 15,
+   "texto": "É o que se diz: “Hoje, se vocês ouvirem a voz dele, não endureçam o coração, como na rebelião”.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 16,
+   "texto": "Pois quem foram os que ouviram e se rebelaram? Não foram todos os que saíram do Egito por meio de Moisés?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 17,
+   "texto": "E com quem Deus ficou indignado durante quarenta anos? Não foi com os que pecaram, cujos corpos caíram no deserto?",
+   "notas": [],
+   "referencias": [
+    "Números 14:29"
+   ]
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 18,
+   "texto": "E a quem ele jurou que não entrariam no seu descanso, a não ser aos que desobedeceram?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 3,
+   "versiculo": 19,
+   "texto": "Vemos, assim, que eles não puderam entrar por causa da falta de fé.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 1,
+   "texto": "Portanto, como ainda está de pé a promessa de entrar no descanso de Deus, tenhamos temor, para que não pareça que algum de vocês ficou para trás.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 2,
+   "texto": "Pois a nós também foi anunciada a boa notícia, assim como a eles. Mas a palavra que ouviram de nada lhes adiantou, porque eles não se uniram pela fé aos que lhe deram ouvidos.",
+   "notas": [
+    "Alguns manuscritos: porque ela não se uniu à fé naqueles que a ouviram"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 3,
+   "texto": "Pois nós, os que cremos, entramos no descanso, como ele disse: “Então, na minha ira, jurei: ‘Eles não entrarão no meu descanso’”. No entanto, as obras de Deus estavam prontas desde a criação do mundo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 4,
+   "texto": "Pois, em certo lugar, ele falou assim sobre o sétimo dia: “E, no sétimo dia, Deus descansou de todas as suas obras”.",
+   "notas": [],
+   "referencias": [
+    "Gênesis 2:2"
+   ]
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 5,
+   "texto": "E aqui, de novo: “Eles não entrarão no meu descanso”.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 6,
+   "texto": "Assim, ainda falta que alguns entrem nele, e os que primeiro receberam a boa notícia não entraram, por causa da desobediência.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 7,
+   "texto": "Por isso Deus marca de novo um dia, “hoje”, falando por meio de Davi, tanto tempo depois, como já foi dito: “Hoje, se vocês ouvirem a voz dele, não endureçam o coração”.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 8,
+   "texto": "Pois, se Josué lhes tivesse dado descanso, Deus não falaria depois disso de um outro dia.",
+   "notas": [
+    "Em grego, “Josué” e “Jesus” são o mesmo nome."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 9,
+   "texto": "Portanto, ainda resta um descanso de sábado para o povo de Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 10,
+   "texto": "Pois quem entrou no descanso de Deus também descansou das suas obras, assim como Deus descansou das dele.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 11,
+   "texto": "Então vamos nos esforçar para entrar naquele descanso, para que ninguém caia, seguindo o mesmo exemplo de desobediência.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 12,
+   "texto": "Pois a palavra de Deus é viva e eficaz, mais cortante do que qualquer espada de dois gumes. Ela penetra até dividir alma e espírito, juntas e medulas, e julga os pensamentos e as intenções do coração.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 13,
+   "texto": "Nenhuma criatura está escondida diante de Deus. Pelo contrário, tudo está nu e descoberto aos olhos daquele a quem temos de prestar contas.",
+   "notas": [
+    "Ou: de quem estamos falando"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 14,
+   "texto": "Portanto, como temos um grande sumo sacerdote que atravessou os céus, Jesus, o Filho de Deus, vamos nos manter firmes naquilo que confessamos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 15,
+   "texto": "Pois não temos um sumo sacerdote que não possa se compadecer das nossas fraquezas, mas um que foi tentado em tudo, como nós, sem pecado.",
+   "notas": [
+    "Ou: posto à prova"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 4,
+   "versiculo": 16,
+   "texto": "Então vamos nos aproximar do trono da graça com confiança, para recebermos misericórdia e encontrarmos graça que nos ajude no momento certo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 1,
+   "texto": "Pois todo sumo sacerdote, escolhido entre os homens, é constituído a favor deles nas coisas que se referem a Deus, para oferecer dons e sacrifícios pelos pecados.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 2,
+   "texto": "Ele pode ser paciente com os que não sabem e se desviam, porque também ele está cercado de fraqueza.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 3,
+   "texto": "E, por causa dela, deve oferecer sacrifícios pelos pecados, tanto pelos do povo como pelos seus.",
+   "notas": [],
+   "referencias": [
+    "Levítico 9:7"
+   ]
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 4,
+   "texto": "Ninguém toma para si mesmo essa honra, mas a recebe quando é chamado por Deus, como também aconteceu com Arão.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 5,
+   "texto": "Assim também Cristo não deu a si mesmo a glória de se tornar sumo sacerdote. Quem a deu foi aquele que lhe disse: “Você é meu Filho; hoje eu gerei você”.",
+   "notas": [],
+   "referencias": [
+    "Salmo 2:7"
+   ]
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 6,
+   "texto": "Também diz em outro lugar: “Você é sacerdote para sempre, segundo a ordem de Melquisedeque”.",
+   "notas": [],
+   "referencias": [
+    "Salmo 110:4"
+   ]
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 7,
+   "texto": "Nos dias da sua vida na terra, Jesus ofereceu, com forte clamor e lágrimas, orações e súplicas àquele que podia salvá-lo da morte, e foi ouvido por causa da sua reverência.",
+   "notas": [
+    "Gr.: Nos dias da sua carne",
+    "Ou: do seu temor a Deus"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 8,
+   "texto": "Embora fosse Filho, aprendeu a obediência pelas coisas que sofreu.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 9,
+   "texto": "E, depois de tornado perfeito, tornou-se a causa da salvação eterna para todos os que lhe obedecem,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 10,
+   "texto": "e foi nomeado por Deus sumo sacerdote, segundo a ordem de Melquisedeque.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 11,
+   "texto": "Sobre isso temos muito a dizer, e é difícil de explicar, porque vocês se tornaram lentos para ouvir.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 12,
+   "texto": "De fato, depois de tanto tempo, vocês já deviam ser mestres, mas precisam de novo que alguém lhes ensine os primeiros elementos das palavras de Deus. Vocês se tornaram pessoas que precisam de leite, e não de alimento sólido.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 13,
+   "texto": "Pois todo aquele que se alimenta de leite não tem experiência na palavra da justiça, porque é criança pequena.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 5,
+   "versiculo": 14,
+   "texto": "Mas o alimento sólido é para os adultos, que, pela prática, têm os sentidos treinados para distinguir o bem e o mal.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 1,
+   "texto": "Por isso vamos deixar o ensino inicial sobre Cristo e seguir para a maturidade, sem lançar de novo o alicerce do arrependimento das obras mortas e da fé em Deus,",
+   "notas": [
+    "Ou: a perfeição"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 2,
+   "texto": "isto é, o ensino sobre batismos, imposição das mãos, ressurreição dos mortos e julgamento eterno.",
+   "notas": [
+    "Ou: lavagens"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 3,
+   "texto": "E é isso que faremos, se Deus permitir.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 4,
+   "texto": "Pois é impossível que os que uma vez foram iluminados, provaram o dom celestial, participaram do Espírito Santo,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 5,
+   "texto": "provaram a boa palavra de Deus e os poderes do tempo que virá",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 6,
+   "texto": "e depois caíram sejam levados de novo ao arrependimento, porque estão, para o seu próprio mal, crucificando de novo o Filho de Deus e expondo-o à vergonha pública.",
+   "notas": [
+    "Ou: enquanto estão",
+    "Gr.: para si mesmos"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 7,
+   "texto": "Pois a terra que bebe a chuva que cai muitas vezes sobre ela e produz plantas úteis para os que a cultivam recebe a bênção de Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 8,
+   "texto": "Mas, se dá espinhos e cardos, é reprovada e está perto de ser amaldiçoada. O fim dela é ser queimada.",
+   "notas": [],
+   "referencias": [
+    "Gênesis 3:17-18"
+   ]
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 9,
+   "texto": "Mas, amados, embora falemos assim, estamos convencidos de coisas melhores a respeito de vocês, coisas que acompanham a salvação.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 10,
+   "texto": "Pois Deus não é injusto para se esquecer do trabalho de vocês e do amor que mostraram pelo nome dele, quando serviram aos santos, como ainda servem.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 11,
+   "texto": "Mas desejamos que cada um de vocês mostre o mesmo empenho, até o fim, para a plena certeza da esperança.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 12,
+   "texto": "Assim não se tornem lentos, mas imitem aqueles que, pela fé e pela paciência, herdam as promessas.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 13,
+   "texto": "Pois, quando Deus fez a promessa a Abraão, jurou por si mesmo, porque não tinha ninguém maior por quem jurar,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 14,
+   "texto": "e disse: “Certamente eu abençoarei você e multiplicarei a sua descendência”.",
+   "notas": [
+    "Gr.: multiplicarei você"
+   ],
+   "referencias": [
+    "Gênesis 22:16-17"
+   ]
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 15,
+   "texto": "E assim, depois de esperar com paciência, Abraão alcançou a promessa.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 16,
+   "texto": "De fato, as pessoas juram por alguém maior do que elas, e o juramento é a garantia que põe fim a toda discussão.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 17,
+   "texto": "Por isso Deus, querendo mostrar mais claramente aos herdeiros da promessa que o seu plano não muda, interveio com um juramento.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 18,
+   "texto": "Ele fez isso para que, por meio de duas coisas que não mudam, nas quais é impossível que Deus minta, tenhamos forte encorajamento, nós que buscamos refúgio para agarrar a esperança posta diante de nós.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 19,
+   "texto": "Temos essa esperança como âncora da alma, segura e firme. Ela entra no santuário, atrás da cortina,",
+   "notas": [
+    "A cortina que separava o Lugar Santíssimo. Ver Levítico 16:2."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 6,
+   "versiculo": 20,
+   "texto": "onde Jesus entrou por nós, à nossa frente, quando se tornou sumo sacerdote para sempre, segundo a ordem de Melquisedeque.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 1,
+   "texto": "Pois esse Melquisedeque era rei de Salém e sacerdote do Deus Altíssimo. Ele foi ao encontro de Abraão, quando este voltava da matança dos reis, e o abençoou.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 2,
+   "texto": "E Abraão lhe deu a décima parte de tudo. O nome Melquisedeque quer dizer, primeiro, “rei de justiça”; depois, ele é também rei de Salém, que quer dizer “rei de paz”.",
+   "notas": [],
+   "referencias": [
+    "Gênesis 14:17-20"
+   ]
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 3,
+   "texto": "Sem pai, sem mãe, sem genealogia, sem começo de dias nem fim de vida, mas feito semelhante ao Filho de Deus, ele permanece sacerdote para sempre.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 4,
+   "texto": "Vejam como era grande aquele a quem Abraão, o patriarca, deu a décima parte do melhor que tomou na guerra.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 5,
+   "texto": "Os descendentes de Levi que recebem o sacerdócio têm, conforme a lei, ordem de receber o dízimo do povo, isto é, dos seus irmãos, embora estes também tenham saído do corpo de Abraão.",
+   "notas": [
+    "Gr.: dos lombos"
+   ],
+   "referencias": [
+    "Números 18:21"
+   ]
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 6,
+   "texto": "Mas esse homem, que não tem a genealogia deles, recebeu o dízimo de Abraão e abençoou aquele que tinha as promessas.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 7,
+   "texto": "E não há dúvida nenhuma de que o inferior é abençoado pelo superior.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 8,
+   "texto": "Num caso, quem recebe o dízimo são homens que morrem; no outro, alguém de quem se dá testemunho de que vive.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 9,
+   "texto": "E, por assim dizer, até Levi, que recebe o dízimo, pagou o dízimo por meio de Abraão,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 10,
+   "texto": "pois ainda estava no corpo do seu antepassado quando Melquisedeque foi ao encontro dele.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 11,
+   "texto": "Se, então, a perfeição viesse pelo sacerdócio levítico (pois a lei que o povo recebeu se apoiava nele), que necessidade haveria ainda de que surgisse outro sacerdote, segundo a ordem de Melquisedeque, e não segundo a ordem de Arão?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 12,
+   "texto": "Pois, quando se muda o sacerdócio, é necessário que se mude também a lei.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 13,
+   "texto": "De fato, aquele de quem se diz isso pertence a outra tribo, da qual ninguém serviu no altar.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 14,
+   "texto": "Pois é bem sabido que o nosso Senhor surgiu de Judá, tribo sobre a qual Moisés não disse nada a respeito de sacerdotes.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 15,
+   "texto": "E isso fica ainda mais claro se surge outro sacerdote, semelhante a Melquisedeque,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 16,
+   "texto": "que se tornou sacerdote não pela lei de um mandamento de carne, mas pelo poder de uma vida que não se destrói.",
+   "notas": [
+    "Isto é, um mandamento sobre a descendência."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 17,
+   "texto": "De fato, dele se dá este testemunho: “Você é sacerdote para sempre, segundo a ordem de Melquisedeque”.",
+   "notas": [],
+   "referencias": [
+    "Salmo 110:4"
+   ]
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 18,
+   "texto": "Pois, de um lado, o mandamento anterior é revogado, por ser fraco e inútil",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 19,
+   "texto": "(pois a lei não tornou nada perfeito); de outro, se introduz uma esperança superior, pela qual nos aproximamos de Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 20,
+   "texto": "E isso não aconteceu sem juramento. Pois os outros se tornaram sacerdotes sem juramento,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 21,
+   "texto": "mas ele, com juramento, por meio daquele que lhe disse: “O Senhor jurou e não voltará atrás: ‘Você é sacerdote para sempre’”.",
+   "notas": [],
+   "referencias": [
+    "Salmo 110:4"
+   ]
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 22,
+   "texto": "Na mesma medida, Jesus se tornou a garantia de uma aliança superior.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 23,
+   "texto": "Além disso, os outros foram feitos sacerdotes em grande número, porque eram impedidos pela morte de permanecer.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 24,
+   "texto": "Mas ele, porque permanece para sempre, tem um sacerdócio que não passa para outro.",
+   "notas": [
+    "Ou: permanente"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 25,
+   "texto": "Por isso também pode salvar completamente os que por meio dele se aproximam de Deus, pois vive sempre para interceder por eles.",
+   "notas": [
+    "Ou: para sempre"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 26,
+   "texto": "Pois era próprio que tivéssemos um sumo sacerdote assim: santo, sem maldade, sem mancha, separado dos pecadores e elevado acima dos céus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 27,
+   "texto": "Ele não precisa, como os sumos sacerdotes, oferecer sacrifícios todos os dias, primeiro pelos seus próprios pecados e depois pelos do povo, porque fez isso de uma vez por todas, quando ofereceu a si mesmo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 7,
+   "versiculo": 28,
+   "texto": "Pois a lei constitui como sumos sacerdotes homens que têm fraquezas, mas a palavra do juramento, que veio depois da lei, constitui o Filho, tornado perfeito para sempre.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 1,
+   "texto": "O mais importante do que estamos dizendo é isto: temos um sumo sacerdote assim, que se sentou à direita do trono da Majestade nos céus.",
+   "notas": [],
+   "referencias": [
+    "Salmo 110:1"
+   ]
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 2,
+   "texto": "Ele serve no santuário, na verdadeira tenda, que o Senhor armou, e não um ser humano.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 3,
+   "texto": "Pois todo sumo sacerdote é constituído para oferecer dons e sacrifícios. Por isso era necessário que ele também tivesse o que oferecer.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 4,
+   "texto": "Se ele, então, estivesse na terra, nem seria sacerdote, porque já há os que oferecem os dons conforme a lei.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 5,
+   "texto": "Eles servem numa cópia e sombra das coisas celestiais. Assim Moisés foi avisado por Deus, quando ia construir a tenda: “Tome cuidado e faça tudo conforme o modelo que lhe foi mostrado no monte”.",
+   "notas": [],
+   "referencias": [
+    "Êxodo 25:40"
+   ]
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 6,
+   "texto": "Mas agora Jesus recebeu um serviço mais excelente, na mesma medida em que é mediador de uma aliança superior, que foi estabelecida sobre promessas superiores.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 7,
+   "texto": "Pois, se aquela primeira aliança fosse sem defeito, não se buscaria lugar para uma segunda.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 8,
+   "texto": "É que Deus encontra defeito no povo e diz: “Vejam: virão dias, diz o Senhor, em que farei uma nova aliança com a casa de Israel e com a casa de Judá.",
+   "notas": [
+    "Gr.: neles"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 9,
+   "texto": "Não será como a aliança que fiz com os antepassados deles no dia em que os tomei pela mão para tirá-los da terra do Egito. Porque eles não permaneceram na minha aliança, e eu não cuidei deles, diz o Senhor.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 10,
+   "texto": "Pois esta é a aliança que farei com a casa de Israel depois daqueles dias, diz o Senhor: porei as minhas leis na mente deles e as escreverei no coração deles. Eu serei o Deus deles, e eles serão o meu povo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 11,
+   "texto": "Ninguém ensinará o seu concidadão nem o seu irmão, dizendo: ‘Conheça o Senhor’, porque todos me conhecerão, do menor ao maior deles.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 12,
+   "texto": "Pois terei misericórdia das injustiças deles e nunca mais me lembrarei dos seus pecados”.",
+   "notas": [],
+   "referencias": [
+    "Jeremias 31:31-34"
+   ]
+  },
+  {
+   "capitulo": 8,
+   "versiculo": 13,
+   "texto": "Ao falar de uma “nova” aliança, ele tornou velha a primeira. E o que fica velho e envelhece está perto de desaparecer.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 1,
+   "texto": "Ora, a primeira aliança tinha regras para o culto e um santuário na terra.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 2,
+   "texto": "Pois foi armada uma tenda. Na primeira parte, chamada Lugar Santo, estavam o candelabro, a mesa e os pães da presença.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 3,
+   "texto": "Atrás da segunda cortina ficava a parte chamada Lugar Santíssimo,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 4,
+   "texto": "que tinha o altar de ouro para o incenso e a arca da aliança, toda coberta de ouro. Na arca estavam o vaso de ouro com o maná, a vara de Arão que floresceu e as tábuas da aliança.",
+   "notas": [
+    "Ou: incensário"
+   ],
+   "referencias": [
+    "Êxodo 16:33; 25:10-22; Números 17:10"
+   ]
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 5,
+   "texto": "Em cima dela estavam os querubins da glória, que cobriam com a sua sombra a tampa da arca. Mas não é possível falar agora dessas coisas em detalhes.",
+   "notas": [
+    "Gr.: o lugar de expiação. Ver Levítico 16:14-15."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 6,
+   "texto": "Com tudo arrumado assim, os sacerdotes entram sempre na primeira parte da tenda para fazer o culto.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 7,
+   "texto": "Mas, na segunda, só entra o sumo sacerdote, uma vez por ano, e nunca sem sangue, que ele oferece por si mesmo e pelos pecados que o povo cometeu sem saber.",
+   "notas": [],
+   "referencias": [
+    "Levítico 16"
+   ]
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 8,
+   "texto": "Com isso o Espírito Santo mostra que o caminho para o santuário ainda não tinha sido revelado, enquanto continuava de pé a primeira parte da tenda.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 9,
+   "texto": "Isso é um símbolo para o tempo presente. Conforme esse símbolo, são oferecidos dons e sacrifícios que não podem tornar perfeita a consciência de quem presta o culto.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 10,
+   "texto": "São apenas regras para o corpo, sobre comidas, bebidas e várias lavagens, impostas até o tempo da renovação.",
+   "notas": [
+    "Gr.: da carne"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 11,
+   "texto": "Mas Cristo veio como sumo sacerdote das coisas boas que já chegaram. Ele passou pela tenda maior e mais perfeita, que não foi feita por mãos humanas, isto é, que não é desta criação.",
+   "notas": [
+    "Muitos manuscritos: das coisas boas que virão"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 12,
+   "texto": "Não foi pelo sangue de bodes e de bezerros, mas pelo seu próprio sangue, que ele entrou de uma vez por todas no santuário e conseguiu um resgate eterno.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 13,
+   "texto": "Pois, se o sangue de bodes e de touros e as cinzas de uma novilha, aspergidos sobre os que estão impuros, os santificam, purificando o corpo,",
+   "notas": [
+    "Gr.: a carne"
+   ],
+   "referencias": [
+    "Números 19"
+   ]
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 14,
+   "texto": "quanto mais o sangue de Cristo, que, pelo Espírito eterno, ofereceu a si mesmo sem mancha a Deus, purificará a nossa consciência das obras mortas, para prestarmos culto ao Deus vivo!",
+   "notas": [
+    "Ou: por um espírito eterno",
+    "Muitos manuscritos: a consciência de vocês"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 15,
+   "texto": "Por isso ele é o mediador de uma nova aliança, para que, tendo havido uma morte para o resgate das transgressões cometidas durante a primeira aliança, os que foram chamados recebam a promessa da herança eterna.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 16,
+   "texto": "Pois, onde há um testamento, é necessário que se comprove a morte de quem o fez.",
+   "notas": [
+    "A mesma palavra grega quer dizer “aliança” e “testamento”."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 17,
+   "texto": "De fato, um testamento só vale com a morte, já que nunca tem força enquanto vive quem o fez.",
+   "notas": [
+    "Gr.: é firme"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 18,
+   "texto": "Por isso nem a primeira aliança foi inaugurada sem sangue.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 19,
+   "texto": "Pois Moisés, depois de proclamar a todo o povo todos os mandamentos, conforme a lei, tomou o sangue dos bezerros, com água, lã vermelha e hissopo, e aspergiu o próprio livro e todo o povo,",
+   "notas": [
+    "Muitos manuscritos: dos bezerros e dos bodes"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 20,
+   "texto": "dizendo: “Este é o sangue da aliança que Deus ordenou para vocês”.",
+   "notas": [],
+   "referencias": [
+    "Êxodo 24:8"
+   ]
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 21,
+   "texto": "Do mesmo modo, aspergiu com o sangue a tenda e todos os objetos do culto.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 22,
+   "texto": "De fato, conforme a lei, quase tudo é purificado com sangue, e sem derramamento de sangue não há perdão.",
+   "notas": [],
+   "referencias": [
+    "Levítico 17:11"
+   ]
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 23,
+   "texto": "Portanto, as cópias das coisas que estão nos céus tinham de ser purificadas com esses sacrifícios, mas as próprias coisas celestiais precisam de sacrifícios superiores a esses.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 24,
+   "texto": "Pois Cristo não entrou num santuário feito por mãos humanas, cópia do verdadeiro, mas no próprio céu, para agora se apresentar por nós diante de Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 25,
+   "texto": "Nem entrou para oferecer a si mesmo muitas vezes, como o sumo sacerdote, que entra no santuário todos os anos com sangue que não é seu.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 26,
+   "texto": "Se fosse assim, ele precisaria ter sofrido muitas vezes desde a criação do mundo. Mas agora, no fim dos tempos, ele se manifestou uma vez, para eliminar o pecado pelo sacrifício de si mesmo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 27,
+   "texto": "E, assim como está determinado que os seres humanos morram uma vez, e depois disso vem o julgamento,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 9,
+   "versiculo": 28,
+   "texto": "assim também Cristo foi oferecido uma vez para levar os pecados de muitos e aparecerá pela segunda vez, não mais por causa do pecado, mas para a salvação, aos que esperam por ele.",
+   "notas": [
+    "Gr.: sem pecado"
+   ],
+   "referencias": [
+    "Isaías 53:12"
+   ]
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 1,
+   "texto": "Pois a lei, que tem a sombra das coisas boas que virão, e não a própria realidade das coisas, nunca pode, com os mesmos sacrifícios que se oferecem sem parar, todos os anos, tornar perfeitos os que se aproximam de Deus.",
+   "notas": [
+    "Gr.: imagem"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 2,
+   "texto": "Se pudesse, não teriam deixado de oferecê-los? Pois os que prestam o culto, purificados uma vez, não teriam mais nenhuma consciência de pecados.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 3,
+   "texto": "Mas, nesses sacrifícios, os pecados são lembrados todos os anos,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 4,
+   "texto": "pois é impossível que o sangue de touros e de bodes tire pecados.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 5,
+   "texto": "Por isso, ao entrar no mundo, Cristo diz: “Sacrifício e oferta não quiseste, mas preparaste um corpo para mim.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 6,
+   "texto": "Holocaustos e ofertas pelo pecado não te agradaram.",
+   "notas": [
+    "Sacrifícios em que o animal era queimado por inteiro no altar."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 7,
+   "texto": "Então eu disse: Aqui estou (no rolo do livro está escrito a meu respeito); vim, ó Deus, para fazer a tua vontade”.",
+   "notas": [],
+   "referencias": [
+    "Salmo 40:6-8"
+   ]
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 8,
+   "texto": "Primeiro ele diz: “Sacrifícios e ofertas, holocaustos e ofertas pelo pecado não quiseste, nem te agradaram”. (São oferecidos conforme a lei.)",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 9,
+   "texto": "Depois diz: “Aqui estou; vim para fazer a tua vontade”. Assim ele elimina o primeiro para estabelecer o segundo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 10,
+   "texto": "E, por essa vontade, fomos santificados pela oferta do corpo de Jesus Cristo, feita de uma vez por todas.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 11,
+   "texto": "Todo sacerdote se apresenta de pé, dia após dia, para fazer o seu serviço, oferecendo muitas vezes os mesmos sacrifícios, que nunca podem tirar pecados.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 12,
+   "texto": "Mas Cristo ofereceu um só sacrifício pelos pecados, para sempre, e se sentou à direita de Deus.",
+   "notas": [
+    "Ou: pelos pecados e, para sempre,"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 13,
+   "texto": "Daí em diante, ele espera até que os seus inimigos sejam postos como apoio para os seus pés.",
+   "notas": [],
+   "referencias": [
+    "Salmo 110:1"
+   ]
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 14,
+   "texto": "Pois, com uma só oferta, ele tornou perfeitos para sempre os que são santificados.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 15,
+   "texto": "O Espírito Santo também nos dá testemunho disso. Pois, depois de dizer:",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 16,
+   "texto": "“Esta é a aliança que farei com eles depois daqueles dias, diz o Senhor: porei as minhas leis no coração deles e as escreverei na mente deles”,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 17,
+   "texto": "acrescenta: “E nunca mais me lembrarei dos seus pecados e das suas maldades”.",
+   "notas": [],
+   "referencias": [
+    "Jeremias 31:33-34"
+   ]
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 18,
+   "texto": "Ora, onde há perdão dessas coisas, não há mais oferta pelo pecado.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 19,
+   "texto": "Portanto, irmãos, temos confiança para entrar no santuário pelo sangue de Jesus,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 20,
+   "texto": "pelo caminho novo e vivo que ele inaugurou para nós através da cortina, isto é, do seu corpo.",
+   "notas": [
+    "Gr.: da sua carne"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 21,
+   "texto": "E temos um grande sacerdote sobre a casa de Deus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 22,
+   "texto": "Vamos, então, nos aproximar com coração sincero, com plena certeza de fé, com o coração aspergido e limpo da má consciência e com o corpo lavado com água pura.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 23,
+   "texto": "Vamos manter firme, sem vacilar, a esperança que confessamos, pois quem prometeu é fiel.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 24,
+   "texto": "E vamos dar atenção uns aos outros, para nos estimularmos ao amor e às boas obras,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 25,
+   "texto": "sem deixar de nos reunir, como alguns têm o costume de fazer, mas encorajando uns aos outros, e ainda mais quando vocês veem que o Dia se aproxima.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 26,
+   "texto": "Pois, se continuamos a pecar de propósito, depois de recebermos o conhecimento da verdade, já não resta sacrifício pelos pecados.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 27,
+   "texto": "O que resta é uma terrível expectativa de julgamento e o ardor de um fogo que vai devorar os adversários.",
+   "notas": [],
+   "referencias": [
+    "Isaías 26:11"
+   ]
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 28,
+   "texto": "Quem rejeita a lei de Moisés morre sem compaixão, pela palavra de duas ou três testemunhas.",
+   "notas": [],
+   "referencias": [
+    "Deuteronômio 17:6"
+   ]
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 29,
+   "texto": "Que castigo ainda pior vocês acham que merece quem pisou o Filho de Deus, tratou como coisa comum o sangue da aliança com que foi santificado e insultou o Espírito da graça?",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 30,
+   "texto": "Pois conhecemos aquele que disse: “Vingar cabe a mim; eu retribuirei”. E ainda: “O Senhor julgará o seu povo”.",
+   "notas": [],
+   "referencias": [
+    "Deuteronômio 32:35-36"
+   ]
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 31,
+   "texto": "É terrível cair nas mãos do Deus vivo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 32,
+   "texto": "Lembrem-se dos primeiros dias, quando, depois de iluminados, vocês suportaram uma grande luta, com sofrimentos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 33,
+   "texto": "Às vezes, eram expostos em público a insultos e aflições; outras vezes, tornavam-se companheiros dos que eram tratados assim.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 34,
+   "texto": "De fato, vocês se compadeceram dos presos e aceitaram com alegria que os seus bens fossem tomados, porque sabiam que tinham um bem superior, que permanece.",
+   "notas": [
+    "Muitos manuscritos: das minhas prisões"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 35,
+   "texto": "Portanto, não joguem fora a sua confiança, que tem grande recompensa.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 36,
+   "texto": "Pois vocês precisam de perseverança, para que, depois de fazerem a vontade de Deus, recebam o que ele prometeu.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 37,
+   "texto": "Porque: “Só mais um pouco, bem pouco, e aquele que vem virá e não demorará.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 38,
+   "texto": "Mas o meu justo viverá pela fé. E, se ele recuar, a minha alma não se agrada dele”.",
+   "notas": [],
+   "referencias": [
+    "Isaías 26:20; Habacuque 2:3-4"
+   ]
+  },
+  {
+   "capitulo": 10,
+   "versiculo": 39,
+   "texto": "Nós, porém, não somos dos que recuam para a destruição, mas dos que têm fé para salvar a alma.",
+   "notas": [
+    "Ou: a vida"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 1,
+   "texto": "A fé é a certeza daquilo que se espera, a prova de coisas que não se veem.",
+   "notas": [
+    "Ou: a realidade"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 2,
+   "texto": "Pois foi por ela que os antigos receberam bom testemunho.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 3,
+   "texto": "Pela fé entendemos que o universo foi formado pela palavra de Deus, de modo que o que se vê não veio do que é visível.",
+   "notas": [],
+   "referencias": [
+    "Gênesis 1"
+   ]
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 4,
+   "texto": "Pela fé Abel ofereceu a Deus um sacrifício superior ao de Caim. Por ela recebeu o testemunho de que era justo, quando Deus deu testemunho das suas ofertas. E por ela, mesmo morto, ainda fala.",
+   "notas": [],
+   "referencias": [
+    "Gênesis 4:3-10"
+   ]
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 5,
+   "texto": "Pela fé Enoque foi levado, para não ver a morte, e não era encontrado, porque Deus o levou. Pois, antes de ser levado, recebeu o testemunho de que tinha agradado a Deus.",
+   "notas": [],
+   "referencias": [
+    "Gênesis 5:24"
+   ]
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 6,
+   "texto": "E sem fé é impossível agradar a Deus. Pois quem se aproxima dele precisa crer que ele existe e que recompensa os que o buscam.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 7,
+   "texto": "Pela fé Noé foi avisado por Deus sobre coisas que ainda não se viam e, com reverência, construiu uma arca para salvar a sua família. Por essa fé condenou o mundo e se tornou herdeiro da justiça que vem pela fé.",
+   "notas": [],
+   "referencias": [
+    "Gênesis 6:13-22"
+   ]
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 8,
+   "texto": "Pela fé Abraão, quando foi chamado, obedeceu e partiu para um lugar que receberia como herança. E partiu sem saber para onde ia.",
+   "notas": [],
+   "referencias": [
+    "Gênesis 12:1-5"
+   ]
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 9,
+   "texto": "Pela fé viveu como estrangeiro na terra da promessa, como em terra alheia, morando em tendas com Isaque e Jacó, herdeiros com ele da mesma promessa.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 10,
+   "texto": "Pois ele esperava a cidade que tem alicerces, que Deus planejou e construiu.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 11,
+   "texto": "Pela fé, com a própria Sara, ele recebeu força para gerar um filho, mesmo fora da idade, porque considerou fiel aquele que fez a promessa.",
+   "notas": [
+    "Ou: Pela fé, a própria Sara recebeu força para conceber. Alguns manuscritos dizem também que ela era estéril."
+   ],
+   "referencias": [
+    "Gênesis 17:15-19; 21:1-3"
+   ]
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 12,
+   "texto": "Por isso também de um só homem, que já estava como morto, nasceram descendentes tão numerosos como as estrelas do céu e incontáveis como a areia da praia do mar.",
+   "notas": [],
+   "referencias": [
+    "Gênesis 22:17"
+   ]
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 13,
+   "texto": "Todos esses morreram na fé, sem receber o que foi prometido. Mas viram e saudaram isso de longe e confessaram que eram estrangeiros e estavam de passagem sobre a terra.",
+   "notas": [],
+   "referencias": [
+    "Gênesis 23:4"
+   ]
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 14,
+   "texto": "Pois os que dizem isso mostram que estão buscando uma pátria.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 15,
+   "texto": "Se pensassem naquela de onde saíram, teriam tido tempo de voltar.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 16,
+   "texto": "Mas eles desejam uma pátria superior, isto é, a celestial. Por isso Deus não se envergonha deles, de ser chamado o seu Deus, pois preparou para eles uma cidade.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 17,
+   "texto": "Pela fé Abraão, quando foi posto à prova, ofereceu Isaque. Aquele que tinha recebido as promessas estava oferecendo o seu único filho,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 18,
+   "texto": "embora lhe tivesse sido dito: “É por meio de Isaque que a sua descendência será chamada”.",
+   "notas": [],
+   "referencias": [
+    "Gênesis 21:12; 22:1-14"
+   ]
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 19,
+   "texto": "Ele considerou que Deus tem poder até para ressuscitar os mortos. Por isso também, de modo figurado, recebeu Isaque de volta.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 20,
+   "texto": "Pela fé Isaque abençoou Jacó e Esaú a respeito de coisas que viriam.",
+   "notas": [],
+   "referencias": [
+    "Gênesis 27:27-40"
+   ]
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 21,
+   "texto": "Pela fé Jacó, quando estava morrendo, abençoou cada um dos filhos de José e adorou, apoiado na ponta do seu cajado.",
+   "notas": [],
+   "referencias": [
+    "Gênesis 47:31; 48:8-20"
+   ]
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 22,
+   "texto": "Pela fé José, no fim da vida, falou da saída dos israelitas do Egito e deu ordens sobre os seus próprios ossos.",
+   "notas": [],
+   "referencias": [
+    "Gênesis 50:24-25"
+   ]
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 23,
+   "texto": "Pela fé Moisés, quando nasceu, foi escondido durante três meses pelos seus pais, porque viram que o menino era belo e não tiveram medo da ordem do rei.",
+   "notas": [],
+   "referencias": [
+    "Êxodo 2:2"
+   ]
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 24,
+   "texto": "Pela fé Moisés, depois de crescer, se recusou a ser chamado filho da filha do faraó.",
+   "notas": [],
+   "referencias": [
+    "Êxodo 2:10-15"
+   ]
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 25,
+   "texto": "Preferiu ser maltratado com o povo de Deus a ter por algum tempo o prazer do pecado.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 26,
+   "texto": "Considerou os insultos sofridos por causa de Cristo uma riqueza maior do que os tesouros do Egito, pois tinha os olhos na recompensa.",
+   "notas": [
+    "Gr.: o insulto do Cristo"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 27,
+   "texto": "Pela fé deixou o Egito, sem medo da fúria do rei. Pois ficou firme, como quem vê aquele que é invisível.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 28,
+   "texto": "Pela fé celebrou a Páscoa e aspergiu o sangue, para que o destruidor não tocasse nos primogênitos dos israelitas.",
+   "notas": [],
+   "referencias": [
+    "Êxodo 12:21-30"
+   ]
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 29,
+   "texto": "Pela fé eles passaram pelo mar Vermelho como por terra seca. Os egípcios tentaram passar também e foram engolidos.",
+   "notas": [],
+   "referencias": [
+    "Êxodo 14:21-31"
+   ]
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 30,
+   "texto": "Pela fé os muros de Jericó caíram, depois de rodeados por sete dias.",
+   "notas": [],
+   "referencias": [
+    "Josué 6"
+   ]
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 31,
+   "texto": "Pela fé a prostituta Raabe não morreu com os desobedientes, porque tinha recebido os espiões em paz.",
+   "notas": [],
+   "referencias": [
+    "Josué 2:1-21; 6:22-25"
+   ]
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 32,
+   "texto": "E o que mais direi? Pois me faltaria tempo para falar de Gideão, Baraque, Sansão, Jefté, Davi, Samuel e dos profetas.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 33,
+   "texto": "Por meio da fé eles venceram reinos, praticaram a justiça, alcançaram promessas, fecharam a boca de leões,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 34,
+   "texto": "apagaram a força do fogo, escaparam do fio da espada, foram fortalecidos na sua fraqueza, tornaram-se fortes na guerra e puseram em fuga exércitos estrangeiros.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 35,
+   "texto": "Mulheres receberam de volta os seus mortos, ressuscitados. Outros foram torturados e não aceitaram ser soltos, para alcançar uma ressurreição superior.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 36,
+   "texto": "Outros enfrentaram zombarias e açoites, e até correntes e prisão.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 37,
+   "texto": "Foram apedrejados, serrados ao meio, mortos à espada. Andaram vestidos de peles de ovelhas e de cabras, necessitados, afligidos, maltratados.",
+   "notas": [
+    "Muitos manuscritos acrescentam: postos à prova"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 38,
+   "texto": "O mundo não era digno deles. Andaram sem rumo por desertos e montes, por cavernas e buracos da terra.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 39,
+   "texto": "E todos receberam bom testemunho pela fé, mas não receberam o que foi prometido.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 11,
+   "versiculo": 40,
+   "texto": "Pois Deus tinha previsto algo superior para nós, para que eles, sem nós, não fossem tornados perfeitos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 1,
+   "texto": "Portanto, também nós, que temos à nossa volta uma nuvem tão grande de testemunhas, vamos nos livrar de todo peso e do pecado que tão facilmente nos envolve e correr com perseverança a corrida que está diante de nós,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 2,
+   "texto": "com os olhos em Jesus, o Líder e Aperfeiçoador da fé. Pela alegria que estava diante dele, ele suportou a cruz, desprezando a vergonha, e está sentado à direita do trono de Deus.",
+   "notas": [
+    "Ou: Autor",
+    "Ou: Em lugar da"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 3,
+   "texto": "Pois pensem naquele que suportou tanta oposição dos pecadores contra ele, para que vocês não se cansem nem percam o ânimo.",
+   "notas": [
+    "Alguns manuscritos: dos que pecavam contra si mesmos"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 4,
+   "texto": "Na luta contra o pecado, vocês ainda não chegaram a resistir até o sangue",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 5,
+   "texto": "e se esqueceram do encorajamento que fala a vocês como a filhos: “Meu filho, não despreze a disciplina do Senhor nem perca o ânimo quando for repreendido por ele.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 6,
+   "texto": "Pois o Senhor disciplina a quem ama e castiga todo aquele que recebe como filho”.",
+   "notas": [
+    "Gr.: açoita"
+   ],
+   "referencias": [
+    "Provérbios 3:11-12"
+   ]
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 7,
+   "texto": "É como disciplina que vocês suportam tudo isso. Deus os trata como filhos. Pois que filho há que o pai não discipline?",
+   "notas": [
+    "Ou: Suportem isso como disciplina."
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 8,
+   "texto": "Mas, se estão sem a disciplina de que todos participam, então vocês são filhos ilegítimos, e não filhos.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 9,
+   "texto": "Além disso, os nossos pais humanos nos disciplinavam, e nós os respeitávamos. Não vamos nos sujeitar muito mais ao Pai dos espíritos, para vivermos?",
+   "notas": [
+    "Gr.: os pais da nossa carne"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 10,
+   "texto": "Pois eles nos disciplinavam por pouco tempo, como lhes parecia bem. Mas Deus nos disciplina para o nosso bem, para participarmos da sua santidade.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 11,
+   "texto": "Nenhuma disciplina, no momento, parece motivo de alegria, mas de tristeza. Depois, porém, ela dá aos que foram treinados por ela um fruto de paz: a justiça.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 12,
+   "texto": "Por isso levantem as mãos cansadas e firmem os joelhos fracos.",
+   "notas": [],
+   "referencias": [
+    "Isaías 35:3"
+   ]
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 13,
+   "texto": "Façam caminhos retos para os seus pés, para que o que está manco não se torça, mas seja curado.",
+   "notas": [
+    "Ou: não se desvie"
+   ],
+   "referencias": [
+    "Provérbios 4:26"
+   ]
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 14,
+   "texto": "Corram atrás da paz com todos e da santificação, sem a qual ninguém verá o Senhor.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 15,
+   "texto": "Cuidem para que ninguém fique sem a graça de Deus, para que nenhuma raiz de amargura cresça e cause problemas, e por ela muitos se tornem impuros.",
+   "notas": [],
+   "referencias": [
+    "Deuteronômio 29:18"
+   ]
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 16,
+   "texto": "Que ninguém seja sexualmente imoral ou despreze as coisas santas, como Esaú, que por uma só refeição vendeu o seu direito de filho mais velho.",
+   "notas": [],
+   "referencias": [
+    "Gênesis 25:29-34"
+   ]
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 17,
+   "texto": "Pois, como vocês sabem, depois, quando quis herdar a bênção, ele foi rejeitado, porque não encontrou lugar para arrependimento, embora a tenha buscado com lágrimas.",
+   "notas": [
+    "Ou: não achou um modo de mudar o que tinha feito"
+   ],
+   "referencias": [
+    "Gênesis 27:30-40"
+   ]
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 18,
+   "texto": "De fato, vocês não se aproximaram de algo que se pode tocar, de um fogo aceso, de escuridão, trevas e tempestade,",
+   "notas": [
+    "Muitos manuscritos: de um monte que se pode tocar"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 19,
+   "texto": "do som de uma trombeta e de uma voz que falava. Os que a ouviram suplicaram que não lhes fosse dita mais nenhuma palavra,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 20,
+   "texto": "pois não suportavam a ordem: “Se até um animal tocar no monte, será apedrejado”.",
+   "notas": [],
+   "referencias": [
+    "Êxodo 19:12-13"
+   ]
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 21,
+   "texto": "E o que se via era tão terrível que Moisés disse: “Estou apavorado e tremendo”.",
+   "notas": [],
+   "referencias": [
+    "Deuteronômio 9:19"
+   ]
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 22,
+   "texto": "Pelo contrário, vocês se aproximaram do monte Sião e da cidade do Deus vivo, a Jerusalém celestial, de milhares e milhares de anjos em festa.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 23,
+   "texto": "Aproximaram-se da igreja dos primogênitos, inscritos nos céus, de Deus, juiz de todos, dos espíritos dos justos tornados perfeitos,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 24,
+   "texto": "de Jesus, mediador de uma nova aliança, e do sangue aspergido, que fala melhor do que o sangue de Abel.",
+   "notas": [],
+   "referencias": [
+    "Gênesis 4:10"
+   ]
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 25,
+   "texto": "Cuidado! Não rejeitem aquele que fala. Pois, se não escaparam os que rejeitaram quem os avisava na terra, muito menos nós, se dermos as costas àquele que nos avisa dos céus.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 26,
+   "texto": "Naquele tempo, a voz dele abalou a terra. Mas agora ele prometeu: “Mais uma vez eu farei tremer não só a terra, mas também o céu”.",
+   "notas": [],
+   "referencias": [
+    "Ageu 2:6"
+   ]
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 27,
+   "texto": "Esse “mais uma vez” indica que as coisas abaladas, que foram criadas, serão removidas, para que permaneçam as que não são abaladas.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 28,
+   "texto": "Por isso, já que estamos recebendo um Reino que não pode ser abalado, sejamos gratos e, com essa gratidão, prestemos a Deus um culto que lhe agrade, com reverência e temor.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 12,
+   "versiculo": 29,
+   "texto": "Pois o nosso Deus é fogo que consome.",
+   "notas": [],
+   "referencias": [
+    "Deuteronômio 4:24"
+   ]
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 1,
+   "texto": "Que o amor entre os irmãos permaneça.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 2,
+   "texto": "Não se esqueçam de receber bem os estrangeiros. Pois, fazendo isso, alguns hospedaram anjos sem saber.",
+   "notas": [],
+   "referencias": [
+    "Gênesis 18–19"
+   ]
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 3,
+   "texto": "Lembrem-se dos presos, como se estivessem presos com eles, e dos maltratados, como quem também tem um corpo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 4,
+   "texto": "Que o casamento seja honrado por todos, e o leito conjugal, sem mancha, porque Deus julgará os sexualmente imorais e os adúlteros.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 5,
+   "texto": "Vivam sem amor ao dinheiro e contentem-se com o que têm. Pois o próprio Deus disse: “Nunca o deixarei, nunca o abandonarei”.",
+   "notas": [],
+   "referencias": [
+    "Deuteronômio 31:6"
+   ]
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 6,
+   "texto": "Por isso dizemos com coragem: “O Senhor é quem me ajuda; não terei medo. O que alguém pode me fazer?”.",
+   "notas": [],
+   "referencias": [
+    "Salmo 118:6"
+   ]
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 7,
+   "texto": "Lembrem-se dos seus líderes, que lhes falaram a palavra de Deus. Observem como terminou a vida que levaram e imitem a sua fé.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 8,
+   "texto": "Jesus Cristo é o mesmo ontem, hoje e para sempre.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 9,
+   "texto": "Não se deixem levar por ensinos diversos e estranhos. Pois é bom que o coração seja fortalecido pela graça, e não por alimentos, que de nada adiantaram aos que viviam em função deles.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 10,
+   "texto": "Nós temos um altar do qual os que servem na tenda não têm o direito de comer.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 11,
+   "texto": "Pois os corpos dos animais, cujo sangue o sumo sacerdote leva ao santuário por causa do pecado, são queimados fora do acampamento.",
+   "notas": [],
+   "referencias": [
+    "Levítico 16:27"
+   ]
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 12,
+   "texto": "Por isso também Jesus sofreu fora da porta da cidade, para santificar o povo pelo seu próprio sangue.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 13,
+   "texto": "Então vamos sair até ele, fora do acampamento, carregando os insultos que ele sofreu.",
+   "notas": [
+    "Gr.: o insulto dele"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 14,
+   "texto": "Pois não temos aqui uma cidade que permanece, mas buscamos a que virá.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 15,
+   "texto": "Portanto, por meio dele, vamos oferecer sempre a Deus um sacrifício de louvor, isto é, o fruto de lábios que confessam o seu nome.",
+   "notas": [],
+   "referencias": [
+    "Oseias 14:2"
+   ]
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 16,
+   "texto": "E não se esqueçam de fazer o bem e de repartir com os outros, pois é desses sacrifícios que Deus se agrada.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 17,
+   "texto": "Obedeçam aos seus líderes e sujeitem-se a eles, pois eles cuidam de vocês como quem vai prestar contas. Obedeçam para que eles façam isso com alegria, e não gemendo, porque isso não seria bom para vocês.",
+   "notas": [
+    "Gr.: vigiam sobre as almas de vocês"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 18,
+   "texto": "Orem por nós, pois estamos certos de que temos a consciência limpa e queremos viver bem em tudo.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 19,
+   "texto": "Peço com ainda mais insistência que façam isso, para que eu possa voltar a vocês mais depressa.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 20,
+   "texto": "Que o Deus da paz, que trouxe dos mortos o nosso Senhor Jesus, o grande Pastor das ovelhas, pelo sangue da aliança eterna,",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 21,
+   "texto": "prepare vocês com tudo o que é bom para fazerem a vontade dele, realizando em nós o que lhe agrada, por meio de Jesus Cristo. A ele seja a glória para sempre. Amém.",
+   "notas": [
+    "Muitos manuscritos: em vocês"
+   ],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 22,
+   "texto": "Peço, irmãos, que recebam com paciência esta palavra de encorajamento, pois lhes escrevi em poucas palavras.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 23,
+   "texto": "Saibam que o nosso irmão Timóteo já foi solto. Se ele chegar logo, irei vê-los com ele.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 24,
+   "texto": "Saúdem todos os seus líderes e todos os santos. Os da Itália enviam saudações.",
+   "notas": [],
+   "referencias": []
+  },
+  {
+   "capitulo": 13,
+   "versiculo": 25,
+   "texto": "Que a graça esteja com todos vocês.",
+   "notas": [],
+   "referencias": []
+  }
+ ]
+}

@@ -247,7 +247,7 @@ O aparato registra cerca de 550 pontos em que o SBLGNT se afasta do NA28 **[D]**
 | Ap 5:10 | "reinam" | "reinarão" |
 | Ap 15:3 | "Rei dos séculos" | "Rei das nações" |
 
-Em Mc 1:41, Jo 1:34 e Hb 2:9 o SBLGNT segue leituras com pouco apoio de outras edições. Em Marcos e João seguimos o SBLGNT, com nota; Hebreus fica para quando chegar a vez dele.
+Em Mc 1:41, Jo 1:34 e Hb 2:9 o SBLGNT segue leituras com pouco apoio de outras edições. Em Marcos e João seguimos o SBLGNT, com nota. Em Hebreus o apoio a "sem" é pequeno demais: o texto traz "pela graça de Deus", e a outra leitura vai em nota.
 
 **Outras variantes conhecidas, também com nota:** Mt 6:13 (final do Pai-Nosso); Mt 27:16 (Jesus Barrabás); Lc 2:14; 22:43-44; 23:34; Jo 1:18; At 20:28; Ef 1:1; 2Ts 2:13 ("primeiros frutos" ou "desde o princípio"); 1Tm 3:16; 1Pe 3:18 ("sofreu" ou "morreu"); Jd 5. Em 1Jo 5:7-8, o acréscimo sobre o Pai, a Palavra e o Espírito não está no SBLGNT nem no aparato; vale nota, porque muitos leitores o conhecem.
 
@@ -388,22 +388,22 @@ As técnicas são as da seção 3. Ao começar um livro, confirme e complete a f
 **Hebreus**
 - *Como o autor escreve:* Argumento longo, com muitas comparações e citações. 133 palavras que só aparecem ali. "Superior" (κρείττων) aparece 13 vezes e "aliança", 17.
 - *Técnica de tradução:* Conferir cada conectivo. Dividir frases. Mesma palavra para os termos repetidos. Deixar claro quem fala em cada citação.
-- *Passagens difíceis:* 1:1-4; 2:9 e 11:11 (seção 6); 6:4-6; 9:16-17 (aliança e testamento).
+- *Passagens difíceis:* Já traduzido. Ver [decisões](hebreus/decisoes.md).
 
 **Tiago**
 - *Como o autor escreve:* A maior taxa de imperativos do NT: 35 por mil palavras. Liga frases repetindo uma palavra (1:2-5).
 - *Técnica de tradução:* Manter a palavra que liga as frases, quando couber. "Fé", "obras" e "justificar" como em Romanos.
-- *Passagens difíceis:* 2:14-26 (não resolver na tradução a tensão com Paulo); 4:5.
+- *Passagens difíceis:* Já traduzido. Ver [decisões](tiago/decisoes.md).
 
 **1 Pedro**
 - *Como o autor escreve:* Muitos particípios, alguns com valor de ordem. "Sofrer" aparece 12 vezes e "como" (ὡς), 27.
 - *Técnica de tradução:* Definir a relação de cada particípio. Manter as comparações.
-- *Passagens difíceis:* 2:9; 3:1-7; 3:18; 3:19 (espíritos em prisão); 3:21.
+- *Passagens difíceis:* Já traduzido. Ver [decisões](1pedro/decisoes.md).
 
 **2 Pedro**
 - *Como o autor escreve:* Frase média de 39 palavras, muitos particípios e 52 palavras que só aparecem ali.
 - *Técnica de tradução:* Dividir frases. Palavras raras no dicionário. Comparar o capítulo 2 com Judas.
-- *Passagens difíceis:* 1:1 (uma ou duas pessoas, como Tt 2:13); 1:20; 3:10.
+- *Passagens difíceis:* Já traduzido. Ver [decisões](2pedro/decisoes.md).
 
 **1 João**
 - *Como o autor escreve:* Só 193 palavras de conteúdo diferentes. "Amar" e "amor" somam 46 usos, "conhecer" 25, "permanecer" 24.
@@ -423,7 +423,7 @@ As técnicas são as da seção 3. Ao começar um livro, confirme e complete a f
 **Judas**
 - *Como o autor escreve:* A maior proporção de particípios do NT. Muitos exemplos em série. "Estes" aparece 9 vezes.
 - *Técnica de tradução:* Definir a relação de cada particípio. Traduzir "estes" igual ao longo da carta. Comparar com 2 Pedro 2.
-- *Passagens difíceis:* v. 5; v. 9 e 14 (tradições fora da Bíblia hebraica); v. 22-23.
+- *Passagens difíceis:* Já traduzido. Ver [decisões](judas/decisoes.md).
 
 ### Apocalipse
 
@@ -436,12 +436,11 @@ As técnicas são as da seção 3. Ao começar um livro, confirme e complete a f
 
 ## 8. Ordem sugerida
 
-Os quatro Evangelhos, Atos, as treze cartas de Paulo e as três cartas de João estão traduzidos. O que falta, começando pelo que está mais perto do que já sabemos:
+Todos os livros estão traduzidos, menos o Apocalipse. O que falta, começando pelo que está mais perto do que já sabemos:
 
 | Etapa | Livros | Por quê |
 |---|---|---|
-| 1. Gerais | Tiago, 1 Pedro, Judas, 2 Pedro, Hebreus | Vocabulário mais raro |
-| 2. Final | Apocalipse | Retoma imagens de quase todos os outros |
+| 1. Final | Apocalipse | Retoma imagens de quase todos os outros |
 
 ---
 

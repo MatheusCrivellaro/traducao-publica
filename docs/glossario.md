@@ -211,6 +211,25 @@ Até aqui cobre os termos desses livros. As propostas para os próximos estão n
 | ἀνθύπατος | procônsul | | Nota em At 13:7 |
 | κοιμάομαι (morrer) | adormecer | | Nota: morrer |
 
+## Hebreus e cartas gerais
+
+| Grego | Tradução | Também | Motivo |
+|---|---|---|---|
+| κρείττων | superior | melhor (Hb 6:9) | Palavra-guia de Hebreus |
+| διαθήκη | aliança | testamento (Hb 9:16-17) | Nota em Hb 9:16 |
+| τελειόω | tornar perfeito | | |
+| παρρησία | confiança (Hb, 1Jo) | coragem (At) | Diante de Deus e diante das pessoas |
+| ἅγια | santuário, Lugar Santo | Lugar Santíssimo (ἅγια ἁγίων) | |
+| σκηνή | tenda | | Também em Ap |
+| παιδεία, παιδεύω | disciplina, disciplinar | | Hb 12:5-11 |
+| κατάπαυσις | descanso | | Hb 3–4 |
+| ἡγούμενοι | líderes | | Hb 13 |
+| πειρασμός | provação, tentação | | O contexto decide. Nota em Tg 1:2 |
+| δίψυχος | de mente dividida | | Tg 1:8; 4:8 |
+| δεσπότης | Soberano | senhor (de escravos) | 2Pe 2:1; Jd 4; Ap 6:10 |
+| δόξαι | seres gloriosos | | 2Pe 2:10; Jd 8. Nota |
+| παρεπίδημος, πάροικος | de passagem, estrangeiro | | 1Pe 1:1; 2:11 |
+
 ## Expressões
 
 | Grego | Tradução | Motivo |
