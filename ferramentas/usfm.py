@@ -71,7 +71,7 @@ exodo 02-EXO Êxodo Exod 0.1
 levitico 03-LEV Levítico Lev 0.1
 numeros 04-NUM Números Num 0.1
 deuteronomio 05-DEU Deuteronômio Deut -
-josue 06-JOS Josué Josh -
+josue 06-JOS Josué Josh 0.1
 juizes 07-JDG Juízes Judg 0.1
 rute 08-RUT Rute Ruth 0.1
 1samuel 09-1SA 1_Samuel 1Sam -

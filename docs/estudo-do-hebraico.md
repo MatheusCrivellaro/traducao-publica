@@ -105,3 +105,4 @@ O método foi testado em livros de estilos e épocas diferentes. Jonas, Isaías 
 | **Êxodo** | Ordem e cumprimento da ordem usam as mesmas palavras. Repetição que quer dizer "cada" vira "cada", sem contar peça por peça. Medida de mão e palmo distintas |
 | **Números** | Nota de medida diz de que quantidade fala. Causa e finalidade perdidas são o erro mais comum da lei: conferir כי e למען um a um |
 | **Isaías** (três voltas) | Nome já dado no contexto não é acréscimo: volta em estrofe nova ou depois de outro nome. Nota que explica imagem, troca de pessoa ou citação no Novo Testamento não se corta por economia. Tirado um acréscimo, a frase tem de fechar sozinha. Toda combinação de palavras é testada em voz alta |
+| **Josué** | "Dar a nuca" é fugir: "voltar as costas diante de". Lista com "isto é" no meio leva ponto e vírgula |
