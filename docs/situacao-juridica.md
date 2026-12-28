@@ -47,6 +47,7 @@ A lei não fixa uma porcentagem proibida. O que decide é se uma tradução foi 
 | 1 João | 32,2% | 28,6% | 27,5% | 25,2% | 21,5% | 21,8% | 14,7% | 11,9% | 22,9% | 26,7% |
 | 2 João | 20,5% | 20,5% | 18,7% | 14,6% | 16,0% | 11,9% | 6,4% | 6,8% | 5,9% | 7,3% |
 | 3 João | 16,7% | 10,6% | 15,4% | 11,9% | 9,7% | 7,5% | 5,3% | 6,2% | 8,4% | 5,3% |
+| Judas | 9,7% | 12,5% | 8,7% | 7,1% | 5,7% | 7,1% | 4,2% | 3,4% | 7,1% | 6,7% |
 
 Duas traduções do mesmo grego sempre coincidem em alguma medida. Pela mesma conta, as Bíblias publicadas também se parecem entre si em 1 Coríntios:
 

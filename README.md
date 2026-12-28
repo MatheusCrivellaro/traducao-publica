@@ -33,6 +33,7 @@ O texto busca duas coisas ao mesmo tempo: dizer o que o grego diz e soar como po
 | **1 João** | 0.1 | [1](texto/1joao/01.md) · [2](texto/1joao/02.md) · [3](texto/1joao/03.md) · [4](texto/1joao/04.md) · [5](texto/1joao/05.md) | [decisões](docs/1joao/decisoes.md) |
 | **2 João** | 0.1 | [1](texto/2joao/01.md) | [decisões](docs/2joao/decisoes.md) |
 | **3 João** | 0.1 | [1](texto/3joao/01.md) | [decisões](docs/3joao/decisoes.md) |
+| **Judas** | 0.1 | [1](texto/judas/01.md) | [decisões](docs/judas/decisoes.md) |
 
 Os outros livros do Novo Testamento virão aos poucos.
 
