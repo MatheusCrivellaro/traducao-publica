@@ -1,6 +1,6 @@
 {
  "traducao": "Tradução Pública",
- "versao": "0.1",
+ "versao": "0.2",
  "licenca": "CC0 1.0",
  "idioma": "pt-BR",
  "livro": "Atos",
@@ -18,21 +18,21 @@
   {
    "capitulo": 1,
    "versiculo": 2,
-   "texto": "até o dia em que foi levado ao céu, depois de ter dado, por meio do Espírito Santo, instruções aos apóstolos que tinha escolhido.",
+   "texto": "até o dia em que foi levado ao céu, depois de dar instruções, por meio do Espírito Santo, aos apóstolos que tinha escolhido.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 3,
-   "texto": "Depois do seu sofrimento, ele se apresentou vivo a eles, com muitas provas claras. Durante quarenta dias, apareceu a eles e falou sobre o Reino de Deus.",
+   "texto": "A eles se apresentou vivo, depois do seu sofrimento, com muitas provas claras, aparecendo-lhes durante quarenta dias e falando sobre o Reino de Deus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 4,
-   "texto": "Uma vez, comendo com eles, ordenou-lhes: “Não saiam de Jerusalém, mas esperem o que o Pai prometeu, aquilo que vocês ouviram de mim.",
+   "texto": "Uma vez, comendo com eles, ordenou-lhes: “Não saiam de Jerusalém, mas esperem o que o Pai prometeu, aquilo que vocês ouviram de mim,",
    "notas": [
     "Ou: estando reunido com eles"
    ],
@@ -41,7 +41,7 @@
   {
    "capitulo": 1,
    "versiculo": 5,
-   "texto": "Pois João batizou com água, mas vocês serão batizados com o Espírito Santo daqui a poucos dias”.",
+   "texto": "pois João batizou com água, mas vocês serão batizados com o Espírito Santo daqui a poucos dias”.",
    "notas": [],
    "referencias": [
     "Lucas 3:16"
@@ -50,7 +50,7 @@
   {
    "capitulo": 1,
    "versiculo": 6,
-   "texto": "Então os que estavam reunidos lhe perguntaram: “Senhor, é neste tempo que o senhor vai devolver o reino a Israel?”.",
+   "texto": "Então os que estavam reunidos lhe perguntaram: “Senhor, é neste tempo que o senhor vai devolver o reino a Israel?”",
    "notas": [],
    "referencias": []
   },
@@ -80,21 +80,21 @@
   {
    "capitulo": 1,
    "versiculo": 10,
-   "texto": "Eles estavam com os olhos fixos no céu, enquanto ele ia, quando dois homens vestidos de branco apareceram ao lado deles",
+   "texto": "Eles estavam com os olhos fixos no céu, enquanto Jesus partia, quando dois homens vestidos de branco apareceram ao lado deles",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 11,
-   "texto": "e disseram: “Homens da Galileia, por que vocês estão aí olhando para o céu? Esse Jesus, que foi levado de vocês para o céu, virá do mesmo modo como vocês o viram ir para o céu”.",
+   "texto": "e disseram: “Homens da Galileia, por que vocês estão aí olhando para o céu? Esse Jesus, que foi levado do meio de vocês para o céu, virá do mesmo modo como vocês o viram ir para o céu”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 12,
-   "texto": "Então eles voltaram para Jerusalém, vindo do monte chamado das Oliveiras, que fica perto de Jerusalém, à distância que se pode andar num sábado.",
+   "texto": "Então eles voltaram para Jerusalém, vindo do monte chamado das Oliveiras, que fica perto da cidade, à distância que se pode andar num sábado.",
    "notas": [
     "Cerca de um quilômetro."
    ],
@@ -103,49 +103,49 @@
   {
    "capitulo": 1,
    "versiculo": 13,
-   "texto": "Quando entraram na cidade, subiram para a sala do andar de cima, onde estavam ficando. Eram Pedro, João, Tiago e André; Filipe e Tomé; Bartolomeu e Mateus; Tiago, filho de Alfeu, Simão, o Zelote, e Judas, filho de Tiago.",
+   "texto": "Quando chegaram, subiram para a sala do andar de cima, onde estavam hospedados. Eram Pedro, João, Tiago e André; Filipe e Tomé; Bartolomeu e Mateus; Tiago, filho de Alfeu, Simão, o Zelote, e Judas, filho de Tiago.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 14,
-   "texto": "Todos eles se dedicavam, unidos, à oração, com algumas mulheres, com Maria, mãe de Jesus, e com os irmãos dele.",
+   "texto": "Unidos, todos eles se dedicavam à oração, com algumas mulheres, com Maria, mãe de Jesus, e com os irmãos dele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 15,
-   "texto": "Naqueles dias, Pedro se levantou no meio dos irmãos, que eram um grupo de cerca de cento e vinte pessoas reunidas, e disse:",
+   "texto": "Naqueles dias, Pedro se levantou no meio dos irmãos, um grupo de cerca de cento e vinte pessoas ali reunidas, e disse:",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 16,
-   "texto": "“Irmãos, era preciso que se cumprisse a Escritura que o Espírito Santo falou de antemão, pela boca de Davi, sobre Judas, que foi o guia dos que prenderam Jesus.",
+   "texto": "“Irmãos, era preciso que se cumprisse a Escritura em que o Espírito Santo falou de antemão, pela boca de Davi, sobre Judas, que serviu de guia aos que prenderam Jesus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 17,
-   "texto": "Pois ele era contado entre nós e recebeu parte neste serviço”.",
+   "texto": "Pois Judas era contado entre nós e recebeu parte neste serviço”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 18,
-   "texto": "(Esse homem comprou um campo com o pagamento da sua injustiça. Caiu de cabeça, o seu corpo se rompeu ao meio, e todas as suas vísceras se derramaram.",
+   "texto": "(Com o pagamento da sua injustiça, esse homem comprou um campo. Caiu de cabeça, o seu corpo se rompeu ao meio, e todas as vísceras se derramaram.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 19,
-   "texto": "Todos os moradores de Jerusalém ficaram sabendo disso, e por isso aquele campo foi chamado, na língua deles, Aceldama, isto é, Campo de Sangue.)",
+   "texto": "Todos os moradores de Jerusalém ficaram sabendo disso, tanto que aquele campo foi chamado, na língua deles, Aceldama, isto é, Campo de Sangue.)",
    "notas": [],
    "referencias": [
     "Mateus 27:3-8"
@@ -164,7 +164,7 @@
   {
    "capitulo": 1,
    "versiculo": 21,
-   "texto": "Portanto, é preciso que alguém se torne, conosco, testemunha da ressurreição de Jesus: um dos homens que nos acompanharam durante todo o tempo em que o Senhor Jesus viveu entre nós,",
+   "texto": "Portanto, é preciso que um dos homens que nos acompanharam durante todo o tempo em que o Senhor Jesus viveu entre nós,",
    "notas": [
     "Gr.: entrou e saiu entre nós"
    ],
@@ -173,7 +173,7 @@
   {
    "capitulo": 1,
    "versiculo": 22,
-   "texto": "desde o batismo de João até o dia em que foi levado de nós ao céu”.",
+   "texto": "desde o batismo de João até o dia em que foi levado do nosso meio ao céu, se torne, conosco, testemunha da sua ressurreição”.",
    "notas": [],
    "referencias": []
   },
@@ -194,21 +194,21 @@
   {
    "capitulo": 1,
    "versiculo": 25,
-   "texto": "para ocupar o lugar neste serviço e apostolado, do qual Judas se desviou para ir ao seu próprio lugar”.",
+   "texto": "para ocupar, neste serviço e apostolado, o lugar do qual Judas se desviou para ir ao seu próprio lugar”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 26,
-   "texto": "Então tiraram a sorte entre eles, e a sorte caiu sobre Matias, que foi acrescentado aos onze apóstolos.",
+   "texto": "Então tiraram a sorte entre os dois, e ela caiu sobre Matias, que foi acrescentado aos onze apóstolos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 1,
-   "texto": "Quando chegou o dia de Pentecostes, todos eles estavam juntos no mesmo lugar.",
+   "texto": "Quando chegou o dia de Pentecostes, estavam todos juntos no mesmo lugar.",
    "notas": [
     "Festa judaica celebrada cinquenta dias depois da Páscoa. Ver Levítico 23:15-21."
    ],
@@ -217,28 +217,28 @@
   {
    "capitulo": 2,
    "versiculo": 2,
-   "texto": "De repente, veio do céu um som como de um vento muito forte, e encheu toda a casa onde estavam sentados.",
+   "texto": "De repente, veio do céu um som como o de um vento muito forte, que encheu toda a casa onde estavam sentados.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 3,
-   "texto": "Apareceram a eles línguas como de fogo, que se repartiam, e uma pousou sobre cada um deles.",
+   "texto": "Apareceram-lhes línguas como de fogo, que se repartiam, e uma pousou sobre cada um deles.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 4,
-   "texto": "Todos ficaram cheios do Espírito Santo e começaram a falar em outras línguas, conforme o Espírito lhes concedia que falassem.",
+   "texto": "Todos ficaram cheios do Espírito Santo e começaram a falar em outras línguas, conforme o Espírito lhes concedia que se expressassem.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 5,
-   "texto": "Moravam em Jerusalém judeus, homens piedosos, vindos de todas as nações debaixo do céu.",
+   "texto": "Moravam em Jerusalém judeus piedosos, vindos de todas as nações debaixo do céu.",
    "notas": [],
    "referencias": []
   },
@@ -259,7 +259,7 @@
   {
    "capitulo": 2,
    "versiculo": 8,
-   "texto": "Como, então, cada um de nós os ouve na própria língua em que nasceu?",
+   "texto": "Como é, então, que cada um de nós os ouve na própria língua em que nasceu?",
    "notas": [],
    "referencias": []
   },
@@ -282,7 +282,7 @@
   {
    "capitulo": 2,
    "versiculo": 11,
-   "texto": "tanto judeus como convertidos ao judaísmo; cretenses e árabes: nós os ouvimos falar, nas nossas línguas, das grandezas de Deus!”.",
+   "texto": "tanto judeus como convertidos ao judaísmo; cretenses e árabes, nós os ouvimos falar, nas nossas línguas, das grandezas de Deus!”",
    "notas": [
     "Gr.: prosélitos"
    ],
@@ -291,28 +291,28 @@
   {
    "capitulo": 2,
    "versiculo": 12,
-   "texto": "Todos estavam espantados e sem saber o que pensar, e diziam uns aos outros: “O que quer dizer isso?”.",
+   "texto": "Todos estavam espantados e, sem saber o que pensar, perguntavam uns aos outros: “O que quer dizer isso?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 13,
-   "texto": "Mas outros zombavam: “Eles estão cheios de vinho novo!”.",
+   "texto": "Mas outros zombavam: “Eles estão cheios de vinho novo!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 14,
-   "texto": "Então Pedro se pôs em pé, com os onze, levantou a voz e lhes disse: “Judeus e todos os que moram em Jerusalém, saibam disto e ouçam com atenção as minhas palavras.",
+   "texto": "Então Pedro, de pé com os onze, levantou a voz e lhes disse: “Judeus e todos os que moram em Jerusalém, saibam disto e ouçam com atenção as minhas palavras.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 15,
-   "texto": "Pois estes homens não estão bêbados, como vocês pensam: é a terceira hora do dia.",
+   "texto": "Estes homens não estão bêbados, como vocês pensam, pois é a terceira hora do dia.",
    "notas": [
     "Nove horas da manhã."
    ],
@@ -367,7 +367,7 @@
   {
    "capitulo": 2,
    "versiculo": 22,
-   "texto": "Israelitas, ouçam estas palavras. Jesus, o Nazareno, foi um homem confirmado por Deus diante de vocês com milagres, prodígios e sinais, que Deus fez por meio dele no meio de vocês, como vocês mesmos sabem.",
+   "texto": "Israelitas, ouçam estas palavras. Jesus, o Nazareno, foi um homem que Deus confirmou diante de vocês com os milagres, prodígios e sinais que fez entre vocês por meio dele, como vocês mesmos sabem.",
    "notas": [],
    "referencias": []
   },
@@ -424,14 +424,14 @@
   {
    "capitulo": 2,
    "versiculo": 29,
-   "texto": "Irmãos, posso lhes dizer abertamente, sobre o patriarca Davi, que ele morreu e foi sepultado, e o seu túmulo está entre nós até hoje.",
+   "texto": "Irmãos, do patriarca Davi posso lhes dizer abertamente que morreu e foi sepultado, e o seu túmulo está entre nós até hoje.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 30,
-   "texto": "Portanto, ele era profeta e sabia que Deus lhe tinha feito um juramento: que faria um dos seus descendentes se sentar no seu trono.",
+   "texto": "Portanto, como era profeta e sabia que Deus lhe tinha jurado que faria um dos seus descendentes se sentar no seu trono,",
    "notas": [],
    "referencias": [
     "Salmo 132:11"
@@ -440,14 +440,14 @@
   {
    "capitulo": 2,
    "versiculo": 31,
-   "texto": "Por isso viu de antemão a ressurreição do Cristo e falou dela: que ele não foi abandonado no mundo dos mortos, nem o seu corpo viu a decomposição.",
+   "texto": "ele viu de antemão a ressurreição do Cristo e falou dela, dizendo que ele não foi abandonado no mundo dos mortos, nem o seu corpo viu a decomposição.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 32,
-   "texto": "Foi este Jesus que Deus ressuscitou, e todos nós somos testemunhas disso.",
+   "texto": "Foi este Jesus que Deus ressuscitou, e disso todos nós somos testemunhas.",
    "notas": [],
    "referencias": []
   },
@@ -479,7 +479,7 @@
   {
    "capitulo": 2,
    "versiculo": 36,
-   "texto": "Portanto, que todo o povo de Israel saiba com certeza: a este Jesus, que vocês crucificaram, Deus o fez Senhor e Cristo”.",
+   "texto": "Portanto, que todo o povo de Israel saiba com certeza que Deus fez Senhor e Cristo este Jesus, que vocês crucificaram”.",
    "notas": [
     "Cristo, em grego, e Messias, em hebraico, querem dizer “Ungido”, o rei prometido por Deus."
    ],
@@ -488,21 +488,21 @@
   {
    "capitulo": 2,
    "versiculo": 37,
-   "texto": "Ao ouvirem isso, eles ficaram com o coração ferido e perguntaram a Pedro e aos outros apóstolos: “Irmãos, o que devemos fazer?”.",
+   "texto": "Ao ouvirem isso, eles ficaram com o coração ferido e perguntaram a Pedro e aos outros apóstolos: “Irmãos, o que devemos fazer?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 38,
-   "texto": "Pedro lhes disse: “Arrependam-se, e cada um de vocês seja batizado em nome de Jesus Cristo para o perdão dos seus pecados, e vocês receberão o dom do Espírito Santo.",
+   "texto": "Pedro respondeu: “Arrependam-se, e cada um de vocês seja batizado em nome de Jesus Cristo para o perdão dos seus pecados, e vocês receberão o dom do Espírito Santo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 39,
-   "texto": "Pois a promessa é para vocês, para os seus filhos e para todos os que estão longe, tantos quantos o Senhor, nosso Deus, chamar”.",
+   "texto": "Pois a promessa é para vocês, para os seus filhos e para todos os que estão longe, para todos aqueles que o Senhor, nosso Deus, chamar”.",
    "notas": [],
    "referencias": [
     "Isaías 57:19; Joel 2:32"
@@ -511,7 +511,7 @@
   {
    "capitulo": 2,
    "versiculo": 40,
-   "texto": "Com muitas outras palavras ele deu testemunho e os encorajava, dizendo: “Salvem-se desta geração perversa!”.",
+   "texto": "Com muitas outras palavras ele deu testemunho e os encorajava: “Salvem-se desta geração perversa!”",
    "notas": [],
    "referencias": []
   },
@@ -532,7 +532,7 @@
   {
    "capitulo": 2,
    "versiculo": 43,
-   "texto": "Havia temor em todos, e muitos prodígios e sinais eram feitos por meio dos apóstolos.",
+   "texto": "Todos sentiam temor, e muitos prodígios e sinais eram feitos por meio dos apóstolos.",
    "notas": [],
    "referencias": []
   },
@@ -546,21 +546,21 @@
   {
    "capitulo": 2,
    "versiculo": 45,
-   "texto": "Vendiam as suas propriedades e os seus bens e repartiam com todos, conforme a necessidade de cada um.",
+   "texto": "Vendiam propriedades e bens e repartiam com todos, conforme a necessidade de cada um.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 46,
-   "texto": "Todos os dias, unidos, continuavam a ir ao templo. Partiam o pão de casa em casa e comiam com alegria e simplicidade de coração,",
+   "texto": "Todos os dias perseveravam unidos no templo, partiam o pão de casa em casa e comiam com alegria e simplicidade de coração,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 47,
-   "texto": "louvando a Deus e tendo o favor de todo o povo. E o Senhor lhes acrescentava, a cada dia, os que iam sendo salvos.",
+   "texto": "louvando a Deus e contando com o favor de todo o povo. E a cada dia o Senhor lhes acrescentava os que iam sendo salvos.",
    "notas": [],
    "referencias": []
   },
@@ -576,7 +576,7 @@
   {
    "capitulo": 3,
    "versiculo": 2,
-   "texto": "Ali era levado um homem que não andava desde que nasceu. Todos os dias o punham junto à porta do templo chamada Bela, para pedir esmola aos que entravam.",
+   "texto": "Estava sendo levado para lá um homem que não andava desde que nasceu. Todos os dias o punham junto à porta do templo chamada Bela, para pedir esmola aos que entravam.",
    "notas": [],
    "referencias": []
   },
@@ -590,7 +590,7 @@
   {
    "capitulo": 3,
    "versiculo": 4,
-   "texto": "Pedro, com João, fixou os olhos nele e disse: “Olhe para nós!”.",
+   "texto": "Pedro, com João, fixou os olhos nele e disse: “Olhe para nós!”",
    "notas": [],
    "referencias": []
   },
@@ -604,35 +604,35 @@
   {
    "capitulo": 3,
    "versiculo": 6,
-   "texto": "Mas Pedro disse: “Prata e ouro não tenho, mas o que tenho, isso lhe dou: em nome de Jesus Cristo, o Nazareno, ande!”.",
+   "texto": "Mas Pedro disse: “Prata e ouro não tenho, mas o que tenho, isso lhe dou. Em nome de Jesus Cristo, o Nazareno, ande!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 7,
-   "texto": "Tomou-o pela mão direita e o levantou. No mesmo instante, os pés e os tornozelos do homem se firmaram.",
+   "texto": "Tomou-o pela mão direita e o levantou, e no mesmo instante os pés e os tornozelos do homem se firmaram.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 8,
-   "texto": "Ele se pôs em pé de um salto e começou a andar. E entrou com eles no templo, andando, saltando e louvando a Deus.",
+   "texto": "De um salto ele se pôs em pé e começou a andar. Entrou com eles no templo, andando, saltando e louvando a Deus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 9,
-   "texto": "Todo o povo o viu andando e louvando a Deus.",
+   "texto": "Todo o povo o viu andando e louvando a Deus",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 10,
-   "texto": "Reconheciam que era ele quem se sentava à porta Bela do templo para pedir esmola, e ficaram cheios de admiração e espanto com o que lhe tinha acontecido.",
+   "texto": "e reconheceu que era ele quem se sentava à porta Bela do templo para pedir esmola. E ficaram cheios de admiração e espanto com o que lhe tinha acontecido.",
    "notas": [],
    "referencias": []
   },
@@ -693,7 +693,7 @@
   {
    "capitulo": 3,
    "versiculo": 18,
-   "texto": "Mas foi assim que Deus cumpriu o que tinha anunciado de antemão pela boca de todos os profetas: que o seu Cristo sofreria.",
+   "texto": "Mas foi assim que Deus cumpriu o que tinha anunciado de antemão pela boca de todos os profetas, que o seu Cristo sofreria.",
    "notas": [],
    "referencias": []
   },
@@ -737,7 +737,7 @@
   {
    "capitulo": 3,
    "versiculo": 24,
-   "texto": "E todos os profetas que falaram, de Samuel em diante, também anunciaram estes dias.",
+   "texto": "Todos os profetas que falaram, de Samuel em diante, também anunciaram estes dias.",
    "notas": [],
    "referencias": []
   },
@@ -760,21 +760,21 @@
   {
    "capitulo": 4,
    "versiculo": 1,
-   "texto": "Enquanto eles falavam ao povo, chegaram os sacerdotes, o comandante da guarda do templo e os saduceus.",
+   "texto": "Enquanto eles falavam ao povo, chegaram os sacerdotes, o comandante da guarda do templo e os saduceus,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 2,
-   "texto": "Estavam incomodados porque os dois ensinavam o povo e anunciavam, em Jesus, a ressurreição dos mortos.",
+   "texto": "incomodados porque os dois ensinavam o povo e anunciavam, em Jesus, a ressurreição dos mortos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 3,
-   "texto": "Prenderam os dois e os puseram na prisão até o dia seguinte, pois já anoitecia.",
+   "texto": "Prenderam os dois e, como já anoitecia, os deixaram na prisão até o dia seguinte.",
    "notas": [],
    "referencias": []
   },
@@ -802,7 +802,7 @@
   {
    "capitulo": 4,
    "versiculo": 7,
-   "texto": "Puseram Pedro e João no meio deles e perguntaram: “Com que poder ou em nome de quem vocês fizeram isso?”.",
+   "texto": "Puseram Pedro e João no meio e perguntaram: “Com que poder ou em nome de quem vocês fizeram isso?”",
    "notas": [],
    "referencias": []
   },
@@ -816,7 +816,7 @@
   {
    "capitulo": 4,
    "versiculo": 9,
-   "texto": "se hoje somos interrogados por causa do bem feito a um homem doente e sobre como ele foi curado,",
+   "texto": "se hoje somos interrogados sobre o bem feito a um homem doente e sobre como ele foi curado,",
    "notas": [
     "A palavra grega significa tanto “curar” como “salvar”. Ver o versículo 12."
    ],
@@ -825,7 +825,7 @@
   {
    "capitulo": 4,
    "versiculo": 10,
-   "texto": "saibam todos vocês e todo o povo de Israel: é em nome de Jesus Cristo, o Nazareno, que vocês crucificaram e que Deus ressuscitou dos mortos, é por ele que este homem está diante de vocês com saúde.",
+   "texto": "saibam todos vocês e todo o povo de Israel que foi em nome de Jesus Cristo, o Nazareno, que vocês crucificaram e que Deus ressuscitou dos mortos. É por ele que este homem está diante de vocês com saúde.",
    "notas": [],
    "referencias": []
   },
@@ -850,14 +850,14 @@
   {
    "capitulo": 4,
    "versiculo": 13,
-   "texto": "Quando viram a coragem de Pedro e de João e perceberam que eram homens sem estudo e comuns, eles se admiravam e reconheciam que os dois tinham estado com Jesus.",
+   "texto": "Ao verem a coragem de Pedro e de João e perceberem que eram homens comuns e sem estudo, eles se admiravam e reconheciam que os dois tinham estado com Jesus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 14,
-   "texto": "E, vendo em pé com eles o homem que tinha sido curado, não tinham nada para responder.",
+   "texto": "E, vendo em pé ao lado deles o homem que tinha sido curado, não tinham o que responder.",
    "notas": [],
    "referencias": []
   },
@@ -871,14 +871,14 @@
   {
    "capitulo": 4,
    "versiculo": 16,
-   "texto": "“O que vamos fazer com esses homens? Pois está claro para todos os moradores de Jerusalém que um sinal notável foi feito por meio deles, e não podemos negá-lo.",
+   "texto": "“O que vamos fazer com esses homens? Está claro para todos os moradores de Jerusalém que um sinal notável foi feito por meio deles, e não podemos negá-lo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 17,
-   "texto": "Mas, para que isso não se espalhe ainda mais entre o povo, vamos ameaçá-los para que não falem mais nesse nome a ninguém”.",
+   "texto": "Mas, para que isso não se espalhe ainda mais entre o povo, vamos proibi-los, com ameaças, de continuar falando nesse nome a qualquer pessoa”.",
    "notas": [],
    "referencias": []
   },
@@ -892,28 +892,28 @@
   {
    "capitulo": 4,
    "versiculo": 19,
-   "texto": "Mas Pedro e João lhes responderam: “Julguem vocês se é justo, diante de Deus, ouvir a vocês mais do que a Deus.",
+   "texto": "Mas Pedro e João responderam: “Julguem vocês se é justo, diante de Deus, ouvir mais a vocês do que a Deus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 20,
-   "texto": "Pois não podemos deixar de falar do que vimos e ouvimos”.",
+   "texto": "Pois nós não podemos deixar de falar do que vimos e ouvimos”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 21,
-   "texto": "Eles os ameaçaram mais uma vez e os soltaram. Não achavam um modo de castigá-los, por causa do povo, porque todos davam glória a Deus pelo que tinha acontecido.",
+   "texto": "Eles ameaçaram os dois mais uma vez e os soltaram. Não achavam um modo de castigá-los, por causa do povo, porque todos davam glória a Deus pelo que tinha acontecido,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 22,
-   "texto": "Pois o homem em quem foi feito esse sinal da cura tinha mais de quarenta anos.",
+   "texto": "já que o homem em quem foi feito esse sinal da cura tinha mais de quarenta anos.",
    "notas": [],
    "referencias": []
   },
@@ -989,7 +989,7 @@
   {
    "capitulo": 4,
    "versiculo": 32,
-   "texto": "A multidão dos que creram era um só coração e uma só alma. Ninguém dizia que alguma coisa que possuía era sua, mas tinham tudo em comum.",
+   "texto": "A multidão dos que creram era um só coração e uma só alma. Ninguém chamava de seu nada do que possuía, mas tinham tudo em comum.",
    "notas": [],
    "referencias": []
   },
@@ -1003,14 +1003,14 @@
   {
    "capitulo": 4,
    "versiculo": 34,
-   "texto": "De fato, não havia entre eles ninguém que passasse necessidade, pois todos os que tinham terras ou casas as vendiam, traziam o dinheiro da venda",
+   "texto": "Não havia entre eles ninguém que passasse necessidade, pois todos os que tinham terras ou casas as vendiam, traziam o dinheiro da venda",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 35,
-   "texto": "e o punham aos pés dos apóstolos. E se repartia a cada um conforme a sua necessidade.",
+   "texto": "e o punham aos pés dos apóstolos, e a cada um se repartia conforme a sua necessidade.",
    "notas": [],
    "referencias": []
   },
@@ -1024,7 +1024,7 @@
   {
    "capitulo": 4,
    "versiculo": 37,
-   "texto": "Ele tinha um campo, vendeu-o, trouxe o dinheiro e o pôs aos pés dos apóstolos.",
+   "texto": "Ele vendeu um campo que tinha, trouxe o dinheiro e o pôs aos pés dos apóstolos.",
    "notas": [],
    "referencias": []
   },
@@ -1038,7 +1038,7 @@
   {
    "capitulo": 5,
    "versiculo": 2,
-   "texto": "e, com o conhecimento da mulher, ficou com parte do dinheiro. Trouxe o resto e o pôs aos pés dos apóstolos.",
+   "texto": "e, com o conhecimento dela, ficou com parte do dinheiro. Trouxe o resto e o pôs aos pés dos apóstolos.",
    "notas": [],
    "referencias": []
   },
@@ -1052,7 +1052,7 @@
   {
    "capitulo": 5,
    "versiculo": 4,
-   "texto": "Enquanto você o tinha, não era seu? E, depois de vendido, o dinheiro não estava em seu poder? Por que você decidiu no coração fazer isso? Você não mentiu aos seres humanos, mas a Deus”.",
+   "texto": "Enquanto você o tinha, não era seu? E, depois de vendido, o dinheiro não estava em seu poder? Por que você decidiu no coração fazer isso? Não foi aos seres humanos que você mentiu, mas a Deus”.",
    "notas": [],
    "referencias": []
   },
@@ -1080,7 +1080,7 @@
   {
    "capitulo": 5,
    "versiculo": 8,
-   "texto": "Pedro lhe perguntou: “Diga-me: foi por este preço que vocês venderam o terreno?”. Ela disse: “Sim, foi por esse preço”.",
+   "texto": "“Diga-me, foi por este preço que vocês venderam o terreno?”, perguntou-lhe Pedro. “Sim, foi por esse preço”, respondeu ela.",
    "notas": [],
    "referencias": []
   },
@@ -1094,7 +1094,7 @@
   {
    "capitulo": 5,
    "versiculo": 10,
-   "texto": "No mesmo instante, ela caiu aos pés dele e morreu. Os jovens entraram, encontraram-na morta, levaram-na para fora e a sepultaram ao lado do marido.",
+   "texto": "No mesmo instante, ela caiu aos pés dele e morreu. Os jovens entraram e, encontrando-a morta, levaram-na para fora e a sepultaram ao lado do marido.",
    "notas": [],
    "referencias": []
   },
@@ -1108,7 +1108,7 @@
   {
    "capitulo": 5,
    "versiculo": 12,
-   "texto": "Pelas mãos dos apóstolos eram feitos muitos sinais e prodígios entre o povo. Todos se reuniam, unidos, no Pórtico de Salomão.",
+   "texto": "Pelas mãos dos apóstolos eram feitos muitos sinais e prodígios entre o povo. Todos ficavam unidos no Pórtico de Salomão.",
    "notas": [],
    "referencias": []
   },
@@ -1122,21 +1122,21 @@
   {
    "capitulo": 5,
    "versiculo": 14,
-   "texto": "E cada vez mais pessoas que criam no Senhor eram acrescentadas, uma multidão de homens e mulheres.",
+   "texto": "E eram acrescentadas cada vez mais pessoas que criam no Senhor, uma multidão de homens e mulheres.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 15,
-   "texto": "Por isso, chegavam a levar os doentes para as ruas e a pô-los em camas e macas, para que, quando Pedro passasse, ao menos a sua sombra cobrisse algum deles.",
+   "texto": "Por isso, levavam os doentes até para as ruas e os punham em camas e macas, para que, quando Pedro passasse, ao menos a sua sombra cobrisse algum deles.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 16,
-   "texto": "A multidão das cidades em volta de Jerusalém também vinha, trazendo doentes e pessoas atormentadas por espíritos impuros, e todos eram curados.",
+   "texto": "A multidão das cidades em volta de Jerusalém também vinha, trazendo doentes e gente atormentada por espíritos impuros, e todos eram curados.",
    "notas": [],
    "referencias": []
   },
@@ -1171,14 +1171,14 @@
   {
    "capitulo": 5,
    "versiculo": 21,
-   "texto": "Eles ouviram isso, entraram no templo ao amanhecer e ensinavam. Quando chegaram o sumo sacerdote e os que estavam com ele, reuniram o Sinédrio e todo o conselho dos israelitas, e mandaram buscar os apóstolos na prisão.",
+   "texto": "Ao ouvirem isso, eles entraram no templo ao amanhecer e começaram a ensinar. Quando chegaram, o sumo sacerdote e os que estavam com ele reuniram o Sinédrio e todo o conselho dos israelitas e mandaram buscar os apóstolos na prisão.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 22,
-   "texto": "Mas os guardas foram e não os encontraram na prisão. Voltaram e informaram:",
+   "texto": "Mas os guardas foram à prisão e não os encontraram. Voltaram e informaram:",
    "notas": [],
    "referencias": []
   },
@@ -1199,7 +1199,7 @@
   {
    "capitulo": 5,
    "versiculo": 25,
-   "texto": "Então chegou alguém e lhes informou: “Vejam, os homens que vocês puseram na prisão estão no templo, ensinando o povo!”.",
+   "texto": "Então chegou alguém com a notícia: “Vejam, os homens que vocês puseram na prisão estão de pé no templo, ensinando o povo!”",
    "notas": [],
    "referencias": []
   },
@@ -1213,14 +1213,14 @@
   {
    "capitulo": 5,
    "versiculo": 27,
-   "texto": "Trouxeram os apóstolos e os apresentaram ao Sinédrio. O sumo sacerdote os interrogou:",
+   "texto": "Os apóstolos foram trazidos e apresentados ao Sinédrio, e o sumo sacerdote os interrogou:",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 28,
-   "texto": "“Nós demos a vocês ordens expressas para não ensinar nesse nome. Mas vocês encheram Jerusalém com o seu ensino e querem trazer sobre nós o sangue desse homem”.",
+   "texto": "“Nós demos a vocês ordens expressas para não ensinar nesse nome, mas vocês encheram Jerusalém com o seu ensino e querem trazer sobre nós o sangue desse homem”.",
    "notas": [],
    "referencias": []
   },
@@ -1282,14 +1282,14 @@
   {
    "capitulo": 5,
    "versiculo": 36,
-   "texto": "Pois, há algum tempo, apareceu Teudas, que dizia ser alguém importante, e cerca de quatrocentos homens se juntaram a ele. Mas ele foi morto, todos os que o seguiam se dispersaram, e tudo deu em nada.",
+   "texto": "Há algum tempo, apareceu Teudas, que dizia ser alguém importante, e cerca de quatrocentos homens se juntaram a ele. Mas foi morto, todos os que o seguiam se dispersaram, e tudo deu em nada.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 37,
-   "texto": "Depois dele, nos dias do recenseamento, apareceu Judas, o Galileu, que levou muita gente a segui-lo. Ele também morreu, e todos os que o seguiam se espalharam.",
+   "texto": "Depois dele, nos dias do recenseamento, apareceu Judas, o Galileu, que arrastou muita gente atrás de si. Também ele morreu, e todos os que o seguiam se espalharam.",
    "notas": [],
    "referencias": []
   },
@@ -1303,7 +1303,7 @@
   {
    "capitulo": 5,
    "versiculo": 39,
-   "texto": "mas, se vem de Deus, vocês não conseguirão destruir esses homens. E pode ser até que se vejam lutando contra Deus!”. Eles aceitaram a opinião dele.",
+   "texto": "mas, se vem de Deus, vocês não conseguirão destruir esses homens. E pode ser até que se vejam lutando contra Deus!” Eles aceitaram a opinião dele.",
    "notas": [],
    "referencias": []
   },
@@ -1317,7 +1317,7 @@
   {
    "capitulo": 5,
    "versiculo": 41,
-   "texto": "Então eles saíram do Sinédrio alegres, porque foram considerados dignos de ser humilhados por causa do Nome.",
+   "texto": "Eles saíram do Sinédrio alegres por terem sido considerados dignos de sofrer humilhação por causa do Nome.",
    "notas": [],
    "referencias": []
   },
@@ -1348,7 +1348,7 @@
   {
    "capitulo": 6,
    "versiculo": 3,
-   "texto": "Mas escolham entre vocês, irmãos, sete homens de boa reputação, cheios do Espírito e de sabedoria. Nós os encarregaremos dessa tarefa.",
+   "texto": "Mas escolham entre vocês, irmãos, sete homens de boa reputação, cheios do Espírito e de sabedoria, a quem encarregaremos dessa tarefa.",
    "notas": [],
    "referencias": []
   },
@@ -1376,7 +1376,7 @@
   {
    "capitulo": 6,
    "versiculo": 7,
-   "texto": "A palavra de Deus crescia, o número dos discípulos aumentava muito em Jerusalém, e um grande número de sacerdotes obedecia à fé.",
+   "texto": "A palavra de Deus crescia, o número dos discípulos aumentava muito em Jerusalém, e uma multidão de sacerdotes obedecia à fé.",
    "notas": [],
    "referencias": []
   },
@@ -1390,7 +1390,7 @@
   {
    "capitulo": 6,
    "versiculo": 9,
-   "texto": "Levantaram-se então alguns da sinagoga chamada dos Libertos, de cireneus e alexandrinos, e outros da Cilícia e da Ásia. Eles discutiam com Estêvão,",
+   "texto": "Levantaram-se então alguns da sinagoga chamada dos Libertos, de cireneus e alexandrinos, e outros da Cilícia e da Ásia. Discutiam com Estêvão,",
    "notas": [
     "Judeus que tinham sido escravos, ou os seus descendentes."
    ],
@@ -1413,42 +1413,42 @@
   {
    "capitulo": 6,
    "versiculo": 12,
-   "texto": "Assim agitaram o povo, os presbíteros e os escribas. Foram até Estêvão, agarraram-no e o levaram ao Sinédrio.",
+   "texto": "Assim agitaram o povo, os presbíteros e os escribas. Foram até Estêvão, agarraram-no e o levaram ao Sinédrio,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 13,
-   "texto": "Apresentaram falsas testemunhas, que disseram: “Este homem não para de falar contra o lugar santo e contra a lei.",
+   "texto": "onde apresentaram falsas testemunhas, que disseram: “Este homem não para de falar contra o lugar santo e contra a lei,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 14,
-   "texto": "Pois nós o ouvimos dizer que esse Jesus, o Nazareno, destruirá este lugar e mudará os costumes que Moisés nos deixou”.",
+   "texto": "pois nós o ouvimos dizer que esse Jesus, o Nazareno, destruirá este lugar e mudará os costumes que Moisés nos deixou”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 15,
-   "texto": "Todos os que estavam sentados no Sinédrio fixaram os olhos nele e viram que o seu rosto era como o rosto de um anjo.",
+   "texto": "Todos os que estavam sentados no Sinédrio, com os olhos fixos em Estêvão, viram que o rosto dele era como o de um anjo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 1,
-   "texto": "O sumo sacerdote perguntou: “Isso é verdade?”.",
+   "texto": "“Isso é verdade?”, perguntou o sumo sacerdote.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 2,
-   "texto": "Estêvão disse: “Irmãos e pais, ouçam. O Deus da glória apareceu ao nosso pai Abraão, quando ele estava na Mesopotâmia, antes de morar em Harã,",
+   "texto": "Estêvão respondeu: “Irmãos e pais, ouçam. O Deus da glória apareceu ao nosso pai Abraão quando ele estava na Mesopotâmia, antes de morar em Harã,",
    "notas": [],
    "referencias": []
   },
@@ -1471,7 +1471,7 @@
   {
    "capitulo": 7,
    "versiculo": 5,
-   "texto": "Deus não lhe deu nela nenhuma herança, nem mesmo o espaço de um pé, mas prometeu dá-la como propriedade a ele e, depois dele, à sua descendência, quando ele ainda não tinha filho.",
+   "texto": "Deus não lhe deu nela nenhuma herança, nem mesmo o espaço de um pé, mas prometeu, quando Abraão ainda não tinha filho, dá-la como propriedade a ele e, depois dele, à sua descendência.",
    "notas": [],
    "referencias": [
     "Gênesis 17:8"
@@ -1480,7 +1480,7 @@
   {
    "capitulo": 7,
    "versiculo": 6,
-   "texto": "E Deus falou assim: que os seus descendentes seriam estrangeiros em terra alheia e que seriam escravizados e maltratados durante quatrocentos anos.",
+   "texto": "E o que Deus disse foi que os descendentes de Abraão seriam estrangeiros em terra alheia, escravizados e maltratados durante quatrocentos anos.",
    "notas": [],
    "referencias": []
   },
@@ -1510,7 +1510,7 @@
   {
    "capitulo": 7,
    "versiculo": 10,
-   "texto": "e o livrou de todas as suas aflições. Deu-lhe favor e sabedoria diante do faraó, rei do Egito, e o faraó o pôs como governador do Egito e de toda a casa real.",
+   "texto": "e o livrou de todas as suas aflições. Deu-lhe favor e sabedoria diante do faraó, rei do Egito, que o pôs como governador do Egito e de toda a casa real.",
    "notas": [],
    "referencias": [
     "Gênesis 37–41"
@@ -1533,7 +1533,7 @@
   {
    "capitulo": 7,
    "versiculo": 13,
-   "texto": "Na segunda vez, José se deu a conhecer aos seus irmãos, e o faraó ficou sabendo da família de José.",
+   "texto": "Na segunda vez, José se deu a conhecer aos irmãos, e o faraó ficou sabendo da família de José.",
    "notas": [],
    "referencias": []
   },
@@ -1547,7 +1547,7 @@
   {
    "capitulo": 7,
    "versiculo": 15,
-   "texto": "Jacó desceu para o Egito, e ali morreram ele e os nossos antepassados.",
+   "texto": "Jacó desceu para o Egito, onde morreram ele e os nossos antepassados.",
    "notas": [],
    "referencias": []
   },
@@ -1570,7 +1570,7 @@
   {
    "capitulo": 7,
    "versiculo": 18,
-   "texto": "até que surgiu no Egito outro rei, que não sabia nada de José.",
+   "texto": "até que surgiu ali outro rei, que não sabia nada de José.",
    "notas": [],
    "referencias": []
   },
@@ -1623,14 +1623,14 @@
   {
    "capitulo": 7,
    "versiculo": 25,
-   "texto": "Ele pensava que os seus irmãos entenderiam que Deus lhes dava a salvação pelas mãos dele, mas eles não entenderam.",
+   "texto": "Ele pensava que os seus irmãos entenderiam que era pelas mãos dele que Deus lhes dava a salvação, mas eles não entenderam.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 26,
-   "texto": "No dia seguinte, apareceu quando dois deles brigavam e tentou reconciliá-los, dizendo: ‘Homens, vocês são irmãos. Por que maltratam um ao outro?’.",
+   "texto": "No dia seguinte, Moisés apareceu quando dois deles brigavam e tentou reconciliá-los, dizendo: ‘Homens, vocês são irmãos. Por que maltratam um ao outro?’",
    "notas": [],
    "referencias": []
   },
@@ -1660,21 +1660,21 @@
   {
    "capitulo": 7,
    "versiculo": 30,
-   "texto": "Passados quarenta anos, um anjo apareceu a ele no deserto do monte Sinai, na chama de uma sarça em fogo.",
+   "texto": "Passados quarenta anos, um anjo lhe apareceu no deserto do monte Sinai, na chama de uma sarça em fogo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 31,
-   "texto": "Ao ver isso, Moisés ficou admirado com a visão. Quando se aproximava para observar, ouviu-se a voz do Senhor:",
+   "texto": "Moisés viu aquilo e ficou admirado com a visão. Quando se aproximava para observar, ouviu-se a voz do Senhor:",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 32,
-   "texto": "‘Eu sou o Deus dos seus antepassados, o Deus de Abraão, de Isaque e de Jacó’. Moisés ficou tremendo e não tinha coragem de olhar.",
+   "texto": "‘Eu sou o Deus dos seus antepassados, o Deus de Abraão, de Isaque e de Jacó’. Tremendo, Moisés não tinha coragem de olhar.",
    "notas": [],
    "referencias": []
   },
@@ -1697,7 +1697,7 @@
   {
    "capitulo": 7,
    "versiculo": 35,
-   "texto": "Esse Moisés, que eles tinham negado, dizendo: ‘Quem fez de você governante e juiz?’, foi a ele que Deus enviou como governante e libertador, pela mão do anjo que lhe apareceu na sarça.",
+   "texto": "Foi esse Moisés, que eles tinham negado ao dizer ‘Quem fez de você governante e juiz?’, que Deus enviou como governante e libertador, pela mão do anjo que lhe apareceu na sarça.",
    "notas": [],
    "referencias": []
   },
@@ -1729,14 +1729,14 @@
   {
    "capitulo": 7,
    "versiculo": 39,
-   "texto": "Os nossos antepassados não quiseram lhe obedecer. Pelo contrário, eles o empurraram para longe, e o coração deles voltou para o Egito.",
+   "texto": "Os nossos antepassados não quiseram lhe obedecer. Pelo contrário, empurraram-no para longe e, no coração, voltaram para o Egito.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 40,
-   "texto": "Disseram a Arão: ‘Faça para nós deuses que vão à nossa frente. Pois esse Moisés, que nos tirou da terra do Egito, não sabemos o que aconteceu com ele’.",
+   "texto": "Disseram a Arão: ‘Faça para nós deuses que vão à nossa frente, porque esse Moisés, que nos tirou da terra do Egito, não sabemos o que aconteceu com ele’.",
    "notas": [],
    "referencias": [
     "Êxodo 32:1"
@@ -1745,7 +1745,7 @@
   {
    "capitulo": 7,
    "versiculo": 41,
-   "texto": "Naqueles dias fizeram um bezerro, ofereceram sacrifício ao ídolo e festejavam por causa das obras das suas mãos.",
+   "texto": "Naqueles dias fizeram um bezerro, ofereceram sacrifício ao ídolo e festejavam as obras das próprias mãos.",
    "notas": [],
    "referencias": []
   },
@@ -1770,7 +1770,7 @@
   {
    "capitulo": 7,
    "versiculo": 44,
-   "texto": "Os nossos antepassados tinham no deserto a tenda do testemunho. Ela foi feita como tinha ordenado aquele que falava com Moisés, conforme o modelo que Moisés tinha visto.",
+   "texto": "Os nossos antepassados tinham no deserto a tenda do testemunho, feita como tinha ordenado a Moisés aquele que lhe falava, conforme o modelo que ele tinha visto.",
    "notas": [],
    "referencias": [
     "Êxodo 25:40"
@@ -1779,14 +1779,14 @@
   {
    "capitulo": 7,
    "versiculo": 45,
-   "texto": "Os nossos antepassados receberam essa tenda e, com Josué, a trouxeram quando tomaram a terra das nações que Deus expulsou da frente deles. E ela ficou ali até os dias de Davi.",
+   "texto": "Os nossos antepassados a receberam e, com Josué, a trouxeram quando tomaram a terra das nações que Deus expulsou da frente deles. E ela ficou ali até os dias de Davi,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 46,
-   "texto": "Davi encontrou favor diante de Deus e pediu que pudesse encontrar uma morada para o Deus de Jacó.",
+   "texto": "que encontrou favor diante de Deus e pediu que pudesse encontrar uma morada para o Deus de Jacó.",
    "notas": [
     "Alguns manuscritos: para o povo de Jacó"
    ],
@@ -1865,7 +1865,7 @@
   {
    "capitulo": 7,
    "versiculo": 56,
-   "texto": "E disse: “Vejam, eu estou vendo os céus abertos e o Filho do Homem em pé à direita de Deus!”.",
+   "texto": "“Olhem!”, disse ele. “Estou vendo os céus abertos e o Filho do Homem em pé à direita de Deus!”",
    "notas": [],
    "referencias": []
   },
@@ -1893,7 +1893,7 @@
   {
    "capitulo": 7,
    "versiculo": 60,
-   "texto": "Depois se ajoelhou e gritou bem alto: “Senhor, não ponhas este pecado na conta deles!”. E, depois de dizer isso, adormeceu.",
+   "texto": "Depois se ajoelhou e gritou bem alto: “Senhor, não ponhas este pecado na conta deles!” E, dito isso, adormeceu.",
    "notas": [
     "Isto é, morreu."
    ],
@@ -1916,7 +1916,7 @@
   {
    "capitulo": 8,
    "versiculo": 3,
-   "texto": "Mas Saulo destruía a igreja: entrava de casa em casa, arrastava homens e mulheres e os entregava à prisão.",
+   "texto": "Saulo, porém, destruía a igreja. Entrava de casa em casa, arrastava homens e mulheres e os entregava à prisão.",
    "notas": [],
    "referencias": []
   },
@@ -1930,21 +1930,21 @@
   {
    "capitulo": 8,
    "versiculo": 5,
-   "texto": "Filipe desceu à cidade de Samaria e proclamava o Cristo ali.",
+   "texto": "Filipe desceu à cidade de Samaria e ali proclamava o Cristo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 6,
-   "texto": "Ao ouvirem Filipe e verem os sinais que ele fazia, as multidões, unidas, prestavam atenção ao que ele dizia.",
+   "texto": "As multidões, unidas, davam atenção às palavras de Filipe, ouvindo-o e vendo os sinais que ele fazia,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 7,
-   "texto": "Pois de muitos saíam espíritos impuros, gritando bem alto, e muitos paralíticos e mancos foram curados.",
+   "texto": "pois de muitos saíam espíritos impuros, gritando bem alto, e muitos paralíticos e mancos foram curados.",
    "notas": [],
    "referencias": []
   },
@@ -1958,7 +1958,7 @@
   {
    "capitulo": 8,
    "versiculo": 9,
-   "texto": "Um homem chamado Simão já estava na cidade, praticando magia e deixando o povo da Samaria espantado. Ele dizia ser alguém importante,",
+   "texto": "Já estava na cidade um homem chamado Simão, que praticava magia e deixava espantado o povo da Samaria. Dizia ser alguém importante,",
    "notas": [],
    "referencias": []
   },
@@ -1986,28 +1986,28 @@
   {
    "capitulo": 8,
    "versiculo": 13,
-   "texto": "O próprio Simão também creu e foi batizado. Não se afastava de Filipe e ficava espantado ao ver os sinais e os grandes milagres que eram feitos.",
+   "texto": "O próprio Simão também creu e, depois de batizado, não se afastava de Filipe. Ficava espantado ao ver os sinais e os grandes milagres que eram feitos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 14,
-   "texto": "Quando os apóstolos em Jerusalém ouviram que a Samaria tinha recebido a palavra de Deus, enviaram-lhes Pedro e João.",
+   "texto": "Quando os apóstolos em Jerusalém ouviram que a Samaria tinha recebido a palavra de Deus, enviaram até lá Pedro e João.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 15,
-   "texto": "Eles desceram para lá e oraram por eles, para que recebessem o Espírito Santo.",
+   "texto": "Os dois desceram e oraram pelos samaritanos, para que recebessem o Espírito Santo,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 16,
-   "texto": "Pois o Espírito ainda não tinha vindo sobre nenhum deles; só tinham sido batizados em nome do Senhor Jesus.",
+   "texto": "pois ele ainda não tinha vindo sobre nenhum deles. Só tinham sido batizados em nome do Senhor Jesus.",
    "notas": [
     "Gr.: caído"
    ],
@@ -2016,7 +2016,7 @@
   {
    "capitulo": 8,
    "versiculo": 17,
-   "texto": "Então Pedro e João impuseram as mãos sobre eles, e eles receberam o Espírito Santo.",
+   "texto": "Impuseram-lhes então as mãos, e eles receberam o Espírito Santo.",
    "notas": [],
    "referencias": []
   },
@@ -2060,7 +2060,7 @@
   {
    "capitulo": 8,
    "versiculo": 23,
-   "texto": "Pois eu vejo que você está cheio de fel amargo e preso pela injustiça”.",
+   "texto": "Pois vejo que você está cheio de fel amargo e preso pela injustiça”.",
    "notas": [
     "Gr.: em fel de amargura e em laço de injustiça. Ver Deuteronômio 29:18."
    ],
@@ -2092,7 +2092,7 @@
   {
    "capitulo": 8,
    "versiculo": 27,
-   "texto": "Ele se levantou e foi. No caminho estava um etíope, um eunuco, alto oficial de Candace, a rainha dos etíopes, encarregado de todo o tesouro dela. Ele tinha ido a Jerusalém para adorar",
+   "texto": "Ele se levantou e foi. No caminho estava um etíope, eunuco e alto oficial de Candace, a rainha dos etíopes, encarregado de todo o tesouro dela. Ele tinha ido a Jerusalém para adorar",
    "notas": [
     "Homem castrado. Muitos deles serviam nas cortes dos reis.",
     "Candace era o título das rainhas daquele reino, que ficava ao sul do Egito, no atual Sudão."
@@ -2102,7 +2102,7 @@
   {
    "capitulo": 8,
    "versiculo": 28,
-   "texto": "e voltava para casa. Sentado na sua carruagem, lia o profeta Isaías.",
+   "texto": "e voltava para casa, sentado na sua carruagem, lendo o profeta Isaías.",
    "notas": [],
    "referencias": []
   },
@@ -2116,14 +2116,14 @@
   {
    "capitulo": 8,
    "versiculo": 30,
-   "texto": "Filipe correu até lá, ouviu o homem lendo o profeta Isaías e perguntou: “O senhor entende o que está lendo?”.",
+   "texto": "Filipe correu até lá, ouviu o homem lendo o profeta Isaías e perguntou: “O senhor entende o que está lendo?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 31,
-   "texto": "Ele disse: “Como eu poderia, se ninguém me guiar?”. E pediu a Filipe que subisse e se sentasse com ele.",
+   "texto": "“Como eu poderia, se ninguém me guia?”, respondeu o homem, e pediu-lhe que subisse e se sentasse com ele.",
    "notas": [],
    "referencias": []
   },
@@ -2149,21 +2149,21 @@
   {
    "capitulo": 8,
    "versiculo": 34,
-   "texto": "O eunuco perguntou a Filipe: “Por favor, de quem o profeta está dizendo isso? De si mesmo ou de outro?”.",
+   "texto": "“Por favor, de quem o profeta está dizendo isso? De si mesmo ou de outro?”, perguntou o eunuco a Filipe.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 35,
-   "texto": "Então Filipe abriu a boca e, começando por essa passagem da Escritura, anunciou-lhe o evangelho de Jesus.",
+   "texto": "Então Filipe tomou a palavra e, começando por essa passagem da Escritura, anunciou-lhe o evangelho de Jesus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 36,
-   "texto": "Enquanto seguiam pelo caminho, chegaram a um lugar onde havia água, e o eunuco disse: “Veja, aqui há água! O que me impede de ser batizado?”.",
+   "texto": "Seguindo pelo caminho, chegaram a um lugar onde havia água. “Veja, água!”, disse o eunuco. “O que me impede de ser batizado?”",
    "notas": [
     "Alguns manuscritos acrescentam o versículo 37: Filipe disse: “Se o senhor crê de todo o coração, pode”. Ele respondeu: “Creio que Jesus Cristo é o Filho de Deus”."
    ],
@@ -2172,7 +2172,7 @@
   {
    "capitulo": 8,
    "versiculo": 38,
-   "texto": "E mandou parar a carruagem. Os dois, Filipe e o eunuco, desceram à água, e Filipe o batizou.",
+   "texto": "Mandou parar a carruagem. Os dois, Filipe e o eunuco, desceram à água, e Filipe o batizou.",
    "notas": [],
    "referencias": []
   },
@@ -2200,7 +2200,7 @@
   {
    "capitulo": 9,
    "versiculo": 2,
-   "texto": "e lhe pediu cartas para as sinagogas de Damasco. Queria, se encontrasse ali homens ou mulheres que fossem do Caminho, levá-los presos para Jerusalém.",
+   "texto": "e lhe pediu cartas para as sinagogas de Damasco. Queria levar presos para Jerusalém os do Caminho que encontrasse ali, tanto homens como mulheres.",
    "notas": [
     "Nome dado aos primeiros cristãos."
    ],
@@ -2216,14 +2216,14 @@
   {
    "capitulo": 9,
    "versiculo": 4,
-   "texto": "Ele caiu por terra e ouviu uma voz que lhe dizia: “Saulo, Saulo, por que você me persegue?”.",
+   "texto": "Ele caiu por terra e ouviu uma voz que lhe dizia: “Saulo, Saulo, por que você me persegue?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 5,
-   "texto": "Ele perguntou: “Quem és tu, Senhor?”. Ele disse: “Eu sou Jesus, a quem você persegue.",
+   "texto": "Ele perguntou: “Quem és tu, Senhor?” A resposta foi: “Eu sou Jesus, a quem você persegue.",
    "notas": [],
    "referencias": []
   },
@@ -2237,49 +2237,49 @@
   {
    "capitulo": 9,
    "versiculo": 7,
-   "texto": "Os homens que viajavam com ele ficaram parados, sem palavras; ouviam a voz, mas não viam ninguém.",
+   "texto": "Os homens que viajavam com ele ficaram parados, sem palavras. Ouviam a voz, mas não viam ninguém.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 8,
-   "texto": "Saulo se levantou do chão, mas, com os olhos abertos, não via nada. Então o levaram pela mão para Damasco.",
+   "texto": "Saulo se levantou do chão, mas, com os olhos abertos, não via nada. Então o levaram pela mão até Damasco.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 9,
-   "texto": "Durante três dias ele ficou sem ver, e não comeu nem bebeu.",
+   "texto": "Ficou três dias sem ver, e não comeu nem bebeu.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 10,
-   "texto": "Havia em Damasco um discípulo chamado Ananias. O Senhor lhe disse numa visão: “Ananias!”. Ele respondeu: “Aqui estou, Senhor”.",
+   "texto": "Havia em Damasco um discípulo chamado Ananias, a quem o Senhor disse numa visão: “Ananias!” “Aqui estou, Senhor”, respondeu ele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 11,
-   "texto": "O Senhor lhe disse: “Levante-se, vá à rua chamada Direita e procure, na casa de Judas, um homem de Tarso chamado Saulo. Pois ele está orando",
+   "texto": "O Senhor lhe disse: “Levante-se, vá à rua chamada Direita e procure, na casa de Judas, um homem de Tarso chamado Saulo, pois ele está orando",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 12,
-   "texto": "e viu, numa visão, um homem chamado Ananias entrar e impor as mãos sobre ele para que voltasse a ver”.",
+   "texto": "e teve a visão de um homem chamado Ananias, que entrava e lhe impunha as mãos para que voltasse a ver”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 13,
-   "texto": "Ananias respondeu: “Senhor, ouvi muitas pessoas falarem desse homem e de quantos males ele fez aos teus santos em Jerusalém.",
+   "texto": "Ananias respondeu: “Senhor, muitos já me falaram desse homem e de quantos males ele fez aos teus santos em Jerusalém.",
    "notas": [],
    "referencias": []
   },
@@ -2302,21 +2302,21 @@
   {
    "capitulo": 9,
    "versiculo": 16,
-   "texto": "Pois eu lhe mostrarei quanto ele deve sofrer por causa do meu nome”.",
+   "texto": "Pois eu mesmo lhe mostrarei quanto ele deve sofrer por causa do meu nome”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 17,
-   "texto": "Então Ananias foi, entrou na casa, impôs as mãos sobre Saulo e disse: “Saulo, irmão, o Senhor me enviou, Jesus, que lhe apareceu no caminho por onde você vinha. Ele me enviou para que você volte a ver e fique cheio do Espírito Santo”.",
+   "texto": "Então Ananias foi. Entrou na casa, impôs as mãos sobre Saulo e disse: “Saulo, irmão, o Senhor, Jesus, que lhe apareceu no caminho por onde você vinha, me enviou para que você volte a ver e fique cheio do Espírito Santo”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 18,
-   "texto": "Logo caíram dos olhos dele umas coisas como escamas, e ele voltou a ver. Levantou-se e foi batizado,",
+   "texto": "Logo caiu dos olhos de Saulo algo como escamas, e ele voltou a ver. Levantou-se, foi batizado,",
    "notas": [],
    "referencias": []
   },
@@ -2337,7 +2337,7 @@
   {
    "capitulo": 9,
    "versiculo": 21,
-   "texto": "Todos os que o ouviam ficavam espantados e diziam: “Não é este que, em Jerusalém, perseguia sem piedade os que invocam esse nome? E não veio aqui para levá-los presos aos chefes dos sacerdotes?”.",
+   "texto": "Todos os que o ouviam ficavam espantados e diziam: “Não é este que, em Jerusalém, perseguia sem piedade os que invocam esse nome? E não veio aqui para levá-los presos aos chefes dos sacerdotes?”",
    "notas": [],
    "referencias": []
   },
@@ -2358,28 +2358,28 @@
   {
    "capitulo": 9,
    "versiculo": 24,
-   "texto": "mas Saulo ficou sabendo do plano deles. Dia e noite, os judeus vigiavam também as portas da cidade para matá-lo.",
+   "texto": "mas Saulo ficou sabendo do plano deles. Dia e noite vigiavam até as portas da cidade para matá-lo,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 25,
-   "texto": "Mas os discípulos dele o tomaram de noite e o desceram pela muralha, dentro de um cesto grande.",
+   "texto": "mas os discípulos dele o tomaram de noite e o desceram pela muralha, dentro de um cesto grande.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 26,
-   "texto": "Quando chegou a Jerusalém, ele tentava se juntar aos discípulos, mas todos tinham medo dele, porque não acreditavam que fosse discípulo.",
+   "texto": "Quando chegou a Jerusalém, Saulo tentava se juntar aos discípulos, mas todos tinham medo dele, porque não acreditavam que fosse discípulo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 27,
-   "texto": "Então Barnabé o tomou consigo e o levou aos apóstolos. Contou-lhes como Saulo tinha visto o Senhor no caminho, que o Senhor tinha falado com ele e como, em Damasco, ele tinha falado com coragem em nome de Jesus.",
+   "texto": "Então Barnabé o tomou consigo, levou-o aos apóstolos e lhes contou como, no caminho, Saulo tinha visto o Senhor, que falou com ele, e como em Damasco tinha falado com coragem em nome de Jesus.",
    "notas": [],
    "referencias": []
   },
@@ -2407,21 +2407,21 @@
   {
    "capitulo": 9,
    "versiculo": 31,
-   "texto": "Assim, a igreja em toda a Judeia, Galileia e Samaria tinha paz. Ela era edificada, vivia no temor do Senhor e aumentava com o encorajamento do Espírito Santo.",
+   "texto": "Assim, a igreja em toda a Judeia, Galileia e Samaria tinha paz. Era edificada, vivia no temor do Senhor e crescia em número com o encorajamento do Espírito Santo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 32,
-   "texto": "Pedro viajava por toda parte e foi visitar também os santos que moravam em Lida.",
+   "texto": "Viajando por toda parte, Pedro foi visitar também os santos que moravam em Lida.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 33,
-   "texto": "Encontrou ali um homem chamado Eneias, que estava numa maca havia oito anos, pois era paralítico.",
+   "texto": "Encontrou ali um homem chamado Eneias, paralítico, que estava havia oito anos numa maca.",
    "notas": [],
    "referencias": []
   },
@@ -2442,7 +2442,7 @@
   {
    "capitulo": 9,
    "versiculo": 36,
-   "texto": "Em Jope havia uma discípula chamada Tabita, nome que, traduzido, é Dorcas. Ela fazia muitas boas obras e dava muitas esmolas.",
+   "texto": "Em Jope havia uma discípula chamada Tabita, nome que se traduz por Dorcas. Ela fazia muitas boas obras e dava muitas esmolas.",
    "notas": [
     "Os dois nomes, em aramaico e em grego, querem dizer “gazela”."
    ],
@@ -2451,28 +2451,28 @@
   {
    "capitulo": 9,
    "versiculo": 37,
-   "texto": "Naqueles dias, ficou doente e morreu. Lavaram o corpo e o puseram numa sala no andar de cima.",
+   "texto": "Naqueles dias, ela ficou doente e morreu. Lavaram o corpo e o puseram numa sala no andar de cima.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 38,
-   "texto": "Lida ficava perto de Jope. Quando os discípulos ouviram que Pedro estava lá, enviaram-lhe dois homens com este pedido: “Não demore a vir até nós”.",
+   "texto": "Lida ficava perto de Jope, e os discípulos, ao ouvirem que Pedro estava lá, enviaram-lhe dois homens com este pedido: “Não demore a vir até nós”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 39,
-   "texto": "Pedro se levantou e foi com eles. Quando chegou, levaram-no à sala do andar de cima. Todas as viúvas se puseram ao lado dele, chorando e mostrando as túnicas e as capas que Dorcas fazia quando estava com elas.",
+   "texto": "Pedro se levantou e foi com eles. Quando chegou, levaram-no à sala do andar de cima, onde todas as viúvas se puseram ao lado dele, chorando e mostrando as túnicas e as capas que Dorcas fazia quando estava com elas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 40,
-   "texto": "Pedro mandou todos saírem, ajoelhou-se e orou. Depois se voltou para o corpo e disse: “Tabita, levante-se!”. Ela abriu os olhos e, ao ver Pedro, sentou-se.",
+   "texto": "Pedro mandou todos saírem, ajoelhou-se e orou. Depois se voltou para o corpo e disse: “Tabita, levante-se!” Ela abriu os olhos e, ao ver Pedro, sentou-se.",
    "notas": [],
    "referencias": []
   },
@@ -2509,7 +2509,7 @@
   {
    "capitulo": 10,
    "versiculo": 2,
-   "texto": "Ele e todos os da sua casa eram piedosos e temiam a Deus. Ele dava muitas esmolas ao povo e orava a Deus sempre.",
+   "texto": "Ele e todos os da sua casa eram piedosos e temiam a Deus. Cornélio dava muitas esmolas ao povo e orava sempre a Deus.",
    "notas": [
     "Eram gentios que adoravam o Deus de Israel sem se tornarem judeus."
    ],
@@ -2518,7 +2518,7 @@
   {
    "capitulo": 10,
    "versiculo": 3,
-   "texto": "Um dia, por volta da nona hora, viu claramente, numa visão, um anjo de Deus, que entrou onde ele estava e lhe disse: “Cornélio!”.",
+   "texto": "Um dia, por volta da nona hora, viu claramente, numa visão, um anjo de Deus, que entrou onde ele estava e lhe disse: “Cornélio!”",
    "notas": [
     "Três horas da tarde."
    ],
@@ -2527,14 +2527,14 @@
   {
    "capitulo": 10,
    "versiculo": 4,
-   "texto": "Cornélio fixou os olhos nele e, com medo, perguntou: “O que é, senhor?”. O anjo lhe disse: “As suas orações e as suas esmolas subiram como oferta de memória diante de Deus.",
+   "texto": "Cornélio fixou os olhos nele e, com medo, perguntou: “O que é, senhor?” O anjo respondeu: “As suas orações e as suas esmolas subiram como oferta de memória diante de Deus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 5,
-   "texto": "Agora envie homens a Jope e mande chamar um certo Simão, que tem também o nome de Pedro.",
+   "texto": "Agora envie homens a Jope e mande chamar um certo Simão, também chamado Pedro.",
    "notas": [],
    "referencias": []
   },
@@ -2571,7 +2571,7 @@
   {
    "capitulo": 10,
    "versiculo": 10,
-   "texto": "Ele teve fome e queria comer. Enquanto preparavam a comida, entrou em êxtase.",
+   "texto": "Teve fome e queria comer. Enquanto preparavam a comida, entrou em êxtase.",
    "notas": [],
    "referencias": []
   },
@@ -2615,21 +2615,21 @@
   {
    "capitulo": 10,
    "versiculo": 16,
-   "texto": "Isso aconteceu três vezes, e logo aquilo foi levado para o céu.",
+   "texto": "Isso aconteceu três vezes, e logo tudo aquilo foi levado para o céu.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 17,
-   "texto": "Pedro ainda não sabia o que pensar da visão que tinha tido, quando os homens enviados por Cornélio, depois de perguntarem pela casa de Simão, pararam junto ao portão.",
+   "texto": "Pedro ainda se perguntava o que seria a visão que teve, quando os homens enviados por Cornélio, depois de perguntarem pela casa de Simão, pararam junto ao portão.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 18,
-   "texto": "Eles chamaram e perguntavam se Simão, que tinha também o nome de Pedro, estava hospedado ali.",
+   "texto": "Eles chamaram e perguntavam se Simão, também chamado Pedro, estava hospedado ali.",
    "notas": [],
    "referencias": []
   },
@@ -2654,21 +2654,21 @@
   {
    "capitulo": 10,
    "versiculo": 21,
-   "texto": "Pedro desceu até os homens e disse: “Sou eu quem vocês procuram. Por que motivo vieram?”.",
+   "texto": "Pedro desceu até os homens e disse: “Sou eu quem vocês procuram. Por que motivo vieram?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 22,
-   "texto": "Eles disseram: “O centurião Cornélio, homem justo e que teme a Deus, de quem toda a nação dos judeus fala bem, foi instruído por um santo anjo a mandar chamar o senhor à casa dele, para ouvir o que o senhor tem a dizer”.",
+   "texto": "Eles responderam: “O centurião Cornélio, homem justo, que teme a Deus e de quem toda a nação dos judeus fala bem, foi instruído por um santo anjo a mandar chamar o senhor à casa dele, para ouvir o que o senhor tem a dizer”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 23,
-   "texto": "Então Pedro os convidou a entrar e os hospedou. No dia seguinte, ele se levantou e partiu com eles, e alguns dos irmãos de Jope o acompanharam.",
+   "texto": "Então Pedro os convidou a entrar e os hospedou. No dia seguinte, ele se levantou e partiu com eles, acompanhado por alguns dos irmãos de Jope.",
    "notas": [],
    "referencias": []
   },
@@ -2696,21 +2696,21 @@
   {
    "capitulo": 10,
    "versiculo": 27,
-   "texto": "Conversando com ele, Pedro entrou e encontrou muitas pessoas reunidas.",
+   "texto": "Conversando com ele, Pedro entrou, encontrou muitas pessoas reunidas",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 28,
-   "texto": "E lhes disse: “Vocês sabem que não é permitido a um judeu juntar-se a um estrangeiro ou visitá-lo. Mas Deus me mostrou que eu não devo chamar nenhum ser humano de comum ou impuro.",
+   "texto": "e lhes disse: “Vocês sabem que não é permitido a um judeu juntar-se a um estrangeiro ou visitá-lo. Mas Deus me mostrou que eu não devo chamar nenhum ser humano de comum ou impuro.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 29,
-   "texto": "Por isso, quando fui chamado, vim sem discutir. Pergunto, então: por que motivo vocês mandaram me chamar?”.",
+   "texto": "Por isso, quando fui chamado, vim sem discutir. Pergunto, então, por que motivo vocês mandaram me chamar”.",
    "notas": [],
    "referencias": []
   },
@@ -2731,21 +2731,21 @@
   {
    "capitulo": 10,
    "versiculo": 32,
-   "texto": "Portanto, mande chamar em Jope Simão, que tem também o nome de Pedro. Ele está hospedado na casa de Simão, curtidor de couro, à beira do mar’.",
+   "texto": "Portanto, mande chamar em Jope Simão, também chamado Pedro. Ele está hospedado na casa de Simão, curtidor de couro, à beira do mar’.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 33,
-   "texto": "Por isso mandei logo chamar o senhor, e o senhor fez bem em vir. Agora, então, todos nós estamos aqui diante de Deus para ouvir tudo o que lhe foi ordenado pelo Senhor”.",
+   "texto": "Por isso mandei logo chamar o senhor, que fez bem em vir. Agora, então, todos nós estamos aqui diante de Deus para ouvir tudo o que lhe foi ordenado pelo Senhor”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 34,
-   "texto": "Então Pedro começou a falar: “Entendo, de verdade, que Deus não tem favoritos.",
+   "texto": "Então Pedro começou a falar: “Entendo de verdade que Deus não tem favoritos,",
    "notas": [
     "Gr.: abriu a boca e disse"
    ],
@@ -2754,7 +2754,7 @@
   {
    "capitulo": 10,
    "versiculo": 35,
-   "texto": "Pelo contrário, em qualquer nação, quem o teme e pratica a justiça é aceito por ele.",
+   "texto": "mas que, em qualquer nação, quem o teme e pratica a justiça é aceito por ele.",
    "notas": [],
    "referencias": []
   },
@@ -2768,14 +2768,14 @@
   {
    "capitulo": 10,
    "versiculo": 37,
-   "texto": "Vocês sabem o que aconteceu em toda a Judeia, começando na Galileia, depois do batismo que João proclamou:",
+   "texto": "Vocês sabem o que aconteceu em toda a Judeia, começando na Galileia, depois do batismo que João proclamou,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 38,
-   "texto": "como Deus ungiu Jesus de Nazaré com o Espírito Santo e com poder, e como ele andou por toda parte fazendo o bem e curando todos os que eram oprimidos pelo Diabo, porque Deus estava com ele.",
+   "texto": "como Deus ungiu com o Espírito Santo e com poder Jesus de Nazaré, que andou por toda parte fazendo o bem e curando todos os que o Diabo oprimia, porque Deus estava com ele.",
    "notas": [],
    "referencias": []
   },
@@ -2789,28 +2789,28 @@
   {
    "capitulo": 10,
    "versiculo": 40,
-   "texto": "Mas Deus o ressuscitou no terceiro dia e fez que ele aparecesse,",
+   "texto": "Mas Deus o ressuscitou no terceiro dia e fez com que aparecesse,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 41,
-   "texto": "não a todo o povo, mas às testemunhas escolhidas de antemão por Deus: a nós, que comemos e bebemos com ele depois que ele ressuscitou dos mortos.",
+   "texto": "não a todo o povo, mas às testemunhas que ele tinha escolhido de antemão, a nós, que comemos e bebemos com Jesus depois que ele ressuscitou dos mortos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 42,
-   "texto": "Ele nos ordenou que proclamássemos ao povo e testemunhássemos que ele é aquele que foi constituído por Deus como juiz dos vivos e dos mortos.",
+   "texto": "Ele nos ordenou que proclamássemos ao povo e testemunhássemos que é ele quem Deus constituiu como juiz dos vivos e dos mortos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 43,
-   "texto": "Todos os profetas dão testemunho dele: todo aquele que nele crê recebe, por meio do seu nome, o perdão dos pecados”.",
+   "texto": "Todos os profetas dão testemunho dele, dizendo que todo aquele que nele crê recebe, por meio do seu nome, o perdão dos pecados”.",
    "notas": [],
    "referencias": []
   },
@@ -2826,7 +2826,7 @@
   {
    "capitulo": 10,
    "versiculo": 45,
-   "texto": "Os judeus que criam e que tinham vindo com Pedro ficaram espantados, porque o dom do Espírito Santo tinha sido derramado também sobre os gentios.",
+   "texto": "Os judeus que criam e que tinham vindo com Pedro ficaram espantados, porque o dom do Espírito Santo tinha sido derramado também sobre os gentios,",
    "notas": [
     "Gr.: os fiéis da circuncisão"
    ],
@@ -2835,14 +2835,14 @@
   {
    "capitulo": 10,
    "versiculo": 46,
-   "texto": "Pois os ouviam falar em línguas e engrandecer a Deus. Então Pedro disse:",
+   "texto": "pois os ouviam falar em línguas e engrandecer a Deus. Então Pedro disse:",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 47,
-   "texto": "“Será que alguém pode negar a água, para que não sejam batizados estes que receberam o Espírito Santo assim como nós?”.",
+   "texto": "“Será que alguém pode negar a água e impedir que sejam batizados estes que receberam o Espírito Santo assim como nós?”",
    "notas": [],
    "referencias": []
   },
@@ -2872,7 +2872,7 @@
   {
    "capitulo": 11,
    "versiculo": 3,
-   "texto": "dizendo: “Você entrou na casa de homens incircuncisos e comeu com eles!”.",
+   "texto": "dizendo: “Você entrou na casa de homens incircuncisos e comeu com eles!”",
    "notas": [],
    "referencias": []
   },
@@ -2886,7 +2886,7 @@
   {
    "capitulo": 11,
    "versiculo": 5,
-   "texto": "“Eu estava orando na cidade de Jope e, em êxtase, tive uma visão: algo descia, como um grande lençol, baixado do céu pelas quatro pontas, e chegou até mim.",
+   "texto": "“Eu estava orando na cidade de Jope e, em êxtase, tive uma visão em que algo descia, como um grande lençol, baixado do céu pelas quatro pontas, e chegou até mim.",
    "notas": [],
    "referencias": []
   },
@@ -2914,7 +2914,7 @@
   {
    "capitulo": 11,
    "versiculo": 9,
-   "texto": "Mas a voz respondeu do céu pela segunda vez: ‘O que Deus purificou, não chame de comum’.",
+   "texto": "E a voz respondeu do céu pela segunda vez: ‘O que Deus purificou, não chame de comum’.",
    "notas": [],
    "referencias": []
   },
@@ -2944,14 +2944,14 @@
   {
    "capitulo": 11,
    "versiculo": 13,
-   "texto": "Ele nos contou como tinha visto o anjo em pé na sua casa, dizendo: ‘Envie alguém a Jope e mande chamar Simão, que tem também o nome de Pedro.",
+   "texto": "Ele nos contou como tinha visto o anjo em pé na sua casa, dizendo: ‘Envie alguém a Jope e mande chamar Simão, também chamado Pedro.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 14,
-   "texto": "Ele lhe dirá palavras pelas quais você será salvo, você e todos os da sua casa’.",
+   "texto": "Ele lhe dirá palavras pelas quais serão salvos você e todos os da sua casa’.",
    "notas": [],
    "referencias": []
   },
@@ -2965,7 +2965,7 @@
   {
    "capitulo": 11,
    "versiculo": 16,
-   "texto": "Então me lembrei da palavra do Senhor, quando ele dizia: ‘João batizou com água, mas vocês serão batizados com o Espírito Santo’.",
+   "texto": "Então me lembrei da palavra do Senhor, que dizia: ‘João batizou com água, mas vocês serão batizados com o Espírito Santo’.",
    "notas": [],
    "referencias": [
     "Atos 1:5"
@@ -2974,14 +2974,14 @@
   {
    "capitulo": 11,
    "versiculo": 17,
-   "texto": "Portanto, se Deus deu a eles o mesmo dom que deu a nós quando cremos no Senhor Jesus Cristo, quem era eu? Podia eu impedir Deus?”.",
+   "texto": "Portanto, se Deus deu a eles o mesmo dom que deu a nós quando cremos no Senhor Jesus Cristo, quem era eu para impedir Deus?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 18,
-   "texto": "Ao ouvirem isso, eles se calaram e deram glória a Deus, dizendo: “Então também aos gentios Deus concedeu o arrependimento que leva à vida!”.",
+   "texto": "Ao ouvirem isso, eles se calaram e deram glória a Deus, dizendo: “Então também aos gentios Deus concedeu o arrependimento que leva à vida!”",
    "notas": [],
    "referencias": []
   },
@@ -3018,14 +3018,14 @@
   {
    "capitulo": 11,
    "versiculo": 23,
-   "texto": "Quando ele chegou e viu a graça de Deus, ficou alegre e encorajava todos a permanecerem no Senhor com o coração decidido.",
+   "texto": "Quando chegou e viu a graça de Deus, ele se alegrou e encorajava todos a permanecer no Senhor com o coração decidido,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 24,
-   "texto": "Pois ele era um homem bom, cheio do Espírito Santo e de fé. E muita gente foi acrescentada ao Senhor.",
+   "texto": "pois era um homem bom, cheio do Espírito Santo e de fé. E muita gente foi acrescentada ao Senhor.",
    "notas": [],
    "referencias": []
   },
@@ -3039,7 +3039,7 @@
   {
    "capitulo": 11,
    "versiculo": 26,
-   "texto": "e, quando o encontrou, levou-o a Antioquia. Durante um ano inteiro eles se reuniram com a igreja e ensinaram muita gente. Foi em Antioquia que, pela primeira vez, os discípulos foram chamados cristãos.",
+   "texto": "e, quando o encontrou, levou-o a Antioquia. Durante um ano inteiro os dois se reuniram com a igreja e ensinaram muita gente. Foi em Antioquia que os discípulos foram chamados cristãos pela primeira vez.",
    "notas": [],
    "referencias": []
   },
@@ -3053,7 +3053,7 @@
   {
    "capitulo": 11,
    "versiculo": 28,
-   "texto": "Um deles, chamado Ágabo, se levantou e, pelo Espírito, anunciou que haveria uma grande fome em todo o mundo. Isso aconteceu no tempo de Cláudio.",
+   "texto": "Um deles, chamado Ágabo, se levantou e, pelo Espírito, anunciou que haveria uma grande fome em todo o mundo, o que aconteceu no tempo de Cláudio.",
    "notas": [
     "Imperador romano de 41 a 54 d.C."
    ],
@@ -3069,7 +3069,7 @@
   {
    "capitulo": 11,
    "versiculo": 30,
-   "texto": "E fizeram isso, enviando a ajuda aos presbíteros pelas mãos de Barnabé e de Saulo.",
+   "texto": "Assim fizeram, e enviaram a ajuda aos presbíteros pelas mãos de Barnabé e de Saulo.",
    "notas": [],
    "referencias": []
   },
@@ -3099,49 +3099,49 @@
   {
    "capitulo": 12,
    "versiculo": 4,
-   "texto": "Depois de prendê-lo, colocou-o na prisão e o entregou a quatro grupos de quatro soldados cada um, para o vigiarem. Queria apresentá-lo ao povo depois da Páscoa.",
+   "texto": "Depois de prendê-lo, colocou-o na prisão, sob a guarda de quatro grupos de quatro soldados cada um. Queria apresentá-lo ao povo depois da Páscoa.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 5,
-   "texto": "Pedro, então, estava sendo guardado na prisão, mas a igreja orava a Deus por ele com insistência.",
+   "texto": "Pedro, então, era mantido na prisão, mas a igreja orava a Deus por ele com insistência.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 6,
-   "texto": "Na noite antes do dia em que Herodes ia apresentá-lo, Pedro dormia entre dois soldados, preso com duas correntes, e guardas diante da porta vigiavam a prisão.",
+   "texto": "Na noite antes do dia em que Herodes ia apresentá-lo, Pedro dormia entre dois soldados, preso com duas correntes, e guardas à porta vigiavam a prisão.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 7,
-   "texto": "De repente, apareceu um anjo do Senhor, e uma luz brilhou na cela. O anjo bateu no lado de Pedro e o acordou, dizendo: “Levante-se depressa!”. E as correntes caíram das mãos dele.",
+   "texto": "De repente, apareceu um anjo do Senhor, e uma luz brilhou na cela. O anjo bateu no lado de Pedro e o acordou, dizendo: “Levante-se depressa!” E as correntes lhe caíram das mãos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 8,
-   "texto": "O anjo lhe disse: “Ponha o cinto e calce as sandálias”. Pedro fez assim. O anjo lhe disse: “Vista a sua capa e siga-me”.",
+   "texto": "“Ponha o cinto e calce as sandálias”, disse o anjo, e Pedro assim fez. Depois lhe disse: “Vista a sua capa e siga-me”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 9,
-   "texto": "Pedro saiu e o seguia. Não sabia que era real o que estava acontecendo por meio do anjo, mas pensava que era uma visão.",
+   "texto": "Pedro saiu e o seguia, sem saber que era real o que estava acontecendo por meio do anjo. Pensava que era uma visão.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 10,
-   "texto": "Passaram pela primeira guarda e pela segunda e chegaram ao portão de ferro que dava para a cidade. O portão se abriu sozinho para eles. Saíram, andaram por uma rua, e logo o anjo o deixou.",
+   "texto": "Passaram pela primeira guarda e pela segunda e chegaram ao portão de ferro que dava para a cidade, e ele se abriu sozinho para os dois. Saíram, andaram por uma rua, e logo o anjo o deixou.",
    "notas": [],
    "referencias": []
   },
@@ -3155,7 +3155,7 @@
   {
    "capitulo": 12,
    "versiculo": 12,
-   "texto": "Quando se deu conta disso, foi à casa de Maria, mãe de João, que tinha também o nome de Marcos, onde muitos estavam reunidos e oravam.",
+   "texto": "Quando se deu conta disso, foi à casa de Maria, mãe de João, também chamado Marcos, onde muitos estavam reunidos, orando.",
    "notas": [],
    "referencias": []
   },
@@ -3169,28 +3169,28 @@
   {
    "capitulo": 12,
    "versiculo": 14,
-   "texto": "Quando reconheceu a voz de Pedro, ficou tão alegre que não abriu, mas correu para dentro e anunciou que Pedro estava à porta.",
+   "texto": "Quando reconheceu a voz de Pedro, ficou tão alegre que não abriu, mas correu para dentro e anunciou que ele estava à porta.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 15,
-   "texto": "Eles lhe disseram: “Você está louca!”. Mas ela insistia que era verdade. Então diziam: “É o anjo dele”.",
+   "texto": "“Você está louca!”, disseram eles. Mas ela insistia que era verdade, e eles diziam: “É o anjo dele”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 16,
-   "texto": "Mas Pedro continuava batendo. Quando abriram, viram Pedro e ficaram espantados.",
+   "texto": "Pedro, porém, continuava batendo. Quando abriram e o viram, ficaram espantados.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 17,
-   "texto": "Ele lhes fez sinal com a mão para que se calassem e contou como o Senhor o tinha tirado da prisão. E disse: “Contem isso a Tiago e aos irmãos”. Depois saiu e foi para outro lugar.",
+   "texto": "Com um sinal da mão, ele lhes pediu silêncio e contou de que modo o Senhor o tinha tirado da prisão. “Contem isso a Tiago e aos irmãos”, disse. E saiu dali para outro lugar.",
    "notas": [
     "Irmão de Jesus. Ver Marcos 6:3."
    ],
@@ -3199,14 +3199,14 @@
   {
    "capitulo": 12,
    "versiculo": 18,
-   "texto": "Quando amanheceu, houve grande agitação entre os soldados: o que teria acontecido com Pedro?",
+   "texto": "Quando amanheceu, houve grande agitação entre os soldados, que se perguntavam o que teria acontecido com Pedro.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 19,
-   "texto": "Herodes o procurou e não o encontrou. Interrogou os guardas e ordenou que fossem levados para a morte. Depois desceu da Judeia para Cesareia e ficou ali.",
+   "texto": "Herodes o procurou e, como não o encontrou, interrogou os guardas e ordenou que fossem levados para a morte. Depois desceu da Judeia para Cesareia e ficou ali.",
    "notas": [
     "Gr.: fossem levados"
    ],
@@ -3215,7 +3215,7 @@
   {
    "capitulo": 12,
    "versiculo": 20,
-   "texto": "Herodes estava muito irritado com os moradores de Tiro e de Sidom. Eles foram juntos até ele, conseguiram o apoio de Blasto, encarregado dos aposentos do rei, e pediam paz, porque a sua região recebia alimento das terras do rei.",
+   "texto": "Herodes estava muito irritado com os moradores de Tiro e de Sidom. Eles foram juntos procurá-lo e, com o apoio que conseguiram de Blasto, encarregado dos aposentos do rei, pediam paz, porque a sua região recebia alimento das terras do rei.",
    "notas": [],
    "referencias": []
   },
@@ -3229,14 +3229,14 @@
   {
    "capitulo": 12,
    "versiculo": 22,
-   "texto": "O povo gritava: “É a voz de um deus, e não de um ser humano!”.",
+   "texto": "O povo gritava: “É a voz de um deus, e não de um ser humano!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 23,
-   "texto": "No mesmo instante, um anjo do Senhor o feriu, porque ele não deu a glória a Deus. Ele foi comido por vermes e morreu.",
+   "texto": "No mesmo instante, um anjo do Senhor o feriu, porque ele não deu a glória a Deus. Comido por vermes, morreu.",
    "notas": [],
    "referencias": []
   },
@@ -3250,7 +3250,7 @@
   {
    "capitulo": 12,
    "versiculo": 25,
-   "texto": "Barnabé e Saulo voltaram, depois de cumprirem o seu serviço em Jerusalém, e levaram com eles João, que tinha também o nome de Marcos.",
+   "texto": "Barnabé e Saulo voltaram, depois de cumprirem o seu serviço em Jerusalém, e levaram com eles João, também chamado Marcos.",
    "notas": [
     "O texto grego é difícil. Alguns manuscritos: voltaram de Jerusalém, depois de cumprirem o seu serviço"
    ],
@@ -3259,14 +3259,14 @@
   {
    "capitulo": 13,
    "versiculo": 1,
-   "texto": "Na igreja que estava em Antioquia havia profetas e mestres: Barnabé, Simeão, chamado Níger, Lúcio, de Cirene, Manaém, que tinha sido criado com Herodes, o tetrarca, e Saulo.",
+   "texto": "Na igreja de Antioquia havia profetas e mestres: Barnabé, Simeão, chamado Níger, Lúcio, de Cirene, Manaém, que tinha sido criado com Herodes, o tetrarca, e Saulo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 2,
-   "texto": "Enquanto serviam ao Senhor e jejuavam, o Espírito Santo disse: “Separem para mim Barnabé e Saulo, para a obra para a qual eu os chamei”.",
+   "texto": "Enquanto serviam ao Senhor e jejuavam, o Espírito Santo disse: “Separem para mim Barnabé e Saulo, para a obra a que eu os chamei”.",
    "notas": [
     "Isto é, o adoravam."
    ],
@@ -3296,14 +3296,14 @@
   {
    "capitulo": 13,
    "versiculo": 6,
-   "texto": "Atravessaram toda a ilha até Pafos, onde encontraram um mago, falso profeta judeu, chamado Barjesus.",
+   "texto": "Atravessaram toda a ilha até Pafos, onde encontraram um mago, falso profeta judeu, chamado Barjesus,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 7,
-   "texto": "Ele estava com o procônsul Sérgio Paulo, homem inteligente. O procônsul chamou Barnabé e Saulo e procurava ouvir a palavra de Deus.",
+   "texto": "que estava com o procônsul Sérgio Paulo, homem inteligente. Este chamou Barnabé e Saulo e procurava ouvir a palavra de Deus.",
    "notas": [
     "Governador de uma província romana."
    ],
@@ -3333,14 +3333,14 @@
   {
    "capitulo": 13,
    "versiculo": 11,
-   "texto": "Agora a mão do Senhor está contra você: você ficará cego e não verá o sol por algum tempo”. No mesmo instante, caíram sobre ele névoa e escuridão, e ele andava de um lado para o outro, procurando quem o levasse pela mão.",
+   "texto": "Agora a mão do Senhor está contra você. Você ficará cego e não verá o sol por algum tempo”. No mesmo instante, caíram sobre ele névoa e escuridão, e ele andava de um lado para o outro, procurando quem o levasse pela mão.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 12,
-   "texto": "Então o procônsul, ao ver o que tinha acontecido, creu, impressionado com o ensino do Senhor.",
+   "texto": "Ao ver o que tinha acontecido, o procônsul creu, impressionado com o ensino do Senhor.",
    "notas": [],
    "referencias": []
   },
@@ -3354,7 +3354,7 @@
   {
    "capitulo": 13,
    "versiculo": 14,
-   "texto": "Eles seguiram de Perge e chegaram a Antioquia da Pisídia. No sábado, entraram na sinagoga e se sentaram.",
+   "texto": "De Perge eles seguiram até Antioquia da Pisídia. No sábado, entraram na sinagoga e se sentaram.",
    "notas": [],
    "referencias": []
   },
@@ -3416,7 +3416,7 @@
   {
    "capitulo": 13,
    "versiculo": 22,
-   "texto": "Deus o afastou e levantou Davi como rei deles. Foi dele que Deus deu este testemunho: ‘Encontrei Davi, filho de Jessé, homem segundo o meu coração, que fará tudo o que eu quero’.",
+   "texto": "Deus o afastou e levantou Davi como rei deles. Foi de Davi que ele deu este testemunho: ‘Encontrei Davi, filho de Jessé, homem segundo o meu coração, que fará tudo o que eu quero’.",
    "notas": [],
    "referencias": [
     "1 Samuel 13:14; Salmo 89:20"
@@ -3448,7 +3448,7 @@
   {
    "capitulo": 13,
    "versiculo": 26,
-   "texto": "Irmãos, descendentes de Abraão, e vocês que temem a Deus: foi a nós que a palavra desta salvação foi enviada.",
+   "texto": "Irmãos, descendentes de Abraão, e vocês que temem a Deus, é a nós que foi enviada a palavra desta salvação.",
    "notas": [],
    "referencias": []
   },
@@ -3462,7 +3462,7 @@
   {
    "capitulo": 13,
    "versiculo": 28,
-   "texto": "Mesmo sem encontrarem nenhum motivo para a morte, pediram a Pilatos que ele fosse morto.",
+   "texto": "Mesmo sem encontrarem nenhum motivo para a morte, pediram a Pilatos que o mandasse matar.",
    "notas": [],
    "referencias": []
   },
@@ -3545,7 +3545,7 @@
   {
    "capitulo": 13,
    "versiculo": 38,
-   "texto": "Portanto, irmãos, saibam disto: por meio dele é anunciado a vocês o perdão dos pecados. E, de tudo aquilo de que vocês não puderam ser justificados pela lei de Moisés,",
+   "texto": "Portanto, irmãos, saibam que por meio dele é anunciado a vocês o perdão dos pecados. E, de tudo aquilo de que vocês não puderam ser justificados pela lei de Moisés,",
    "notas": [],
    "referencias": []
   },
@@ -3575,7 +3575,7 @@
   {
    "capitulo": 13,
    "versiculo": 42,
-   "texto": "Quando Paulo e Barnabé saíam, pediram que essas palavras lhes fossem faladas no sábado seguinte.",
+   "texto": "Quando Paulo e Barnabé saíam, as pessoas lhes pediram que falassem dessas mesmas coisas no sábado seguinte.",
    "notas": [],
    "referencias": []
   },
@@ -3596,7 +3596,7 @@
   {
    "capitulo": 13,
    "versiculo": 45,
-   "texto": "Quando os judeus viram as multidões, ficaram cheios de inveja e, blasfemando, contradiziam o que Paulo falava.",
+   "texto": "Ao verem as multidões, os judeus ficaram cheios de inveja e, blasfemando, contradiziam o que Paulo falava.",
    "notas": [
     "Ou: insultando-o"
    ],
@@ -3605,7 +3605,7 @@
   {
    "capitulo": 13,
    "versiculo": 46,
-   "texto": "Então Paulo e Barnabé lhes disseram com coragem: “Era preciso que a palavra de Deus fosse falada primeiro a vocês. Mas, já que vocês a rejeitam e não se julgam dignos da vida eterna, nós nos voltamos para os gentios.",
+   "texto": "Então Paulo e Barnabé lhes disseram com coragem: “Era preciso falar primeiro a vocês a palavra de Deus. Mas, já que vocês a rejeitam e não se julgam dignos da vida eterna, nós nos voltamos para os gentios.",
    "notas": [],
    "referencias": []
   },
@@ -3642,7 +3642,7 @@
   {
    "capitulo": 13,
    "versiculo": 51,
-   "texto": "Eles sacudiram contra eles o pó dos pés e foram para Icônio.",
+   "texto": "Paulo e Barnabé sacudiram contra eles o pó dos pés e foram para Icônio.",
    "notas": [],
    "referencias": []
   },
@@ -3672,14 +3672,14 @@
   {
    "capitulo": 14,
    "versiculo": 3,
-   "texto": "Então Paulo e Barnabé ficaram ali bastante tempo, falando com coragem, confiados no Senhor. E o Senhor dava testemunho da palavra da sua graça, concedendo que sinais e prodígios fossem feitos pelas mãos deles.",
+   "texto": "Então Paulo e Barnabé ficaram ali bastante tempo, falando com coragem, confiados no Senhor, que dava testemunho da palavra da sua graça, concedendo que se fizessem sinais e prodígios pelas mãos deles.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 4,
-   "texto": "A multidão da cidade se dividiu: uns estavam com os judeus, e outros, com os apóstolos.",
+   "texto": "A multidão da cidade se dividiu. Uns estavam com os judeus, e outros, com os apóstolos.",
    "notas": [],
    "referencias": []
   },
@@ -3707,14 +3707,14 @@
   {
    "capitulo": 14,
    "versiculo": 8,
-   "texto": "Em Listra havia um homem que não tinha força nos pés. Ficava sentado, porque era coxo desde o ventre da mãe e nunca tinha andado.",
+   "texto": "Em Listra ficava sentado um homem sem força nos pés. Era coxo desde que nasceu e nunca tinha andado.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 9,
-   "texto": "Ele ouviu Paulo falar. Paulo fixou os olhos nele, viu que ele tinha fé para ser curado",
+   "texto": "Ele ouviu Paulo falar, e Paulo, fixando os olhos nele e vendo que tinha fé para ser curado,",
    "notas": [
     "Ou: salvo"
    ],
@@ -3723,14 +3723,14 @@
   {
    "capitulo": 14,
    "versiculo": 10,
-   "texto": "e disse em voz alta: “Levante-se e fique direito sobre os seus pés!”. O homem deu um salto e começou a andar.",
+   "texto": "disse em voz alta: “Levante-se e fique direito sobre os seus pés!” O homem deu um salto e começou a andar.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 11,
-   "texto": "Ao verem o que Paulo tinha feito, as multidões levantaram a voz e disseram, na língua da Licaônia: “Os deuses se tornaram semelhantes a homens e desceram até nós!”.",
+   "texto": "Ao verem o que Paulo tinha feito, as multidões começaram a gritar, na língua da Licaônia: “Os deuses se tornaram semelhantes a homens e desceram até nós!”",
    "notas": [],
    "referencias": []
   },
@@ -3776,21 +3776,21 @@
   {
    "capitulo": 14,
    "versiculo": 17,
-   "texto": "No entanto, não ficou sem dar testemunho de si mesmo: fez o bem, dando a vocês chuvas do céu e tempos de colheita e enchendo de alimento e de alegria o coração de vocês”.",
+   "texto": "No entanto, não ficou sem dar testemunho de si mesmo. Fez o bem, mandando a vocês chuvas do céu e tempos de colheita e enchendo-lhes o coração de alimento e de alegria”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 18,
-   "texto": "Mesmo dizendo isso, foi com dificuldade que impediram as multidões de lhes oferecer um sacrifício.",
+   "texto": "Mesmo com essas palavras, foi com dificuldade que impediram as multidões de lhes oferecer um sacrifício.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 19,
-   "texto": "Então chegaram judeus de Antioquia e de Icônio e convenceram as multidões. Apedrejaram Paulo e o arrastaram para fora da cidade, pensando que ele estivesse morto.",
+   "texto": "Então chegaram judeus de Antioquia e de Icônio, que convenceram as multidões, apedrejaram Paulo e o arrastaram para fora da cidade, pensando que ele estivesse morto.",
    "notas": [],
    "referencias": []
   },
@@ -3804,7 +3804,7 @@
   {
    "capitulo": 14,
    "versiculo": 21,
-   "texto": "Eles anunciaram o evangelho naquela cidade e fizeram muitos discípulos. Depois voltaram para Listra, Icônio e Antioquia,",
+   "texto": "Os dois anunciaram o evangelho naquela cidade e fizeram muitos discípulos. Depois voltaram para Listra, Icônio e Antioquia,",
    "notas": [],
    "referencias": []
   },
@@ -3846,7 +3846,7 @@
   {
    "capitulo": 14,
    "versiculo": 27,
-   "texto": "Quando chegaram, reuniram a igreja e contaram tudo o que Deus tinha feito com eles, e que ele tinha aberto aos gentios a porta da fé.",
+   "texto": "Ao chegarem, reuniram a igreja e contaram tudo o que Deus tinha feito com eles e como abriu aos gentios a porta da fé.",
    "notas": [],
    "referencias": []
   },
@@ -3867,14 +3867,14 @@
   {
    "capitulo": 15,
    "versiculo": 2,
-   "texto": "Houve um conflito e uma grande discussão de Paulo e Barnabé com eles. Então decidiram que Paulo, Barnabé e alguns outros deles subissem a Jerusalém, aos apóstolos e presbíteros, para tratar dessa questão.",
+   "texto": "Houve um conflito e uma grande discussão de Paulo e Barnabé com eles. Decidiu-se então que Paulo, Barnabé e alguns outros do grupo subissem a Jerusalém, aos apóstolos e presbíteros, para tratar dessa questão.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 3,
-   "texto": "Enviados pela igreja, eles passaram pela Fenícia e por Samaria, contando a conversão dos gentios, e davam grande alegria a todos os irmãos.",
+   "texto": "Enviados pela igreja, eles passaram pela Fenícia e por Samaria, contando a conversão dos gentios, o que dava grande alegria a todos os irmãos.",
    "notas": [],
    "referencias": []
   },
@@ -3937,7 +3937,7 @@
   {
    "capitulo": 15,
    "versiculo": 12,
-   "texto": "Toda a multidão se calou, e ouviam Barnabé e Paulo, que contavam todos os sinais e prodígios que Deus tinha feito por meio deles entre os gentios.",
+   "texto": "Toda a multidão se calou e ficou ouvindo Barnabé e Paulo contarem todos os sinais e prodígios que Deus tinha feito por meio deles entre os gentios.",
    "notas": [],
    "referencias": []
   },
@@ -4071,7 +4071,7 @@
   {
    "capitulo": 15,
    "versiculo": 30,
-   "texto": "Então eles foram despedidos, desceram a Antioquia, reuniram a multidão e entregaram a carta.",
+   "texto": "Depois de despedidos, eles desceram a Antioquia, reuniram a multidão e entregaram a carta.",
    "notas": [],
    "referencias": []
   },
@@ -4092,7 +4092,7 @@
   {
    "capitulo": 15,
    "versiculo": 33,
-   "texto": "Ficaram ali algum tempo, e depois foram despedidos em paz pelos irmãos, para voltarem aos que os tinham enviado.",
+   "texto": "Depois de algum tempo ali, foram despedidos em paz pelos irmãos, para voltarem aos que os tinham enviado.",
    "notas": [
     "Alguns manuscritos acrescentam o versículo 34: Mas Silas decidiu ficar ali."
    ],
@@ -4129,7 +4129,7 @@
   {
    "capitulo": 15,
    "versiculo": 39,
-   "texto": "A discordância foi tão forte que eles se separaram um do outro. Barnabé levou Marcos e navegou para Chipre.",
+   "texto": "A discordância foi tão forte que os dois se separaram. Barnabé levou Marcos e navegou para Chipre.",
    "notas": [],
    "referencias": []
   },
@@ -4143,7 +4143,7 @@
   {
    "capitulo": 15,
    "versiculo": 41,
-   "texto": "Ele atravessou a Síria e a Cilícia, fortalecendo as igrejas.",
+   "texto": "Atravessou a Síria e a Cilícia, fortalecendo as igrejas.",
    "notas": [],
    "referencias": []
   },
@@ -4164,7 +4164,7 @@
   {
    "capitulo": 16,
    "versiculo": 3,
-   "texto": "Paulo queria que Timóteo fosse com ele. Então o tomou e o circuncidou, por causa dos judeus que estavam naqueles lugares, pois todos sabiam que o pai dele era grego.",
+   "texto": "Paulo queria que ele o acompanhasse. Então tomou Timóteo e o circuncidou, por causa dos judeus que estavam naqueles lugares, pois todos sabiam que o pai dele era grego.",
    "notas": [],
    "referencias": []
   },
@@ -4185,7 +4185,7 @@
   {
    "capitulo": 16,
    "versiculo": 6,
-   "texto": "Eles atravessaram a região da Frígia e da Galácia, porque foram impedidos pelo Espírito Santo de falar a palavra na Ásia.",
+   "texto": "Eles atravessaram a região da Frígia e da Galácia, impedidos pelo Espírito Santo de falar a palavra na Ásia.",
    "notas": [],
    "referencias": []
   },
@@ -4206,7 +4206,7 @@
   {
    "capitulo": 16,
    "versiculo": 9,
-   "texto": "Durante a noite, Paulo teve uma visão: um homem da Macedônia estava em pé e lhe suplicava: “Venha à Macedônia e ajude-nos!”.",
+   "texto": "Durante a noite, Paulo teve uma visão em que um homem da Macedônia, em pé, lhe suplicava: “Venha à Macedônia e ajude-nos!”",
    "notas": [],
    "referencias": []
   },
@@ -4238,14 +4238,14 @@
   {
    "capitulo": 16,
    "versiculo": 13,
-   "texto": "No sábado, saímos pela porta da cidade para a beira do rio, onde pensávamos que havia um lugar de oração. Sentamo-nos e falávamos às mulheres que tinham se reunido.",
+   "texto": "No sábado, saímos pela porta da cidade para a beira do rio, onde pensávamos haver um lugar de oração. Sentamo-nos e falávamos às mulheres ali reunidas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 14,
-   "texto": "Uma delas, chamada Lídia, ouvia. Ela era vendedora de tecido de púrpura, da cidade de Tiatira, e adorava a Deus. O Senhor abriu o coração dela para prestar atenção ao que Paulo dizia.",
+   "texto": "Uma das que ouviam se chamava Lídia. Era vendedora de tecido de púrpura, da cidade de Tiatira, e adorava a Deus. O Senhor lhe abriu o coração para prestar atenção ao que Paulo dizia.",
    "notas": [
     "Tecido tingido, muito caro."
    ],
@@ -4254,14 +4254,14 @@
   {
    "capitulo": 16,
    "versiculo": 15,
-   "texto": "Depois que ela e os da sua casa foram batizados, ela nos pediu: “Se vocês julgam que eu creio no Senhor, venham ficar na minha casa”. E insistiu até aceitarmos.",
+   "texto": "Depois de ser batizada com os da sua casa, ela nos pediu: “Se vocês julgam que eu creio no Senhor, venham ficar na minha casa”. E insistiu até aceitarmos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 16,
-   "texto": "Quando íamos ao lugar de oração, veio ao nosso encontro uma escrava que tinha um espírito de adivinhação. Ela dava muito lucro aos seus donos com as adivinhações.",
+   "texto": "Quando íamos ao lugar de oração, veio ao nosso encontro uma escrava que tinha um espírito de adivinhação e que, com as suas previsões, dava muito lucro aos seus donos.",
    "notas": [
     "Gr.: um espírito Píton, nome da serpente ligada ao oráculo de Delfos."
    ],
@@ -4270,14 +4270,14 @@
   {
    "capitulo": 16,
    "versiculo": 17,
-   "texto": "E ia atrás de Paulo e de nós, gritando: “Estes homens são escravos do Deus Altíssimo e anunciam a vocês um caminho de salvação!”.",
+   "texto": "E ia atrás de Paulo e de nós, gritando: “Estes homens são escravos do Deus Altíssimo e anunciam a vocês um caminho de salvação!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 18,
-   "texto": "Fazia isso por muitos dias. Paulo, já incomodado, virou-se e disse ao espírito: “Em nome de Jesus Cristo, eu lhe ordeno: saia dela!”. E na mesma hora ele saiu.",
+   "texto": "Fez isso por muitos dias, até que Paulo, já incomodado, virou-se e disse ao espírito: “Eu lhe ordeno, em nome de Jesus Cristo, que saia dela!” E na mesma hora ele saiu.",
    "notas": [],
    "referencias": []
   },
@@ -4319,7 +4319,7 @@
   {
    "capitulo": 16,
    "versiculo": 24,
-   "texto": "Com essa ordem, ele os jogou na cela de dentro e prendeu os pés deles no tronco.",
+   "texto": "Com essa ordem, ele os jogou na cela de dentro e lhes prendeu os pés no tronco.",
    "notas": [
     "Peça de madeira com furos, que prendia os pés."
    ],
@@ -4335,21 +4335,21 @@
   {
    "capitulo": 16,
    "versiculo": 26,
-   "texto": "De repente, houve um grande terremoto, que abalou os alicerces da prisão. No mesmo instante, todas as portas se abriram, e as correntes de todos se soltaram.",
+   "texto": "De repente, houve um terremoto tão grande que abalou os alicerces da prisão. No mesmo instante, todas as portas se abriram, e as correntes de todos se soltaram.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 27,
-   "texto": "O carcereiro acordou e viu abertas as portas da prisão. Tirou a espada e ia se matar, pensando que os presos tinham fugido.",
+   "texto": "O carcereiro acordou e, ao ver abertas as portas da prisão, tirou a espada e ia se matar, pensando que os presos tinham fugido.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 28,
-   "texto": "Mas Paulo gritou bem alto: “Não faça nenhum mal a si mesmo, pois todos nós estamos aqui!”.",
+   "texto": "Mas Paulo gritou bem alto: “Não faça nenhum mal a si mesmo, pois estamos todos aqui!”",
    "notas": [],
    "referencias": []
   },
@@ -4363,7 +4363,7 @@
   {
    "capitulo": 16,
    "versiculo": 30,
-   "texto": "Levou-os para fora e perguntou: “Senhores, o que devo fazer para ser salvo?”.",
+   "texto": "Levou-os para fora e perguntou: “Senhores, o que devo fazer para ser salvo?”",
    "notas": [],
    "referencias": []
   },
@@ -4384,14 +4384,14 @@
   {
    "capitulo": 16,
    "versiculo": 33,
-   "texto": "Naquela mesma hora da noite, ele os levou consigo e lavou as feridas deles. E logo foi batizado, ele e todos os seus.",
+   "texto": "Naquela mesma hora da noite, ele os levou consigo e lhes lavou as feridas. E logo foi batizado, ele e todos os seus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 34,
-   "texto": "Depois os levou para a sua casa e lhes serviu uma refeição. E se alegrou muito, com todos os da sua casa, por ter crido em Deus.",
+   "texto": "Depois os levou para a sua casa e lhes serviu uma refeição. E, com todos os seus, alegrou-se muito por ter crido em Deus.",
    "notas": [],
    "referencias": []
   },
@@ -4419,21 +4419,21 @@
   {
    "capitulo": 16,
    "versiculo": 38,
-   "texto": "Os oficiais contaram essas palavras aos magistrados, que ficaram com medo quando ouviram que eles eram romanos.",
+   "texto": "Os oficiais contaram essas palavras aos magistrados, que ficaram com medo ao ouvir que os dois eram romanos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 39,
-   "texto": "Vieram pedir-lhes desculpas, levaram-nos para fora e lhes pediam que deixassem a cidade.",
+   "texto": "Foram pedir-lhes desculpas, levaram-nos para fora e lhes pediam que deixassem a cidade.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 40,
-   "texto": "Paulo e Silas saíram da prisão e foram para a casa de Lídia. Viram os irmãos, encorajaram-nos e partiram.",
+   "texto": "Da prisão, Paulo e Silas foram para a casa de Lídia. Ali viram os irmãos, encorajaram-nos e partiram.",
    "notas": [],
    "referencias": []
   },
@@ -4454,7 +4454,7 @@
   {
    "capitulo": 17,
    "versiculo": 3,
-   "texto": "Explicava e mostrava que era preciso que o Cristo sofresse e ressuscitasse dos mortos. E dizia: “Este Jesus que eu lhes anuncio é o Cristo”.",
+   "texto": "Explicava e mostrava que o Cristo tinha de sofrer e ressuscitar dos mortos. “Este Jesus que eu lhes anuncio é o Cristo”, dizia ele.",
    "notas": [],
    "referencias": []
   },
@@ -4468,7 +4468,7 @@
   {
    "capitulo": 17,
    "versiculo": 5,
-   "texto": "Mas os judeus, com inveja, reuniram alguns homens maus que andavam pelas praças, formaram um tumulto e agitaram a cidade. Atacaram a casa de Jasom, à procura de Paulo e Silas, para levá-los diante do povo.",
+   "texto": "Mas os judeus, com inveja, reuniram alguns homens maus que andavam pelas praças, provocaram um tumulto e agitaram a cidade. Atacaram a casa de Jasom, à procura de Paulo e Silas, para levá-los diante do povo.",
    "notas": [],
    "referencias": []
   },
@@ -4503,21 +4503,21 @@
   {
    "capitulo": 17,
    "versiculo": 10,
-   "texto": "Naquela mesma noite, os irmãos enviaram logo Paulo e Silas para Bereia. Quando chegaram, eles foram à sinagoga dos judeus.",
+   "texto": "Naquela mesma noite, os irmãos enviaram logo Paulo e Silas para Bereia. Ao chegarem, os dois foram à sinagoga dos judeus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 11,
-   "texto": "Os judeus dali eram mais nobres do que os de Tessalônica. Receberam a palavra com toda a boa vontade e examinavam as Escrituras todos os dias, para ver se as coisas eram assim.",
+   "texto": "Os judeus dali eram mais nobres do que os de Tessalônica. Receberam a palavra com toda a boa vontade e examinavam as Escrituras todos os dias, para ver se tudo era assim mesmo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 12,
-   "texto": "Por isso muitos deles creram, e também muitas mulheres gregas importantes e muitos homens gregos.",
+   "texto": "Por isso muitos deles creram, e também não poucos gregos, tanto mulheres importantes como homens.",
    "notas": [],
    "referencias": []
   },
@@ -4538,14 +4538,14 @@
   {
    "capitulo": 17,
    "versiculo": 15,
-   "texto": "Os que acompanhavam Paulo o levaram até Atenas. Depois voltaram, com a ordem de que Silas e Timóteo fossem ao encontro dele o mais depressa possível.",
+   "texto": "Os que acompanhavam Paulo o levaram até Atenas. Depois voltaram, levando a Silas e Timóteo a ordem de ir ao encontro dele o mais depressa possível.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 16,
-   "texto": "Enquanto Paulo os esperava em Atenas, o seu espírito se revoltava dentro dele, ao ver a cidade cheia de ídolos.",
+   "texto": "Enquanto Paulo os esperava em Atenas, o seu espírito se revoltava ao ver a cidade cheia de ídolos.",
    "notas": [],
    "referencias": []
   },
@@ -4559,7 +4559,7 @@
   {
    "capitulo": 17,
    "versiculo": 18,
-   "texto": "Alguns filósofos epicureus e estoicos também conversavam com ele. Uns diziam: “O que quer dizer esse tagarela?”. Outros diziam: “Parece que ele anuncia deuses estrangeiros”. É que Paulo anunciava o evangelho de Jesus e da ressurreição.",
+   "texto": "Alguns filósofos epicureus e estoicos também conversavam com ele. Uns perguntavam: “O que esse tagarela quer dizer?” E outros: “Parece que ele anuncia deuses estrangeiros”. É que Paulo anunciava o evangelho de Jesus e da ressurreição.",
    "notas": [],
    "referencias": []
   },
@@ -4575,7 +4575,7 @@
   {
    "capitulo": 17,
    "versiculo": 20,
-   "texto": "Pois você traz aos nossos ouvidos coisas estranhas. Queremos saber, então, o que elas querem dizer”.",
+   "texto": "Pois você traz aos nossos ouvidos coisas estranhas, e queremos saber o que elas significam”.",
    "notas": [],
    "referencias": []
   },
@@ -4589,7 +4589,7 @@
   {
    "capitulo": 17,
    "versiculo": 22,
-   "texto": "Então Paulo se pôs em pé no meio do Areópago e disse: “Atenienses, eu vejo que em tudo vocês são muito religiosos.",
+   "texto": "Então Paulo se pôs em pé no meio do Areópago e disse: “Atenienses, vejo que em tudo vocês são muito religiosos.",
    "notas": [
     "Ou: supersticiosos"
    ],
@@ -4598,7 +4598,7 @@
   {
    "capitulo": 17,
    "versiculo": 23,
-   "texto": "Pois, quando eu andava pela cidade e observava os seus objetos de culto, encontrei também um altar com esta inscrição: ‘A um deus desconhecido’. Aquilo, então, que vocês adoram sem conhecer é o que eu lhes anuncio.",
+   "texto": "Pois, andando pela cidade e observando os seus objetos de culto, encontrei também um altar com esta inscrição: ‘A um deus desconhecido’. Aquilo que vocês adoram sem conhecer, é isso que eu lhes anuncio.",
    "notas": [],
    "referencias": []
   },
@@ -4630,14 +4630,14 @@
   {
    "capitulo": 17,
    "versiculo": 27,
-   "texto": "Fez isso para que buscassem a Deus e talvez, tateando, o encontrassem, embora ele não esteja longe de cada um de nós.",
+   "texto": "Fez isso para que buscassem a Deus e talvez, tateando, o encontrassem, embora ele não esteja longe de cada um de nós,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 28,
-   "texto": "Pois nele vivemos, nos movemos e existimos. Como disseram também alguns dos poetas de vocês: ‘Pois também somos descendência dele’.",
+   "texto": "pois nele vivemos, nos movemos e existimos. Como disseram também alguns dos poetas de vocês: ‘Pois também somos descendência dele’.",
    "notas": [
     "Verso do poeta grego Arato."
    ],
@@ -4653,14 +4653,14 @@
   {
    "capitulo": 17,
    "versiculo": 30,
-   "texto": "Deus, então, não levou em conta os tempos da ignorância. Mas agora ordena a todas as pessoas, em todos os lugares, que se arrependam,",
+   "texto": "Deus, então, não levou em conta os tempos da ignorância, mas agora ordena a todas as pessoas, em todos os lugares, que se arrependam,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 31,
-   "texto": "porque ele fixou um dia em que vai julgar o mundo com justiça, por meio de um homem que ele constituiu para isso. E deu a todos uma garantia disso, ressuscitando-o dos mortos”.",
+   "texto": "porque fixou um dia em que vai julgar o mundo com justiça, por meio de um homem que ele constituiu para isso. E a todos deu uma garantia, ressuscitando-o dos mortos”.",
    "notas": [],
    "referencias": [
     "Salmo 9:8"
@@ -4718,14 +4718,14 @@
   {
    "capitulo": 18,
    "versiculo": 5,
-   "texto": "Quando Silas e Timóteo chegaram da Macedônia, Paulo estava totalmente ocupado com a palavra, testemunhando aos judeus que o Cristo é Jesus.",
+   "texto": "Quando Silas e Timóteo chegaram da Macedônia, Paulo se dedicava inteiramente à palavra, testemunhando aos judeus que o Cristo é Jesus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 6,
-   "texto": "Como eles se opunham e blasfemavam, Paulo sacudiu a sua roupa e lhes disse: “Que o sangue de vocês caia sobre a cabeça de vocês! Eu estou limpo. De agora em diante irei para os gentios”.",
+   "texto": "Como eles se opunham e blasfemavam, Paulo sacudiu a roupa e lhes disse: “Que o sangue de vocês caia sobre a sua própria cabeça! Eu estou limpo. De agora em diante irei para os gentios”.",
    "notas": [
     "Ou: o insultavam"
    ],
@@ -4748,14 +4748,14 @@
   {
    "capitulo": 18,
    "versiculo": 9,
-   "texto": "Uma noite, o Senhor disse a Paulo numa visão: “Não tenha medo, mas continue falando e não se cale,",
+   "texto": "Uma noite, o Senhor disse a Paulo numa visão: “Não tenha medo. Continue falando e não se cale,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 10,
-   "texto": "porque eu estou com você, e ninguém o atacará para lhe fazer mal, porque tenho muita gente nesta cidade”.",
+   "texto": "porque eu estou com você. Ninguém o atacará para lhe fazer mal, pois tenho muita gente nesta cidade”.",
    "notas": [],
    "referencias": []
   },
@@ -4769,21 +4769,21 @@
   {
    "capitulo": 18,
    "versiculo": 12,
-   "texto": "Quando Gálio era procônsul da Acaia, os judeus se levantaram juntos contra Paulo e o levaram ao tribunal,",
+   "texto": "Quando Gálio era procônsul da Acaia, os judeus se levantaram juntos contra Paulo, levaram-no ao tribunal",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 13,
-   "texto": "dizendo: “Este homem convence as pessoas a adorar a Deus de um modo contrário à lei”.",
+   "texto": "e disseram: “Este homem convence as pessoas a adorar a Deus de um modo contrário à lei”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 14,
-   "texto": "Paulo ia começar a falar, quando Gálio disse aos judeus: “Judeus, se fosse alguma injustiça ou algum crime grave, seria razoável que eu os ouvisse com paciência.",
+   "texto": "Paulo ia começar a falar, quando Gálio disse aos judeus: “Se fosse alguma injustiça ou algum crime grave, judeus, seria razoável que eu os ouvisse com paciência.",
    "notas": [],
    "referencias": []
   },
@@ -4811,7 +4811,7 @@
   {
    "capitulo": 18,
    "versiculo": 18,
-   "texto": "Paulo ficou ainda muitos dias em Corinto. Depois se despediu dos irmãos e navegou para a Síria com Priscila e Áquila. Em Cencreia tinha cortado o cabelo, pois tinha feito um voto.",
+   "texto": "Paulo ficou ainda muitos dias em Corinto. Depois se despediu dos irmãos e navegou para a Síria com Priscila e Áquila. Em Cencreia tinha cortado o cabelo, por causa de um voto.",
    "notas": [],
    "referencias": [
     "Números 6:1-21"
@@ -4820,21 +4820,21 @@
   {
    "capitulo": 18,
    "versiculo": 19,
-   "texto": "Chegaram a Éfeso, e ali Paulo os deixou. Ele mesmo entrou na sinagoga e discutiu com os judeus.",
+   "texto": "Chegaram a Éfeso, onde Paulo deixou os dois. Ele mesmo entrou na sinagoga e discutiu com os judeus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 20,
-   "texto": "Eles lhe pediram que ficasse mais tempo, mas ele não aceitou.",
+   "texto": "Pediram-lhe que ficasse mais tempo, mas ele não aceitou",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 21,
-   "texto": "Em vez disso, despediu-se deles, dizendo: “Se Deus quiser, voltarei a vocês”. E partiu de Éfeso.",
+   "texto": "e se despediu, dizendo: “Se Deus quiser, voltarei a vocês”. E partiu de Éfeso.",
    "notas": [],
    "referencias": []
   },
@@ -4850,7 +4850,7 @@
   {
    "capitulo": 18,
    "versiculo": 23,
-   "texto": "Passou algum tempo ali e partiu, atravessando de lugar em lugar a região da Galácia e a Frígia e fortalecendo todos os discípulos.",
+   "texto": "Passou ali algum tempo e partiu, percorrendo de lugar em lugar a região da Galácia e a Frígia e fortalecendo todos os discípulos.",
    "notas": [],
    "referencias": []
   },
@@ -4873,21 +4873,21 @@
   {
    "capitulo": 18,
    "versiculo": 26,
-   "texto": "Começou a falar com coragem na sinagoga. Quando Priscila e Áquila o ouviram, tomaram-no consigo e lhe explicaram com mais exatidão o caminho de Deus.",
+   "texto": "Começou a falar com coragem na sinagoga. Priscila e Áquila, ao ouvi-lo, tomaram-no consigo e lhe explicaram com mais exatidão o caminho de Deus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 27,
-   "texto": "Como ele queria ir para a Acaia, os irmãos o encorajaram e escreveram aos discípulos para que o recebessem. Quando chegou, ele ajudou muito os que, pela graça, tinham crido.",
+   "texto": "Como ele queria ir para a Acaia, os irmãos o encorajaram e escreveram aos discípulos para que o recebessem. Quando chegou, ajudou muito os que, pela graça, tinham crido,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 28,
-   "texto": "Pois refutava os judeus em público, com firmeza, mostrando pelas Escrituras que o Cristo é Jesus.",
+   "texto": "pois refutava os judeus em público, com firmeza, mostrando pelas Escrituras que o Cristo é Jesus.",
    "notas": [],
    "referencias": []
   },
@@ -4901,21 +4901,21 @@
   {
    "capitulo": 19,
    "versiculo": 2,
-   "texto": "e lhes perguntou: “Vocês receberam o Espírito Santo quando creram?”. Eles lhe disseram: “Nem sequer ouvimos que existe o Espírito Santo”.",
+   "texto": "e lhes perguntou: “Vocês receberam o Espírito Santo quando creram?” “Nem sequer ouvimos falar que existe o Espírito Santo”, responderam eles.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 3,
-   "texto": "Ele perguntou: “Então que batismo vocês receberam?”. Eles disseram: “O batismo de João”.",
+   "texto": "“Que batismo vocês receberam, então?”, perguntou Paulo. “O de João”, responderam eles.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 4,
-   "texto": "Paulo disse: “João batizou com um batismo de arrependimento e dizia ao povo que cresse naquele que viria depois dele, isto é, em Jesus”.",
+   "texto": "Paulo lhes disse: “João batizou com um batismo de arrependimento e dizia ao povo que cresse naquele que viria depois dele, isto é, em Jesus”.",
    "notas": [],
    "referencias": []
   },
@@ -4929,7 +4929,7 @@
   {
    "capitulo": 19,
    "versiculo": 6,
-   "texto": "E, quando Paulo impôs as mãos sobre eles, o Espírito Santo veio sobre eles, e eles falavam em línguas e profetizavam.",
+   "texto": "Paulo lhes impôs as mãos, e veio sobre eles o Espírito Santo. Falavam em línguas e profetizavam.",
    "notas": [],
    "referencias": []
   },
@@ -4978,7 +4978,7 @@
   {
    "capitulo": 19,
    "versiculo": 13,
-   "texto": "Alguns judeus que andavam de lugar em lugar expulsando demônios também tentaram usar o nome do Senhor Jesus sobre os que tinham espíritos maus. Diziam: “Eu lhes ordeno, por Jesus, a quem Paulo proclama!”.",
+   "texto": "Alguns judeus que andavam de lugar em lugar expulsando demônios também tentaram usar o nome do Senhor Jesus sobre os que tinham espíritos maus. Diziam: “Eu lhes ordeno, por Jesus, a quem Paulo proclama!”",
    "notas": [],
    "referencias": []
   },
@@ -4992,7 +4992,7 @@
   {
    "capitulo": 19,
    "versiculo": 15,
-   "texto": "Mas o espírito mau lhes respondeu: “Jesus eu conheço, e sei quem é Paulo. Mas vocês, quem são?”.",
+   "texto": "Mas o espírito mau lhes respondeu: “Jesus eu conheço, e sei quem é Paulo. Mas vocês, quem são?”",
    "notas": [],
    "referencias": []
   },
@@ -5008,7 +5008,7 @@
   {
    "capitulo": 19,
    "versiculo": 17,
-   "texto": "Todos os judeus e gregos que moravam em Éfeso ficaram sabendo disso. O temor veio sobre todos eles, e o nome do Senhor Jesus era engrandecido.",
+   "texto": "Todos os judeus e gregos que moravam em Éfeso ficaram sabendo disso. O temor veio sobre todos, e o nome do Senhor Jesus era engrandecido.",
    "notas": [],
    "referencias": []
   },
@@ -5022,7 +5022,7 @@
   {
    "capitulo": 19,
    "versiculo": 19,
-   "texto": "E vários dos que tinham praticado magia trouxeram os seus livros e os queimaram diante de todos. Calcularam o valor deles, e deu cinquenta mil moedas de prata.",
+   "texto": "E vários dos que tinham praticado magia trouxeram os seus livros e os queimaram diante de todos. Calcularam o valor, e deu cinquenta mil moedas de prata.",
    "notas": [],
    "referencias": []
   },
@@ -5036,7 +5036,7 @@
   {
    "capitulo": 19,
    "versiculo": 21,
-   "texto": "Depois disso, Paulo decidiu, no espírito, passar pela Macedônia e pela Acaia e ir a Jerusalém. Dizia: “Depois de estar lá, é preciso que eu veja também Roma”.",
+   "texto": "Depois disso, Paulo decidiu, no espírito, passar pela Macedônia e pela Acaia e ir a Jerusalém. “Depois de estar lá, preciso ver também Roma”, dizia ele.",
    "notas": [
     "Ou: no Espírito"
    ],
@@ -5059,7 +5059,7 @@
   {
    "capitulo": 19,
    "versiculo": 24,
-   "texto": "Pois um ourives chamado Demétrio, que fazia miniaturas de prata do templo de Ártemis, dava muito lucro aos artesãos.",
+   "texto": "Um ourives chamado Demétrio, que fazia miniaturas de prata do templo de Ártemis, dava muito lucro aos artesãos.",
    "notas": [
     "Trabalhava com prata.",
     "Deusa grega, que os romanos chamavam de Diana."
@@ -5076,21 +5076,21 @@
   {
    "capitulo": 19,
    "versiculo": 26,
-   "texto": "E vocês veem e ouvem que, não só em Éfeso, mas em quase toda a Ásia, esse Paulo convenceu e desviou muita gente, dizendo que não são deuses os que são feitos por mãos.",
+   "texto": "E vocês veem e ouvem que, não só em Éfeso, mas em quase toda a Ásia, esse Paulo convenceu e desviou muita gente, dizendo que deuses feitos por mãos humanas não são deuses.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 27,
-   "texto": "Há o perigo não só de que o nosso negócio perca a boa fama, mas também de que o templo da grande deusa Ártemis seja considerado como nada, e de que seja derrubada da sua grandeza aquela que toda a Ásia e o mundo adoram”.",
+   "texto": "Há o perigo não só de que o nosso negócio perca a boa fama, mas também de que o templo da grande deusa Ártemis passe a ser considerado nada e de que ela, que toda a Ásia e o mundo adoram, seja derrubada da sua grandeza”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 28,
-   "texto": "Ao ouvirem isso, eles ficaram cheios de raiva e gritavam: “Grande é a Ártemis dos efésios!”.",
+   "texto": "Ao ouvirem isso, eles ficaram cheios de raiva e gritavam: “Grande é a Ártemis dos efésios!”",
    "notas": [],
    "referencias": []
   },
@@ -5134,7 +5134,7 @@
   {
    "capitulo": 19,
    "versiculo": 34,
-   "texto": "Mas, quando perceberam que ele era judeu, todos gritaram a uma só voz, por cerca de duas horas: “Grande é a Ártemis dos efésios!”.",
+   "texto": "Mas, quando perceberam que ele era judeu, todos gritaram a uma só voz, por cerca de duas horas: “Grande é a Ártemis dos efésios!”",
    "notas": [],
    "referencias": []
   },
@@ -5157,14 +5157,14 @@
   {
    "capitulo": 19,
    "versiculo": 37,
-   "texto": "Pois vocês trouxeram aqui estes homens, que não roubaram templos nem blasfemam contra a nossa deusa.",
+   "texto": "Vocês trouxeram aqui estes homens, que não roubaram templos nem blasfemam contra a nossa deusa.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 38,
-   "texto": "Se, então, Demétrio e os artesãos que estão com ele têm queixa contra alguém, há dias de tribunal, e há procônsules. Que apresentem ali as suas acusações uns contra os outros.",
+   "texto": "Se Demétrio e os artesãos que estão com ele têm queixa contra alguém, há dias de tribunal, e há procônsules. Que apresentem ali as suas acusações uns contra os outros.",
    "notas": [],
    "referencias": []
   },
@@ -5178,7 +5178,7 @@
   {
    "capitulo": 19,
    "versiculo": 40,
-   "texto": "De fato, corremos o risco de ser acusados de revolta por causa do que aconteceu hoje, pois não há nenhum motivo que possamos apresentar para justificar este tumulto”. E, depois de dizer isso, dissolveu a assembleia.",
+   "texto": "De fato, corremos o risco de ser acusados de revolta por causa do que aconteceu hoje, pois não há nenhum motivo que possamos apresentar para justificar este tumulto”. E, dito isso, dissolveu a assembleia.",
    "notas": [],
    "referencias": []
   },
@@ -5199,7 +5199,7 @@
   {
    "capitulo": 20,
    "versiculo": 3,
-   "texto": "onde ficou três meses. Quando estava para navegar para a Síria, os judeus fizeram um plano contra ele, e por isso decidiu voltar pela Macedônia.",
+   "texto": "onde ficou três meses. Quando estava para navegar para a Síria, os judeus armaram um plano contra ele, e por isso decidiu voltar pela Macedônia.",
    "notas": [],
    "referencias": []
   },
@@ -5220,7 +5220,7 @@
   {
    "capitulo": 20,
    "versiculo": 6,
-   "texto": "Nós navegamos de Filipos depois dos dias da festa dos Pães sem Fermento e, cinco dias depois, nos juntamos a eles em Trôade, onde ficamos sete dias.",
+   "texto": "Passados os dias da festa dos Pães sem Fermento, nós navegamos de Filipos e, cinco dias depois, nos juntamos a eles em Trôade, onde ficamos sete dias.",
    "notas": [],
    "referencias": []
   },
@@ -5241,7 +5241,7 @@
   {
    "capitulo": 20,
    "versiculo": 9,
-   "texto": "Um jovem chamado Êutico, sentado na janela, foi caindo num sono profundo enquanto Paulo falava por mais e mais tempo. Vencido pelo sono, caiu do terceiro andar e foi levantado morto.",
+   "texto": "Um jovem chamado Êutico, sentado na janela, foi caindo num sono profundo à medida que Paulo se alongava. Vencido pelo sono, caiu do terceiro andar e foi levantado morto.",
    "notas": [],
    "referencias": []
   },
@@ -5255,7 +5255,7 @@
   {
    "capitulo": 20,
    "versiculo": 11,
-   "texto": "Depois subiu, partiu o pão e comeu. Falou ainda por muito tempo, até o amanhecer, e então partiu.",
+   "texto": "Depois subiu, partiu o pão e comeu. Falou ainda por muito tempo, até o amanhecer, e então foi embora.",
    "notas": [],
    "referencias": []
   },
@@ -5269,7 +5269,7 @@
   {
    "capitulo": 20,
    "versiculo": 13,
-   "texto": "Nós fomos na frente para o navio e navegamos para Assôs, onde íamos receber Paulo a bordo. Pois ele tinha combinado assim, porque ia por terra.",
+   "texto": "Nós fomos na frente para o navio e navegamos para Assôs, onde íamos receber Paulo a bordo, como ele tinha combinado, porque ia por terra.",
    "notas": [],
    "referencias": []
   },
@@ -5283,14 +5283,14 @@
   {
    "capitulo": 20,
    "versiculo": 15,
-   "texto": "Dali navegamos e, no dia seguinte, chegamos diante de Quios. Um dia depois, passamos por Samos e, no outro dia, chegamos a Mileto.",
+   "texto": "Dali navegamos e, no dia seguinte, chegamos diante de Quios. Um dia depois, passamos por Samos e, no outro, chegamos a Mileto.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 16,
-   "texto": "Pois Paulo tinha decidido não parar em Éfeso, para não gastar tempo na Ásia. É que ele tinha pressa de estar em Jerusalém, se fosse possível, no dia de Pentecostes.",
+   "texto": "Paulo tinha decidido não parar em Éfeso, para não gastar tempo na Ásia, pois tinha pressa de estar em Jerusalém, se fosse possível, no dia de Pentecostes.",
    "notas": [],
    "referencias": []
   },
@@ -5304,7 +5304,7 @@
   {
    "capitulo": 20,
    "versiculo": 18,
-   "texto": "Quando chegaram, ele lhes disse: “Vocês sabem como vivi com vocês todo o tempo, desde o primeiro dia em que pisei na Ásia,",
+   "texto": "Quando chegaram, ele lhes disse: “Vocês sabem como vivi no meio de vocês todo o tempo, desde o primeiro dia em que pisei na Ásia,",
    "notas": [],
    "referencias": []
   },
@@ -5318,7 +5318,7 @@
   {
    "capitulo": 20,
    "versiculo": 20,
-   "texto": "Sabem que não deixei de anunciar a vocês nada que fosse útil, e que os ensinei em público e de casa em casa,",
+   "texto": "Sabem que não deixei de lhes anunciar nada que fosse útil e que os ensinei em público e de casa em casa,",
    "notas": [],
    "referencias": []
   },
@@ -5350,28 +5350,28 @@
   {
    "capitulo": 20,
    "versiculo": 24,
-   "texto": "Mas não dou nenhum valor à minha própria vida, contanto que eu termine a minha carreira e o serviço que recebi do Senhor Jesus: dar testemunho do evangelho da graça de Deus.",
+   "texto": "Mas não dou nenhum valor à minha própria vida, contanto que eu termine a minha carreira e o serviço que recebi do Senhor Jesus, o de dar testemunho do evangelho da graça de Deus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 25,
-   "texto": "E agora eu sei que vocês todos, entre os quais andei proclamando o Reino, não verão mais o meu rosto.",
+   "texto": "E agora eu sei que nenhum de vocês, entre os quais andei proclamando o Reino, verá mais o meu rosto.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 26,
-   "texto": "Por isso lhes declaro, no dia de hoje, que estou limpo do sangue de todos.",
+   "texto": "Por isso lhes declaro, no dia de hoje, que estou limpo do sangue de todos,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 27,
-   "texto": "Pois não deixei de lhes anunciar todo o plano de Deus.",
+   "texto": "pois não deixei de lhes anunciar todo o plano de Deus.",
    "notas": [],
    "referencias": []
   },
@@ -5389,7 +5389,7 @@
   {
    "capitulo": 20,
    "versiculo": 29,
-   "texto": "Eu sei que, depois da minha partida, entrarão lobos ferozes no meio de vocês, que não pouparão o rebanho.",
+   "texto": "Eu sei que, quando eu tiver partido, lobos ferozes entrarão no meio de vocês e não pouparão o rebanho.",
    "notas": [],
    "referencias": []
   },
@@ -5431,7 +5431,7 @@
   {
    "capitulo": 20,
    "versiculo": 35,
-   "texto": "Em tudo lhes mostrei que é preciso, trabalhando duro assim, socorrer os fracos e lembrar as palavras do Senhor Jesus, pois ele mesmo disse: ‘Há mais felicidade em dar do que em receber’”.",
+   "texto": "Em tudo lhes mostrei que é preciso, trabalhando duro assim, socorrer os fracos e lembrar as palavras que o próprio Senhor Jesus disse: ‘Há mais felicidade em dar do que em receber’”.",
    "notas": [],
    "referencias": []
   },
@@ -5454,7 +5454,7 @@
   {
    "capitulo": 20,
    "versiculo": 38,
-   "texto": "O que mais os entristecia era a palavra que ele tinha dito: que não veriam mais o seu rosto. E o acompanharam até o navio.",
+   "texto": "O que mais os entristecia era ele ter dito que não veriam mais o seu rosto. E o acompanharam até o navio.",
    "notas": [],
    "referencias": []
   },
@@ -5475,7 +5475,7 @@
   {
    "capitulo": 21,
    "versiculo": 3,
-   "texto": "Avistamos Chipre, deixamos a ilha à esquerda, navegamos para a Síria e desembarcamos em Tiro, pois ali o navio ia descarregar.",
+   "texto": "Avistamos Chipre e, deixando a ilha à esquerda, navegamos para a Síria e desembarcamos em Tiro, pois ali o navio ia descarregar.",
    "notas": [],
    "referencias": []
   },
@@ -5489,7 +5489,7 @@
   {
    "capitulo": 21,
    "versiculo": 5,
-   "texto": "Mas, quando terminaram os nossos dias ali, partimos. Todos eles, com as mulheres e os filhos, nos acompanharam até fora da cidade. Na praia nos ajoelhamos e oramos.",
+   "texto": "Mas, quando terminaram os nossos dias ali, partimos. Todos eles, com as mulheres e os filhos, nos acompanharam até fora da cidade, e na praia nos ajoelhamos e oramos.",
    "notas": [],
    "referencias": []
   },
@@ -5547,14 +5547,14 @@
   {
    "capitulo": 21,
    "versiculo": 13,
-   "texto": "Então ele respondeu: “O que vocês estão fazendo, chorando e partindo o meu coração? Pois eu estou pronto não só para ser amarrado, mas também para morrer em Jerusalém pelo nome do Senhor Jesus”.",
+   "texto": "Então ele respondeu: “O que vocês estão fazendo, com esse choro que me parte o coração? Eu estou pronto não só para ser amarrado, mas também para morrer em Jerusalém pelo nome do Senhor Jesus”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 14,
-   "texto": "Como ele não se deixava convencer, nos calamos, dizendo: “Que se faça a vontade do Senhor”.",
+   "texto": "Como ele não se deixava convencer, não insistimos mais e dissemos: “Que se faça a vontade do Senhor”.",
    "notas": [],
    "referencias": []
   },
@@ -5568,7 +5568,7 @@
   {
    "capitulo": 21,
    "versiculo": 16,
-   "texto": "Alguns discípulos de Cesareia também foram conosco e nos levaram à casa de Mnáson, onde íamos nos hospedar. Ele era de Chipre e discípulo desde o começo.",
+   "texto": "Alguns discípulos de Cesareia também foram conosco e nos levaram à casa onde íamos nos hospedar, a de Mnáson, de Chipre, discípulo desde o começo.",
    "notas": [],
    "referencias": []
   },
@@ -5610,7 +5610,7 @@
   {
    "capitulo": 21,
    "versiculo": 22,
-   "texto": "E agora? Com certeza eles vão ouvir que você chegou.",
+   "texto": "E agora? Com certeza eles vão ficar sabendo que você chegou.",
    "notas": [],
    "referencias": []
   },
@@ -5633,7 +5633,7 @@
   {
    "capitulo": 21,
    "versiculo": 25,
-   "texto": "Quanto aos gentios que creram, nós lhes enviamos a nossa decisão: que evitem a carne sacrificada aos ídolos, o sangue, a carne de animais sufocados e a imoralidade sexual”.",
+   "texto": "Quanto aos gentios que creram, nós lhes enviamos a nossa decisão de que evitem a carne sacrificada aos ídolos, o sangue, a carne de animais sufocados e a imoralidade sexual”.",
    "notas": [],
    "referencias": [
     "Atos 15:20,29"
@@ -5656,14 +5656,14 @@
   {
    "capitulo": 21,
    "versiculo": 28,
-   "texto": "gritando: “Israelitas, ajudem! Este é o homem que, por toda parte, ensina todos contra o nosso povo, contra a lei e contra este lugar. E até trouxe gregos para dentro do templo e tornou impuro este lugar santo!”.",
+   "texto": "gritando: “Israelitas, ajudem! Este é o homem que, por toda parte, ensina todos contra o nosso povo, contra a lei e contra este lugar. E até trouxe gregos para dentro do templo e tornou impuro este lugar santo!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 29,
-   "texto": "Pois antes tinham visto Trófimo, o efésio, com ele na cidade e pensavam que Paulo o tinha levado para dentro do templo.",
+   "texto": "É que antes tinham visto Trófimo, o efésio, com ele na cidade e pensavam que Paulo o tinha levado para dentro do templo.",
    "notas": [],
    "referencias": []
   },
@@ -5712,7 +5712,7 @@
   {
    "capitulo": 21,
    "versiculo": 36,
-   "texto": "pois a multidão do povo ia atrás, gritando: “Mate-o!”.",
+   "texto": "pois a multidão do povo ia atrás, gritando: “Mate-o!”",
    "notas": [
     "Gr.: Tire-o"
    ],
@@ -5721,14 +5721,14 @@
   {
    "capitulo": 21,
    "versiculo": 37,
-   "texto": "Quando ia ser levado para dentro do quartel, Paulo perguntou ao comandante: “Posso dizer uma coisa ao senhor?”. Ele disse: “Você sabe grego?",
+   "texto": "Quando ia ser levado para dentro do quartel, Paulo perguntou ao comandante: “Posso dizer uma coisa ao senhor?” Ele respondeu: “Você sabe grego?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 38,
-   "texto": "Então você não é o egípcio que, há algum tempo, começou uma revolta e levou para o deserto os quatro mil assassinos?”.",
+   "texto": "Então você não é o egípcio que, há algum tempo, começou uma revolta e levou para o deserto os quatro mil assassinos?”",
    "notas": [
     "Gr.: sicários, homens que matavam com punhais, por motivos políticos."
    ],
@@ -5737,7 +5737,7 @@
   {
    "capitulo": 21,
    "versiculo": 39,
-   "texto": "Paulo disse: “Eu sou judeu, de Tarso, na Cilícia, cidadão de uma cidade que não é sem importância. Peço ao senhor: permita que eu fale ao povo”.",
+   "texto": "Paulo respondeu: “Eu sou judeu, de Tarso, na Cilícia, cidadão de uma cidade nada insignificante. Peço ao senhor que me permita falar ao povo”.",
    "notas": [],
    "referencias": []
   },
@@ -5781,7 +5781,7 @@
   {
    "capitulo": 22,
    "versiculo": 5,
-   "texto": "como testemunham a meu favor o sumo sacerdote e todo o conselho dos presbíteros. Deles recebi também cartas para os irmãos em Damasco, e ia para lá a fim de trazer presos a Jerusalém também os que estivessem lá, para serem castigados.",
+   "texto": "como testemunham a meu favor o sumo sacerdote e todo o conselho dos presbíteros. Deles recebi também cartas para os irmãos em Damasco, e ia para lá a fim de trazer presos a Jerusalém até os de lá, para serem castigados.",
    "notas": [],
    "referencias": []
   },
@@ -5795,14 +5795,14 @@
   {
    "capitulo": 22,
    "versiculo": 7,
-   "texto": "Eu caí no chão e ouvi uma voz que me dizia: ‘Saulo, Saulo, por que você me persegue?’.",
+   "texto": "Caí no chão e ouvi uma voz que me dizia: ‘Saulo, Saulo, por que você me persegue?’",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 8,
-   "texto": "Eu respondi: ‘Quem és tu, Senhor?’. Ele me disse: ‘Eu sou Jesus, o Nazareno, a quem você persegue’.",
+   "texto": "‘Quem és tu, Senhor?’, perguntei. Ele me disse: ‘Eu sou Jesus, o Nazareno, a quem você persegue’.",
    "notas": [],
    "referencias": []
   },
@@ -5818,21 +5818,21 @@
   {
    "capitulo": 22,
    "versiculo": 10,
-   "texto": "Então perguntei: ‘O que devo fazer, Senhor?’. O Senhor me disse: ‘Levante-se e vá a Damasco. Ali lhe falarão de tudo o que foi determinado que você faça’.",
+   "texto": "‘O que devo fazer, Senhor?’, perguntei. E o Senhor me disse: ‘Levante-se e vá a Damasco. Ali lhe falarão de tudo o que foi determinado que você faça’.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 11,
-   "texto": "Como eu não enxergava, por causa da glória daquela luz, fui levado pela mão pelos que estavam comigo e cheguei a Damasco.",
+   "texto": "Como eu não enxergava, por causa da glória daquela luz, os que estavam comigo me levaram pela mão, e cheguei a Damasco.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 12,
-   "texto": "Ananias, homem piedoso conforme a lei, de quem todos os judeus que moravam ali falavam bem,",
+   "texto": "Um certo Ananias, homem piedoso conforme a lei, de quem todos os judeus que moravam ali falavam bem,",
    "notas": [],
    "referencias": []
   },
@@ -5902,7 +5902,7 @@
   {
    "capitulo": 22,
    "versiculo": 22,
-   "texto": "Eles o ouviram até essa palavra. Então levantaram a voz: “Tire da terra um homem desses, pois ele não devia viver!”.",
+   "texto": "Eles o ouviram até essa palavra. Então levantaram a voz: “Tire da terra um homem desses, pois ele não devia viver!”",
    "notas": [],
    "referencias": []
   },
@@ -5923,7 +5923,7 @@
   {
    "capitulo": 22,
    "versiculo": 25,
-   "texto": "Quando o amarraram para ser açoitado, Paulo disse ao centurião que estava ali: “É permitido a vocês açoitar um cidadão romano, e ainda sem julgamento?”.",
+   "texto": "Quando o amarraram para ser açoitado, Paulo disse ao centurião que estava ali: “É permitido a vocês açoitar um cidadão romano, e ainda sem julgamento?”",
    "notas": [
     "Ou: com as correias"
    ],
@@ -5932,28 +5932,28 @@
   {
    "capitulo": 22,
    "versiculo": 26,
-   "texto": "Ao ouvir isso, o centurião foi ao comandante e lhe disse: “O que o senhor vai fazer? Pois esse homem é romano”.",
+   "texto": "Ao ouvir isso, o centurião foi ao comandante e lhe disse: “O que o senhor vai fazer? Esse homem é romano”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 27,
-   "texto": "O comandante foi até Paulo e lhe disse: “Diga-me: você é romano?”. Ele disse: “Sou”.",
+   "texto": "O comandante foi até Paulo e lhe disse: “Diga-me, você é romano?” “Sou”, respondeu ele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 28,
-   "texto": "O comandante respondeu: “Eu consegui essa cidadania com muito dinheiro”. Paulo disse: “Mas eu a tenho de nascimento”.",
+   "texto": "“Eu consegui essa cidadania com muito dinheiro”, disse o comandante. “Mas eu a tenho de nascença”, respondeu Paulo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 29,
-   "texto": "Por isso, logo se afastaram dele os que iam interrogá-lo. E o próprio comandante ficou com medo quando percebeu que Paulo era romano e que o tinha amarrado.",
+   "texto": "Por isso, os que iam interrogá-lo logo se afastaram dele. E o próprio comandante ficou com medo ao perceber que Paulo era romano e que o tinha amarrado.",
    "notas": [],
    "referencias": []
   },
@@ -5983,7 +5983,7 @@
   {
    "capitulo": 23,
    "versiculo": 3,
-   "texto": "Então Paulo lhe disse: “Deus vai bater em você, parede caiada! Você se senta aí para me julgar conforme a lei e, contra a lei, manda que batam em mim?”.",
+   "texto": "Então Paulo lhe disse: “Deus vai bater em você, parede caiada! Você se senta aí para me julgar conforme a lei e, contra a lei, manda que batam em mim?”",
    "notas": [
     "Isto é, só por fora parece limpa."
    ],
@@ -5992,14 +5992,14 @@
   {
    "capitulo": 23,
    "versiculo": 4,
-   "texto": "Os que estavam ali disseram: “Você insulta o sumo sacerdote de Deus?”.",
+   "texto": "“Você insulta o sumo sacerdote de Deus?”, disseram os que estavam ali.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 23,
    "versiculo": 5,
-   "texto": "Paulo disse: “Irmãos, eu não sabia que ele é o sumo sacerdote. Pois está escrito: ‘Não fale mal de um governante do seu povo’”.",
+   "texto": "Paulo respondeu: “Irmãos, eu não sabia que ele é o sumo sacerdote. Pois está escrito: ‘Não fale mal de um governante do seu povo’”.",
    "notas": [],
    "referencias": [
     "Êxodo 22:28"
@@ -6008,7 +6008,7 @@
   {
    "capitulo": 23,
    "versiculo": 6,
-   "texto": "Paulo sabia que uma parte deles era de saduceus, e a outra, de fariseus. Então gritou no Sinédrio: “Irmãos, eu sou fariseu, filho de fariseus. É por causa da esperança da ressurreição dos mortos que estou sendo julgado!”.",
+   "texto": "Sabendo que uma parte deles era de saduceus, e a outra, de fariseus, Paulo gritou no Sinédrio: “Irmãos, eu sou fariseu, filho de fariseus. É por causa da esperança da ressurreição dos mortos que estou sendo julgado!”",
    "notas": [
     "Gr.: da esperança e da ressurreição"
    ],
@@ -6031,7 +6031,7 @@
   {
    "capitulo": 23,
    "versiculo": 9,
-   "texto": "Houve uma grande gritaria. Alguns escribas do grupo dos fariseus se levantaram e discutiam com força, dizendo: “Não encontramos nada de mau neste homem. E se um espírito ou um anjo falou com ele…?”.",
+   "texto": "Houve uma grande gritaria, e alguns escribas do grupo dos fariseus se levantaram e discutiam com força, dizendo: “Não encontramos nada de mau neste homem. E se um espírito ou um anjo falou com ele…?”",
    "notas": [],
    "referencias": []
   },
@@ -6045,7 +6045,7 @@
   {
    "capitulo": 23,
    "versiculo": 11,
-   "texto": "Na noite seguinte, o Senhor se pôs ao lado de Paulo e disse: “Coragem! Pois, assim como você testemunhou a meu respeito em Jerusalém, é preciso que testemunhe também em Roma”.",
+   "texto": "Na noite seguinte, o Senhor se pôs ao lado de Paulo e disse: “Coragem! Assim como você testemunhou a meu respeito em Jerusalém, é preciso que testemunhe também em Roma”.",
    "notas": [],
    "referencias": []
   },
@@ -6094,28 +6094,28 @@
   {
    "capitulo": 23,
    "versiculo": 18,
-   "texto": "O centurião o levou ao comandante e disse: “O preso Paulo me chamou e me pediu que trouxesse este jovem ao senhor, porque ele tem uma coisa para lhe dizer”.",
+   "texto": "O centurião o levou ao comandante e disse: “O preso Paulo me chamou e me pediu que trouxesse este jovem, porque ele tem uma coisa para dizer ao senhor”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 23,
    "versiculo": 19,
-   "texto": "O comandante o tomou pela mão, levou-o para um lado e perguntou: “O que você tem para me contar?”.",
+   "texto": "O comandante o tomou pela mão, levou-o para um lado e perguntou: “O que você tem para me contar?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 23,
    "versiculo": 20,
-   "texto": "Ele disse: “Os judeus combinaram pedir ao senhor que leve Paulo amanhã ao Sinédrio, como se fossem se informar com mais exatidão sobre ele.",
+   "texto": "O jovem respondeu: “Os judeus combinaram pedir ao senhor que leve Paulo amanhã ao Sinédrio, como se fossem se informar com mais exatidão sobre ele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 23,
    "versiculo": 21,
-   "texto": "Portanto, não se deixe convencer por eles, pois mais de quarenta deles estão preparando uma emboscada. Eles juraram, sob maldição, não comer nem beber enquanto não o matarem. E agora estão prontos, esperando a promessa do senhor”.",
+   "texto": "Portanto, não se deixe convencer, pois mais de quarenta deles estão preparando uma emboscada. Juraram, sob maldição, não comer nem beber enquanto não o matarem, e agora estão prontos, esperando a promessa do senhor”.",
    "notas": [],
    "referencias": []
   },
@@ -6139,7 +6139,7 @@
   {
    "capitulo": 23,
    "versiculo": 24,
-   "texto": "Preparem também animais para levar Paulo, para que ele chegue em segurança ao governador Félix”.",
+   "texto": "Preparem também animais para Paulo montar, de modo que ele chegue em segurança ao governador Félix”.",
    "notas": [],
    "referencias": []
   },
@@ -6174,14 +6174,14 @@
   {
    "capitulo": 23,
    "versiculo": 29,
-   "texto": "Descobri que ele era acusado por causa de questões da lei deles, mas não havia nenhuma acusação que merecesse morte ou prisão.",
+   "texto": "Descobri que o acusavam por causa de questões da lei deles, mas que não havia contra ele nenhuma acusação que merecesse morte ou prisão.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 23,
    "versiculo": 30,
-   "texto": "Quando me informaram que haveria um plano contra esse homem, enviei-o logo ao senhor. Ordenei também aos acusadores que digam diante do senhor o que têm contra ele”.",
+   "texto": "Quando me informaram que haveria um plano contra esse homem, enviei-o logo ao senhor e ordenei também aos acusadores que digam diante do senhor o que têm contra ele”.",
    "notas": [],
    "referencias": []
   },
@@ -6209,7 +6209,7 @@
   {
    "capitulo": 23,
    "versiculo": 34,
-   "texto": "O governador leu a carta e perguntou de que província ele era. Quando soube que era da Cilícia,",
+   "texto": "O governador leu a carta e perguntou de que província Paulo era. Ao saber que era da Cilícia,",
    "notas": [],
    "referencias": []
   },
@@ -6253,7 +6253,7 @@
   {
    "capitulo": 24,
    "versiculo": 5,
-   "texto": "Pois descobrimos que este homem é uma peste. Ele provoca conflitos entre todos os judeus do mundo inteiro e é líder da seita dos nazarenos.",
+   "texto": "Descobrimos que este homem é uma peste. Provoca conflitos entre todos os judeus do mundo inteiro e é líder da seita dos nazarenos.",
    "notas": [],
    "referencias": []
   },
@@ -6311,14 +6311,14 @@
   {
    "capitulo": 24,
    "versiculo": 14,
-   "texto": "Mas isto eu confesso ao senhor: sirvo ao Deus dos nossos antepassados conforme o Caminho, que eles chamam de seita. Creio em tudo o que está de acordo com a lei e no que está escrito nos Profetas",
+   "texto": "Mas confesso ao senhor que sirvo ao Deus dos nossos antepassados conforme o Caminho, que eles chamam de seita. Creio em tudo o que está de acordo com a lei e no que está escrito nos Profetas",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 24,
    "versiculo": 15,
-   "texto": "e tenho em Deus a mesma esperança que eles também têm: que haverá ressurreição dos justos e dos injustos.",
+   "texto": "e tenho em Deus a mesma esperança que eles também têm, a de que haverá ressurreição dos justos e dos injustos.",
    "notas": [],
    "referencias": []
   },
@@ -6367,7 +6367,7 @@
   {
    "capitulo": 24,
    "versiculo": 22,
-   "texto": "Félix, que conhecia bem o que se refere ao Caminho, adiou o caso, dizendo: “Quando o comandante Lísias vier, decidirei o caso de vocês”.",
+   "texto": "Félix, que conhecia bem o que se refere ao Caminho, adiou o caso, dizendo: “Quando o comandante Lísias vier, decidirei a questão de vocês”.",
    "notas": [],
    "referencias": []
   },
@@ -6395,7 +6395,7 @@
   {
    "capitulo": 24,
    "versiculo": 26,
-   "texto": "Ao mesmo tempo, esperava que lhe fosse dado dinheiro por Paulo. Por isso mandava chamá-lo muitas vezes e conversava com ele.",
+   "texto": "Ao mesmo tempo, esperava que Paulo lhe desse dinheiro, e por isso mandava chamá-lo muitas vezes e conversava com ele.",
    "notas": [],
    "referencias": []
   },
@@ -6416,28 +6416,28 @@
   {
    "capitulo": 25,
    "versiculo": 2,
-   "texto": "Os chefes dos sacerdotes e os principais dos judeus lhe apresentaram a acusação contra Paulo. Pediam a Festo",
+   "texto": "Os chefes dos sacerdotes e os principais dos judeus lhe apresentaram a acusação contra Paulo e pediam a Festo",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 25,
    "versiculo": 3,
-   "texto": "o favor de mandar trazer Paulo a Jerusalém, pois preparavam uma emboscada para matá-lo no caminho.",
+   "texto": "o favor de mandar trazê-lo a Jerusalém, pois preparavam uma emboscada para matá-lo no caminho.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 25,
    "versiculo": 4,
-   "texto": "Mas Festo respondeu que Paulo estava preso em Cesareia e que ele mesmo ia partir para lá em breve.",
+   "texto": "Mas Festo respondeu que Paulo estava preso em Cesareia, para onde ele mesmo ia partir em breve.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 25,
    "versiculo": 5,
-   "texto": "E disse: “Os que têm autoridade entre vocês desçam, então, comigo e, se há alguma coisa errada nesse homem, façam a acusação”.",
+   "texto": "“Desçam, então, comigo os que têm autoridade entre vocês”, disse ele, “e, se há alguma coisa errada nesse homem, façam a acusação”.",
    "notas": [],
    "referencias": []
   },
@@ -6465,21 +6465,21 @@
   {
    "capitulo": 25,
    "versiculo": 9,
-   "texto": "Mas Festo, querendo agradar aos judeus, perguntou a Paulo: “Você quer subir a Jerusalém e ser julgado ali, diante de mim, sobre essas coisas?”.",
+   "texto": "Mas Festo, querendo agradar aos judeus, perguntou a Paulo: “Você quer subir a Jerusalém e ser julgado ali, diante de mim, sobre essas coisas?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 25,
    "versiculo": 10,
-   "texto": "Paulo disse: “Estou diante do tribunal de César, onde devo ser julgado. Não cometi nenhuma injustiça contra os judeus, como o senhor sabe muito bem.",
+   "texto": "Paulo respondeu: “Estou diante do tribunal de César, onde devo ser julgado. Não cometi nenhuma injustiça contra os judeus, como o senhor sabe muito bem.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 25,
    "versiculo": 11,
-   "texto": "Se, então, cometi alguma injustiça ou fiz alguma coisa que mereça a morte, não me recuso a morrer. Mas, se não é verdade aquilo de que eles me acusam, ninguém pode me entregar a eles como um favor. Apelo para César!”.",
+   "texto": "Se, então, sou culpado e fiz alguma coisa que mereça a morte, não me recuso a morrer. Mas, se não é verdade aquilo de que me acusam, ninguém pode me entregar a eles como um favor. Apelo para César!”",
    "notas": [
     "Todo cidadão romano tinha o direito de pedir que o imperador julgasse o seu caso."
    ],
@@ -6519,14 +6519,14 @@
   {
    "capitulo": 25,
    "versiculo": 16,
-   "texto": "Eu lhes respondi que não é costume dos romanos entregar ninguém como um favor, antes que o acusado esteja frente a frente com os acusadores e tenha oportunidade de se defender da acusação.",
+   "texto": "Eu lhes respondi que não é costume dos romanos entregar ninguém como um favor, antes que o acusado esteja frente a frente com quem o acusa e tenha oportunidade de se defender.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 25,
    "versiculo": 17,
-   "texto": "Quando eles vieram comigo para cá, não demorei: no dia seguinte, sentei-me no tribunal e mandei trazer o homem.",
+   "texto": "Quando eles vieram comigo para cá, não demorei. Já no dia seguinte, sentei-me no tribunal e mandei trazer o homem.",
    "notas": [],
    "referencias": []
   },
@@ -6547,14 +6547,14 @@
   {
    "capitulo": 25,
    "versiculo": 20,
-   "texto": "Eu não sabia como investigar essas coisas. Por isso perguntei se ele queria ir a Jerusalém e ser julgado ali sobre elas.",
+   "texto": "Como eu não sabia de que modo investigar essas coisas, perguntei se ele queria ir a Jerusalém e ser julgado ali sobre elas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 25,
    "versiculo": 21,
-   "texto": "Mas Paulo apelou, pedindo para ficar preso até a decisão do imperador. Então mandei que o mantivessem preso até que eu o envie a César”.",
+   "texto": "Mas Paulo apelou, pedindo para ficar preso até a decisão do imperador. Então mandei que o guardassem até que eu o envie a César”.",
    "notas": [
     "Gr.: do Sebastós, título do imperador, em latim Augusto. Também no versículo 25."
    ],
@@ -6563,14 +6563,14 @@
   {
    "capitulo": 25,
    "versiculo": 22,
-   "texto": "Agripa disse a Festo: “Eu também gostaria de ouvir esse homem”. Ele disse: “Amanhã o senhor o ouvirá”.",
+   "texto": "“Eu também gostaria de ouvir esse homem”, disse Agripa a Festo. “Amanhã o senhor o ouvirá”, respondeu ele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 25,
    "versiculo": 23,
-   "texto": "No dia seguinte, Agripa e Berenice vieram com muita pompa e entraram na sala de audiências com os comandantes e os homens mais importantes da cidade. Festo deu a ordem, e Paulo foi trazido.",
+   "texto": "No dia seguinte, Agripa e Berenice vieram com muita pompa e entraram na sala de audiências com os comandantes e os homens mais importantes da cidade. Por ordem de Festo, Paulo foi trazido.",
    "notas": [],
    "referencias": []
   },
@@ -6642,21 +6642,21 @@
   {
    "capitulo": 26,
    "versiculo": 6,
-   "texto": "E agora estou sendo julgado por causa da esperança na promessa feita por Deus aos nossos antepassados.",
+   "texto": "E agora estou sendo julgado por causa da esperança na promessa que Deus fez aos nossos antepassados,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 26,
    "versiculo": 7,
-   "texto": "As nossas doze tribos esperam alcançar essa promessa, prestando culto a Deus com fervor, noite e dia. É por causa dessa esperança, ó rei, que sou acusado pelos judeus.",
+   "texto": "a mesma que as nossas doze tribos esperam alcançar, prestando culto a Deus com fervor, noite e dia. É por causa dessa esperança, ó rei, que sou acusado pelos judeus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 26,
    "versiculo": 8,
-   "texto": "Por que vocês julgam impossível de crer que Deus ressuscite os mortos?",
+   "texto": "Por que vocês julgam impossível crer que Deus ressuscite os mortos?",
    "notas": [],
    "referencias": []
   },
@@ -6691,7 +6691,7 @@
   {
    "capitulo": 26,
    "versiculo": 13,
-   "texto": "Ao meio-dia, ó rei, vi no caminho uma luz vinda do céu, mais forte que o brilho do sol, que brilhou em volta de mim e dos que viajavam comigo.",
+   "texto": "Ao meio-dia, ó rei, vi no caminho uma luz vinda do céu, mais intensa que o esplendor do sol, que brilhou em volta de mim e dos que viajavam comigo.",
    "notas": [],
    "referencias": []
   },
@@ -6707,14 +6707,14 @@
   {
    "capitulo": 26,
    "versiculo": 15,
-   "texto": "Eu perguntei: ‘Quem és tu, Senhor?’. O Senhor disse: ‘Eu sou Jesus, a quem você persegue.",
+   "texto": "‘Quem és tu, Senhor?’, perguntei. E o Senhor disse: ‘Eu sou Jesus, a quem você persegue.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 26,
    "versiculo": 16,
-   "texto": "Mas levante-se e fique em pé. Pois foi para isto que eu lhe apareci: para designar você como servidor e testemunha do que viu de mim e do que eu ainda lhe mostrarei.",
+   "texto": "Mas levante-se e fique em pé, pois eu lhe apareci para designar você como servidor e testemunha do que viu de mim e do que eu ainda lhe mostrarei.",
    "notas": [
     "Gr.: e das coisas em que ainda lhe aparecerei"
    ],
@@ -6744,7 +6744,7 @@
   {
    "capitulo": 26,
    "versiculo": 20,
-   "texto": "Pelo contrário, primeiro aos de Damasco e de Jerusalém, depois em toda a região da Judeia e aos gentios, eu anunciava que se arrependessem e se voltassem para Deus, fazendo obras dignas do arrependimento.",
+   "texto": "Pelo contrário, comecei por Damasco e Jerusalém e fui a toda a região da Judeia e aos gentios, anunciando que se arrependessem e se voltassem para Deus, fazendo obras dignas do arrependimento.",
    "notas": [],
    "referencias": []
   },
@@ -6772,21 +6772,21 @@
   {
    "capitulo": 26,
    "versiculo": 24,
-   "texto": "Enquanto ele se defendia assim, Festo disse bem alto: “Você está louco, Paulo! Tanto estudo está fazendo você enlouquecer!”.",
+   "texto": "Enquanto ele se defendia assim, Festo disse bem alto: “Você está louco, Paulo! Tanto estudo o está levando à loucura!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 26,
    "versiculo": 25,
-   "texto": "Mas Paulo disse: “Não estou louco, excelentíssimo Festo. Pelo contrário, digo palavras verdadeiras e sensatas.",
+   "texto": "“Não estou louco, excelentíssimo Festo”, disse Paulo. “Pelo contrário, digo palavras verdadeiras e sensatas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 26,
    "versiculo": 26,
-   "texto": "Pois o rei sabe dessas coisas, e por isso falo a ele com coragem. Estou certo de que nada disso lhe é desconhecido, pois isso não foi feito num canto.",
+   "texto": "O rei sabe dessas coisas, e por isso falo a ele com coragem. Estou certo de que nada disso lhe é desconhecido, pois não foi num canto que isso se fez.",
    "notas": [],
    "referencias": []
   },
@@ -6800,7 +6800,7 @@
   {
    "capitulo": 26,
    "versiculo": 28,
-   "texto": "Agripa disse a Paulo: “Em pouco tempo você me convence a me tornar cristão!”.",
+   "texto": "Agripa disse a Paulo: “Em pouco tempo você me convence a me tornar cristão!”",
    "notas": [
     "Ou: Com poucas palavras você quer fazer de mim um cristão!"
    ],
@@ -6809,7 +6809,7 @@
   {
    "capitulo": 26,
    "versiculo": 29,
-   "texto": "Paulo disse: “Em pouco ou em muito tempo, eu pediria a Deus que não só o senhor, mas também todos os que hoje me ouvem se tornassem como eu sou, menos estas correntes”.",
+   "texto": "Paulo respondeu: “Em pouco ou em muito tempo, eu pediria a Deus que não só o senhor, mas também todos os que hoje me ouvem se tornassem como eu sou, menos estas correntes”.",
    "notas": [],
    "referencias": []
   },
@@ -6823,7 +6823,7 @@
   {
    "capitulo": 26,
    "versiculo": 31,
-   "texto": "Eles saíram e diziam uns aos outros: “Este homem não faz nada que mereça morte ou prisão”.",
+   "texto": "Ao se retirarem, diziam uns aos outros: “Este homem não faz nada que mereça morte ou prisão”.",
    "notas": [],
    "referencias": []
   },
@@ -6853,7 +6853,7 @@
   {
    "capitulo": 27,
    "versiculo": 3,
-   "texto": "No dia seguinte, chegamos a Sidom. Júlio tratou Paulo com bondade e permitiu que ele fosse ver os seus amigos e recebesse os cuidados deles.",
+   "texto": "No dia seguinte, chegamos a Sidom. Júlio tratou Paulo com bondade e permitiu que ele fosse ver os amigos e recebesse os cuidados deles.",
    "notas": [],
    "referencias": []
   },
@@ -6918,7 +6918,7 @@
   {
    "capitulo": 27,
    "versiculo": 12,
-   "texto": "Como o porto não era bom para passar o inverno, a maioria decidiu partir dali e tentar chegar a Fênix, para passar o inverno. É um porto de Creta aberto para o sudoeste e para o noroeste.",
+   "texto": "Como o porto não servia para o inverno, a maioria decidiu partir dali e tentar chegar a Fênix, um porto de Creta aberto para o sudoeste e para o noroeste, e lá passar o inverno.",
    "notas": [
     "Ou: para o nordeste e para o sudeste"
    ],
@@ -6927,14 +6927,14 @@
   {
    "capitulo": 27,
    "versiculo": 13,
-   "texto": "Começou a soprar um vento sul fraco, e eles pensaram que já tinham conseguido o que queriam. Levantaram âncora e seguiam bem perto da costa de Creta.",
+   "texto": "Quando começou a soprar um vento sul fraco, eles pensaram que já tinham conseguido o que queriam. Levantaram âncora e seguiam bem perto da costa de Creta.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 27,
    "versiculo": 14,
-   "texto": "Mas, pouco depois, caiu da ilha um vento violento, chamado Nordeste.",
+   "texto": "Mas, pouco depois, desceu da ilha um vento violento, chamado Nordeste.",
    "notas": [
     "Gr.: Euroaquilão"
    ],
@@ -6943,7 +6943,7 @@
   {
    "capitulo": 27,
    "versiculo": 15,
-   "texto": "O navio foi arrastado e não conseguia enfrentar o vento. Então cedemos e nos deixamos levar.",
+   "texto": "O navio foi arrastado e, como não conseguia enfrentar o vento, cedemos e nos deixamos levar.",
    "notas": [],
    "referencias": []
   },
@@ -6967,7 +6967,7 @@
   {
    "capitulo": 27,
    "versiculo": 18,
-   "texto": "Como éramos violentamente jogados pela tempestade, no dia seguinte começaram a jogar a carga no mar",
+   "texto": "Como a tempestade nos sacudia com violência, no dia seguinte começaram a jogar a carga no mar",
    "notas": [],
    "referencias": []
   },
@@ -6995,7 +6995,7 @@
   {
    "capitulo": 27,
    "versiculo": 22,
-   "texto": "Mas agora eu os aconselho a ter ânimo, pois nenhum de vocês perderá a vida; só o navio se perderá.",
+   "texto": "Mas agora eu os aconselho a ter ânimo, pois nenhum de vocês perderá a vida. Só o navio se perderá.",
    "notas": [],
    "referencias": []
   },
@@ -7016,7 +7016,7 @@
   {
    "capitulo": 27,
    "versiculo": 25,
-   "texto": "Por isso, homens, tenham ânimo! Pois eu creio em Deus que será assim como me foi dito.",
+   "texto": "Por isso, homens, tenham ânimo! Pois creio em Deus que tudo será assim como me foi dito.",
    "notas": [],
    "referencias": []
   },
@@ -7046,7 +7046,7 @@
   {
    "capitulo": 27,
    "versiculo": 29,
-   "texto": "Com medo de que batêssemos em lugares rochosos, lançaram da popa quatro âncoras e oravam para que amanhecesse.",
+   "texto": "Com medo de que batêssemos nas rochas, lançaram da popa quatro âncoras e oravam para que amanhecesse.",
    "notas": [],
    "referencias": []
   },
@@ -7081,7 +7081,7 @@
   {
    "capitulo": 27,
    "versiculo": 34,
-   "texto": "Por isso eu lhes peço que comam, porque disso depende a salvação de vocês. Pois nenhum de vocês perderá nem um fio de cabelo da cabeça”.",
+   "texto": "Por isso eu lhes peço que comam, porque disso depende a salvação de vocês. Nenhum de vocês perderá nem um fio de cabelo da cabeça”.",
    "notas": [],
    "referencias": []
   },
@@ -7140,14 +7140,14 @@
   {
    "capitulo": 27,
    "versiculo": 42,
-   "texto": "O plano dos soldados era matar os presos, para que nenhum deles nadasse e fugisse.",
+   "texto": "O plano dos soldados era matar os presos, para que nenhum deles fugisse a nado.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 27,
    "versiculo": 43,
-   "texto": "Mas o centurião queria salvar Paulo e os impediu de fazer isso. Mandou que os que sabiam nadar fossem os primeiros a se lançar ao mar e chegar à terra,",
+   "texto": "Mas o centurião, querendo salvar Paulo, os impediu de fazer isso. Mandou que os que sabiam nadar fossem os primeiros a se lançar ao mar e chegar à terra,",
    "notas": [],
    "referencias": []
   },
@@ -7168,7 +7168,7 @@
   {
    "capitulo": 28,
    "versiculo": 2,
-   "texto": "Os moradores da ilha nos trataram com uma bondade fora do comum. Pois acenderam uma fogueira e acolheram todos nós, por causa da chuva que caía e do frio.",
+   "texto": "Os moradores da ilha nos trataram com uma bondade fora do comum. Acenderam uma fogueira e acolheram todos nós, por causa da chuva que caía e do frio.",
    "notas": [
     "Gr.: os bárbaros, isto é, gente que não falava grego. Também no versículo 4."
    ],
@@ -7184,7 +7184,7 @@
   {
    "capitulo": 28,
    "versiculo": 4,
-   "texto": "Quando os moradores viram o animal pendurado na mão dele, diziam uns aos outros: “Com certeza esse homem é um assassino. Ele se salvou do mar, mas a Justiça não o deixou viver”.",
+   "texto": "Quando os moradores viram o animal pendurado na mão de Paulo, diziam uns aos outros: “Com certeza esse homem é um assassino. Ele se salvou do mar, mas a Justiça não o deixou viver”.",
    "notas": [
     "Para os gregos, uma deusa."
    ],
@@ -7193,14 +7193,14 @@
   {
    "capitulo": 28,
    "versiculo": 5,
-   "texto": "Paulo, então, sacudiu o animal no fogo e não sofreu nenhum mal.",
+   "texto": "Mas ele sacudiu o animal no fogo e não sofreu nenhum mal.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 28,
    "versiculo": 6,
-   "texto": "Eles esperavam que ele começasse a inchar ou caísse morto de repente. Mas esperaram muito tempo e, quando viram que nada de estranho acontecia com ele, mudaram de ideia e diziam que ele era um deus.",
+   "texto": "Eles esperavam que Paulo começasse a inchar ou caísse morto de repente. Mas, depois de muito tempo de espera, vendo que nada de estranho lhe acontecia, mudaram de ideia e diziam que ele era um deus.",
    "notas": [],
    "referencias": []
   },
@@ -7214,7 +7214,7 @@
   {
    "capitulo": 28,
    "versiculo": 8,
-   "texto": "O pai de Públio estava de cama, com febre e disenteria. Paulo entrou para vê-lo, orou, impôs as mãos sobre ele e o curou.",
+   "texto": "O pai de Públio estava de cama, com febre e disenteria. Paulo entrou para vê-lo, orou, impôs-lhe as mãos e o curou.",
    "notas": [],
    "referencias": []
   },
@@ -7228,7 +7228,7 @@
   {
    "capitulo": 28,
    "versiculo": 10,
-   "texto": "Eles nos deram muitas honras e, quando íamos partir, puseram a bordo aquilo de que precisávamos.",
+   "texto": "Prestaram-nos muitas honras e, quando íamos partir, puseram a bordo aquilo de que precisávamos.",
    "notas": [
     "Ou: presentes"
    ],
@@ -7253,7 +7253,7 @@
   {
    "capitulo": 28,
    "versiculo": 13,
-   "texto": "Dali levantamos âncora e chegamos a Régio. Um dia depois, soprou um vento sul e, no dia seguinte, chegamos a Putéoli.",
+   "texto": "Dali levantamos âncora e chegamos a Régio. Um dia depois, soprou um vento sul e, no dia seguinte, estávamos em Putéoli.",
    "notas": [
     "Alguns manuscritos: seguimos pela costa"
    ],
@@ -7299,14 +7299,14 @@
   {
    "capitulo": 28,
    "versiculo": 19,
-   "texto": "Mas, como os judeus se opunham, fui obrigado a apelar para César, embora não tenha nenhuma acusação contra a minha nação.",
+   "texto": "Mas os judeus se opuseram, e fui obrigado a apelar para César, não que eu tenha alguma acusação contra a minha nação.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 28,
    "versiculo": 20,
-   "texto": "Foi por isso que pedi para vê-los e falar com vocês. Pois é por causa da esperança de Israel que estou preso com esta corrente”.",
+   "texto": "Foi por isso que pedi para vê-los e falar com vocês, pois é por causa da esperança de Israel que estou preso com esta corrente”.",
    "notas": [],
    "referencias": []
   },
@@ -7341,7 +7341,7 @@
   {
    "capitulo": 28,
    "versiculo": 25,
-   "texto": "Sem concordar entre si, eles iam embora, quando Paulo disse uma só palavra: “O Espírito Santo falou bem aos antepassados de vocês por meio do profeta Isaías:",
+   "texto": "Iam embora sem concordar entre si, quando Paulo disse uma só palavra: “Bem falou o Espírito Santo aos antepassados de vocês por meio do profeta Isaías:",
    "notas": [],
    "referencias": []
   },
@@ -7366,7 +7366,7 @@
   {
    "capitulo": 28,
    "versiculo": 28,
-   "texto": "Portanto, saibam que esta salvação de Deus foi enviada aos gentios. Eles, sim, ouvirão!”.",
+   "texto": "Portanto, saibam que esta salvação de Deus foi enviada aos gentios. Eles, sim, ouvirão!”",
    "notas": [
     "Alguns manuscritos acrescentam o versículo 29: Depois que ele disse isso, os judeus foram embora, discutindo muito entre si."
    ],

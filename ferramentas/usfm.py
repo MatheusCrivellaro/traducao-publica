@@ -48,7 +48,7 @@ LIVROS = {
              "sblgnt": "Matt", "aparato": "Matthew", "macula": "MAT", "numero": 40},
     "lucas": {"usfm": RAIZ / "usfm/43-LUK.usfm", "nome": "Lucas", "versao": "0.1",
              "sblgnt": "Luke", "aparato": "Luke", "macula": "LUK", "numero": 42},
-    "atos": {"usfm": RAIZ / "usfm/45-ACT.usfm", "nome": "Atos", "versao": "0.1",
+    "atos": {"usfm": RAIZ / "usfm/45-ACT.usfm", "nome": "Atos", "versao": "0.2",
              "sblgnt": "Acts", "aparato": "Acts", "macula": "ACT", "numero": 44},
     "hebreus": {"usfm": RAIZ / "usfm/59-HEB.usfm", "nome": "Hebreus", "versao": "0.2",
              "sblgnt": "Heb", "aparato": "Hebrews", "macula": "HEB", "numero": 58},
