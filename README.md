@@ -10,7 +10,7 @@ O nome diz o principal: o texto é público. É de todos e não tem dono.
 
 ### Antigo Testamento
 
-Em andamento: 7 de 39 livros.
+Em andamento: 8 de 39 livros.
 
 | Livro | Versão | Capítulos | Decisões |
 |---|---|---|---|
@@ -18,6 +18,7 @@ Em andamento: 7 de 39 livros.
 | **Levítico** | 0.1 | [1](texto/levitico/01.md) · [2](texto/levitico/02.md) · [3](texto/levitico/03.md) · [4](texto/levitico/04.md) · [5](texto/levitico/05.md) · [6](texto/levitico/06.md) · [7](texto/levitico/07.md) · [8](texto/levitico/08.md) · [9](texto/levitico/09.md) · [10](texto/levitico/10.md) · [11](texto/levitico/11.md) · [12](texto/levitico/12.md) · [13](texto/levitico/13.md) · [14](texto/levitico/14.md) · [15](texto/levitico/15.md) · [16](texto/levitico/16.md) · [17](texto/levitico/17.md) · [18](texto/levitico/18.md) · [19](texto/levitico/19.md) · [20](texto/levitico/20.md) · [21](texto/levitico/21.md) · [22](texto/levitico/22.md) · [23](texto/levitico/23.md) · [24](texto/levitico/24.md) · [25](texto/levitico/25.md) · [26](texto/levitico/26.md) · [27](texto/levitico/27.md) | [decisões](docs/levitico/decisoes.md) |
 | **Juízes** | 0.1 | [1](texto/juizes/01.md) · [2](texto/juizes/02.md) · [3](texto/juizes/03.md) · [4](texto/juizes/04.md) · [5](texto/juizes/05.md) · [6](texto/juizes/06.md) · [7](texto/juizes/07.md) · [8](texto/juizes/08.md) · [9](texto/juizes/09.md) · [10](texto/juizes/10.md) · [11](texto/juizes/11.md) · [12](texto/juizes/12.md) · [13](texto/juizes/13.md) · [14](texto/juizes/14.md) · [15](texto/juizes/15.md) · [16](texto/juizes/16.md) · [17](texto/juizes/17.md) · [18](texto/juizes/18.md) · [19](texto/juizes/19.md) · [20](texto/juizes/20.md) · [21](texto/juizes/21.md) | [decisões](docs/juizes/decisoes.md) |
 | **Rute** | 0.1 | [1](texto/rute/01.md) · [2](texto/rute/02.md) · [3](texto/rute/03.md) · [4](texto/rute/04.md) | [decisões](docs/rute/decisoes.md) |
+| **Eclesiastes** | 0.3 | [1](texto/eclesiastes/01.md) · [2](texto/eclesiastes/02.md) · [3](texto/eclesiastes/03.md) · [4](texto/eclesiastes/04.md) · [5](texto/eclesiastes/05.md) · [6](texto/eclesiastes/06.md) · [7](texto/eclesiastes/07.md) · [8](texto/eclesiastes/08.md) · [9](texto/eclesiastes/09.md) · [10](texto/eclesiastes/10.md) · [11](texto/eclesiastes/11.md) · [12](texto/eclesiastes/12.md) | [decisões](docs/eclesiastes/decisoes.md) |
 | **Lamentações** | 0.1 | [1](texto/lamentacoes/01.md) · [2](texto/lamentacoes/02.md) · [3](texto/lamentacoes/03.md) · [4](texto/lamentacoes/04.md) · [5](texto/lamentacoes/05.md) | [decisões](docs/lamentacoes/decisoes.md) |
 | **Daniel** | 0.1 | [1](texto/daniel/01.md) · [2](texto/daniel/02.md) · [3](texto/daniel/03.md) · [4](texto/daniel/04.md) · [5](texto/daniel/05.md) · [6](texto/daniel/06.md) · [7](texto/daniel/07.md) · [8](texto/daniel/08.md) · [9](texto/daniel/09.md) · [10](texto/daniel/10.md) · [11](texto/daniel/11.md) · [12](texto/daniel/12.md) | [decisões](docs/daniel/decisoes.md) |
 | **Jonas** | 0.3 | [1](texto/jonas/01.md) · [2](texto/jonas/02.md) · [3](texto/jonas/03.md) · [4](texto/jonas/04.md) | [decisões](docs/jonas/decisoes.md) |

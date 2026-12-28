@@ -86,7 +86,7 @@ ester 17-EST Ester Esth -
 jo 18-JOB Jó Job -
 salmos 19-PSA Salmos Ps -
 proverbios 20-PRO Provérbios Prov -
-eclesiastes 21-ECC Eclesiastes Eccl -
+eclesiastes 21-ECC Eclesiastes Eccl 0.3
 cantico 22-SNG Cântico_dos_Cânticos Song -
 isaias 23-ISA Isaías Isa -
 jeremias 24-JER Jeremias Jer -
