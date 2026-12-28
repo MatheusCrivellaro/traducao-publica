@@ -294,7 +294,7 @@ As técnicas são as da seção 3. Ao começar um livro, confirme e complete a f
 **Mateus**
 - *Como o autor escreve:* Repete fórmulas: "para que se cumprisse", "vocês ouviram… eu, porém, digo". "Então" (τότε) aparece 90 vezes e "céu", 82.
 - *Técnica de tradução:* Traduzir igual cada fórmula repetida. Presente histórico no passado. Conferir os paralelos com Marcos e Lucas.
-- *Passagens difíceis:* 1:1 ("livro da origem"); 5:3; 5:22 (*raca*, geena); 6:13; 16:18 (Pedro e pedra); 27:16.
+- *Passagens difíceis:* Já traduzido. Ver [decisões](mateus/decisoes.md).
 
 **Marcos**
 - *Como o autor escreve:* Liga quase tudo com "e" (97 vezes por mil palavras), usa muito o presente histórico e "logo" (εὐθύς, 42 vezes).
@@ -436,11 +436,11 @@ As técnicas são as da seção 3. Ao começar um livro, confirme e complete a f
 
 ## 8. Ordem sugerida
 
-As treze cartas de Paulo, o Evangelho e as três cartas de João e o Evangelho de Marcos estão traduzidos. O que falta, começando pelo que está mais perto do que já sabemos:
+As treze cartas de Paulo, os Evangelhos de Mateus, Marcos e João e as três cartas de João estão traduzidos. O que falta, começando pelo que está mais perto do que já sabemos:
 
 | Etapa | Livros | Por quê |
 |---|---|---|
-| 1. Narrativa | Mateus, Lucas, Atos | Comparar sempre com Marcos: boa parte dele reaparece nos outros dois |
+| 1. Narrativa | Lucas, Atos | Comparar Lucas sempre com Marcos e Mateus |
 | 2. Gerais | Tiago, 1 Pedro, Judas, 2 Pedro, Hebreus | Vocabulário mais raro |
 | 3. Final | Apocalipse | Retoma imagens de quase todos os outros |
 

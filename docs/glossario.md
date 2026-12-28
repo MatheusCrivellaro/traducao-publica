@@ -148,7 +148,7 @@ Até aqui cobre os termos desses livros. As propostas para os próximos estão n
 | ἀρχιερεύς | sumo sacerdote | "chefes dos sacerdotes", no plural | |
 | γραμματεύς | escriba | | |
 | ὑπηρέτης | guarda | | |
-| ἱερόν, ναός | templo | | Nota em Jo 2:19 |
+| ἱερόν, ναός | templo | santuário, para ναός em contraste com o resto do templo (Mt 23:35) | Nota em Jo 2:19 |
 | ἀποσυνάγωγος | expulso da sinagoga | | |
 | παροιμία | comparação | | |
 | λῃστής | assaltante | | "Ladrão" fica para κλέπτης |
@@ -180,6 +180,13 @@ Até aqui cobre os termos desses livros. As propostas para os próximos estão n
 | γρηγορέω | vigiar | | |
 | δόλος | astúcia | engano (Mc 7:22) | |
 | καταπέτασμα | cortina | | Do templo |
+| βασιλεία τῶν οὐρανῶν | Reino dos céus | | Só em Mateus |
+| μακάριος | feliz | | Nota em Mt 5:3 |
+| νομικός; νομοδιδάσκαλος | especialista na lei; mestre da lei | | Nota de "escriba": especialista na lei de Moisés |
+| τάφος; μνημεῖον | sepulcro; túmulo | | |
+| σύνδουλος | companheiro | | Mt 18:28-33; 24:49 |
+| συντέλεια τοῦ αἰῶνος | fim dos tempos | | Mt 13:39; 24:3; 28:20 |
+| ζιζάνια | joio | | Nota em Mt 13:25 |
 
 ## Expressões
 
