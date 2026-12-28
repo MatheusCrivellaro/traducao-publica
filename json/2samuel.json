@@ -1,6 +1,6 @@
 {
  "traducao": "Tradução Pública",
- "versao": "0.2",
+ "versao": "0.3",
  "licenca": "CC0 1.0",
  "idioma": "pt-BR",
  "livro": "2 Samuel",
@@ -16,56 +16,56 @@
   {
    "capitulo": 1,
    "versiculo": 2,
-   "texto": "No terceiro dia, chegou um homem do acampamento de Saul, com as roupas rasgadas e terra na cabeça. Quando chegou a Davi, caiu com o rosto em terra e se prostrou.",
+   "texto": "No terceiro dia, chegou um homem do acampamento de Saul, com as roupas rasgadas e terra na cabeça. Diante de Davi, prostrou-se com o rosto em terra.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 3,
-   "texto": "Davi lhe perguntou: “De onde você vem?”. Ele respondeu: “Escapei do acampamento de Israel”.",
+   "texto": "Davi lhe perguntou: “De onde você vem?” Ele respondeu: “Escapei do acampamento de Israel”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 4,
-   "texto": "Davi lhe disse: “O que aconteceu? Conte-me, por favor”. Ele respondeu: “O povo fugiu da batalha. Muitos do povo caíram e morreram, e também Saul e Jônatas, seu filho, estão mortos”.",
+   "texto": "“O que aconteceu? Conte-me, por favor”, disse Davi. Ele respondeu: “O povo fugiu da batalha, e muitos caíram e morreram. Saul e Jônatas, seu filho, também estão mortos”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 5,
-   "texto": "Davi perguntou ao rapaz que lhe dava a notícia: “Como você sabe que Saul e Jônatas, seu filho, estão mortos?”.",
+   "texto": "Davi perguntou ao rapaz que lhe dava a notícia: “Como você sabe que Saul e Jônatas, seu filho, estão mortos?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 6,
-   "texto": "O rapaz que lhe dava a notícia respondeu: “Eu estava por acaso no monte Gilboa, e lá estava Saul, apoiado na sua lança, enquanto os carros de guerra e os cavaleiros o perseguiam de perto.",
+   "texto": "O rapaz respondeu: “Eu estava por acaso no monte Gilboa, e lá vi Saul, apoiado na sua lança, com os carros de guerra e os cavaleiros já em cima dele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 7,
-   "texto": "Ele se virou para trás, me viu e me chamou. Eu disse: ‘Aqui estou’.",
+   "texto": "Ele se virou para trás, me viu e me chamou, e eu disse: ‘Aqui estou’.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 8,
-   "texto": "Ele me perguntou: ‘Quem é você?’ Eu lhe respondi: ‘Sou amalequita’.",
+   "texto": "‘Quem é você?’, perguntou. ‘Sou amalequita’, respondi.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 9,
-   "texto": "Então ele me disse: ‘Fique de pé junto de mim e me mate, porque a agonia tomou conta de mim, e ainda estou com vida’.",
+   "texto": "Então ele me disse: ‘Chegue aqui e me mate, porque a agonia tomou conta de mim, e ainda estou com vida’.",
    "notas": [
     "Palavra rara, de sentido incerto. Pode ser também uma tontura ou uma cãibra."
    ],
@@ -74,7 +74,7 @@
   {
    "capitulo": 1,
    "versiculo": 10,
-   "texto": "Eu fiquei de pé junto dele e o matei, porque sabia que ele não sobreviveria depois de caído. Peguei a coroa que estava na cabeça dele e o bracelete que estava no braço e os trouxe aqui ao meu senhor”.",
+   "texto": "Cheguei junto dele e o matei, porque sabia que ele não sobreviveria depois de caído. Tirei-lhe a coroa da cabeça e o bracelete do braço e os trouxe aqui ao meu senhor”.",
    "notas": [
     "O relato é diferente do de 1 Samuel 31:3-5, em que Saul se deixa cair sobre a própria espada."
    ],
@@ -83,7 +83,7 @@
   {
    "capitulo": 1,
    "versiculo": 11,
-   "texto": "Então Davi agarrou as suas roupas e as rasgou, e todos os homens que estavam com ele fizeram o mesmo.",
+   "texto": "Então Davi agarrou as próprias roupas e as rasgou, e todos os homens que estavam com ele fizeram o mesmo.",
    "notas": [],
    "referencias": []
   },
@@ -97,28 +97,28 @@
   {
    "capitulo": 1,
    "versiculo": 13,
-   "texto": "Davi perguntou ao rapaz que lhe tinha dado a notícia: “De onde você é?”. Ele respondeu: “Sou filho de um estrangeiro residente, um amalequita”.",
+   "texto": "Davi perguntou ao rapaz que lhe tinha dado a notícia: “De onde você é?” Ele respondeu: “Sou filho de um estrangeiro residente, um amalequita”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 14,
-   "texto": "Davi lhe disse: “Como você não teve medo de levantar a mão para destruir o ungido do SENHOR?”.",
+   "texto": "“Como você não teve medo de levantar a mão para destruir o ungido do SENHOR?”, perguntou Davi.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 15,
-   "texto": "Davi chamou um dos rapazes e disse: “Chegue perto e ataque-o!”. Ele o feriu, e o homem morreu.",
+   "texto": "E chamou um dos seus rapazes e ordenou: “Venha e ataque-o!” O rapaz feriu o amalequita, que morreu.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 1,
    "versiculo": 16,
-   "texto": "E Davi lhe disse: “Que o seu sangue caia sobre a sua cabeça, porque a sua própria boca testemunhou contra você, quando disse: ‘Eu matei o ungido do SENHOR’”.",
+   "texto": "Davi lhe disse: “Que o seu sangue caia sobre a sua cabeça, porque foi a sua própria boca que testemunhou contra você, quando disse: ‘Eu matei o ungido do SENHOR’”.",
    "notas": [],
    "referencias": []
   },
@@ -184,7 +184,7 @@
   {
    "capitulo": 1,
    "versiculo": 24,
-   "texto": "Filhas de Israel, chorem por Saul, que vestia vocês de escarlate e de luxo, que punha enfeites de ouro nas roupas de vocês.",
+   "texto": "Filhas de Israel, chorem por Saul, que vestia vocês de escarlate e de luxo e lhes enfeitava as roupas com ouro.",
    "notas": [],
    "referencias": []
   },
@@ -212,7 +212,7 @@
   {
    "capitulo": 2,
    "versiculo": 1,
-   "texto": "Depois disso, Davi consultou o SENHOR: “Devo subir a uma das cidades de Judá?”. O SENHOR lhe respondeu: “Suba”. Davi perguntou: “Para onde devo subir?”. Ele respondeu: “Para Hebrom”.",
+   "texto": "Depois disso, Davi consultou o SENHOR: “Devo subir a uma das cidades de Judá?” O SENHOR lhe respondeu: “Suba”. Davi perguntou: “Para onde devo subir?” E ele respondeu: “Para Hebrom”.",
    "notas": [],
    "referencias": []
   },
@@ -226,7 +226,7 @@
   {
    "capitulo": 2,
    "versiculo": 3,
-   "texto": "Davi levou também os homens que estavam com ele, cada um com a sua família, e eles ficaram morando nas cidades de Hebrom.",
+   "texto": "Levou também os homens que estavam com ele, cada um com a sua família, e eles ficaram morando nas cidades de Hebrom.",
    "notas": [],
    "referencias": []
   },
@@ -240,21 +240,21 @@
   {
    "capitulo": 2,
    "versiculo": 5,
-   "texto": "Davi enviou mensageiros aos homens de Jabes-Gileade para lhes dizer: “Benditos sejam vocês pelo SENHOR, porque mostraram esta lealdade a Saul, seu senhor, e o enterraram!",
+   "texto": "E ele lhes mandou mensageiros para dizer: “Benditos sejam vocês pelo SENHOR, porque mostraram esta lealdade a Saul, seu senhor, e o enterraram!",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 6,
-   "texto": "Agora, que o SENHOR trate vocês com amor leal e fidelidade. Também eu farei a vocês este mesmo bem, porque fizeram isso.",
+   "texto": "Agora, que o SENHOR trate vocês com amor leal e fidelidade. Eu também lhes farei este mesmo bem, porque vocês agiram assim.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 7,
-   "texto": "Agora, que as mãos de vocês sejam fortes, e sejam homens de valor. Porque Saul, o senhor de vocês, morreu, e a mim a casa de Judá ungiu como seu rei”.",
+   "texto": "Agora, tenham mãos fortes e sejam homens de valor, porque Saul, o senhor de vocês, morreu, e a mim a casa de Judá ungiu como seu rei”.",
    "notas": [],
    "referencias": []
   },
@@ -270,7 +270,7 @@
   {
    "capitulo": 2,
    "versiculo": 9,
-   "texto": "Ali o fez rei sobre Gileade, sobre os assuritas, sobre Jezreel, sobre Efraim, sobre Benjamim e sobre todo o Israel.",
+   "texto": "Ali o fez rei sobre Gileade, os assuritas, Jezreel, Efraim, Benjamim e todo o Israel.",
    "notas": [
     "Povo desconhecido. Algumas traduções antigas trazem os gesuritas."
    ],
@@ -279,14 +279,14 @@
   {
    "capitulo": 2,
    "versiculo": 10,
-   "texto": "Isbosete, filho de Saul, tinha quarenta anos quando começou a reinar sobre Israel e reinou dois anos. Mas a casa de Judá seguia Davi.",
+   "texto": "Isbosete, filho de Saul, tinha quarenta anos quando começou a reinar sobre Israel e reinou dois anos. A casa de Judá, porém, seguia Davi,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 11,
-   "texto": "O tempo que Davi foi rei em Hebrom, sobre a casa de Judá, foi de sete anos e seis meses.",
+   "texto": "que foi rei em Hebrom, sobre a casa de Judá, durante sete anos e seis meses.",
    "notas": [],
    "referencias": []
   },
@@ -300,14 +300,14 @@
   {
    "capitulo": 2,
    "versiculo": 13,
-   "texto": "Joabe, filho de Zeruia, e os servos de Davi também saíram, e os dois grupos se encontraram junto ao açude de Gibeão. Uns se sentaram de um lado do açude, e os outros, do outro lado.",
+   "texto": "Joabe, filho de Zeruia, e os servos de Davi também saíram, e os dois grupos se encontraram junto ao açude de Gibeão, onde se sentaram, um de cada lado da água.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 14,
-   "texto": "Abner disse a Joabe: “Que os rapazes se levantem e disputem um jogo diante de nós”. Joabe respondeu: “Que se levantem”.",
+   "texto": "Abner disse a Joabe: “Que os rapazes se levantem e disputem um jogo diante de nós”. E Joabe respondeu: “Que se levantem!”",
    "notas": [
     "O mesmo verbo é “festejar” em 6:5 e 6:21. Aqui, o jogo é uma luta de verdade."
    ],
@@ -316,14 +316,14 @@
   {
    "capitulo": 2,
    "versiculo": 15,
-   "texto": "Eles se levantaram e avançaram em número igual: doze por Benjamim e por Isbosete, filho de Saul, e doze dos servos de Davi.",
+   "texto": "Eles se levantaram e avançaram em número igual, doze por Benjamim e por Isbosete, filho de Saul, e doze dos servos de Davi.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 16,
-   "texto": "Cada um agarrou o adversário pela cabeça e lhe cravou a espada no lado, e eles caíram juntos. Aquele lugar, que fica em Gibeão, foi chamado Helcate-Hazurim.",
+   "texto": "Cada um agarrou o adversário pela cabeça e lhe cravou a espada no lado, e todos caíram juntos. Por isso aquele lugar, em Gibeão, foi chamado Helcate-Hazurim.",
    "notas": [
     "O nome pode significar “campo dos fios de espada” ou “campo das pederneiras”."
    ],
@@ -332,49 +332,49 @@
   {
    "capitulo": 2,
    "versiculo": 17,
-   "texto": "A batalha naquele dia foi muito dura, e Abner e os homens de Israel foram derrotados diante dos servos de Davi.",
+   "texto": "A batalha foi muito dura naquele dia, e os servos de Davi derrotaram Abner e os homens de Israel.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 18,
-   "texto": "Estavam ali os três filhos de Zeruia: Joabe, Abisai e Asael. Asael era veloz como uma gazela do campo",
+   "texto": "Estavam ali os três filhos de Zeruia, que eram Joabe, Abisai e Asael. Asael, veloz como uma gazela do campo,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 19,
-   "texto": "e perseguiu Abner, sem se desviar dele nem para a direita nem para a esquerda.",
+   "texto": "perseguiu Abner, e nem para a direita nem para a esquerda se desviou dele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 20,
-   "texto": "Abner olhou para trás e perguntou: “É você, Asael?”. Ele respondeu: “Sou eu”.",
+   "texto": "Abner olhou para trás e perguntou: “É você, Asael?” “Sou eu”, respondeu ele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 21,
-   "texto": "Abner lhe disse: “Desvie-se para a direita ou para a esquerda, agarre um dos rapazes e fique com as armas dele”. Mas Asael não quis deixar de persegui-lo.",
+   "texto": "Abner lhe disse: “Vá para a direita ou para a esquerda, agarre um dos rapazes e fique com as armas dele”. Mas Asael não quis largar a perseguição.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 22,
-   "texto": "Abner disse de novo a Asael: “Deixe de me perseguir! Por que eu deveria feri-lo e derrubá-lo por terra? Como poderia olhar no rosto de Joabe, seu irmão?”.",
+   "texto": "Abner insistiu: “Pare de me perseguir! Por que eu deveria feri-lo e derrubá-lo por terra? Como poderia encarar Joabe, seu irmão?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 23,
-   "texto": "Mas Asael se recusou a deixar de persegui-lo. Então Abner o feriu na barriga com a ponta de trás da lança, e a lança saiu pelas costas. Ele caiu ali e morreu no mesmo lugar. Todos os que chegavam ao lugar onde Asael tinha caído e morrido paravam.",
+   "texto": "Asael se recusou a parar, e Abner o feriu na barriga com a ponta de trás da lança, que lhe saiu pelas costas. Ele caiu ali e morreu no mesmo lugar. E todos os que chegavam aonde Asael tinha caído morto paravam.",
    "notas": [],
    "referencias": []
   },
@@ -395,14 +395,14 @@
   {
    "capitulo": 2,
    "versiculo": 26,
-   "texto": "Abner gritou a Joabe: “Será que a espada vai devorar para sempre? Você não sabe que o fim será amargo? Até quando vai esperar para dizer ao povo que deixe de perseguir os seus irmãos?”.",
+   "texto": "Abner gritou a Joabe: “Será que a espada vai devorar para sempre? Você não sabe que o fim será amargo? Até quando vai esperar para dizer ao povo que deixe de perseguir os seus irmãos?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 27,
-   "texto": "Joabe respondeu: “Tão certo como Deus vive, se você não tivesse falado, só de manhã o povo teria deixado de perseguir os seus irmãos”.",
+   "texto": "Joabe respondeu: “Tão certo como Deus vive, se você não tivesse falado, o povo só teria deixado de perseguir os irmãos pela manhã”.",
    "notas": [
     "Outros entendem: já de manhã o povo teria deixado, isto é, sem o desafio do versículo 14 não teria havido luta."
    ],
@@ -427,21 +427,21 @@
   {
    "capitulo": 2,
    "versiculo": 30,
-   "texto": "Quando deixou de perseguir Abner, Joabe reuniu todo o povo. Dos servos de Davi, faltavam dezenove homens, além de Asael.",
+   "texto": "Joabe, depois de deixar a perseguição a Abner, reuniu todo o povo. Dos servos de Davi, faltavam dezenove, além de Asael.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 31,
-   "texto": "Mas os servos de Davi tinham ferido os benjamitas e os homens de Abner: trezentos e sessenta homens morreram.",
+   "texto": "Mas os servos de Davi tinham matado trezentos e sessenta dos benjamitas e dos homens de Abner.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 2,
    "versiculo": 32,
-   "texto": "Levaram Asael e o enterraram no túmulo do pai, em Belém. Joabe e os seus homens andaram a noite toda, e o dia clareou quando estavam em Hebrom.",
+   "texto": "Levaram Asael e o enterraram em Belém, no túmulo do pai. Joabe e os seus homens andaram a noite toda, e o dia clareou quando estavam em Hebrom.",
    "notas": [],
    "referencias": []
   },
@@ -485,14 +485,14 @@
   {
    "capitulo": 3,
    "versiculo": 6,
-   "texto": "Enquanto durava a guerra entre a casa de Saul e a casa de Davi, Abner foi se fortalecendo na casa de Saul.",
+   "texto": "Enquanto durava a guerra entre as casas de Saul e de Davi, Abner foi se fortalecendo na casa de Saul.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 7,
-   "texto": "Saul tinha tido uma concubina chamada Rispa, filha de Aiá. Isbosete perguntou a Abner: “Por que você teve relações com a concubina do meu pai?”.",
+   "texto": "Saul tinha tido uma concubina chamada Rispa, filha de Aiá. Isbosete perguntou a Abner: “Por que você teve relações com a concubina do meu pai?”",
    "notas": [
     "O hebraico não traz aqui o nome, que aparece no versículo 8.",
     "Tomar a concubina de um rei podia ser visto como pretensão ao trono. Ver 16:21-22."
@@ -502,7 +502,7 @@
   {
    "capitulo": 3,
    "versiculo": 8,
-   "texto": "Abner ficou muito irado com as palavras de Isbosete e disse: “Por acaso sou uma cabeça de cão, que pertence a Judá? Até hoje mostro lealdade à casa de Saul, seu pai, aos irmãos e aos amigos dele, e não entreguei você nas mãos de Davi. E hoje você me acusa de uma culpa por causa dessa mulher!",
+   "texto": "Essas palavras de Isbosete deixaram Abner muito irado. “Por acaso sou uma cabeça de cão, que pertence a Judá?”, disse ele. “Até hoje mostro lealdade à casa de Saul, seu pai, aos irmãos dele e aos amigos, e não deixei você cair nas mãos de Davi. E hoje você me acusa de uma culpa por causa dessa mulher!",
    "notas": [],
    "referencias": []
   },
@@ -525,14 +525,14 @@
   {
    "capitulo": 3,
    "versiculo": 11,
-   "texto": "E Isbosete não conseguiu responder mais nada a Abner, porque tinha medo dele.",
+   "texto": "E Isbosete não conseguiu responder mais nada, porque tinha medo de Abner.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 12,
-   "texto": "Abner enviou mensageiros a Davi em seu nome para dizer: “De quem é a terra? Faça a sua aliança comigo, e a minha mão estará com o senhor, para trazer todo o Israel para o seu lado”.",
+   "texto": "Abner enviou mensageiros a Davi em seu nome para dizer: “De quem é a terra? Faça uma aliança comigo, e a minha mão estará com o senhor, para trazer todo o Israel ao seu lado”.",
    "notas": [
     "Ou: a Davi, onde ele estava,"
    ],
@@ -541,7 +541,7 @@
   {
    "capitulo": 3,
    "versiculo": 13,
-   "texto": "Davi respondeu: “Está bem. Farei uma aliança com você. Mas uma coisa eu lhe peço: você não verá o meu rosto se não trouxer Mical, filha de Saul, quando vier me ver”.",
+   "texto": "Davi respondeu: “Está bem, farei uma aliança com você, mas peço uma coisa: não apareça diante de mim sem trazer Mical, filha de Saul, quando vier me ver”.",
    "notas": [],
    "referencias": []
   },
@@ -566,21 +566,21 @@
   {
    "capitulo": 3,
    "versiculo": 16,
-   "texto": "O marido foi com ela, chorando atrás dela pelo caminho, até Baurim. Abner lhe disse: “Vá, volte!”. E ele voltou.",
+   "texto": "O marido a acompanhou até Baurim, chorando atrás dela pelo caminho, até que Abner lhe disse: “Vá, volte!” E ele voltou.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 17,
-   "texto": "Abner já tinha falado com os anciãos de Israel: “Há muito tempo vocês procuram ter Davi como rei sobre vocês.",
+   "texto": "Abner já tinha falado com os anciãos de Israel: “Há muito tempo vocês querem ter Davi como rei.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 18,
-   "texto": "Agora, façam isso, porque o SENHOR disse a respeito de Davi: ‘Pela mão do meu servo Davi, salvarei o meu povo Israel da mão dos filisteus e da mão de todos os seus inimigos’”.",
+   "texto": "Então façam isso agora, porque o SENHOR disse a respeito de Davi: ‘Pela mão do meu servo Davi, salvarei o meu povo Israel da mão dos filisteus e de todos os seus inimigos’”.",
    "notas": [
     "Leitura de manuscritos hebraicos e de traduções antigas. O Códice de Leningrado traz salvou."
    ],
@@ -589,35 +589,35 @@
   {
    "capitulo": 3,
    "versiculo": 19,
-   "texto": "Abner falou também aos benjamitas. E foi também a Hebrom dizer a Davi tudo o que parecia bem a Israel e a toda a casa de Benjamim.",
+   "texto": "Falou também aos benjamitas e depois foi a Hebrom dizer a Davi tudo o que parecia bem a Israel e a toda a casa de Benjamim.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 20,
-   "texto": "Abner chegou a Davi, em Hebrom, com vinte homens, e Davi deu um banquete a Abner e aos homens que estavam com ele.",
+   "texto": "Quando Abner chegou a Hebrom com vinte homens, Davi ofereceu um banquete a ele e aos que o acompanhavam.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 21,
-   "texto": "Abner disse a Davi: “Vou me levantar e ir reunir todo o Israel para o rei, meu senhor. Eles farão uma aliança com o senhor, e o senhor reinará sobre tudo o que desejar”. Davi se despediu de Abner, e ele foi em paz.",
+   "texto": "Então Abner lhe disse: “Vou agora mesmo reunir todo o Israel para o rei, meu senhor. Eles farão uma aliança com o senhor, que reinará sobre tudo o que desejar”. Davi se despediu de Abner, e ele foi em paz.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 22,
-   "texto": "Nisso, Joabe e os servos de Davi chegaram de um ataque e trouxeram muito despojo. Abner não estava mais com Davi em Hebrom, porque Davi tinha se despedido dele, e ele tinha ido em paz.",
+   "texto": "Nisso, Joabe e os servos de Davi chegaram de um ataque, trazendo muito despojo. Abner já não estava com Davi em Hebrom, porque o rei tinha se despedido dele, e ele tinha ido em paz.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 23,
-   "texto": "Quando Joabe chegou com todo o exército que estava com ele, lhe contaram: “Abner, filho de Ner, veio até o rei, o rei se despediu dele, e ele foi em paz”.",
+   "texto": "Quando Joabe chegou com todo o seu exército, contaram-lhe: “Abner, filho de Ner, veio até o rei, que se despediu dele, e ele foi em paz”.",
    "notas": [],
    "referencias": []
   },
@@ -631,35 +631,35 @@
   {
    "capitulo": 3,
    "versiculo": 25,
-   "texto": "O senhor conhece Abner, filho de Ner. Ele veio para enganá-lo, para saber as suas saídas e entradas e tudo o que o senhor faz”.",
+   "texto": "O senhor conhece Abner, filho de Ner. Ele veio para enganá-lo, para saber das suas saídas e entradas e de tudo o que o senhor faz”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 26,
-   "texto": "Joabe saiu da presença de Davi e enviou mensageiros atrás de Abner, e eles o fizeram voltar do poço de Sirá. Mas Davi não sabia disso.",
+   "texto": "Ao sair da presença de Davi, Joabe enviou atrás de Abner mensageiros que o trouxeram de volta do poço de Sirá. Mas Davi não sabia disso.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 27,
-   "texto": "Quando Abner voltou a Hebrom, Joabe o levou para o lado, no meio da porta da cidade, para falar com ele em particular. Ali o feriu na barriga, e Abner morreu, por causa do sangue de Asael, irmão de Joabe.",
+   "texto": "Abner voltou a Hebrom, e Joabe o puxou de lado, no meio da porta da cidade, para conversar com ele em particular. Ali o feriu na barriga. Assim Abner morreu por causa do sangue de Asael, irmão de Joabe.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 28,
-   "texto": "Mais tarde, Davi soube disso e disse: “Diante do SENHOR, eu e o meu reino somos para sempre inocentes do sangue de Abner, filho de Ner.",
+   "texto": "Mais tarde, quando soube disso, Davi disse: “Diante do SENHOR, eu e o meu reino somos para sempre inocentes do sangue de Abner, filho de Ner.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 29,
-   "texto": "Que esse sangue caia sobre a cabeça de Joabe e sobre toda a casa do seu pai! Que nunca falte na casa de Joabe quem tenha fluxo ou doença de pele grave, quem maneje o fuso, quem caia à espada ou quem não tenha pão”.",
+   "texto": "Que esse sangue caia sobre a cabeça de Joabe e sobre toda a casa do seu pai! Que nunca falte na casa de Joabe quem tenha fluxo ou doença de pele grave, quem maneje o fuso, caia à espada ou não tenha pão”.",
    "notas": [
     "Trabalho das mulheres (Provérbios 31:19). A praga deseja homens que não sirvam para a guerra. Outros traduzem: quem se apoie em muleta."
    ],
@@ -675,7 +675,7 @@
   {
    "capitulo": 3,
    "versiculo": 31,
-   "texto": "Davi disse a Joabe e a todo o povo que estava com ele: “Rasguem as roupas, vistam pano de saco e lamentem diante de Abner”. E o rei Davi ia atrás do leito fúnebre.",
+   "texto": "Davi disse a Joabe e a todo o povo que estava com ele: “Rasguem as roupas, vistam pano de saco e lamentem diante de Abner”. E o rei Davi foi andando atrás do leito fúnebre.",
    "notas": [
     "Pano grosseiro, usado em sinal de luto."
    ],
@@ -684,7 +684,7 @@
   {
    "capitulo": 3,
    "versiculo": 32,
-   "texto": "Enterraram Abner em Hebrom. O rei chorou alto junto ao túmulo de Abner, e todo o povo chorou.",
+   "texto": "Enterraram Abner em Hebrom. O rei chorou alto junto ao túmulo, e todo o povo chorou também.",
    "notas": [],
    "referencias": []
   },
@@ -698,28 +698,28 @@
   {
    "capitulo": 3,
    "versiculo": 34,
-   "texto": "As suas mãos não estavam amarradas, os seus pés não estavam presos em correntes. Você caiu como quem cai diante de malfeitores!” E todo o povo chorou de novo por ele.",
+   "texto": "As suas mãos não estavam amarradas, e nos seus pés não havia correntes. Você caiu como quem cai diante de malfeitores!” E todo o povo chorou de novo por ele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 35,
-   "texto": "Depois todo o povo veio insistir para que Davi comesse pão, enquanto ainda era dia. Mas Davi jurou: “Que Deus me castigue, e com todo o rigor, se eu provar pão ou qualquer outra coisa antes do pôr do sol!”.",
+   "texto": "Depois todo o povo veio insistir com Davi para que comesse, enquanto ainda era dia. Mas ele jurou: “Que Deus me castigue, e com todo o rigor, se eu provar pão ou qualquer outra coisa antes do pôr do sol!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 36,
-   "texto": "Todo o povo reparou nisso, e lhes pareceu bem. Tudo o que o rei fazia parecia bem a todo o povo.",
+   "texto": "Todo o povo reparou nisso e gostou, como gostava de tudo o que o rei fazia.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 3,
    "versiculo": 37,
-   "texto": "Naquele dia, todo o povo e todo o Israel souberam que não tinha partido do rei a morte de Abner, filho de Ner.",
+   "texto": "Naquele dia, todo o povo e todo o Israel souberam que a morte de Abner, filho de Ner, não tinha partido do rei.",
    "notas": [],
    "referencias": []
   },
@@ -733,7 +733,7 @@
   {
    "capitulo": 3,
    "versiculo": 39,
-   "texto": "Hoje eu sou fraco, embora ungido rei, e esses homens, os filhos de Zeruia, são duros demais para mim. Que o SENHOR retribua a quem faz o mal conforme a sua maldade!”.",
+   "texto": "Hoje, embora ungido rei, eu sou fraco, e esses homens, os filhos de Zeruia, são duros demais para mim. Que o SENHOR retribua a quem faz o mal conforme a sua maldade!”",
    "notas": [],
    "referencias": []
   },
@@ -747,21 +747,21 @@
   {
    "capitulo": 4,
    "versiculo": 2,
-   "texto": "O filho de Saul tinha dois homens que eram chefes de bandos. Um se chamava Baaná, e o outro, Recabe. Eram filhos de Rimom, de Beerote, dos benjamitas. Também Beerote é contada como parte de Benjamim.",
+   "texto": "Ele tinha dois chefes de bandos, um chamado Baaná e o outro, Recabe, filhos de Rimom, de Beerote, da tribo de Benjamim. É que Beerote também é contada como parte de Benjamim.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 3,
-   "texto": "Os moradores de Beerote fugiram para Gitaim e até hoje moram ali como estrangeiros.",
+   "texto": "Os seus moradores fugiram para Gitaim, onde até hoje vivem como estrangeiros.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 4,
-   "texto": "Jônatas, filho de Saul, tinha um filho aleijado dos pés. O menino tinha cinco anos quando chegou de Jezreel a notícia sobre Saul e Jônatas. A ama o pegou e fugiu, mas, na pressa da fuga, ele caiu e ficou manco. Ele se chamava Mefibosete.",
+   "texto": "Jônatas, filho de Saul, tinha um filho aleijado dos pés, chamado Mefibosete. O menino tinha cinco anos quando chegou de Jezreel a notícia sobre Saul e Jônatas. A ama o pegou e fugiu, mas, na pressa da fuga, ele caiu e ficou manco.",
    "notas": [
     "Em 1 Crônicas 8:34, Meribe-Baal. Sobre a troca de Baal por boshet, ver a nota em 2:8."
    ],
@@ -777,28 +777,28 @@
   {
    "capitulo": 4,
    "versiculo": 6,
-   "texto": "Entraram até o meio da casa, como quem vai buscar trigo, e o feriram na barriga. E Recabe e Baaná, seu irmão, escaparam.",
+   "texto": "Entraram até o meio da casa, como quem vai buscar trigo, e o feriram na barriga. E os dois irmãos escaparam.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 7,
-   "texto": "Quando entraram na casa, ele estava deitado na cama, no seu quarto. Eles o feriram, o mataram e lhe cortaram a cabeça. Depois pegaram a cabeça e andaram a noite toda pelo caminho da Arabá.",
+   "texto": "Eles tinham entrado na casa enquanto ele estava deitado na cama, no seu quarto, e ali o feriram e mataram. Cortaram-lhe a cabeça e, levando-a consigo, andaram a noite toda pelo caminho da Arabá.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 8,
-   "texto": "Levaram a cabeça de Isbosete a Davi, em Hebrom, e disseram ao rei: “Aqui está a cabeça de Isbosete, filho de Saul, seu inimigo, que procurava tirar a sua vida. Hoje o SENHOR deu ao rei, meu senhor, vingança contra Saul e a descendência dele”.",
+   "texto": "Levaram a cabeça de Isbosete a Davi, em Hebrom, e disseram ao rei: “Aqui está a cabeça de Isbosete, filho de Saul, seu inimigo, que procurava tirar a sua vida. Hoje o SENHOR deu ao rei, meu senhor, vingança contra Saul e a sua descendência”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 9,
-   "texto": "Davi respondeu a Recabe e a Baaná, seu irmão, filhos de Rimom, de Beerote: “Tão certo como vive o SENHOR, que libertou a minha vida de toda aflição,",
+   "texto": "Davi respondeu a Recabe e a seu irmão Baaná, filhos de Rimom, de Beerote: “Tão certo como vive o SENHOR, que libertou a minha vida de toda aflição,",
    "notas": [],
    "referencias": []
   },
@@ -812,14 +812,14 @@
   {
    "capitulo": 4,
    "versiculo": 11,
-   "texto": "Quanto mais agora, que homens ímpios mataram um homem justo em sua casa, na sua cama! Não vou cobrar de vocês o sangue dele e eliminar vocês da terra?”.",
+   "texto": "Quanto mais agora, que homens ímpios mataram um homem justo em casa, na sua própria cama! Acham que não vou cobrar de vocês o sangue dele e eliminá-los da terra?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 4,
    "versiculo": 12,
-   "texto": "Davi deu ordem aos rapazes, e eles os mataram, lhes cortaram as mãos e os pés e os penduraram junto ao açude de Hebrom. Mas pegaram a cabeça de Isbosete e a enterraram no túmulo de Abner, em Hebrom.",
+   "texto": "Davi deu ordem aos rapazes, e eles os mataram, cortaram-lhes as mãos e os pés e os penduraram junto ao açude de Hebrom. Já a cabeça de Isbosete eles enterraram no túmulo de Abner, também em Hebrom.",
    "notas": [],
    "referencias": []
   },
@@ -833,14 +833,14 @@
   {
    "capitulo": 5,
    "versiculo": 2,
-   "texto": "Há muito tempo, quando Saul era rei sobre nós, era o senhor que conduzia Israel na ida e na volta. E o SENHOR lhe disse: ‘Você pastoreará o meu povo Israel e será líder sobre Israel’”.",
+   "texto": "Há muito tempo, quando Saul era o nosso rei, já era o senhor que conduzia Israel na ida e na volta. E o SENHOR lhe disse: ‘Você pastoreará o meu povo Israel e será líder sobre Israel’”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 3,
-   "texto": "Todos os anciãos de Israel foram até o rei, em Hebrom. O rei Davi fez com eles uma aliança em Hebrom, diante do SENHOR, e eles ungiram Davi como rei sobre Israel.",
+   "texto": "Quando todos os anciãos de Israel foram até o rei, em Hebrom, Davi fez com eles ali uma aliança, diante do SENHOR, e eles o ungiram como rei sobre Israel.",
    "notas": [],
    "referencias": [
     "1 Crônicas 11:1-3"
@@ -856,14 +856,14 @@
   {
    "capitulo": 5,
    "versiculo": 5,
-   "texto": "Em Hebrom, reinou sobre Judá sete anos e seis meses; em Jerusalém, reinou trinta e três anos sobre todo o Israel e Judá.",
+   "texto": "Em Hebrom, reinou sobre Judá sete anos e seis meses; em Jerusalém, trinta e três anos sobre todo o Israel e Judá.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 6,
-   "texto": "O rei e os seus homens foram a Jerusalém, contra os jebuseus, que moravam naquela terra. Eles disseram a Davi: “Você não entrará aqui. Até os cegos e os mancos o expulsarão”. Queriam dizer: “Davi não entrará aqui”.",
+   "texto": "O rei e os seus homens foram a Jerusalém, contra os jebuseus, que moravam naquela terra. Estes disseram a Davi: “Você não entrará aqui. Até os cegos e os mancos o expulsarão”. Queriam dizer: “Davi não entrará aqui”.",
    "notas": [
     "Ou: Você não entrará aqui sem antes tirar os cegos e os mancos"
    ],
@@ -907,14 +907,14 @@
   {
    "capitulo": 5,
    "versiculo": 11,
-   "texto": "Hirão, rei de Tiro, enviou mensageiros a Davi, com madeira de cedro, carpinteiros e pedreiros, e eles construíram uma casa para Davi.",
+   "texto": "Hirão, rei de Tiro, enviou mensageiros a Davi, com madeira de cedro, carpinteiros e pedreiros, que lhe construíram uma casa.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 12,
-   "texto": "Então Davi soube que o SENHOR o tinha firmado como rei sobre Israel e que tinha exaltado o seu reino por causa do seu povo Israel.",
+   "texto": "Então Davi soube que o SENHOR o tinha firmado como rei sobre Israel e exaltado o seu reino por causa de Israel, o seu povo.",
    "notas": [],
    "referencias": []
   },
@@ -951,7 +951,7 @@
   {
    "capitulo": 5,
    "versiculo": 17,
-   "texto": "Quando os filisteus souberam que Davi tinha sido ungido rei sobre Israel, todos eles subiram para procurar Davi. Davi soube disso e desceu à fortaleza.",
+   "texto": "Quando os filisteus souberam que Davi tinha sido ungido rei sobre Israel, subiram todos à procura dele. Davi soube disso e desceu à fortaleza.",
    "notas": [],
    "referencias": []
   },
@@ -965,14 +965,14 @@
   {
    "capitulo": 5,
    "versiculo": 19,
-   "texto": "Davi consultou o SENHOR: “Devo subir contra os filisteus? Tu os entregarás nas minhas mãos?”. O SENHOR respondeu a Davi: “Suba, porque com certeza entregarei os filisteus nas suas mãos”.",
+   "texto": "Davi consultou o SENHOR: “Devo subir contra os filisteus? Tu os entregarás nas minhas mãos?” O SENHOR respondeu: “Suba, porque com certeza eu os entregarei nas suas mãos”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 20,
-   "texto": "Davi foi a Baal-Perazim e ali os derrotou. E disse: “O SENHOR irrompeu contra os meus inimigos diante de mim, como águas que irrompem”. Por isso deu àquele lugar o nome de Baal-Perazim.",
+   "texto": "Davi foi a Baal-Perazim e ali os derrotou. E disse: “Como águas que irrompem, o SENHOR irrompeu contra os meus inimigos diante de mim”. Por isso deu àquele lugar o nome de Baal-Perazim.",
    "notas": [
     "O nome significa “senhor das irrupções”. Ver também 6:8."
    ],
@@ -981,21 +981,21 @@
   {
    "capitulo": 5,
    "versiculo": 21,
-   "texto": "Os filisteus abandonaram ali os seus ídolos, e Davi e os seus homens os levaram.",
+   "texto": "Os filisteus abandonaram ali os seus ídolos, que Davi e os seus homens levaram.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 22,
-   "texto": "Os filisteus subiram de novo e se espalharam pelo vale de Refaim.",
+   "texto": "Os filisteus subiram outra vez e se espalharam pelo vale de Refaim.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 5,
    "versiculo": 23,
-   "texto": "Davi consultou o SENHOR, e ele respondeu: “Não suba. Dê a volta por trás deles e ataque-os em frente às balsameiras.",
+   "texto": "Davi consultou o SENHOR, que respondeu: “Não suba. Dê a volta por trás deles e ataque-os em frente às balsameiras.",
    "notas": [
     "Árvore ou arbusto que não sabemos identificar com certeza."
    ],
@@ -1004,7 +1004,7 @@
   {
    "capitulo": 5,
    "versiculo": 24,
-   "texto": "Quando você ouvir um som de marcha nas copas das balsameiras, apresse-se, porque então o SENHOR terá saído à sua frente para ferir o acampamento dos filisteus”.",
+   "texto": "Quando ouvir um som de marcha nas copas delas, apresse-se, porque então o SENHOR terá saído à sua frente para ferir o acampamento dos filisteus”.",
    "notas": [],
    "referencias": []
   },
@@ -1022,14 +1022,14 @@
   {
    "capitulo": 6,
    "versiculo": 1,
-   "texto": "Davi reuniu de novo todos os homens escolhidos de Israel: trinta mil.",
+   "texto": "Davi reuniu de novo todos os homens escolhidos de Israel, trinta mil ao todo,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 2,
-   "texto": "Davi se levantou e partiu de Baalá de Judá, com todo o povo que estava com ele, para levar de lá a arca de Deus. Sobre ela é invocado o Nome, o nome do SENHOR dos Exércitos, que tem o seu trono entre os querubins.",
+   "texto": "e, com todo o povo que o acompanhava, partiu de Baalá de Judá, para levar de lá a arca de Deus. Sobre ela é invocado o Nome, o nome do SENHOR dos Exércitos, que tem o seu trono entre os querubins.",
    "notas": [
     "Outro nome de Quiriate-Jearim (1 Samuel 7:1). O hebraico traz aqui Baalê de Judá; 1 Crônicas 13:6 traz Baalá.",
     "Figuras aladas sobre a tampa da arca. Ver Êxodo 25:18-22."
@@ -1039,14 +1039,14 @@
   {
    "capitulo": 6,
    "versiculo": 3,
-   "texto": "Puseram a arca de Deus numa carroça nova e a levaram da casa de Abinadabe, que ficava na colina. Uzá e Aiô, filhos de Abinadabe, guiavam a carroça nova.",
+   "texto": "Puseram a arca de Deus numa carroça nova e a levaram da casa de Abinadabe, que ficava na colina. Uzá e Aiô, filhos dele, guiavam a carroça nova.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 4,
-   "texto": "Eles a levaram da casa de Abinadabe, que ficava na colina, com a arca de Deus, e Aiô ia à frente da arca.",
+   "texto": "Saíram com a arca de Deus da casa de Abinadabe, na colina, e Aiô ia à frente.",
    "notas": [
     "A Septuaginta não repete aqui as palavras do versículo 3, que talvez tenham sido copiadas duas vezes."
    ],
@@ -1064,14 +1064,14 @@
   {
    "capitulo": 6,
    "versiculo": 6,
-   "texto": "Quando chegaram à eira de Nacom, Uzá estendeu a mão para a arca de Deus e a segurou, porque os bois tropeçaram.",
+   "texto": "Quando chegaram à eira de Nacom, Uzá estendeu a mão para a arca de Deus e a segurou, porque os bois tinham tropeçado.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 7,
-   "texto": "A ira do SENHOR se acendeu contra Uzá, e Deus o feriu ali por essa falta. E ele morreu ali, ao lado da arca de Deus.",
+   "texto": "A ira do SENHOR se acendeu contra Uzá, e Deus o feriu por essa falta. Ele morreu ali mesmo, ao lado da arca de Deus.",
    "notas": [
     "Hebraico incerto. A palavra só aparece aqui."
    ],
@@ -1080,7 +1080,7 @@
   {
    "capitulo": 6,
    "versiculo": 8,
-   "texto": "Davi ficou irado, porque o SENHOR tinha irrompido contra Uzá. E aquele lugar é chamado Perez-Uzá até o dia de hoje.",
+   "texto": "Davi ficou irado, porque o SENHOR tinha irrompido contra Uzá. E até o dia de hoje aquele lugar é chamado Perez-Uzá.",
    "notas": [
     "O nome significa “irrupção contra Uzá”."
    ],
@@ -1089,21 +1089,21 @@
   {
    "capitulo": 6,
    "versiculo": 9,
-   "texto": "Naquele dia, Davi teve medo do SENHOR e disse: “Como a arca do SENHOR poderá vir até mim?”.",
+   "texto": "Naquele dia, Davi teve medo do SENHOR e disse: “Como a arca do SENHOR poderá vir até mim?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 10,
-   "texto": "E não quis levar a arca do SENHOR para junto de si, para a Cidade de Davi. Mandou desviá-la para a casa de Obede-Edom, de Gate.",
+   "texto": "Não quis levá-la para junto de si, na Cidade de Davi, e mandou desviá-la para a casa de Obede-Edom, de Gate.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 11,
-   "texto": "A arca do SENHOR ficou três meses na casa de Obede-Edom, de Gate, e o SENHOR abençoou Obede-Edom e toda a sua casa.",
+   "texto": "A arca do SENHOR ficou ali três meses, e o SENHOR abençoou Obede-Edom e toda a sua casa.",
    "notas": [],
    "referencias": [
     "1 Crônicas 13:1-14"
@@ -1112,7 +1112,7 @@
   {
    "capitulo": 6,
    "versiculo": 12,
-   "texto": "Contaram ao rei Davi: “O SENHOR abençoou a casa de Obede-Edom e tudo o que é dele, por causa da arca de Deus”. Então Davi foi e fez subir a arca de Deus da casa de Obede-Edom para a Cidade de Davi, com alegria.",
+   "texto": "Contaram ao rei Davi: “O SENHOR abençoou a casa de Obede-Edom e tudo o que é dele, por causa da arca de Deus”. Então Davi foi buscá-la e, com alegria, a fez subir dali para a Cidade de Davi.",
    "notas": [],
    "referencias": []
   },
@@ -1126,7 +1126,7 @@
   {
    "capitulo": 6,
    "versiculo": 14,
-   "texto": "Davi dançava com toda a força diante do SENHOR e vestia um efode de linho.",
+   "texto": "Davi, vestido com um efode de linho, dançava com toda a força diante do SENHOR.",
    "notas": [
     "Veste sacerdotal."
    ],
@@ -1135,35 +1135,35 @@
   {
    "capitulo": 6,
    "versiculo": 15,
-   "texto": "Davi e toda a casa de Israel faziam subir a arca do SENHOR com gritos de alegria e ao som de trombeta.",
+   "texto": "Ele e toda a casa de Israel faziam subir a arca do SENHOR com gritos de alegria e ao som de trombeta.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 16,
-   "texto": "Quando a arca do SENHOR estava entrando na Cidade de Davi, Mical, filha de Saul, olhava pela janela. Ela viu o rei Davi saltando e dançando diante do SENHOR e o desprezou no coração.",
+   "texto": "Quando a arca estava entrando na Cidade de Davi, Mical, filha de Saul, olhava pela janela. Ela viu o rei Davi saltando e dançando diante do SENHOR e o desprezou no coração.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 17,
-   "texto": "Levaram a arca do SENHOR e a puseram no seu lugar, no meio da tenda que Davi tinha armado para ela. E Davi ofereceu holocaustos e sacrifícios de comunhão diante do SENHOR.",
+   "texto": "Levaram a arca do SENHOR e a puseram no seu lugar, no meio da tenda que Davi tinha armado para ela, e ele ofereceu holocaustos e sacrifícios de comunhão diante do SENHOR.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 18,
-   "texto": "Quando acabou de oferecer os holocaustos e os sacrifícios de comunhão, Davi abençoou o povo em nome do SENHOR dos Exércitos",
+   "texto": "Quando acabou de oferecê-los, Davi abençoou o povo em nome do SENHOR dos Exércitos",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 19,
-   "texto": "e repartiu a todo o povo, a toda a multidão de Israel, homens e mulheres, um pão para cada um, um bolo de tâmaras e um bolo de uvas passas. Depois todo o povo foi embora, cada um para a sua casa.",
+   "texto": "e repartiu com todos, com toda a multidão de Israel, homens e mulheres, um pão, um bolo de tâmaras e um bolo de uvas passas para cada pessoa. Depois todo o povo foi embora, cada um para a sua casa.",
    "notas": [
     "Sentido incerto."
    ],
@@ -1174,21 +1174,21 @@
   {
    "capitulo": 6,
    "versiculo": 20,
-   "texto": "Davi voltou para abençoar a sua casa. Mical, filha de Saul, saiu ao encontro dele e disse: “Que honra teve hoje o rei de Israel! Hoje ele se descobriu diante das servas dos seus servos, como se descobre, sem pudor, um homem vadio!”.",
+   "texto": "Quando Davi voltou para abençoar a sua casa, Mical, filha de Saul, saiu ao encontro dele e disse: “Que honra teve hoje o rei de Israel, descobrindo-se diante das servas dos seus servos, como se descobre, sem pudor, um homem vadio!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 21,
-   "texto": "Davi respondeu a Mical: “Foi diante do SENHOR, que me escolheu em lugar do seu pai e de toda a casa dele, para me pôr como líder sobre o povo do SENHOR, sobre Israel. E diante do SENHOR festejarei.",
+   "texto": "Davi lhe respondeu: “Foi diante do SENHOR, que me escolheu em lugar do seu pai e de toda a casa dele, para me pôr como líder sobre Israel, o povo do SENHOR. E diante do SENHOR festejarei.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 6,
    "versiculo": 22,
-   "texto": "Serei ainda mais desprezado do que isso e ficarei humilhado aos meus próprios olhos. Mas, junto das servas de quem você falou, junto delas terei honra”.",
+   "texto": "Serei ainda mais desprezado do que isso e ficarei humilhado aos meus próprios olhos. Mas, junto das servas de quem você falou, eu terei honra”.",
    "notas": [],
    "referencias": []
   },
@@ -1209,7 +1209,7 @@
   {
    "capitulo": 7,
    "versiculo": 2,
-   "texto": "Então o rei disse ao profeta Natã: “Veja, eu moro numa casa de cedro, e a arca de Deus mora no meio de cortinas de tenda”.",
+   "texto": "Então o rei disse ao profeta Natã: “Veja, eu moro numa casa de cedro, enquanto a arca de Deus mora no meio de cortinas de tenda”.",
    "notas": [],
    "referencias": []
   },
@@ -1244,7 +1244,7 @@
   {
    "capitulo": 7,
    "versiculo": 7,
-   "texto": "Em todos os lugares por onde andei com todos os israelitas, por acaso falei uma palavra a alguma das tribos de Israel que mandei pastorear o meu povo Israel? Por acaso perguntei: Por que vocês não construíram para mim uma casa de cedro?’",
+   "texto": "Em todos os lugares por onde andei com os israelitas, por acaso perguntei a alguma das tribos de Israel que mandei pastorear o meu povo Israel: Por que vocês não construíram para mim uma casa de cedro?’",
    "notas": [
     "1 Crônicas 17:6 traz a algum dos juízes."
    ],
@@ -1253,21 +1253,21 @@
   {
    "capitulo": 7,
    "versiculo": 8,
-   "texto": "Agora, diga assim ao meu servo Davi: ‘Assim diz o SENHOR dos Exércitos: Eu tirei você das pastagens, de trás das ovelhas, para ser líder sobre o meu povo, sobre Israel.",
+   "texto": "Agora, diga ao meu servo Davi: ‘Assim diz o SENHOR dos Exércitos: Eu tirei você das pastagens, de trás das ovelhas, para ser líder sobre o meu povo Israel.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 9,
-   "texto": "Estive com você em todo lugar aonde você foi e eliminei de diante de você todos os seus inimigos. Farei para você um grande nome, como o nome dos grandes da terra.",
+   "texto": "Estive com você em todo lugar aonde foi e eliminei da sua frente todos os seus inimigos. Farei para você um grande nome, como o dos grandes da terra.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 10,
-   "texto": "Prepararei um lugar para o meu povo Israel e o plantarei, para que more no seu lugar e não seja mais perturbado. Os malfeitores não voltarão a oprimi-lo, como no princípio",
+   "texto": "Prepararei um lugar para o meu povo Israel e ali o plantarei, para que more no que é seu e não seja mais perturbado. Os malfeitores não voltarão a oprimi-lo, como no princípio",
    "notas": [],
    "referencias": []
   },
@@ -1324,7 +1324,7 @@
   {
    "capitulo": 7,
    "versiculo": 17,
-   "texto": "Natã falou a Davi conforme todas essas palavras e conforme toda essa visão.",
+   "texto": "Natã contou a Davi todas essas palavras e toda essa visão.",
    "notas": [],
    "referencias": []
   },
@@ -1338,7 +1338,7 @@
   {
    "capitulo": 7,
    "versiculo": 19,
-   "texto": "E isso ainda foi pouco aos teus olhos, Soberano SENHOR: também falaste sobre a casa do teu servo para um futuro distante. E esta é a lei para o ser humano, Soberano SENHOR!",
+   "texto": "E isso ainda foi pouco aos teus olhos, Soberano SENHOR, e também falaste sobre a casa do teu servo para um futuro distante. E esta é a lei para o ser humano, Soberano SENHOR!",
    "notas": [
     "Hebraico incerto. Outros entendem como pergunta: É esse o costume do ser humano?"
    ],
@@ -1347,28 +1347,28 @@
   {
    "capitulo": 7,
    "versiculo": 20,
-   "texto": "O que mais Davi pode te dizer? Tu conheces o teu servo, Soberano SENHOR.",
+   "texto": "O que mais Davi pode te dizer, se tu conheces o teu servo, Soberano SENHOR?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 21,
-   "texto": "Por causa da tua palavra e segundo o teu coração, fizeste toda esta coisa grandiosa, para dá-la a conhecer ao teu servo.",
+   "texto": "Por causa da tua palavra e segundo o teu coração, fizeste tudo isto, que é tão grandioso, para dá-lo a conhecer ao teu servo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 22,
-   "texto": "Por isso és grande, Soberano SENHOR. Porque não há ninguém como tu, e não há Deus além de ti, conforme tudo o que ouvimos com os nossos ouvidos.",
+   "texto": "Por isso és grande, Soberano SENHOR. Não há ninguém como tu, nem há Deus além de ti, conforme tudo o que ouvimos com os nossos ouvidos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 23,
-   "texto": "E quem é como o teu povo, como Israel, nação única na terra, que Deus foi libertar para ser o seu povo e para dar a si mesmo um nome? Fizeste por eles esta coisa grandiosa e feitos temíveis para a tua terra, diante do teu povo, que libertaste para ti do Egito, das nações e dos deuses delas.",
+   "texto": "E quem é como Israel, o teu povo, nação única na terra, que Deus foi libertar para ser o seu povo e para dar a si mesmo um nome? Fizeste por eles esta obra grandiosa e feitos temíveis para a tua terra, diante do teu povo, que libertaste para ti do Egito, das nações e dos deuses delas.",
    "notas": [
     "Hebr.: para fazer por vocês. O texto desta parte é difícil. 1 Crônicas 17:21 traz expulsando nações de diante do teu povo."
    ],
@@ -1377,14 +1377,14 @@
   {
    "capitulo": 7,
    "versiculo": 24,
-   "texto": "Firmaste para ti o teu povo Israel, para ser o teu povo para sempre, e tu, SENHOR, te tornaste o Deus deles.",
+   "texto": "Firmaste para ti Israel como teu povo para sempre, e tu, SENHOR, te tornaste o Deus deles.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 7,
    "versiculo": 25,
-   "texto": "Agora, SENHOR Deus, confirma para sempre a palavra que disseste sobre o teu servo e sobre a casa dele, e faze como disseste.",
+   "texto": "Agora, SENHOR Deus, confirma para sempre a palavra que disseste sobre o teu servo e a casa dele, e faze como prometeste.",
    "notas": [],
    "referencias": []
   },
@@ -1430,7 +1430,7 @@
   {
    "capitulo": 8,
    "versiculo": 2,
-   "texto": "Derrotou os moabitas. Fez com que se deitassem no chão e os mediu com uma corda: duas medidas de corda para matar e uma medida inteira para deixar viver. Os moabitas se tornaram servos de Davi e lhe pagavam tributo.",
+   "texto": "Derrotou também os moabitas. Fez com que se deitassem no chão e os mediu com uma corda: duas medidas para matar e uma inteira para deixar viver. Os moabitas se tornaram servos de Davi e lhe pagavam tributo.",
    "notas": [],
    "referencias": []
   },
@@ -1444,7 +1444,7 @@
   {
    "capitulo": 8,
    "versiculo": 4,
-   "texto": "Davi tomou dele mil e setecentos cavaleiros e vinte mil homens a pé. Cortou os tendões das pernas de todos os cavalos dos carros de guerra, mas poupou os de cem carros.",
+   "texto": "Tomou dele mil e setecentos cavaleiros e vinte mil homens a pé. Cortou os tendões das pernas de todos os cavalos dos carros de guerra, mas poupou os de cem carros.",
    "notas": [
     "A Septuaginta e 1 Crônicas 18:4 trazem mil carros, sete mil cavaleiros e vinte mil homens a pé."
    ],
@@ -1460,7 +1460,7 @@
   {
    "capitulo": 8,
    "versiculo": 6,
-   "texto": "Davi pôs guarnições em Arã de Damasco, e os arameus se tornaram servos de Davi e lhe pagavam tributo. E o SENHOR dava vitória a Davi em todo lugar aonde ele ia.",
+   "texto": "Pôs guarnições em Arã de Damasco, e os arameus se tornaram seus servos e lhe pagavam tributo. E o SENHOR dava vitória a Davi em todo lugar aonde ele ia.",
    "notas": [],
    "referencias": []
   },
@@ -1474,7 +1474,7 @@
   {
    "capitulo": 8,
    "versiculo": 8,
-   "texto": "E de Betá e de Berotai, cidades de Hadadezer, o rei Davi tomou bronze em grande quantidade.",
+   "texto": "E de Betá e de Berotai, cidades de Hadadezer, tomou bronze em grande quantidade.",
    "notas": [],
    "referencias": []
   },
@@ -1488,14 +1488,14 @@
   {
    "capitulo": 8,
    "versiculo": 10,
-   "texto": "e enviou Jorão, seu filho, ao rei Davi, para saudá-lo e felicitá-lo por ter lutado contra Hadadezer e o ter derrotado, porque Hadadezer estava sempre em guerra com Toí. Jorão trazia objetos de prata, objetos de ouro e objetos de bronze.",
+   "texto": "e enviou seu filho Jorão ao rei Davi, para saudá-lo e felicitá-lo por ter lutado contra Hadadezer e o ter derrotado, porque Hadadezer estava sempre em guerra com Toí. Jorão trazia objetos de prata, de ouro e de bronze,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 8,
    "versiculo": 11,
-   "texto": "O rei Davi consagrou também esses objetos ao SENHOR, com a prata e o ouro que já tinha consagrado de todas as nações que tinha subjugado:",
+   "texto": "e o rei Davi também os consagrou ao SENHOR, com a prata e o ouro que já tinha consagrado de todas as nações subjugadas por ele:",
    "notas": [],
    "referencias": []
   },
@@ -1520,7 +1520,7 @@
   {
    "capitulo": 8,
    "versiculo": 14,
-   "texto": "Ele pôs guarnições em Edom. Em todo o Edom pôs guarnições, e todos os edomitas se tornaram servos de Davi. E o SENHOR dava vitória a Davi em todo lugar aonde ele ia.",
+   "texto": "Pôs guarnições em Edom, por toda aquela terra, e todos os edomitas se tornaram seus servos. E o SENHOR dava vitória a Davi em todo lugar aonde ele ia.",
    "notas": [],
    "referencias": []
   },
@@ -1563,7 +1563,7 @@
   {
    "capitulo": 9,
    "versiculo": 1,
-   "texto": "Davi perguntou: “Ainda resta alguém da casa de Saul, para eu lhe mostrar lealdade por causa de Jônatas?”.",
+   "texto": "Davi perguntou: “Ainda resta alguém da casa de Saul, para eu lhe mostrar lealdade por causa de Jônatas?”",
    "notas": [],
    "referencias": [
     "1 Samuel 20:14-17"
@@ -1572,49 +1572,49 @@
   {
    "capitulo": 9,
    "versiculo": 2,
-   "texto": "A casa de Saul tinha um servo chamado Ziba, e o chamaram à presença de Davi. O rei lhe perguntou: “Você é Ziba?”. Ele respondeu: “Sou eu, este seu servo”.",
+   "texto": "Havia um servo da casa de Saul chamado Ziba, e o chamaram à presença de Davi. “Você é Ziba?”, perguntou o rei. Ele respondeu: “Sou eu, este seu servo”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 3,
-   "texto": "O rei perguntou: “Não há mais ninguém da casa de Saul, para eu lhe mostrar a lealdade de Deus?”. Ziba respondeu ao rei: “Ainda há um filho de Jônatas, aleijado dos pés”.",
+   "texto": "O rei perguntou: “Não há mais ninguém da casa de Saul, para eu lhe mostrar a lealdade de Deus?” Ziba respondeu: “Ainda há um filho de Jônatas, aleijado dos pés”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 4,
-   "texto": "O rei lhe perguntou: “Onde ele está?”. Ziba respondeu ao rei: “Ele está na casa de Maquir, filho de Amiel, em Lo-Debar”.",
+   "texto": "“Onde ele está?”, perguntou o rei. “Na casa de Maquir, filho de Amiel, em Lo-Debar”, respondeu Ziba.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 5,
-   "texto": "Então o rei Davi mandou buscá-lo na casa de Maquir, filho de Amiel, em Lo-Debar.",
+   "texto": "E o rei Davi mandou buscá-lo na casa de Maquir, em Lo-Debar.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 6,
-   "texto": "Mefibosete, filho de Jônatas, filho de Saul, chegou à presença de Davi, caiu com o rosto em terra e se prostrou. Davi disse: “Mefibosete!”. Ele respondeu: “Aqui está o seu servo”.",
+   "texto": "Quando Mefibosete, filho de Jônatas, filho de Saul, chegou à presença de Davi, prostrou-se com o rosto em terra. “Mefibosete!”, disse Davi. Ele respondeu: “Aqui está o seu servo”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 7,
-   "texto": "Davi lhe disse: “Não tenha medo, porque com certeza vou lhe mostrar lealdade por causa de Jônatas, seu pai. Vou lhe devolver todas as terras de Saul, seu avô, e você comerá pão sempre à minha mesa”.",
+   "texto": "Davi lhe disse: “Não tenha medo, porque com certeza vou lhe mostrar lealdade por causa de Jônatas, seu pai. Vou lhe devolver todas as terras de Saul, seu avô, e você comerá sempre à minha mesa”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 8,
-   "texto": "Mefibosete se prostrou e disse: “Quem é este seu servo, para o senhor dar atenção a um cão morto como eu?”.",
+   "texto": "Mefibosete se prostrou e disse: “Quem é este seu servo, para o senhor dar atenção a um cão morto como eu?”",
    "notas": [],
    "referencias": []
   },
@@ -1628,14 +1628,14 @@
   {
    "capitulo": 9,
    "versiculo": 10,
-   "texto": "Você, os seus filhos e os seus servos lavrarão a terra para ele e trarão a colheita, para que o filho do seu senhor tenha pão para comer. Mas Mefibosete, o filho do seu senhor, comerá pão sempre à minha mesa”. Ziba tinha quinze filhos e vinte servos.",
+   "texto": "Você, os seus filhos e os seus servos lavrarão a terra para ele e trarão a colheita, para que o filho do seu senhor tenha o que comer. Mas ele, Mefibosete, comerá sempre à minha mesa”. Ziba tinha quinze filhos e vinte servos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 11,
-   "texto": "Ziba respondeu ao rei: “Tudo o que o rei, meu senhor, ordenar a este seu servo, este seu servo fará”. E Mefibosete comia à mesa de Davi, como um dos filhos do rei.",
+   "texto": "Ele respondeu ao rei: “Este seu servo fará tudo o que o rei, meu senhor, lhe ordenar”. E Mefibosete comia à mesa de Davi, como um dos filhos do rei.",
    "notas": [
     "Leitura da Septuaginta. O hebraico traz à minha mesa, como se o rei ainda falasse."
    ],
@@ -1644,14 +1644,14 @@
   {
    "capitulo": 9,
    "versiculo": 12,
-   "texto": "Mefibosete tinha um filho pequeno chamado Mica. Todos os que moravam na casa de Ziba eram servos de Mefibosete.",
+   "texto": "Ele tinha um filho pequeno chamado Mica. Todos os que moravam na casa de Ziba eram servos de Mefibosete,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 9,
    "versiculo": 13,
-   "texto": "Mefibosete morava em Jerusalém, porque comia sempre à mesa do rei. E ele era manco dos dois pés.",
+   "texto": "que morava em Jerusalém, porque comia sempre à mesa do rei. E ele era manco dos dois pés.",
    "notas": [],
    "referencias": []
   },
@@ -1665,21 +1665,21 @@
   {
    "capitulo": 10,
    "versiculo": 2,
-   "texto": "Davi disse: “Vou mostrar lealdade a Hanum, filho de Naás, como o pai dele me mostrou lealdade”. E Davi enviou os seus servos para consolá-lo pela morte do pai. Quando os servos de Davi chegaram à terra dos amonitas,",
+   "texto": "Davi disse: “Vou mostrar lealdade a Hanum, filho de Naás, como o pai dele me mostrou lealdade”. E enviou os seus servos para consolá-lo pela morte do pai. Quando eles chegaram à terra dos amonitas,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 3,
-   "texto": "os chefes dos amonitas disseram a Hanum, seu senhor: “O senhor acha que Davi está honrando o seu pai ao lhe enviar consoladores? Não foi para examinar a cidade, espioná-la e destruí-la que Davi enviou os servos dele ao senhor?”.",
+   "texto": "os chefes daquele povo disseram a Hanum, seu senhor: “O senhor acha que Davi está honrando o seu pai ao lhe enviar consoladores? Não foi para examinar a cidade, espioná-la e destruí-la que ele enviou os servos dele ao senhor?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 4,
-   "texto": "Então Hanum prendeu os servos de Davi, raspou metade da barba deles, cortou as roupas deles pelo meio, até as nádegas, e os mandou embora.",
+   "texto": "Então Hanum prendeu os servos de Davi, raspou metade da barba deles, cortou-lhes as roupas pelo meio, até as nádegas, e os mandou embora.",
    "notas": [],
    "referencias": []
   },
@@ -1693,14 +1693,14 @@
   {
    "capitulo": 10,
    "versiculo": 6,
-   "texto": "Os amonitas viram que tinham se tornado odiosos para Davi. Mandaram contratar vinte mil homens a pé dos arameus de Bete-Reobe e de Zobá, o rei de Maacá com mil homens e doze mil homens de Tobe.",
+   "texto": "Quando os amonitas viram que tinham se tornado odiosos para Davi, mandaram contratar vinte mil homens a pé dos arameus de Bete-Reobe e de Zobá, o rei de Maacá com mil homens e outros doze mil de Tobe.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 7,
-   "texto": "Davi soube disso e enviou Joabe com todo o exército, os valentes.",
+   "texto": "Davi soube disso e enviou Joabe com todo o exército, os guerreiros valentes.",
    "notas": [],
    "referencias": []
   },
@@ -1714,14 +1714,14 @@
   {
    "capitulo": 10,
    "versiculo": 9,
-   "texto": "Joabe viu que tinha uma frente de batalha adiante e outra atrás. Escolheu alguns dentre todos os melhores homens de Israel e os pôs em ordem de batalha contra os arameus.",
+   "texto": "Joabe viu que teria de lutar pela frente e pela retaguarda. Escolheu alguns dentre os melhores homens de Israel e os pôs em posição contra os arameus.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 10,
-   "texto": "O resto do povo ele entregou a Abisai, seu irmão, que o pôs em ordem de batalha contra os amonitas.",
+   "texto": "O resto do povo ele entregou a Abisai, seu irmão, que o pôs em posição contra os amonitas.",
    "notas": [],
    "referencias": []
   },
@@ -1742,28 +1742,28 @@
   {
    "capitulo": 10,
    "versiculo": 13,
-   "texto": "Joabe e o povo que estava com ele avançaram para lutar contra os arameus, e estes fugiram dele.",
+   "texto": "Joabe e o povo que estava com ele avançaram contra os arameus, que fugiram dele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 14,
-   "texto": "Quando os amonitas viram que os arameus tinham fugido, também fugiram de Abisai e entraram na cidade. Então Joabe deixou de lutar contra os amonitas e voltou para Jerusalém.",
+   "texto": "Quando os amonitas viram isso, também fugiram de Abisai e entraram na cidade. Então Joabe deixou de lutar contra eles e voltou para Jerusalém.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 15,
-   "texto": "Os arameus viram que tinham sido derrotados diante de Israel e se reuniram de novo.",
+   "texto": "Os arameus, vendo-se derrotados por Israel, reuniram-se de novo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 16,
-   "texto": "Hadadezer mandou vir os arameus que estavam do outro lado do Rio. Eles chegaram a Helã, e Sobaque, comandante do exército de Hadadezer, ia à frente deles.",
+   "texto": "Hadadezer mandou vir os que estavam do outro lado do Rio, e eles chegaram a Helã, tendo à frente Sobaque, comandante do exército de Hadadezer.",
    "notas": [
     "O Eufrates."
    ],
@@ -1772,14 +1772,14 @@
   {
    "capitulo": 10,
    "versiculo": 17,
-   "texto": "Contaram isso a Davi, e ele reuniu todo o Israel, atravessou o Jordão e chegou a Helã. Os arameus se puseram em ordem de batalha contra Davi e lutaram contra ele.",
+   "texto": "Quando contaram isso a Davi, ele reuniu todo o Israel, atravessou o Jordão e chegou a Helã. Os arameus tomaram posição e lutaram contra ele,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 10,
    "versiculo": 18,
-   "texto": "Mas os arameus fugiram de Israel, e Davi matou setecentos condutores de carros de guerra e quarenta mil cavaleiros. Feriu também Sobaque, o comandante do exército, que morreu ali.",
+   "texto": "mas fugiram de Israel, e Davi matou setecentos condutores de carros de guerra e quarenta mil cavaleiros. Feriu também Sobaque, o comandante do exército, que morreu ali.",
    "notas": [
     "1 Crônicas 19:18 traz sete mil condutores de carros e quarenta mil homens a pé."
    ],
@@ -1788,7 +1788,7 @@
   {
    "capitulo": 10,
    "versiculo": 19,
-   "texto": "Todos os reis que eram servos de Hadadezer viram que tinham sido derrotados diante de Israel. Fizeram a paz com Israel e passaram a servi-lo. E os arameus tiveram medo de continuar a salvar os amonitas.",
+   "texto": "Quando todos os reis que eram servos de Hadadezer se viram derrotados por Israel, fizeram a paz com os israelitas e passaram a servi-los. E os arameus tiveram medo de continuar a salvar os amonitas.",
    "notas": [],
    "referencias": [
     "1 Crônicas 19:1-19"
@@ -1808,21 +1808,21 @@
   {
    "capitulo": 11,
    "versiculo": 2,
-   "texto": "Certa tarde, Davi se levantou da cama e foi andar pelo terraço do palácio. Do terraço viu uma mulher que tomava banho. A mulher era muito bonita.",
+   "texto": "Certa tarde, Davi se levantou da cama e foi andar pelo terraço do palácio. De lá viu uma mulher que tomava banho e que era muito bonita.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 3,
-   "texto": "Davi mandou perguntar quem era ela, e lhe disseram: “Não é Bate-Seba, filha de Eliã, mulher de Urias, o hitita?”.",
+   "texto": "Davi mandou perguntar quem era ela, e lhe disseram: “Não é Bate-Seba, filha de Eliã, mulher de Urias, o hitita?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 4,
-   "texto": "Davi enviou mensageiros e a tomou. Ela veio até ele, e ele se deitou com ela, que tinha acabado de se purificar da sua impureza. Depois ela voltou para casa.",
+   "texto": "Então enviou mensageiros e a tomou. Ela veio, e ele se deitou com ela, que tinha acabado de se purificar da sua impureza. Depois ela voltou para casa.",
    "notas": [
     "A impureza da menstruação (Levítico 15:19-28). Ela, portanto, não estava grávida."
    ],
@@ -1831,7 +1831,7 @@
   {
    "capitulo": 11,
    "versiculo": 5,
-   "texto": "A mulher engravidou e mandou dizer a Davi: “Estou grávida”.",
+   "texto": "Ela engravidou e mandou dizer a Davi: “Estou grávida”.",
    "notas": [],
    "referencias": []
   },
@@ -1852,7 +1852,7 @@
   {
    "capitulo": 11,
    "versiculo": 8,
-   "texto": "E disse a Urias: “Desça para a sua casa e lave os pés”. Urias saiu do palácio, e atrás dele foi um presente do rei.",
+   "texto": "Depois lhe disse: “Desça para a sua casa e lave os pés”. Urias saiu do palácio, e atrás dele foi um presente do rei.",
    "notas": [],
    "referencias": []
   },
@@ -1866,28 +1866,28 @@
   {
    "capitulo": 11,
    "versiculo": 10,
-   "texto": "Contaram a Davi: “Urias não desceu para a sua casa”. Então Davi disse a Urias: “Você não acabou de chegar de viagem? Por que não desceu para a sua casa?”.",
+   "texto": "Contaram a Davi: “Urias não desceu para a sua casa”. Então Davi disse a Urias: “Você não acabou de chegar de viagem? Por que não desceu para a sua casa?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 11,
-   "texto": "Urias respondeu a Davi: “A arca, Israel e Judá estão em tendas; meu senhor Joabe e os servos do meu senhor estão acampados em campo aberto. E eu iria para a minha casa, para comer, beber e me deitar com a minha mulher? Tão certo como o rei vive, por sua vida, não farei isso!”.",
+   "texto": "Urias respondeu: “A arca, Israel e Judá estão em tendas, e meu senhor Joabe e os servos do meu senhor estão acampados em campo aberto. E eu iria para a minha casa, para comer, beber e me deitar com a minha mulher? Tão certo como o rei vive, por sua vida, não farei isso!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 12,
-   "texto": "Davi disse a Urias: “Fique aqui também hoje, e amanhã eu o mandarei de volta”. Urias ficou em Jerusalém naquele dia e no dia seguinte.",
+   "texto": "“Fique aqui também hoje, e amanhã eu o mandarei de volta”, disse Davi. Urias ficou em Jerusalém naquele dia e no dia seguinte.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 13,
-   "texto": "Davi o convidou, e ele comeu e bebeu diante dele, e Davi o embebedou. Ao anoitecer, Urias saiu para se deitar na sua cama, com os servos do seu senhor, mas não desceu para a sua casa.",
+   "texto": "Davi o convidou, fez com que comesse e bebesse com ele e o embebedou. Ao anoitecer, Urias saiu para se deitar na sua cama, com os servos do seu senhor, mas não desceu para a sua casa.",
    "notas": [],
    "referencias": []
   },
@@ -1901,7 +1901,7 @@
   {
    "capitulo": 11,
    "versiculo": 15,
-   "texto": "Na carta, escreveu: “Ponham Urias na linha de frente, onde o combate é mais duro, e recuem, afastando-se dele, para que seja ferido e morra”.",
+   "texto": "Nela dizia: “Ponham Urias na linha de frente, onde o combate é mais duro, e recuem, afastando-se dele, para que seja ferido e morra”.",
    "notas": [],
    "referencias": []
   },
@@ -1915,7 +1915,7 @@
   {
    "capitulo": 11,
    "versiculo": 17,
-   "texto": "Os homens da cidade saíram e lutaram contra Joabe. Caíram alguns do povo, dos servos de Davi, e morreu também Urias, o hitita.",
+   "texto": "Os homens da cidade saíram e lutaram contra Joabe. Caíram alguns do povo, dos servos de Davi, e Urias, o hitita, também morreu.",
    "notas": [],
    "referencias": []
   },
@@ -1929,21 +1929,21 @@
   {
    "capitulo": 11,
    "versiculo": 19,
-   "texto": "e deu esta ordem ao mensageiro: “Quando você acabar de contar ao rei tudo o que aconteceu na batalha,",
+   "texto": "e deu esta ordem ao mensageiro: “Quando você acabar de contar tudo ao rei,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 20,
-   "texto": "talvez o rei fique furioso e lhe pergunte: ‘Por que vocês chegaram tão perto da cidade para lutar? Não sabiam que atirariam de cima da muralha?",
+   "texto": "talvez ele fique furioso e lhe pergunte: ‘Por que vocês chegaram tão perto da cidade para lutar? Não sabiam que atirariam de cima da muralha?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 21,
-   "texto": "Quem matou Abimeleque, filho de Jerubesete? Não foi uma mulher que jogou sobre ele uma pedra de moinho, de cima da muralha, e ele morreu em Tebes? Por que vocês chegaram tão perto da muralha?’ Então diga: ‘Seu servo Urias, o hitita, também morreu’”.",
+   "texto": "Quem matou Abimeleque, filho de Jerubesete? Não foi uma mulher que jogou sobre ele uma pedra de moinho, do alto da muralha de Tebes, e ele morreu ali? Por que vocês chegaram tão perto da muralha?’ Então diga: ‘Seu servo Urias, o hitita, também morreu’”.",
    "notas": [
     "Jerubaal, outro nome de Gideão. Em Samuel, o nome do deus Baal costuma ser trocado por boshet, “vergonha”."
    ],
@@ -1954,21 +1954,21 @@
   {
    "capitulo": 11,
    "versiculo": 22,
-   "texto": "O mensageiro foi, chegou e contou a Davi tudo o que Joabe tinha mandado dizer.",
+   "texto": "O mensageiro foi e contou a Davi tudo o que Joabe tinha mandado dizer.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 23,
-   "texto": "O mensageiro disse a Davi: “Aqueles homens foram mais fortes do que nós e saíram contra nós em campo aberto, mas nós os fizemos recuar até a entrada da porta da cidade.",
+   "texto": "Ele disse: “Aqueles homens foram mais fortes do que nós e saíram contra nós em campo aberto, mas nós os fizemos recuar até a entrada da porta da cidade.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 11,
    "versiculo": 24,
-   "texto": "Então os atiradores, de cima da muralha, atiraram contra os seus servos, e morreram alguns dos servos do rei. Seu servo Urias, o hitita, também morreu”.",
+   "texto": "Então os arqueiros atiraram contra nós de cima da muralha, e morreram alguns dos servos do rei. Seu servo Urias, o hitita, também morreu”.",
    "notas": [],
    "referencias": []
   },
@@ -1982,7 +1982,7 @@
   {
    "capitulo": 11,
    "versiculo": 26,
-   "texto": "A mulher de Urias soube que Urias, seu marido, tinha morrido e chorou por ele.",
+   "texto": "Quando a mulher de Urias soube que Urias, seu marido, tinha morrido, chorou por ele.",
    "notas": [],
    "referencias": []
   },
@@ -2010,14 +2010,14 @@
   {
    "capitulo": 12,
    "versiculo": 3,
-   "texto": "O pobre não tinha nada, a não ser uma cordeira pequena, que havia comprado. Ele a criou, e ela cresceu com ele, junto com os seus filhos. Comia do pedaço de pão dele, bebia do copo dele e se deitava nos braços dele. Era para ele como uma filha.",
+   "texto": "O pobre não tinha nada, a não ser uma cordeira pequena, que havia comprado. Ele a criou, e ela cresceu com ele, junto com os seus filhos. Comia do pedaço de pão dele, bebia do seu copo e se deitava nos seus braços. Era para ele como uma filha.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 4,
-   "texto": "Um viajante chegou à casa do rico, e o rico teve pena de tomar uma das suas próprias ovelhas ou um dos seus bois e prepará-lo para o visitante. Tomou a cordeira do pobre e a preparou para o homem que tinha chegado”.",
+   "texto": "Um viajante chegou à casa do rico, que teve pena de tomar uma das suas próprias ovelhas ou um dos seus bois para servir ao visitante. Tomou a cordeira do pobre e a preparou para o homem que tinha chegado”.",
    "notas": [],
    "referencias": []
   },
@@ -2045,7 +2045,7 @@
   {
    "capitulo": 12,
    "versiculo": 8,
-   "texto": "Eu lhe dei a casa do seu senhor e pus as mulheres do seu senhor nos seus braços. Eu lhe dei a casa de Israel e de Judá. E, se isso fosse pouco, eu lhe acrescentaria outro tanto.",
+   "texto": "Eu lhe dei a casa do seu senhor e pus as mulheres dele nos seus braços. Eu lhe dei a casa de Israel e de Judá. E, se isso fosse pouco, eu lhe acrescentaria outro tanto.",
    "notas": [],
    "referencias": []
   },
@@ -2066,7 +2066,7 @@
   {
    "capitulo": 12,
    "versiculo": 11,
-   "texto": "Assim diz o SENHOR: ‘Da sua própria casa farei surgir o mal contra você. Diante dos seus olhos, tomarei as suas mulheres e as darei a um próximo seu, e ele se deitará com as suas mulheres diante dos olhos deste sol.",
+   "texto": "Assim diz o SENHOR: ‘Da sua própria casa farei surgir o mal contra você. Diante dos seus olhos, tomarei as suas mulheres e as darei a um próximo seu, e ele se deitará com elas à luz deste sol.",
    "notas": [],
    "referencias": [
     "2 Samuel 16:21-22"
@@ -2075,14 +2075,14 @@
   {
    "capitulo": 12,
    "versiculo": 12,
-   "texto": "Pois você agiu às escondidas, mas eu farei isso diante de todo o Israel e diante do sol’”.",
+   "texto": "Você agiu às escondidas, mas eu farei isso diante de todo o Israel e à luz do sol’”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 13,
-   "texto": "Davi disse a Natã: “Pequei contra o SENHOR”. Natã respondeu a Davi: “O SENHOR, por sua vez, afastou o seu pecado. Você não morrerá.",
+   "texto": "Davi disse a Natã: “Pequei contra o SENHOR”. Natã respondeu: “O SENHOR, por sua vez, afastou o seu pecado. Você não morrerá.",
    "notas": [],
    "referencias": []
   },
@@ -2098,14 +2098,14 @@
   {
    "capitulo": 12,
    "versiculo": 15,
-   "texto": "E Natã foi para casa. O SENHOR feriu o menino que a mulher de Urias tinha dado a Davi, e ele ficou muito doente.",
+   "texto": "E Natã foi para casa. O SENHOR feriu o filho que a mulher de Urias tinha dado a Davi, e o menino ficou muito doente.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 16,
-   "texto": "Davi buscou a Deus em favor do menino. Jejuou e, quando entrava em casa, passava a noite deitado no chão.",
+   "texto": "Davi buscou a Deus em favor dele. Jejuou e, quando entrava em casa, passava a noite deitado no chão.",
    "notas": [],
    "referencias": []
   },
@@ -2119,49 +2119,49 @@
   {
    "capitulo": 12,
    "versiculo": 18,
-   "texto": "No sétimo dia, o menino morreu. Os servos de Davi ficaram com medo de lhe contar que o menino estava morto, porque diziam: “Quando o menino estava vivo, nós falávamos com o rei, e ele não ouvia a nossa voz. Como vamos dizer a ele que o menino está morto? Ele pode fazer algum mal!”.",
+   "texto": "No sétimo dia, o menino morreu. Os servos de Davi ficaram com medo de lhe dar a notícia, porque diziam: “Quando o menino estava vivo, nós falávamos com o rei, e ele não nos ouvia. Como vamos dizer a ele que o menino está morto? Ele pode fazer algum mal!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 19,
-   "texto": "Davi viu que os seus servos cochichavam entre si e entendeu que o menino estava morto. Então perguntou aos servos: “O menino morreu?”. Eles responderam: “Morreu”.",
+   "texto": "Davi viu que os servos cochichavam entre si, entendeu que o menino estava morto e lhes perguntou: “Ele morreu?” “Morreu”, responderam.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 20,
-   "texto": "Davi se levantou do chão, tomou banho, passou óleo no corpo, trocou de roupa, entrou na casa do SENHOR e o adorou. Depois foi para casa, pediu comida, puseram-na diante dele, e ele comeu.",
+   "texto": "Então Davi se levantou do chão, tomou banho, passou óleo no corpo, trocou de roupa, entrou na casa do SENHOR e o adorou. Depois voltou para casa e pediu comida, e, quando a serviram, ele comeu.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 21,
-   "texto": "Os servos lhe disseram: “O que é isso que o rei fez? Pelo menino, quando estava vivo, o senhor jejuou e chorou; agora que o menino morreu, o senhor se levantou e comeu!”.",
+   "texto": "Os servos lhe disseram: “O que é isso que o rei fez? Quando o menino estava vivo, o senhor jejuou e chorou por ele; agora que ele morreu, o senhor se levantou e comeu!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 22,
-   "texto": "Ele respondeu: “Enquanto o menino estava vivo, jejuei e chorei, porque pensava: ‘Quem sabe o SENHOR tenha misericórdia de mim, e o menino viva?’",
+   "texto": "Ele respondeu: “Enquanto ele estava vivo, jejuei e chorei, porque pensava: ‘Quem sabe o SENHOR tenha misericórdia de mim, e o menino viva?’",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 23,
-   "texto": "Mas agora ele está morto. Por que eu jejuaria? Será que ainda posso fazê-lo voltar? Eu irei para ele, mas ele não voltará para mim”.",
+   "texto": "Mas agora que ele está morto, por que eu jejuaria? Será que ainda posso fazê-lo voltar? Eu irei para ele, mas ele não voltará para mim”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 24,
-   "texto": "Davi consolou Bate-Seba, sua mulher. Foi até ela e se deitou com ela. Ela deu à luz um filho e lhe deu o nome de Salomão. O SENHOR o amou",
+   "texto": "Davi consolou Bate-Seba, sua mulher, foi até ela e se deitou com ela. Ela deu à luz um filho e lhe deu o nome de Salomão. O SENHOR o amou",
    "notas": [],
    "referencias": []
   },
@@ -2193,21 +2193,21 @@
   {
    "capitulo": 12,
    "versiculo": 28,
-   "texto": "Agora, reúna o resto do povo, acampe contra a cidade e a tome. Senão, eu é que tomarei a cidade, e ela será chamada pelo meu nome”.",
+   "texto": "Agora, reúna o resto do povo, acampe contra a cidade e a tome. Senão, quem vai tomá-la sou eu, e ela será chamada pelo meu nome”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 29,
-   "texto": "Davi reuniu todo o povo, foi a Rabá, lutou contra ela e a tomou.",
+   "texto": "Davi reuniu todo o povo, foi a Rabá, atacou-a e a tomou.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 12,
    "versiculo": 30,
-   "texto": "Tirou a coroa da cabeça do rei deles. Ela pesava um talento de ouro e tinha uma pedra preciosa. E foi posta na cabeça de Davi. Ele levou da cidade um despojo muito grande.",
+   "texto": "Da cabeça do rei deles tirou a coroa, que pesava um talento de ouro e tinha uma pedra preciosa, e ela foi posta na cabeça de Davi. Ele levou da cidade um despojo muito grande.",
    "notas": [
     "Ou, com as mesmas consoantes: de Milcom, o deus dos amonitas.",
     "Cerca de trinta e quatro quilos."
@@ -2219,7 +2219,7 @@
   {
    "capitulo": 12,
    "versiculo": 31,
-   "texto": "Também fez sair o povo que estava nela e o pôs para trabalhar com serras, picaretas de ferro e machados de ferro, e o passou para os fornos de tijolos. Assim fez com todas as cidades dos amonitas. Depois Davi e todo o povo voltaram para Jerusalém.",
+   "texto": "Também fez sair os moradores e os pôs para trabalhar com serras, picaretas e machados de ferro, e os passou para os fornos de tijolos. Assim fez com todas as cidades dos amonitas. Depois Davi e todo o povo voltaram para Jerusalém.",
    "notas": [
     "Hebraico incerto. Alguns entendem que Davi torturou e matou essas pessoas com essas ferramentas."
    ],
@@ -2228,7 +2228,7 @@
   {
    "capitulo": 13,
    "versiculo": 1,
-   "texto": "Algum tempo depois, aconteceu o seguinte. Absalão, filho de Davi, tinha uma irmã bonita, chamada Tamar, e Amnom, filho de Davi, começou a amá-la.",
+   "texto": "Algum tempo depois, aconteceu o seguinte. Absalão, filho de Davi, tinha uma irmã bonita, chamada Tamar, e Amnom, também filho de Davi, começou a amá-la.",
    "notas": [],
    "referencias": []
   },
@@ -2242,28 +2242,28 @@
   {
    "capitulo": 13,
    "versiculo": 3,
-   "texto": "Amnom tinha um amigo chamado Jonadabe, filho de Simeia, irmão de Davi. Jonadabe era um homem muito esperto.",
+   "texto": "Ele tinha um amigo muito esperto, chamado Jonadabe, filho de Simeia, irmão de Davi.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 4,
-   "texto": "Ele disse a Amnom: “Filho do rei, por que você está cada manhã mais abatido? Não vai me contar?”. Amnom lhe respondeu: “Eu amo Tamar, a irmã de meu irmão Absalão”.",
+   "texto": "Jonadabe lhe perguntou: “Filho do rei, por que você está cada manhã mais abatido? Não vai me contar?” Amnom respondeu: “Eu amo Tamar, a irmã de meu irmão Absalão”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 5,
-   "texto": "Jonadabe lhe disse: “Deite-se na sua cama e finja que está doente. Quando seu pai vier ver você, diga a ele: ‘Por favor, deixe minha irmã Tamar vir me dar de comer. Que ela prepare a comida diante dos meus olhos, para que eu veja e coma da mão dela’”.",
+   "texto": "Jonadabe lhe disse: “Deite-se na sua cama e finja que está doente. Quando seu pai vier ver você, diga a ele: ‘Por favor, deixe minha irmã Tamar vir me dar de comer. Que ela prepare a comida na minha frente, para que eu veja e coma da mão dela’”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 6,
-   "texto": "Amnom se deitou e fingiu que estava doente. O rei veio vê-lo, e Amnom disse ao rei: “Por favor, deixe minha irmã Tamar vir fazer dois bolos diante dos meus olhos, para que eu coma da mão dela”.",
+   "texto": "Amnom se deitou e fingiu que estava doente. Quando o rei veio vê-lo, ele disse: “Por favor, deixe minha irmã Tamar vir fazer dois bolos na minha frente, para que eu coma da mão dela”.",
    "notas": [
     "O nome destes bolos e o verbo “fazer” têm, em hebraico, o som de “coração”."
    ],
@@ -2279,35 +2279,35 @@
   {
    "capitulo": 13,
    "versiculo": 8,
-   "texto": "Tamar foi à casa de Amnom, seu irmão, que estava deitado. Pegou a massa, amassou-a, fez os bolos diante dos olhos dele e os cozinhou.",
+   "texto": "Tamar foi à casa de Amnom, seu irmão, que estava deitado. Pegou a massa, amassou-a, fez os bolos na frente dele e os cozinhou.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 9,
-   "texto": "Depois pegou a panela e os serviu diante dele, mas ele se recusou a comer. Amnom disse: “Façam sair todos daqui!”. E todos saíram.",
+   "texto": "Depois pegou a panela e os serviu, mas ele se recusou a comer. “Façam sair todos daqui!”, disse. E todos saíram.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 10,
-   "texto": "Então Amnom disse a Tamar: “Traga a comida para o quarto, para que eu coma da sua mão”. Tamar pegou os bolos que tinha feito e os levou a Amnom, seu irmão, no quarto.",
+   "texto": "Então Amnom disse a Tamar: “Traga a comida para o quarto, para que eu coma da sua mão”. Ela pegou os bolos que tinha feito e os levou ao quarto, para Amnom, seu irmão.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 11,
-   "texto": "Quando ela os ofereceu para ele comer, ele a agarrou e lhe disse: “Venha, deite-se comigo, minha irmã”.",
+   "texto": "Quando os ofereceu para ele comer, ele a agarrou e lhe disse: “Venha, deite-se comigo, minha irmã”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 12,
-   "texto": "Ela lhe disse: “Não, meu irmão! Não me violente, porque não se faz assim em Israel. Não cometa essa infâmia!",
+   "texto": "“Não, meu irmão!”, disse ela. “Não me violente, porque não se faz assim em Israel. Não cometa essa infâmia!",
    "notas": [],
    "referencias": []
   },
@@ -2321,14 +2321,14 @@
   {
    "capitulo": 13,
    "versiculo": 14,
-   "texto": "Mas ele não quis ouvir a voz dela. Foi mais forte do que ela, a violentou e se deitou com ela.",
+   "texto": "Mas ele não quis ouvi-la. Mais forte do que ela, violentou-a e se deitou com ela.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 15,
-   "texto": "Então Amnom sentiu por ela um ódio muito grande: o ódio com que a odiou foi maior do que o amor com que a tinha amado. E Amnom lhe disse: “Levante-se, vá embora!”.",
+   "texto": "Então Amnom sentiu por ela um ódio enorme, e o ódio com que a odiou foi maior do que o amor com que a tinha amado. Ele lhe disse: “Levante-se, vá embora!”",
    "notas": [],
    "referencias": []
   },
@@ -2360,7 +2360,7 @@
   {
    "capitulo": 13,
    "versiculo": 19,
-   "texto": "Tamar pôs cinza sobre a cabeça, rasgou a túnica de mangas compridas que vestia, pôs a mão na cabeça e foi embora, andando e gritando.",
+   "texto": "Tamar jogou cinza sobre a cabeça, rasgou a túnica que vestia, pôs a mão na cabeça e foi embora, andando e gritando.",
    "notas": [],
    "referencias": []
   },
@@ -2383,7 +2383,7 @@
   {
    "capitulo": 13,
    "versiculo": 22,
-   "texto": "Absalão não disse nada a Amnom, nem de mal nem de bem. Pois Absalão odiava Amnom, porque ele tinha violentado Tamar, sua irmã.",
+   "texto": "Absalão não disse nada a Amnom, nem de mal nem de bem, porque o odiava por ele ter violentado Tamar, sua irmã.",
    "notas": [],
    "referencias": []
   },
@@ -2397,14 +2397,14 @@
   {
    "capitulo": 13,
    "versiculo": 24,
-   "texto": "Absalão foi ao rei e disse: “Este seu servo está com os tosquiadores. Que o rei e os seus servos venham, por favor, com este seu servo”.",
+   "texto": "Foi ao rei e disse: “Este seu servo está com os tosquiadores. Que o rei e os seus servos venham comigo, por favor”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 25,
-   "texto": "O rei respondeu a Absalão: “Não, meu filho, não vamos todos, para não sermos um peso para você”. Absalão insistiu, mas ele não quis ir e o abençoou.",
+   "texto": "O rei respondeu: “Não, meu filho, não vamos todos, para não sermos um peso para você”. Absalão insistiu, mas ele não quis ir e o abençoou.",
    "notas": [],
    "referencias": []
   },
@@ -2427,28 +2427,28 @@
   {
    "capitulo": 13,
    "versiculo": 28,
-   "texto": "Absalão deu esta ordem aos seus rapazes: “Prestem atenção: quando o coração de Amnom estiver alegre com o vinho e eu disser a vocês: ‘Firam Amnom’, matem-no. Não tenham medo. Não sou eu que estou mandando? Sejam fortes e valentes!”.",
+   "texto": "Absalão deu esta ordem aos seus rapazes: “Prestem atenção! Quando o coração de Amnom estiver alegre com o vinho e eu disser a vocês: ‘Firam Amnom’, matem-no. Não tenham medo. Não sou eu que estou mandando? Sejam fortes e valentes!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 29,
-   "texto": "Os rapazes de Absalão fizeram com Amnom como Absalão tinha ordenado. Então todos os filhos do rei se levantaram, cada um montou na sua mula, e fugiram.",
+   "texto": "Os rapazes fizeram com Amnom como Absalão tinha ordenado. Então todos os filhos do rei se levantaram, montaram cada um na sua mula e fugiram.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 30,
-   "texto": "Ainda estavam a caminho quando chegou a Davi a notícia: “Absalão matou todos os filhos do rei! Não sobrou nem um deles!”.",
+   "texto": "Ainda estavam a caminho quando chegou a Davi a notícia: “Absalão matou todos os filhos do rei! Não sobrou nem um!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 13,
    "versiculo": 31,
-   "texto": "O rei se levantou, rasgou as suas roupas e se deitou no chão. Todos os seus servos estavam ali em pé, com as roupas rasgadas.",
+   "texto": "O rei se levantou, rasgou as roupas e se deitou no chão. Todos os servos estavam ali em pé, com as roupas também rasgadas.",
    "notas": [],
    "referencias": []
   },
@@ -2469,7 +2469,7 @@
   {
    "capitulo": 13,
    "versiculo": 34,
-   "texto": "E Absalão fugiu. O rapaz que estava de vigia levantou os olhos e viu muita gente que vinha pelo caminho atrás dele, pela encosta do monte.",
+   "texto": "E Absalão fugiu. O rapaz que estava de vigia levantou os olhos e viu muita gente vindo pelo caminho atrás dele, pela encosta do monte.",
    "notas": [
     "Aqui a Septuaginta tem um texto mais longo, em que o vigia vai contar ao rei o que viu."
    ],
@@ -2485,7 +2485,7 @@
   {
    "capitulo": 13,
    "versiculo": 36,
-   "texto": "Mal acabou de falar, os filhos do rei chegaram, chorando em alta voz. Também o rei e todos os seus servos choraram muito.",
+   "texto": "Mal acabou de falar, eles chegaram, chorando em alta voz. O rei e todos os seus servos também choraram muito.",
    "notas": [],
    "referencias": []
   },
@@ -2499,7 +2499,7 @@
   {
    "capitulo": 13,
    "versiculo": 38,
-   "texto": "Absalão, depois de fugir para Gesur, ficou lá três anos.",
+   "texto": "Depois de fugir para Gesur, Absalão ficou lá três anos.",
    "notas": [],
    "referencias": []
   },
@@ -2523,7 +2523,7 @@
   {
    "capitulo": 14,
    "versiculo": 2,
-   "texto": "Então mandou buscar em Tecoa uma mulher sábia e lhe disse: “Finja que está de luto. Vista roupas de luto e não passe óleo no corpo. Faça como uma mulher que há muitos dias está de luto por um morto.",
+   "texto": "Então mandou buscar em Tecoa uma mulher sábia e lhe disse: “Finja que está de luto. Vista roupas de luto, não passe óleo no corpo e faça como quem há muitos dias chora um morto.",
    "notas": [],
    "referencias": []
   },
@@ -2537,42 +2537,42 @@
   {
    "capitulo": 14,
    "versiculo": 4,
-   "texto": "A mulher de Tecoa foi falar com o rei. Inclinou-se com o rosto em terra, se prostrou e disse: “Salve-me, ó rei!”.",
+   "texto": "A mulher de Tecoa foi falar com o rei. Prostrou-se com o rosto em terra e disse: “Salve-me, ó rei!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 5,
-   "texto": "O rei lhe perguntou: “O que você tem?”. Ela respondeu: “Ai de mim! Sou viúva, meu marido morreu.",
+   "texto": "“O que você tem?”, perguntou o rei. Ela respondeu: “Ai de mim! Sou viúva, meu marido morreu.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 6,
-   "texto": "Esta sua criada tinha dois filhos. Os dois brigaram no campo, sem ninguém que os separasse, e um feriu o outro e o matou.",
+   "texto": "Esta sua criada tinha dois filhos. Eles brigaram no campo, sem ninguém que os separasse, e um feriu o outro e o matou.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 7,
-   "texto": "Agora o clã inteiro se levantou contra esta sua criada e diz: ‘Entregue quem matou o irmão, para que o matemos pela vida do irmão que ele assassinou. Vamos eliminar também o herdeiro!’ Assim vão apagar a brasa que me restou, sem deixar ao meu marido nome nem descendente na face da terra”.",
+   "texto": "Agora o clã inteiro se levantou contra esta sua criada e diz: ‘Entregue quem matou o irmão, para que o matemos pela vida que ele tirou. Vamos eliminar também o herdeiro!’ Assim vão apagar a brasa que me restou, sem deixar ao meu marido nome nem descendente na face da terra”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 8,
-   "texto": "O rei disse à mulher: “Vá para casa. Eu darei ordens a seu respeito”.",
+   "texto": "“Vá para casa”, disse o rei à mulher. “Eu darei ordens a seu respeito”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 9,
-   "texto": "A mulher de Tecoa disse ao rei: “Que a culpa caia sobre mim, ó rei, meu senhor, e sobre a casa de meu pai. Que o rei e o seu trono fiquem inocentes”.",
+   "texto": "A mulher de Tecoa lhe disse: “Que a culpa caia sobre mim, ó rei, meu senhor, e sobre a casa de meu pai. Que o rei e o seu trono fiquem inocentes”.",
    "notas": [],
    "referencias": []
   },
@@ -2600,21 +2600,21 @@
   {
    "capitulo": 14,
    "versiculo": 13,
-   "texto": "A mulher disse: “Por que, então, o rei planejou algo assim contra o povo de Deus? Ao dizer essa palavra, o rei fica como culpado, porque não faz voltar aquele que ele mesmo baniu.",
+   "texto": "E ela disse: “Por que, então, o rei planejou algo assim contra o povo de Deus? Ao dizer essa palavra, o rei fica como culpado, porque não faz voltar aquele que ele mesmo baniu.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 14,
-   "texto": "Pois todos temos de morrer. Somos como água derramada na terra, que não se pode recolher. Mas Deus não tira a vida; ele faz planos para que o banido não continue banido para longe dele.",
+   "texto": "Todos temos de morrer. Somos como água derramada na terra, que não se pode recolher. Mas Deus não tira a vida; ele faz planos para que o banido não continue banido para longe dele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 15,
-   "texto": "E agora, se vim dizer isto ao rei, meu senhor, é porque o povo me fez ter medo. Esta sua criada pensou: ‘Vou falar com o rei. Talvez o rei atenda o pedido da sua serva.",
+   "texto": "E agora, se vim dizer isto ao rei, meu senhor, é porque o povo me fez ter medo. Esta sua criada pensou: ‘Vou falar com o rei. Talvez ele atenda o pedido da sua serva.",
    "notas": [],
    "referencias": []
   },
@@ -2628,7 +2628,7 @@
   {
    "capitulo": 14,
    "versiculo": 17,
-   "texto": "Esta sua criada pensou: ‘Que a palavra do rei, meu senhor, me traga descanso’, porque o rei, meu senhor, é como o anjo de Deus para discernir o bem e o mal. Que o SENHOR, seu Deus, esteja com o rei”.",
+   "texto": "Também pensei: ‘Que a palavra do rei, meu senhor, me traga descanso’, porque o rei, meu senhor, é como o anjo de Deus para discernir o bem e o mal. Que o SENHOR, seu Deus, esteja com o rei”.",
    "notas": [],
    "referencias": []
   },
@@ -2642,14 +2642,14 @@
   {
    "capitulo": 14,
    "versiculo": 19,
-   "texto": "O rei perguntou: “A mão de Joabe está com você em tudo isso?”. A mulher respondeu: “Tão certo como o rei, meu senhor, vive, ninguém pode se desviar, nem para a direita nem para a esquerda, de nada do que o rei, meu senhor, disse. Sim, foi seu servo Joabe que me deu essa ordem; foi ele que pôs todas essas palavras na boca desta sua criada.",
+   "texto": "O rei perguntou: “A mão de Joabe está com você em tudo isso?” A mulher respondeu: “Tão certo como o rei, meu senhor, vive, ninguém pode se desviar, nem para a direita nem para a esquerda, de nada do que o rei disse. Sim, foi seu servo Joabe que me deu essa ordem e pôs todas essas palavras na boca desta sua criada.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 20,
-   "texto": "Foi para mudar o aspecto deste caso que seu servo Joabe fez isso. Mas meu senhor é sábio, com a sabedoria do anjo de Deus, e sabe tudo o que acontece na terra”.",
+   "texto": "Foi para mudar o aspecto deste caso que ele fez isso. Mas meu senhor é sábio, com a sabedoria do anjo de Deus, e sabe tudo o que acontece na terra”.",
    "notas": [],
    "referencias": []
   },
@@ -2663,14 +2663,14 @@
   {
    "capitulo": 14,
    "versiculo": 22,
-   "texto": "Joabe se inclinou com o rosto em terra, se prostrou e abençoou o rei. E Joabe disse: “Hoje este seu servo sabe que tem o favor do rei, meu senhor, porque o rei atendeu o pedido deste seu servo”.",
+   "texto": "Prostrado com o rosto em terra, Joabe abençoou o rei e disse: “Hoje este seu servo sabe que tem o favor do rei, meu senhor, porque o rei atendeu o meu pedido”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 23,
-   "texto": "Joabe se levantou, foi a Gesur e trouxe Absalão para Jerusalém.",
+   "texto": "Então Joabe foi a Gesur e trouxe Absalão para Jerusalém.",
    "notas": [],
    "referencias": []
   },
@@ -2700,7 +2700,7 @@
   {
    "capitulo": 14,
    "versiculo": 27,
-   "texto": "Absalão teve três filhos e uma filha, chamada Tamar. Ela era uma mulher bonita.",
+   "texto": "Absalão teve três filhos e uma filha, chamada Tamar, que era uma mulher bonita.",
    "notas": [],
    "referencias": []
   },
@@ -2714,21 +2714,21 @@
   {
    "capitulo": 14,
    "versiculo": 29,
-   "texto": "Então mandou chamar Joabe, para enviá-lo ao rei, mas Joabe não quis ir até Absalão. Mandou chamá-lo pela segunda vez, e ele não quis ir.",
+   "texto": "Então mandou chamar Joabe, para enviá-lo ao rei, mas Joabe não quis ir até ele. Mandou chamá-lo pela segunda vez, e ele não quis ir.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 30,
-   "texto": "Absalão disse aos seus servos: “Vejam, o campo de Joabe fica ao lado do meu, e ele tem cevada ali. Vão e ponham fogo nele”. E os servos de Absalão puseram fogo no campo.",
+   "texto": "Absalão disse aos seus servos: “O campo de Joabe fica ao lado do meu, e ele tem cevada ali. Vão e ponham fogo nele”. E os servos puseram fogo no campo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 14,
    "versiculo": 31,
-   "texto": "Joabe se levantou, foi à casa de Absalão e lhe perguntou: “Por que os seus servos puseram fogo no meu campo?”.",
+   "texto": "Joabe foi à casa de Absalão e lhe perguntou: “Por que os seus servos puseram fogo no meu campo?”",
    "notas": [],
    "referencias": []
   },
@@ -2742,35 +2742,35 @@
   {
    "capitulo": 14,
    "versiculo": 33,
-   "texto": "Joabe foi ao rei e lhe contou. O rei chamou Absalão, e ele foi até o rei e se prostrou diante dele com o rosto em terra. E o rei beijou Absalão.",
+   "texto": "Joabe foi ao rei e lhe contou isso. O rei chamou Absalão, que veio e se prostrou diante dele com o rosto em terra. E o rei beijou Absalão.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 1,
-   "texto": "Depois disso, Absalão arranjou para si um carro de guerra, cavalos e cinquenta homens que corriam à sua frente.",
+   "texto": "Depois disso, Absalão arranjou um carro de guerra, cavalos e cinquenta homens que corriam à sua frente.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 2,
-   "texto": "Ele se levantava cedo e ficava ao lado do caminho da porta da cidade. Absalão chamava todo homem que tinha uma causa para levar a julgamento diante do rei e lhe perguntava: “De que cidade você é?”. Ele respondia: “Este seu servo é de tal tribo de Israel”.",
+   "texto": "Levantava-se cedo, ficava ao lado do caminho da porta da cidade e chamava todo homem que tinha uma causa para levar a julgamento diante do rei. “De que cidade você é?”, perguntava. Quando o homem respondia: “Este seu servo é de tal tribo de Israel”,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 3,
-   "texto": "E Absalão lhe dizia: “Veja, a sua causa é boa e justa, mas da parte do rei não há quem ouça você”.",
+   "texto": "Absalão lhe dizia: “Veja, a sua causa é boa e justa, mas da parte do rei não há quem ouça você”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 4,
-   "texto": "E Absalão dizia: “Quem dera me pusessem como juiz na terra! Todo homem que tivesse uma causa ou um julgamento viria a mim, e eu lhe faria justiça”.",
+   "texto": "E dizia ainda: “Quem dera me pusessem como juiz na terra! Todo homem que tivesse uma causa ou um julgamento viria a mim, e eu lhe faria justiça”.",
    "notas": [],
    "referencias": []
   },
@@ -2784,7 +2784,7 @@
   {
    "capitulo": 15,
    "versiculo": 6,
-   "texto": "Absalão fazia assim com todos os israelitas que vinham ao rei em busca de julgamento. E Absalão roubava o coração dos homens de Israel.",
+   "texto": "Fazia assim com todos os israelitas que vinham ao rei em busca de julgamento, e com isso roubava o coração dos homens de Israel.",
    "notas": [],
    "referencias": []
   },
@@ -2800,21 +2800,21 @@
   {
    "capitulo": 15,
    "versiculo": 8,
-   "texto": "Porque este seu servo fez um voto quando morava em Gesur, em Arã: ‘Se o SENHOR de fato me fizer voltar a Jerusalém, prestarei culto ao SENHOR’”.",
+   "texto": "Quando morava em Gesur, em Arã, este seu servo fez um voto: ‘Se o SENHOR de fato me fizer voltar a Jerusalém, eu lhe prestarei culto’”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 9,
-   "texto": "O rei lhe disse: “Vá em paz”. Ele se levantou e foi para Hebrom.",
+   "texto": "“Vá em paz”, disse o rei. E ele foi para Hebrom.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 10,
-   "texto": "Absalão enviou espiões a todas as tribos de Israel para dizer: “Quando ouvirem o som da trombeta, digam: ‘Absalão é rei em Hebrom!’”.",
+   "texto": "Absalão enviou espiões a todas as tribos de Israel para dizer: “Quando ouvirem o som da trombeta, digam: ‘Absalão é rei em Hebrom!’”",
    "notas": [],
    "referencias": []
   },
@@ -2828,7 +2828,7 @@
   {
    "capitulo": 15,
    "versiculo": 12,
-   "texto": "Enquanto oferecia os sacrifícios, Absalão mandou vir Aitofel, o gilonita, conselheiro de Davi, da sua cidade, Gilo. A conspiração ganhou força, e era cada vez mais numeroso o povo que estava com Absalão.",
+   "texto": "Enquanto oferecia os sacrifícios, mandou chamar Aitofel, o gilonita, conselheiro de Davi, que estava em Gilo, a sua cidade. A conspiração ganhou força, e era cada vez mais numeroso o povo que estava com Absalão.",
    "notas": [],
    "referencias": []
   },
@@ -2842,35 +2842,35 @@
   {
    "capitulo": 15,
    "versiculo": 14,
-   "texto": "Davi disse a todos os seus servos que estavam com ele em Jerusalém: “Levantem-se, vamos fugir, porque nenhum de nós escapará de Absalão! Vamos depressa! Senão, ele logo nos alcança, traz sobre nós o mal e passa a cidade ao fio da espada”.",
+   "texto": "Davi disse a todos os servos que estavam com ele em Jerusalém: “Levantem-se, vamos fugir, porque nenhum de nós escapará de Absalão! Vamos depressa! Senão, ele logo nos alcança, traz sobre nós o mal e passa a cidade ao fio da espada”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 15,
-   "texto": "Os servos do rei lhe disseram: “Seja o que for que o rei, meu senhor, escolher, aqui estão os seus servos”.",
+   "texto": "Eles responderam: “Seja o que for que o rei, meu senhor, escolher, aqui estão os seus servos”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 16,
-   "texto": "O rei saiu, e toda a sua casa o seguiu. Mas o rei deixou dez concubinas para cuidar da casa.",
+   "texto": "O rei saiu, e toda a sua casa o seguiu. Deixou, porém, dez concubinas para cuidar da casa.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 17,
-   "texto": "O rei saiu, e todo o povo o seguiu, e pararam na última casa.",
+   "texto": "O rei saiu, seguido por todo o povo, e pararam na última casa.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 18,
-   "texto": "Todos os seus servos passavam ao lado dele. E todos os queretitas, todos os peletitas e todos os homens de Gate, seiscentos homens que o tinham seguido desde Gate, passavam diante do rei.",
+   "texto": "Os seus servos passavam ao lado dele, e diante dele passavam todos os queretitas, todos os peletitas e todos os homens de Gate, os seiscentos que o tinham seguido de lá.",
    "notas": [],
    "referencias": []
   },
@@ -2893,28 +2893,28 @@
   {
    "capitulo": 15,
    "versiculo": 21,
-   "texto": "Itai respondeu ao rei: “Tão certo como o SENHOR vive e como vive o rei, meu senhor, no lugar onde estiver o rei, meu senhor, para a morte ou para a vida, ali estará este seu servo”.",
+   "texto": "Itai respondeu: “Tão certo como o SENHOR vive e como vive o rei, meu senhor, onde quer que ele esteja, para a morte ou para a vida, ali estará este seu servo”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 22,
-   "texto": "Davi disse a Itai: “Vá, passe adiante”. E Itai, de Gate, passou, com todos os seus homens e todas as crianças que estavam com ele.",
+   "texto": "“Vá, passe adiante”, disse Davi. E Itai, de Gate, passou, com todos os seus homens e todas as crianças que estavam com ele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 23,
-   "texto": "A terra inteira chorava em alta voz enquanto todo o povo passava. O rei passava o ribeiro do Cedrom, e todo o povo passava em direção ao deserto.",
+   "texto": "A terra inteira chorava em alta voz enquanto todo o povo passava. O rei atravessou o ribeiro do Cedrom, e todos seguiram em direção ao deserto.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 24,
-   "texto": "Ali estava também Zadoque, e com ele todos os levitas, que carregavam a arca da aliança de Deus. Puseram no chão a arca de Deus, e Abiatar subiu, até que todo o povo acabou de passar, saindo da cidade.",
+   "texto": "Ali estava também Zadoque, e com ele todos os levitas, que carregavam a arca da aliança de Deus. Puseram a arca no chão, e Abiatar subiu, até que todo o povo acabou de sair da cidade.",
    "notas": [
     "Ou: ofereceu sacrifícios"
    ],
@@ -2923,14 +2923,14 @@
   {
    "capitulo": 15,
    "versiculo": 25,
-   "texto": "Então o rei disse a Zadoque: “Leve de volta a arca de Deus para a cidade. Se eu tiver o favor do SENHOR, ele me fará voltar e me deixará ver a arca e a sua morada.",
+   "texto": "Então o rei disse a Zadoque: “Leve de volta a arca de Deus para a cidade. Se eu tiver o favor do SENHOR, ele me fará voltar e me deixará vê-la, e também a sua morada.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 26,
-   "texto": "Mas, se ele disser: ‘Não tenho prazer em você’, aqui estou: que ele faça comigo o que for bom aos seus olhos”.",
+   "texto": "Mas, se ele disser: ‘Não tenho prazer em você’, aqui estou, e que ele faça comigo o que for bom aos seus olhos”.",
    "notas": [],
    "referencias": []
   },
@@ -2946,7 +2946,7 @@
   {
    "capitulo": 15,
    "versiculo": 28,
-   "texto": "Vejam, eu vou esperar nas planícies do deserto, até que chegue uma palavra de vocês com notícias para mim”.",
+   "texto": "Eu vou esperar nas planícies do deserto, até que chegue uma palavra de vocês com notícias para mim”.",
    "notas": [],
    "referencias": []
   },
@@ -2960,14 +2960,14 @@
   {
    "capitulo": 15,
    "versiculo": 30,
-   "texto": "Davi subia a encosta das Oliveiras. Subia chorando, com a cabeça coberta e os pés descalços. Todo o povo que estava com ele cobriu também a cabeça e subia chorando.",
+   "texto": "Davi subia a encosta das Oliveiras chorando, com a cabeça coberta e os pés descalços. Todo o povo que estava com ele também cobriu a cabeça e subia chorando.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 31,
-   "texto": "Contaram a Davi: “Aitofel está entre os conspiradores, com Absalão”. E Davi disse: “SENHOR, por favor, transforma em tolice o conselho de Aitofel!”.",
+   "texto": "Contaram a Davi: “Aitofel está entre os conspiradores, com Absalão”. E Davi disse: “SENHOR, por favor, transforma em tolice o conselho de Aitofel!”",
    "notas": [
     "Leitura da Septuaginta e de outras testemunhas antigas. O hebraico traz Davi contou."
    ],
@@ -2990,21 +2990,21 @@
   {
    "capitulo": 15,
    "versiculo": 34,
-   "texto": "Mas, se voltar para a cidade e disser a Absalão: ‘Ó rei, serei seu servo. Antes fui servo de seu pai; agora serei seu servo’, você frustrará para mim o conselho de Aitofel.",
+   "texto": "Mas, se voltar para a cidade e disser a Absalão: ‘Ó rei, eu serei seu servo; antes servi a seu pai, e agora servirei ao senhor’, você frustrará para mim o conselho de Aitofel.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 35,
-   "texto": "Os sacerdotes Zadoque e Abiatar não estarão lá com você? Tudo o que ouvir da casa do rei, conte aos sacerdotes Zadoque e Abiatar.",
+   "texto": "Os sacerdotes Zadoque e Abiatar não estarão lá com você? Conte a eles tudo o que ouvir da casa do rei.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 15,
    "versiculo": 36,
-   "texto": "Com eles estão lá os seus dois filhos: Aimaás, de Zadoque, e Jônatas, de Abiatar. Por meio deles, mandem me dizer tudo o que ouvirem”.",
+   "texto": "Com eles estão lá os seus dois filhos, Aimaás, de Zadoque, e Jônatas, de Abiatar. Por meio deles, mandem me dizer tudo o que ouvirem”.",
    "notas": [],
    "referencias": []
   },
@@ -3027,42 +3027,42 @@
   {
    "capitulo": 16,
    "versiculo": 2,
-   "texto": "O rei perguntou a Ziba: “Para que você trouxe isso?”. Ziba respondeu: “Os jumentos são para a casa do rei montar, o pão e as frutas de verão são para os rapazes comerem, e o vinho é para beberem os que se cansarem no deserto”.",
+   "texto": "O rei lhe perguntou: “Para que você trouxe isso?” Ziba respondeu: “Os jumentos são para a casa do rei montar, o pão e as frutas são para os rapazes comerem, e o vinho é para beberem os que se cansarem no deserto”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 3,
-   "texto": "O rei perguntou: “E onde está o filho do seu senhor?”. Ziba respondeu ao rei: “Ficou em Jerusalém, porque disse: ‘Hoje a casa de Israel me devolverá o reino de meu pai’”.",
+   "texto": "“E onde está o filho do seu senhor?”, perguntou o rei. Ziba respondeu: “Ficou em Jerusalém, porque disse: ‘Hoje a casa de Israel me devolverá o reino de meu pai’”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 4,
-   "texto": "O rei disse a Ziba: “Pois agora é seu tudo o que pertence a Mefibosete”. Ziba respondeu: “Eu me prostro diante do rei. Que eu tenha o seu favor, ó rei, meu senhor!”",
+   "texto": "“Pois agora é seu tudo o que pertence a Mefibosete”, disse o rei. E Ziba respondeu: “Eu me prostro diante do rei. Que eu tenha o seu favor, ó rei, meu senhor!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 5,
-   "texto": "Quando o rei Davi chegou a Baurim, saiu dali um homem do clã da casa de Saul, chamado Simei, filho de Gera. Ele vinha saindo e amaldiçoando.",
+   "texto": "Quando o rei Davi chegou a Baurim, veio de lá um homem do clã da casa de Saul, chamado Simei, filho de Gera. Ele saiu amaldiçoando Davi",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 6,
-   "texto": "Atirava pedras em Davi e em todos os servos do rei Davi, embora todo o povo e todos os valentes estivessem à direita e à esquerda do rei.",
+   "texto": "e atirando pedras nele e em todos os seus servos, com todo o povo e todos os valentes à direita e à esquerda do rei.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 7,
-   "texto": "E Simei dizia, ao amaldiçoar: “Fora! Fora, homem de sangue, homem perverso!",
+   "texto": "E Simei dizia na sua maldição: “Fora! Fora, homem de sangue, homem perverso!",
    "notas": [
     "Hebr.: homem de beliáal, palavra que indica maldade ou inutilidade."
    ],
@@ -3071,35 +3071,35 @@
   {
    "capitulo": 16,
    "versiculo": 8,
-   "texto": "O SENHOR fez voltar sobre você todo o sangue da casa de Saul, em cujo lugar você se tornou rei, e o SENHOR entregou o reino na mão de Absalão, seu filho. Aí está você, na sua desgraça, porque é um homem de sangue!”.",
+   "texto": "O SENHOR fez voltar sobre você todo o sangue da casa de Saul, em cujo lugar você se tornou rei, e entregou o reino na mão de Absalão, seu filho. Aí está você, na sua desgraça, porque é um homem de sangue!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 9,
-   "texto": "Abisai, filho de Zeruia, disse ao rei: “Por que este cão morto amaldiçoa o rei, meu senhor? Deixe-me passar para o outro lado e cortar a cabeça dele!”.",
+   "texto": "Abisai, filho de Zeruia, disse ao rei: “Por que este cão morto amaldiçoa o rei, meu senhor? Deixe-me passar para o outro lado e cortar a cabeça dele!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 10,
-   "texto": "Mas o rei disse: “O que eu tenho com vocês, filhos de Zeruia? Ele amaldiçoa assim porque o SENHOR lhe disse: ‘Amaldiçoe Davi’. E quem pode perguntar: ‘Por que você fez isso?’”.",
+   "texto": "Mas o rei disse: “O que eu tenho com vocês, filhos de Zeruia? Ele amaldiçoa assim porque o SENHOR lhe disse: ‘Amaldiçoe Davi’. Quem, então, pode perguntar: ‘Por que você fez isso?’”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 11,
-   "texto": "Davi disse a Abisai e a todos os seus servos: “Vejam, meu filho, que saiu das minhas entranhas, procura tirar a minha vida. Quanto mais agora este benjamita! Deixem-no amaldiçoar, porque foi o SENHOR que lhe disse isso.",
+   "texto": "E Davi disse a Abisai e a todos os seus servos: “Meu filho, que saiu das minhas entranhas, procura tirar a minha vida. Quanto mais agora este benjamita! Deixem-no amaldiçoar, porque foi o SENHOR que lhe disse isso.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 12,
-   "texto": "Talvez o SENHOR olhe para as minhas lágrimas e o SENHOR me devolva o bem em lugar da maldição dele neste dia”.",
+   "texto": "Talvez o SENHOR olhe para as minhas lágrimas e me devolva o bem em lugar da maldição dele neste dia”.",
    "notas": [
     "Hebr.: para o meu olho. A forma escrita no códice traz para a minha culpa; algumas traduções antigas, para a minha aflição."
    ],
@@ -3108,7 +3108,7 @@
   {
    "capitulo": 16,
    "versiculo": 13,
-   "texto": "Davi e os seus homens seguiram pelo caminho, enquanto Simei ia pela encosta do monte, ao lado dele. Ia amaldiçoando, atirava pedras contra ele e jogava poeira.",
+   "texto": "Davi e os seus homens seguiram pelo caminho, enquanto Simei ia pela encosta do monte, ao lado dele, amaldiçoando, atirando pedras e jogando poeira.",
    "notas": [],
    "referencias": []
   },
@@ -3122,56 +3122,56 @@
   {
    "capitulo": 16,
    "versiculo": 15,
-   "texto": "Absalão e todo o povo, os homens de Israel, chegaram a Jerusalém, e Aitofel estava com ele.",
+   "texto": "Absalão chegou a Jerusalém com todo o povo, os homens de Israel, e Aitofel estava com ele.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 16,
-   "texto": "Quando Husai, o arquita, amigo de Davi, chegou diante de Absalão, disse a ele: “Viva o rei! Viva o rei!”.",
+   "texto": "Quando Husai, o arquita, amigo de Davi, chegou diante de Absalão, disse a ele: “Viva o rei! Viva o rei!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 17,
-   "texto": "Absalão disse a Husai: “É essa a sua lealdade ao seu amigo? Por que você não foi com o seu amigo?”.",
+   "texto": "Absalão lhe perguntou: “É essa a sua lealdade ao seu amigo? Por que você não foi com o seu amigo?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 18,
-   "texto": "Husai respondeu a Absalão: “Não! Daquele que o SENHOR, este povo e todos os homens de Israel escolheram, dele eu serei, e com ele ficarei.",
+   "texto": "Husai respondeu: “Não! Daquele que o SENHOR, este povo e todos os homens de Israel escolheram, dele eu serei, e com ele ficarei.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 19,
-   "texto": "Além disso, a quem vou servir? Não é ao filho do meu amigo? Como servi a seu pai, assim servirei ao rei”.",
+   "texto": "Além disso, a quem vou servir, se não ao filho do meu amigo? Como servi a seu pai, assim servirei ao rei”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 20,
-   "texto": "Absalão disse a Aitofel: “Deem o seu conselho: o que devemos fazer?”.",
+   "texto": "Absalão disse a Aitofel: “Deem o seu conselho. O que devemos fazer?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 21,
-   "texto": "Aitofel respondeu a Absalão: “Tenha relações com as concubinas que seu pai deixou para cuidar da casa. Todo o Israel ouvirá que o senhor se tornou odioso para seu pai, e as mãos de todos os que estão com o senhor ficarão mais fortes”.",
+   "texto": "Aitofel respondeu: “Tenha relações com as concubinas que seu pai deixou para cuidar da casa. Todo o Israel ouvirá que o senhor se tornou odioso para ele, e as mãos de todos os que estão do seu lado ficarão mais fortes”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 16,
    "versiculo": 22,
-   "texto": "Armaram para Absalão a tenda no terraço, e ele teve relações com as concubinas de seu pai diante dos olhos de todo o Israel.",
+   "texto": "Armaram para Absalão a tenda no terraço, e ele teve relações com as concubinas do pai diante dos olhos de todo o Israel.",
    "notas": [],
    "referencias": [
     "2 Samuel 12:11-12"
@@ -3187,7 +3187,7 @@
   {
    "capitulo": 17,
    "versiculo": 1,
-   "texto": "Aitofel disse a Absalão: “Deixe-me escolher doze mil homens, e eu me levantarei e perseguirei Davi esta noite.",
+   "texto": "Aitofel disse a Absalão: “Deixe-me escolher doze mil homens e sair esta noite em perseguição a Davi.",
    "notas": [],
    "referencias": []
   },
@@ -3210,7 +3210,7 @@
   {
    "capitulo": 17,
    "versiculo": 4,
-   "texto": "A palavra pareceu certa a Absalão e a todos os anciãos de Israel.",
+   "texto": "Isso pareceu certo a Absalão e a todos os anciãos de Israel.",
    "notas": [],
    "referencias": []
   },
@@ -3224,28 +3224,28 @@
   {
    "capitulo": 17,
    "versiculo": 6,
-   "texto": "Husai chegou diante de Absalão, e Absalão lhe disse: “Aitofel falou assim e assim. Devemos fazer o que ele disse? Se não, fale você”.",
+   "texto": "Quando Husai chegou, Absalão lhe disse: “Aitofel falou assim e assim. Devemos fazer o que ele disse? Se não, fale você”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 7,
-   "texto": "Husai disse a Absalão: “Desta vez, o conselho que Aitofel deu não é bom”.",
+   "texto": "Husai respondeu: “Desta vez, o conselho que Aitofel deu não é bom”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 8,
-   "texto": "E Husai continuou: “O senhor conhece seu pai e os homens dele: são valentes e estão furiosos, como uma ursa do campo que perdeu os filhotes. Seu pai é homem de guerra e não passará a noite com o povo.",
+   "texto": "E continuou: “O senhor conhece seu pai e os homens dele. São valentes e estão furiosos, como uma ursa do campo que perdeu os filhotes. Seu pai é homem de guerra e não passará a noite com o povo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 9,
-   "texto": "Agora mesmo ele está escondido numa das covas ou em algum outro lugar. Se logo no começo caírem alguns dos nossos, quem ouvir dirá: ‘Houve uma derrota entre o povo que segue Absalão’.",
+   "texto": "Agora mesmo ele está escondido numa cova ou em algum outro lugar. Se logo no começo caírem alguns dos nossos, quem ouvir dirá: ‘Houve uma derrota entre o povo que segue Absalão’.",
    "notas": [],
    "referencias": []
   },
@@ -3266,28 +3266,28 @@
   {
    "capitulo": 17,
    "versiculo": 12,
-   "texto": "Nós chegaremos a ele em qualquer lugar em que for encontrado e cairemos sobre ele como o orvalho cai sobre o chão. Dele e de todos os homens que estão com ele, não deixaremos nem um sequer.",
+   "texto": "Nós o atacaremos em qualquer lugar em que for encontrado e cairemos sobre ele como o orvalho cai sobre o chão. Dele e de todos os seus homens, não deixaremos nem um sequer.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 13,
-   "texto": "E, se ele se recolher a uma cidade, todo o Israel levará cordas àquela cidade, e nós a arrastaremos até o ribeiro, até que não se encontre ali nem uma pedra”.",
+   "texto": "E, se ele se recolher a uma cidade, todo o Israel levará cordas até lá, e nós a arrastaremos para o ribeiro, até que não se encontre ali nem uma pedra”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 14,
-   "texto": "Absalão e todos os homens de Israel disseram: “O conselho de Husai, o arquita, é melhor do que o conselho de Aitofel”. É que o SENHOR tinha ordenado que se frustrasse o bom conselho de Aitofel, para que o SENHOR trouxesse o mal sobre Absalão.",
+   "texto": "Absalão e todos os homens de Israel disseram: “O conselho de Husai, o arquita, é melhor do que o de Aitofel”. É que o SENHOR tinha ordenado que se frustrasse o bom conselho de Aitofel, para trazer o mal sobre Absalão.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 15,
-   "texto": "Husai disse aos sacerdotes Zadoque e Abiatar: “Aitofel aconselhou isto e isto a Absalão e aos anciãos de Israel, e eu aconselhei isto e isto.",
+   "texto": "Husai disse aos sacerdotes Zadoque e Abiatar: “Aitofel aconselhou assim e assim a Absalão e aos anciãos de Israel, e eu aconselhei assim e assim.",
    "notas": [],
    "referencias": []
   },
@@ -3301,28 +3301,28 @@
   {
    "capitulo": 17,
    "versiculo": 17,
-   "texto": "Jônatas e Aimaás estavam em En-Rogel. Uma criada ia lhes levar notícias, e eles iam contá-las ao rei Davi, porque não podiam ser vistos entrando na cidade.",
+   "texto": "Jônatas e Aimaás estavam em En-Rogel. Uma criada lhes levava as notícias, e eles iam contá-las ao rei Davi, porque não podiam ser vistos entrando na cidade.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 18,
-   "texto": "Mas um rapaz os viu e contou a Absalão. Os dois saíram depressa e chegaram à casa de um homem em Baurim, que tinha um poço no pátio. E desceram ali.",
+   "texto": "Mas um rapaz os viu e contou a Absalão. Os dois saíram depressa e, em Baurim, entraram na casa de um homem que tinha um poço no pátio. E desceram ali.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 19,
-   "texto": "A mulher pegou a cobertura, estendeu-a sobre a boca do poço e espalhou grãos por cima. E ninguém percebeu nada.",
+   "texto": "A mulher dele estendeu uma coberta sobre a boca do poço e espalhou grãos por cima, e ninguém percebeu nada.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 20,
-   "texto": "Os servos de Absalão chegaram à casa da mulher e perguntaram: “Onde estão Aimaás e Jônatas?”. A mulher lhes respondeu: “Atravessaram o córrego”. Eles procuraram, não os encontraram e voltaram para Jerusalém.",
+   "texto": "Os servos de Absalão chegaram à casa e perguntaram à mulher: “Onde estão Aimaás e Jônatas?” Ela respondeu: “Atravessaram o córrego”. Eles procuraram, não os encontraram e voltaram para Jerusalém.",
    "notas": [
     "O sentido da palavra hebraica é incerto."
    ],
@@ -3331,21 +3331,21 @@
   {
    "capitulo": 17,
    "versiculo": 21,
-   "texto": "Depois que eles foram embora, os dois subiram do poço e foram dar a notícia ao rei Davi. Disseram a Davi: “Levantem-se e atravessem depressa as águas, porque Aitofel deu este conselho contra vocês”.",
+   "texto": "Depois que eles foram embora, os dois subiram do poço, foram até o rei Davi e lhe disseram: “Levantem-se e atravessem depressa as águas, porque Aitofel deu este conselho contra vocês”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 22,
-   "texto": "Davi e todo o povo que estava com ele se levantaram e atravessaram o Jordão. Ao clarear da manhã, não restava nem um que não tivesse atravessado o Jordão.",
+   "texto": "Davi e todo o povo que estava com ele se levantaram e atravessaram o Jordão. Ao clarear da manhã, não restava nem um que não o tivesse atravessado.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 17,
    "versiculo": 23,
-   "texto": "Quando Aitofel viu que o seu conselho não tinha sido seguido, selou o jumento, se levantou e foi para casa, na sua cidade. Pôs a sua casa em ordem e se enforcou. Assim morreu e foi sepultado no túmulo de seu pai.",
+   "texto": "Quando Aitofel viu que o seu conselho não tinha sido seguido, selou o jumento e foi para casa, na sua cidade. Pôs a sua casa em ordem e se enforcou. Assim morreu e foi sepultado no túmulo do pai.",
    "notas": [],
    "referencias": []
   },
@@ -3389,21 +3389,21 @@
   {
    "capitulo": 17,
    "versiculo": 29,
-   "texto": "mel, coalhada, ovelhas e queijo de vaca, e ofereceram tudo a Davi e ao povo que estava com ele, para que comessem. Pois disseram: “O povo está com fome, cansado e com sede no deserto”.",
+   "texto": "mel, coalhada, ovelhas e queijo de vaca, e ofereceram tudo a Davi e ao povo que estava com ele, para que comessem, porque diziam: “O povo está com fome, cansado e com sede no deserto”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 1,
-   "texto": "Davi passou em revista o povo que estava com ele e pôs sobre eles comandantes de mil e comandantes de cem.",
+   "texto": "Davi passou em revista o povo que estava com ele e pôs à frente comandantes de mil e de cem.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 2,
-   "texto": "Depois enviou o povo: um terço sob o comando de Joabe, um terço sob o comando de Abisai, filho de Zeruia e irmão de Joabe, e um terço sob o comando de Itai, de Gate. E o rei disse ao povo: “Eu também vou sair com vocês”.",
+   "texto": "Depois o enviou em três partes, uma sob o comando de Joabe, outra sob o de Abisai, filho de Zeruia e irmão de Joabe, e a terceira sob o de Itai, de Gate. E o rei disse ao povo: “Eu também vou sair com vocês”.",
    "notas": [],
    "referencias": []
   },
@@ -3419,14 +3419,14 @@
   {
    "capitulo": 18,
    "versiculo": 4,
-   "texto": "O rei lhes disse: “Farei o que for bom aos olhos de vocês”. E o rei ficou ao lado da porta, enquanto todo o povo saía em grupos de cem e de mil.",
+   "texto": "O rei lhes disse: “Farei o que for bom aos olhos de vocês”. E ficou ao lado da porta, enquanto todo o povo saía em grupos de cem e de mil.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 5,
-   "texto": "O rei ordenou a Joabe, a Abisai e a Itai: “Por mim, tratem com brandura o rapaz, Absalão”. E todo o povo ouviu quando o rei deu a todos os comandantes essa ordem a respeito de Absalão.",
+   "texto": "Ele ordenou a Joabe, a Abisai e a Itai: “Por mim, tratem com brandura o rapaz, Absalão”. E todo o povo ouviu quando ele deu a todos os comandantes essa ordem a respeito de Absalão.",
    "notas": [],
    "referencias": []
   },
@@ -3440,7 +3440,7 @@
   {
    "capitulo": 18,
    "versiculo": 7,
-   "texto": "Ali o povo de Israel foi derrotado diante dos servos de Davi. A derrota foi grande naquele dia: vinte mil homens.",
+   "texto": "Ali os servos de Davi derrotaram o povo de Israel. A derrota foi grande naquele dia, com vinte mil mortos.",
    "notas": [],
    "referencias": []
   },
@@ -3454,28 +3454,28 @@
   {
    "capitulo": 18,
    "versiculo": 9,
-   "texto": "Absalão se viu diante dos servos de Davi. Ele ia montado na mula, e a mula entrou debaixo dos galhos emaranhados de um grande terebinto. A cabeça de Absalão ficou presa no terebinto, e ele ficou entre o céu e a terra, enquanto a mula em que montava seguiu adiante.",
+   "texto": "Absalão se viu diante dos servos de Davi. Ele ia montado na mula, que entrou debaixo dos galhos emaranhados de um grande terebinto. A cabeça dele se prendeu na árvore, e ele ficou entre o céu e a terra, enquanto a mula seguia adiante.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 10,
-   "texto": "Um homem viu isso e contou a Joabe: “Olhe, eu vi Absalão pendurado num terebinto”.",
+   "texto": "Um homem viu isso e contou a Joabe: “Vi Absalão pendurado num terebinto”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 11,
-   "texto": "Joabe disse ao homem que lhe deu a notícia: “Você viu! E por que não o derrubou ali mesmo no chão? Eu lhe daria dez peças de prata e um cinto”.",
+   "texto": "Joabe disse a quem lhe dava a notícia: “Você viu! E por que não o derrubou ali mesmo no chão? Eu lhe daria dez peças de prata e um cinto”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 12,
-   "texto": "O homem respondeu a Joabe: “Mesmo que eu pesasse nas minhas mãos mil peças de prata, não estenderia a mão contra o filho do rei. Pois nós ouvimos com os nossos ouvidos quando o rei ordenou ao senhor, a Abisai e a Itai: ‘Cuidem todos do rapaz, de Absalão’.",
+   "texto": "O homem respondeu: “Mesmo que eu pesasse nas minhas mãos mil peças de prata, não levantaria a mão contra o filho do rei, porque nós ouvimos com os nossos ouvidos quando o rei ordenou ao senhor, a Abisai e a Itai: ‘Cuidem todos do rapaz, de Absalão’.",
    "notas": [
     "Hebraico difícil no começo da frase. Algumas traduções antigas trazem Cuidem para mim."
    ],
@@ -3500,28 +3500,28 @@
   {
    "capitulo": 18,
    "versiculo": 15,
-   "texto": "E dez rapazes, escudeiros de Joabe, cercaram Absalão, o feriram e o mataram.",
+   "texto": "E dez rapazes, escudeiros de Joabe, o cercaram, o feriram e o mataram.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 16,
-   "texto": "Joabe tocou a trombeta, e o povo parou de perseguir Israel, porque Joabe conteve o povo.",
+   "texto": "Joabe tocou a trombeta e conteve o povo, que parou de perseguir Israel.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 17,
-   "texto": "Pegaram Absalão, o jogaram numa grande cova na floresta e levantaram sobre ele um monte enorme de pedras. E todo o Israel fugiu, cada um para a sua tenda.",
+   "texto": "Jogaram Absalão numa grande cova na floresta e levantaram sobre ele um monte enorme de pedras. E todo o Israel fugiu, cada um para a sua tenda.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 18,
-   "texto": "Ainda em vida, Absalão tinha levantado para si a coluna que está no vale do Rei, porque pensava: “Não tenho filho que faça lembrar o meu nome”. Deu à coluna o seu próprio nome, e ela se chama Monumento de Absalão até o dia de hoje.",
+   "texto": "Ainda em vida, Absalão tinha levantado para si a coluna que está no vale do Rei, porque pensava: “Não tenho filho que faça lembrar o meu nome”. Deu a ela o seu próprio nome, e até o dia de hoje ela se chama Monumento de Absalão.",
    "notas": [
     "Em 2 Samuel 14:27, Absalão tem três filhos.",
     "Hebr.: mão de Absalão."
@@ -3538,28 +3538,28 @@
   {
    "capitulo": 18,
    "versiculo": 20,
-   "texto": "Joabe lhe disse: “Hoje você não será o homem da notícia. Em outro dia você levará a notícia, mas hoje não a levará, porque o filho do rei está morto”.",
+   "texto": "Joabe lhe disse: “Não é você que dará a notícia hoje. Em outro dia poderá levá-la, mas hoje não, porque o filho do rei está morto”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 21,
-   "texto": "E Joabe disse ao cuxita: “Vá contar ao rei o que você viu”. O cuxita se prostrou diante de Joabe e correu.",
+   "texto": "E disse ao cuxita: “Vá contar ao rei o que você viu”. O cuxita se prostrou diante de Joabe e correu.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 22,
-   "texto": "Aimaás, filho de Zadoque, disse outra vez a Joabe: “Seja como for, deixe-me também correr atrás do cuxita”. Joabe perguntou: “Para que você vai correr, meu filho? Essa notícia não lhe trará recompensa”.",
+   "texto": "Aimaás, filho de Zadoque, insistiu com Joabe: “Seja como for, deixe-me também correr atrás do cuxita”. Joabe perguntou: “Para que você vai correr, meu filho? Essa notícia não lhe trará recompensa”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 23,
-   "texto": "“Seja como for, vou correr”. Joabe lhe disse: “Corra!” E Aimaás correu pelo caminho da planície e passou à frente do cuxita.",
+   "texto": "“Seja como for, vou correr”. “Corra!”, disse Joabe. E Aimaás correu pelo caminho da planície e passou à frente do cuxita.",
    "notas": [],
    "referencias": []
   },
@@ -3573,63 +3573,63 @@
   {
    "capitulo": 18,
    "versiculo": 25,
-   "texto": "O vigia gritou e contou ao rei. O rei disse: “Se está sozinho, há notícia na boca dele”. E o homem vinha chegando cada vez mais perto.",
+   "texto": "Gritou e contou ao rei, que disse: “Se está sozinho, há notícia na boca dele”. E o homem vinha chegando cada vez mais perto.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 26,
-   "texto": "O vigia viu outro homem correndo e gritou ao porteiro: “Vem outro homem correndo sozinho!”. O rei disse: “Este também traz notícia”.",
+   "texto": "O vigia viu outro homem correndo e gritou ao porteiro: “Vem mais um correndo sozinho!” O rei disse: “Este também traz notícia”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 27,
-   "texto": "O vigia disse: “Pelo que vejo, o primeiro corre como Aimaás, filho de Zadoque”. O rei disse: “Esse é um homem bom; ele vem com boa notícia”.",
+   "texto": "O vigia continuou: “Pelo que vejo, o primeiro corre como Aimaás, filho de Zadoque”. “Esse é um homem bom”, disse o rei. “Ele vem com boa notícia”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 28,
-   "texto": "Aimaás gritou ao rei: “Paz!”. Ele se prostrou diante do rei com o rosto em terra e disse: “Bendito seja o SENHOR, seu Deus, que entregou os homens que levantaram a mão contra o rei, meu senhor!”.",
+   "texto": "“Paz!”, gritou Aimaás ao rei. E se prostrou diante dele com o rosto em terra e disse: “Bendito seja o SENHOR, seu Deus, que entregou os homens que levantaram a mão contra o rei, meu senhor!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 29,
-   "texto": "O rei perguntou: “O rapaz, Absalão, está em paz?”. Aimaás respondeu: “Vi uma grande agitação quando Joabe enviou o servo do rei e também a mim, este seu servo, mas não sei o que era”.",
+   "texto": "O rei perguntou: “O rapaz, Absalão, está em paz?” Aimaás respondeu: “Vi uma grande agitação quando Joabe enviou o servo do rei e também a mim, este seu servo, mas não sei o que era”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 30,
-   "texto": "O rei disse: “Saia para o lado e fique aqui”. Ele saiu para o lado e ficou ali.",
+   "texto": "“Saia para o lado e fique aqui”, disse o rei. Ele saiu e ficou ali.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 31,
-   "texto": "Então chegou o cuxita e disse: “Que o rei, meu senhor, receba a notícia: hoje o SENHOR lhe fez justiça, livrando-o da mão de todos os que se levantaram contra o rei”.",
+   "texto": "Então chegou o cuxita e disse: “Que o rei, meu senhor, receba a notícia de que hoje o SENHOR lhe fez justiça, livrando-o da mão de todos os que se levantaram contra o rei”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 32,
-   "texto": "O rei perguntou ao cuxita: “O rapaz, Absalão, está em paz?”. O cuxita respondeu: “Que sejam como esse rapaz os inimigos do rei, meu senhor, e todos os que se levantam contra o senhor para fazer o mal!”",
+   "texto": "O rei lhe perguntou: “O rapaz, Absalão, está em paz?” O cuxita respondeu: “Que sejam como esse rapaz os inimigos do rei, meu senhor, e todos os que se levantam contra o senhor para fazer o mal!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 18,
    "versiculo": 33,
-   "texto": "O rei estremeceu, subiu ao quarto que ficava em cima da porta e chorou. E, enquanto andava, dizia assim: “Meu filho Absalão! Meu filho, meu filho Absalão! Quem dera eu tivesse morrido em seu lugar! Absalão, meu filho, meu filho!”.",
+   "texto": "O rei estremeceu, subiu ao quarto que ficava em cima da porta e chorou. E, enquanto andava, dizia: “Meu filho Absalão! Meu filho, meu filho Absalão! Quem dera eu tivesse morrido em seu lugar! Absalão, meu filho, meu filho!”",
    "notas": [
     "No hebraico, este versículo é 19:1, e os do capítulo 19 têm um número a mais."
    ],
@@ -3645,42 +3645,42 @@
   {
    "capitulo": 19,
    "versiculo": 2,
-   "texto": "E naquele dia a vitória virou luto para todo o povo, porque naquele dia o povo ouviu dizer: “O rei está triste por causa do filho”.",
+   "texto": "E naquele dia a vitória virou luto para todo o povo, porque ouviram dizer: “O rei está triste por causa do filho”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 3,
-   "texto": "Naquele dia, o povo entrou na cidade às escondidas, como entra às escondidas um povo envergonhado por ter fugido da batalha.",
+   "texto": "Naquele dia, todos entraram na cidade às escondidas, como faz um povo envergonhado por ter fugido da batalha.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 4,
-   "texto": "O rei tinha coberto o rosto e gritava em alta voz: “Meu filho Absalão! Absalão, meu filho, meu filho!”.",
+   "texto": "O rei tinha coberto o rosto e gritava em alta voz: “Meu filho Absalão! Absalão, meu filho, meu filho!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 5,
-   "texto": "Joabe entrou na casa onde o rei estava e disse: “Hoje o senhor cobriu de vergonha o rosto de todos os seus servos, que hoje salvaram a sua vida e a vida dos seus filhos e das suas filhas, das suas mulheres e das suas concubinas.",
+   "texto": "Joabe entrou na casa onde o rei estava e disse: “Hoje o senhor cobriu de vergonha o rosto de todos os seus servos, que hoje salvaram a sua vida e a vida dos seus filhos e filhas, das suas mulheres e concubinas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 6,
-   "texto": "O senhor ama os que o odeiam e odeia os que o amam. Hoje o senhor mostrou que, para o senhor, comandantes e servos não são nada. Sim, hoje eu sei que, se Absalão estivesse vivo e todos nós hoje estivéssemos mortos, isso seria certo aos seus olhos.",
+   "texto": "O senhor ama os que o odeiam e odeia os que o amam. Hoje mostrou que, para o senhor, comandantes e servos não são nada. Sim, hoje eu sei que, se Absalão estivesse vivo e todos nós, mortos, isso seria certo aos seus olhos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 7,
-   "texto": "Agora, levante-se, saia e fale ao coração dos seus servos. Porque eu juro pelo SENHOR: se o rei não sair, nenhum homem passará esta noite com o rei. E isso será para o rei um mal pior do que todo o mal que lhe veio desde a juventude até agora”.",
+   "texto": "Agora, levante-se, saia e fale ao coração dos seus servos, porque eu juro pelo SENHOR que, se o rei não sair, nenhum homem passará esta noite ao seu lado. E isso será para o rei um mal pior do que todos os que lhe vieram desde a juventude até agora”.",
    "notas": [],
    "referencias": []
   },
@@ -3694,28 +3694,28 @@
   {
    "capitulo": 19,
    "versiculo": 9,
-   "texto": "Em todas as tribos de Israel, todo o povo discutia e dizia: “O rei nos livrou da mão dos nossos inimigos; foi ele que nos salvou da mão dos filisteus. E agora fugiu da terra por causa de Absalão.",
+   "texto": "Em todas as tribos de Israel, o povo inteiro discutia e dizia: “O rei nos livrou das mãos dos nossos inimigos, foi ele que nos salvou das mãos dos filisteus. E agora fugiu da terra por causa de Absalão.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 10,
-   "texto": "Mas Absalão, que tínhamos ungido para reinar sobre nós, morreu na batalha. Agora, por que vocês ficam calados e não trazem o rei de volta?”.",
+   "texto": "Mas Absalão, que tínhamos ungido para reinar sobre nós, morreu na batalha. Então, por que vocês ficam calados e não trazem o rei de volta?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 11,
-   "texto": "O rei Davi mandou dizer aos sacerdotes Zadoque e Abiatar: “Falem com os anciãos de Judá e digam: ‘Por que vocês seriam os últimos a trazer o rei de volta para a sua casa? Pois o que todo o Israel anda dizendo chegou ao rei, na sua casa.",
+   "texto": "O rei Davi mandou dizer aos sacerdotes Zadoque e Abiatar: “Falem com os anciãos de Judá e digam: ‘Por que vocês seriam os últimos a trazer o rei de volta para casa? O que todo o Israel anda dizendo já chegou a ele, na sua casa.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 12,
-   "texto": "Vocês são meus irmãos, são meu osso e minha carne. Por que seriam os últimos a trazer o rei de volta?’",
+   "texto": "Vocês são meus irmãos, meu osso e minha carne. Por que seriam os últimos a trazer o rei de volta?’",
    "notas": [],
    "referencias": []
   },
@@ -3736,7 +3736,7 @@
   {
    "capitulo": 19,
    "versiculo": 15,
-   "texto": "O rei voltou e chegou ao Jordão. E Judá foi a Gilgal, ao encontro do rei, para ajudá-lo a atravessar o Jordão.",
+   "texto": "O rei voltou e chegou ao Jordão. E Judá foi a Gilgal, ao encontro dele, para ajudá-lo a atravessar o rio.",
    "notas": [],
    "referencias": []
   },
@@ -3771,7 +3771,7 @@
   {
    "capitulo": 19,
    "versiculo": 20,
-   "texto": "Porque este seu servo sabe que pecou. Por isso vim hoje, o primeiro de toda a casa de José, para descer ao encontro do rei, meu senhor”.",
+   "texto": "Este seu servo sabe que pecou. Por isso vim hoje, o primeiro de toda a casa de José, para descer ao encontro do rei, meu senhor”.",
    "notas": [
     "As tribos do norte de Israel."
    ],
@@ -3780,21 +3780,21 @@
   {
    "capitulo": 19,
    "versiculo": 21,
-   "texto": "Abisai, filho de Zeruia, respondeu: “Simei não deve morrer por isso? Ele amaldiçoou o ungido do SENHOR!”.",
+   "texto": "Abisai, filho de Zeruia, respondeu: “Simei não deve morrer por isso? Ele amaldiçoou o ungido do SENHOR!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 22,
-   "texto": "Mas Davi disse: “O que eu tenho com vocês, filhos de Zeruia? Por que hoje vocês se tornam meus adversários? Alguém seria morto hoje em Israel? Por acaso eu não sei que hoje sou rei sobre Israel?”.",
+   "texto": "Mas Davi disse: “O que eu tenho com vocês, filhos de Zeruia? Por que hoje se tornam meus adversários? Alguém seria morto hoje em Israel? Por acaso eu não sei que hoje sou rei sobre Israel?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 23,
-   "texto": "E o rei disse a Simei: “Você não morrerá”. E o rei lhe jurou.",
+   "texto": "E disse a Simei: “Você não morrerá”. E o rei lhe jurou.",
    "notas": [],
    "referencias": []
   },
@@ -3810,7 +3810,7 @@
   {
    "capitulo": 19,
    "versiculo": 25,
-   "texto": "Quando ele chegou a Jerusalém ao encontro do rei, o rei lhe perguntou: “Mefibosete, por que você não foi comigo?”.",
+   "texto": "Quando ele chegou a Jerusalém ao encontro do rei, este lhe perguntou: “Mefibosete, por que você não foi comigo?”",
    "notas": [
     "Lugar discutido, porque o rei ainda está junto ao Jordão. Alguns propõem outra ordem das palavras: até o dia em que voltou em paz a Jerusalém. Quando ele chegou ao encontro do rei."
    ],
@@ -3819,35 +3819,35 @@
   {
    "capitulo": 19,
    "versiculo": 26,
-   "texto": "Ele respondeu: “Ó rei, meu senhor, o meu servo me enganou. Este seu servo tinha dito: ‘Vou selar o jumento, montar nele e ir com o rei’, porque este seu servo é manco.",
+   "texto": "Ele respondeu: “Ó rei, meu senhor, o meu servo me enganou. Como sou manco, eu tinha dito: ‘Vou selar o jumento, montar nele e ir com o rei’.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 27,
-   "texto": "E ele caluniou este seu servo diante do rei, meu senhor. Mas o rei, meu senhor, é como o anjo de Deus. Faça o que for bom aos seus olhos.",
+   "texto": "Mas ele me caluniou diante do rei, meu senhor. O senhor, porém, é como o anjo de Deus. Faça o que for bom aos seus olhos.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 28,
-   "texto": "Pois toda a casa de meu pai só merecia a morte diante do rei, meu senhor, mas o senhor pôs este seu servo entre os que comem à sua mesa. Que direito eu ainda tenho de clamar ao rei?”.",
+   "texto": "Toda a casa de meu pai só merecia a morte diante do rei, meu senhor, mas o senhor pôs este seu servo entre os que comem à sua mesa. Que direito eu ainda tenho de clamar ao rei?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 29,
-   "texto": "O rei lhe disse: “Por que você continua falando dessas coisas? Eu decido: você e Ziba vão repartir as terras”.",
+   "texto": "O rei lhe disse: “Por que você continua falando dessas coisas? Já decidi que você e Ziba vão repartir as terras”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 30,
-   "texto": "Mefibosete disse ao rei: “Que ele fique até com tudo, já que o rei, meu senhor, voltou em paz para casa!”.",
+   "texto": "“Que ele fique até com tudo”, respondeu Mefibosete, “já que o rei, meu senhor, voltou em paz para casa!”",
    "notas": [],
    "referencias": []
   },
@@ -3861,91 +3861,91 @@
   {
    "capitulo": 19,
    "versiculo": 32,
-   "texto": "Barzilai era muito velho: tinha oitenta anos. Ele tinha sustentado o rei durante a estada em Maanaim, porque era um homem muito rico.",
+   "texto": "Barzilai era muito velho, tinha oitenta anos. Tinha sustentado o rei durante a estada em Maanaim, porque era um homem muito rico.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 33,
-   "texto": "O rei disse a Barzilai: “Passe comigo, e eu o sustentarei junto de mim, em Jerusalém”.",
+   "texto": "O rei lhe disse: “Passe comigo, e eu o sustentarei junto de mim, em Jerusalém”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 34,
-   "texto": "Mas Barzilai respondeu ao rei: “Quantos anos de vida ainda tenho, para subir com o rei a Jerusalém?",
+   "texto": "Mas ele respondeu: “Quantos anos de vida ainda tenho, para subir com o rei a Jerusalém?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 35,
-   "texto": "Tenho hoje oitenta anos. Será que ainda distingo o bom do mau? Será que este seu servo sente o gosto do que come e do que bebe? Será que ainda ouço a voz dos cantores e das cantoras? Por que este seu servo seria mais um peso para o rei, meu senhor?",
+   "texto": "Tenho hoje oitenta anos. Será que ainda distingo o bom do mau? Será que este seu servo sente o gosto do que come e bebe, ou ainda ouve a voz dos cantores e das cantoras? Por que eu seria mais um peso para o rei, meu senhor?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 36,
-   "texto": "Este seu servo vai só passar um pouco além do Jordão com o rei. Por que o rei me daria tamanha recompensa?",
+   "texto": "Vou só passar um pouco além do Jordão com o rei. Por que ele me daria tamanha recompensa?",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 37,
-   "texto": "Deixe este seu servo voltar, para que eu morra na minha cidade, junto ao túmulo de meu pai e de minha mãe. Mas aqui está o seu servo Quimã. Que ele passe com o rei, meu senhor, e faça por ele o que for bom aos seus olhos”.",
+   "texto": "Deixe este seu servo voltar, e morrerei na minha cidade, junto ao túmulo de meu pai e de minha mãe. Mas aqui está o seu servo Quimã. Que vá ele com o rei, meu senhor, e o senhor faça por ele o que for bom aos seus olhos”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 38,
-   "texto": "O rei disse: “Quimã passará comigo, e eu farei por ele o que for bom aos seus olhos. E tudo o que você quiser de mim, eu farei por você”.",
+   "texto": "O rei disse: “Quimã irá comigo, e eu farei por ele o que for bom aos seus olhos. E tudo o que você quiser de mim, eu farei por você”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 39,
-   "texto": "Todo o povo atravessou o Jordão, e o rei também atravessou. O rei beijou Barzilai e o abençoou, e Barzilai voltou para o lugar onde morava.",
+   "texto": "Todo o povo atravessou o Jordão, e o rei também. Ele beijou Barzilai e o abençoou, e Barzilai voltou para o lugar onde morava.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 40,
-   "texto": "O rei passou para Gilgal, e Quimã passou com ele. Todo o povo de Judá e também metade do povo de Israel ajudaram o rei a atravessar.",
+   "texto": "O rei seguiu para Gilgal, e Quimã foi com ele. Todo o povo de Judá e também metade do povo de Israel ajudaram o rei a atravessar.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 41,
-   "texto": "Então todos os homens de Israel vieram ao rei e lhe perguntaram: “Por que os nossos irmãos, os homens de Judá, roubaram o senhor de nós e fizeram o rei e a sua casa atravessar o Jordão, com todos os homens de Davi?”.",
+   "texto": "Então todos os homens de Israel vieram ao rei e lhe perguntaram: “Por que os nossos irmãos, os homens de Judá, roubaram o senhor de nós e fizeram o rei e a sua casa atravessar o Jordão, com todos os seus homens?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 42,
-   "texto": "Todos os homens de Judá responderam aos homens de Israel: “Porque o rei é nosso parente próximo. Por que vocês estão irados com isso? Por acaso comemos à custa do rei? Ou ele nos deu algum presente?”.",
+   "texto": "Todos os homens de Judá responderam aos de Israel: “Porque o rei é nosso parente próximo. Por que vocês estão irados com isso? Por acaso comemos à custa dele? Ou ele nos deu algum presente?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 19,
    "versiculo": 43,
-   "texto": "Os homens de Israel responderam aos homens de Judá: “Nós temos dez partes no rei, e também em Davi temos mais do que vocês. Por que vocês nos desprezaram? Não fomos nós os primeiros a falar em trazer de volta o nosso rei?”. Mas as palavras dos homens de Judá foram mais duras do que as palavras dos homens de Israel.",
+   "texto": "Os homens de Israel responderam: “Nós temos dez partes no rei, e também em Davi temos mais do que vocês. Por que vocês nos desprezaram? Não fomos nós os primeiros a falar em trazer de volta o nosso rei?” Mas as palavras dos homens de Judá foram mais duras do que as dos homens de Israel.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 1,
-   "texto": "Estava ali um homem perverso chamado Seba, filho de Bicri, um benjamita. Ele tocou a trombeta e disse: “Não temos parte com Davi, nem temos herança com o filho de Jessé! Cada um para a sua tenda, ó Israel!”.",
+   "texto": "Estava ali um homem perverso chamado Seba, filho de Bicri, um benjamita. Ele tocou a trombeta e disse: “Não temos parte com Davi, nem temos herança com o filho de Jessé! Cada um para a sua tenda, ó Israel!”",
    "notas": [],
    "referencias": [
     "1 Reis 12:16"
@@ -3961,7 +3961,7 @@
   {
    "capitulo": 20,
    "versiculo": 3,
-   "texto": "Davi chegou à sua casa em Jerusalém. O rei pegou as dez concubinas que tinha deixado para cuidar da casa e as pôs numa casa guardada. Ele as sustentava, mas não teve relações com elas. Elas ficaram encerradas até o dia da morte, vivendo como viúvas.",
+   "texto": "Quando chegou ao seu palácio, em Jerusalém, Davi pegou as dez concubinas que tinha deixado para cuidar da casa e as pôs numa casa guardada. Ele as sustentava, mas não teve relações com elas, que ficaram encerradas até o dia da morte, vivendo como viúvas.",
    "notas": [],
    "referencias": [
     "2 Samuel 16:21-22"
@@ -3984,7 +3984,7 @@
   {
    "capitulo": 20,
    "versiculo": 6,
-   "texto": "Davi disse a Abisai: “Agora Seba, filho de Bicri, vai nos fazer mais mal do que Absalão. Pegue os servos do seu senhor e o persiga, para que ele não encontre cidades fortificadas e nos escape”.",
+   "texto": "Então Davi disse a Abisai: “Agora Seba, filho de Bicri, vai nos fazer mais mal do que Absalão. Pegue os servos do seu senhor e o persiga, para que ele não encontre cidades fortificadas e nos escape”.",
    "notas": [
     "Hebraico incerto nas últimas palavras."
    ],
@@ -3993,7 +3993,7 @@
   {
    "capitulo": 20,
    "versiculo": 7,
-   "texto": "Saíram atrás dele os homens de Joabe, os queretitas, os peletitas e todos os valentes. Saíram de Jerusalém para perseguir Seba, filho de Bicri.",
+   "texto": "Atrás de Abisai saíram de Jerusalém os homens de Joabe, os queretitas, os peletitas e todos os valentes, para perseguir Seba, filho de Bicri.",
    "notas": [],
    "referencias": []
   },
@@ -4007,28 +4007,28 @@
   {
    "capitulo": 20,
    "versiculo": 9,
-   "texto": "Joabe disse a Amasa: “Você está em paz, meu irmão?”. E, com a mão direita, Joabe segurou a barba de Amasa para beijá-lo.",
+   "texto": "Joabe perguntou a Amasa: “Você está em paz, meu irmão?” E, com a mão direita, segurou-o pela barba para beijá-lo.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 10,
-   "texto": "Amasa não se protegeu da espada que estava na mão de Joabe. Joabe o feriu com ela na barriga e derramou no chão as suas entranhas. Não repetiu o golpe, e Amasa morreu. E Joabe e seu irmão Abisai perseguiram Seba, filho de Bicri.",
+   "texto": "Amasa não se protegeu da espada que estava na mão de Joabe, e este o feriu com ela na barriga e derramou no chão as suas entranhas. Não repetiu o golpe, e Amasa morreu. Depois Joabe e seu irmão Abisai perseguiram Seba, filho de Bicri.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 11,
-   "texto": "Um dos rapazes de Joabe ficou junto de Amasa e dizia: “Quem gosta de Joabe e quem é por Davi, siga Joabe!”.",
+   "texto": "Um dos rapazes de Joabe ficou junto de Amasa e dizia: “Quem gosta de Joabe e quem é por Davi, siga Joabe!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 12,
-   "texto": "Amasa rolava no sangue, no meio da estrada. O homem viu que todo o povo parava. Então tirou Amasa da estrada para o campo e jogou sobre ele uma roupa, porque via que todos os que chegavam perto dele paravam.",
+   "texto": "Amasa rolava no próprio sangue, no meio da estrada. O rapaz viu que todo o povo que chegava perto dele parava. Então o tirou da estrada para o campo e jogou sobre ele uma roupa.",
    "notas": [],
    "referencias": []
   },
@@ -4051,7 +4051,7 @@
   {
    "capitulo": 20,
    "versiculo": 15,
-   "texto": "Os homens de Joabe chegaram e cercaram Seba em Abel-Bete-Maaca. Levantaram contra a cidade uma rampa, que ficou encostada na muralha externa, e todo o povo que estava com Joabe ia destruindo a muralha para derrubá-la.",
+   "texto": "Os homens de Joabe chegaram e o cercaram ali. Levantaram contra a cidade uma rampa, que ficou encostada na muralha externa, e todo o povo que estava com Joabe ia destruindo a muralha para derrubá-la.",
    "notas": [],
    "referencias": []
   },
@@ -4065,7 +4065,7 @@
   {
    "capitulo": 20,
    "versiculo": 17,
-   "texto": "Ele se aproximou dela, e a mulher perguntou: “O senhor é Joabe?”. Ele respondeu: “Sou eu”. Ela lhe disse: “Ouça as palavras desta sua serva”. Ele respondeu: “Estou ouvindo”.",
+   "texto": "Ele se aproximou, e a mulher perguntou: “O senhor é Joabe?” “Sou eu”, respondeu ele. Ela lhe disse: “Ouça as palavras desta sua serva”. “Estou ouvindo”, respondeu.",
    "notas": [],
    "referencias": []
   },
@@ -4079,7 +4079,7 @@
   {
    "capitulo": 20,
    "versiculo": 19,
-   "texto": "Eu sou dos pacíficos e fiéis de Israel. O senhor procura matar uma cidade que é mãe em Israel. Por que devorar a herança do SENHOR?”.",
+   "texto": "Eu sou dos pacíficos e fiéis de Israel. O senhor procura matar uma cidade que é mãe em Israel. Por que devorar a herança do SENHOR?”",
    "notas": [],
    "referencias": []
   },
@@ -4093,14 +4093,14 @@
   {
    "capitulo": 20,
    "versiculo": 21,
-   "texto": "Não é assim. Um homem da região montanhosa de Efraim, chamado Seba, filho de Bicri, levantou a mão contra o rei, contra Davi. Entreguem só esse homem, e eu me retirarei da cidade”. A mulher disse a Joabe: “A cabeça dele será jogada ao senhor por cima da muralha”.",
+   "texto": "Não é assim. Um homem da região montanhosa de Efraim, chamado Seba, filho de Bicri, levantou a mão contra o rei Davi. Entreguem só esse homem, e eu me retirarei da cidade”. A mulher lhe disse: “A cabeça dele será jogada ao senhor por cima da muralha”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 20,
    "versiculo": 22,
-   "texto": "A mulher foi, com a sua sabedoria, a todo o povo. Eles cortaram a cabeça de Seba, filho de Bicri, e a jogaram a Joabe. Ele tocou a trombeta, e todos se retiraram da cidade, cada um para a sua tenda. E Joabe voltou a Jerusalém, ao rei.",
+   "texto": "Com a sua sabedoria, ela foi falar a todo o povo. Eles cortaram a cabeça de Seba, filho de Bicri, e a jogaram a Joabe. Ele tocou a trombeta, e todos se retiraram da cidade, cada um para a sua tenda. E Joabe voltou a Jerusalém, ao rei.",
    "notas": [],
    "referencias": []
   },
@@ -4135,14 +4135,14 @@
   {
    "capitulo": 21,
    "versiculo": 1,
-   "texto": "Nos dias de Davi houve fome por três anos, um ano após o outro. Davi buscou a face do SENHOR, e o SENHOR disse: “É por causa de Saul e da sua casa de sangue, porque ele matou os gibeonitas”.",
+   "texto": "Nos dias de Davi houve fome por três anos seguidos. Davi buscou a face do SENHOR, que lhe disse: “É por causa de Saul e da sua casa de sangue, porque ele matou os gibeonitas”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 2,
-   "texto": "O rei chamou os gibeonitas e falou com eles. Os gibeonitas não eram dos israelitas, mas do que restava dos amorreus. Os israelitas tinham feito a eles um juramento, mas Saul procurou matá-los, no seu zelo pelos israelitas e por Judá.",
+   "texto": "O rei chamou os gibeonitas e falou com eles. Esse povo não era dos israelitas, mas do que restava dos amorreus. Os israelitas lhes tinham feito um juramento, mas Saul procurou matá-los, no seu zelo por Israel e por Judá.",
    "notas": [],
    "referencias": [
     "Josué 9:3-21"
@@ -4151,28 +4151,28 @@
   {
    "capitulo": 21,
    "versiculo": 3,
-   "texto": "Davi perguntou aos gibeonitas: “O que devo fazer por vocês? Com que farei expiação, para que vocês abençoem a herança do SENHOR?”.",
+   "texto": "Davi lhes perguntou: “O que devo fazer por vocês? Com que farei expiação, para que vocês abençoem a herança do SENHOR?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 4,
-   "texto": "Os gibeonitas lhe responderam: “Não é questão de prata nem de ouro o que temos com Saul e com a sua casa, nem cabe a nós matar alguém em Israel”. O rei disse: “O que vocês disserem, eu farei por vocês”.",
+   "texto": "Os gibeonitas responderam: “Não é questão de prata nem de ouro o que temos com Saul e a sua casa, nem cabe a nós matar alguém em Israel”. “O que vocês disserem, eu farei por vocês”, disse o rei.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 5,
-   "texto": "Eles disseram ao rei: “Aquele homem quis acabar conosco e planejou nos destruir, para que não tivéssemos lugar em todo o território de Israel.",
+   "texto": "Eles responderam: “Aquele homem quis acabar conosco e planejou nos destruir, para que não tivéssemos lugar em todo o território de Israel.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 6,
-   "texto": "Que nos sejam entregues sete homens dentre os filhos dele, e nós os executaremos, para o SENHOR, em Gibeá de Saul, o escolhido do SENHOR”. O rei disse: “Eu os entregarei”.",
+   "texto": "Que nos sejam entregues sete homens dentre os descendentes dele, e nós os executaremos, para o SENHOR, em Gibeá de Saul, o escolhido do SENHOR”. “Eu os entregarei”, disse o rei.",
    "notas": [
     "O verbo é raro. Talvez indique deixar os corpos expostos. Também nos versículos 9 e 13 e em Números 25:4."
    ],
@@ -4181,7 +4181,7 @@
   {
    "capitulo": 21,
    "versiculo": 7,
-   "texto": "O rei poupou Mefibosete, filho de Jônatas, filho de Saul, por causa do juramento do SENHOR que havia entre eles, entre Davi e Jônatas, filho de Saul.",
+   "texto": "O rei poupou Mefibosete, filho de Jônatas e neto de Saul, por causa do juramento do SENHOR que havia entre ele e Jônatas.",
    "notas": [],
    "referencias": [
     "1 Samuel 20:14-17"
@@ -4190,7 +4190,7 @@
   {
    "capitulo": 21,
    "versiculo": 8,
-   "texto": "Mas o rei pegou Armoni e Mefibosete, os dois filhos que Rispa, filha de Aiá, teve com Saul, e os cinco filhos que Mical, filha de Saul, teve com Adriel, filho de Barzilai, de Meolá.",
+   "texto": "Mas pegou Armoni e Mefibosete, os dois filhos que Rispa, filha de Aiá, teve com Saul, e os cinco filhos que Mical, filha de Saul, teve com Adriel, filho de Barzilai, de Meolá.",
    "notas": [
     "Alguns manuscritos hebraicos e traduções antigas trazem Merabe, a filha de Saul que se casou com Adriel (1 Samuel 18:19)."
    ],
@@ -4199,28 +4199,28 @@
   {
    "capitulo": 21,
    "versiculo": 9,
-   "texto": "Ele os entregou nas mãos dos gibeonitas, que os executaram no monte, diante do SENHOR. Os sete caíram juntos. Foram mortos nos primeiros dias da colheita, no começo da colheita da cevada.",
+   "texto": "Entregou-os nas mãos dos gibeonitas, que os executaram no monte, diante do SENHOR. Os sete caíram juntos. Foram mortos nos primeiros dias da colheita, no começo da colheita da cevada.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 10,
-   "texto": "Rispa, filha de Aiá, pegou um pano de saco e o estendeu para si sobre a rocha, desde o começo da colheita até que a água caiu do céu sobre eles. Ela não deixou que as aves do céu pousassem sobre eles de dia, nem que os animais do campo chegassem de noite.",
+   "texto": "Rispa, filha de Aiá, pegou um pano de saco e o estendeu para si sobre a rocha, e ali ficou desde o começo da colheita até que a água caiu do céu sobre os corpos. Não deixou que as aves pousassem neles de dia, nem que os animais do campo chegassem de noite.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 11,
-   "texto": "Contaram a Davi o que Rispa, filha de Aiá, concubina de Saul, tinha feito.",
+   "texto": "Quando contaram a Davi o que Rispa, filha de Aiá, concubina de Saul, tinha feito,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 12,
-   "texto": "Davi foi e pegou os ossos de Saul e os ossos de Jônatas, seu filho, que estavam com os cidadãos de Jabes-Gileade. Eles os tinham tirado às escondidas da praça de Bete-Seã, onde os filisteus os tinham pendurado no dia em que mataram Saul em Gilboa.",
+   "texto": "ele foi pegar os ossos de Saul e de seu filho Jônatas, que estavam com os cidadãos de Jabes-Gileade. Estes os tinham tirado às escondidas da praça de Bete-Seã, onde os filisteus os tinham pendurado no dia em que mataram Saul em Gilboa.",
    "notas": [],
    "referencias": [
     "1 Samuel 31:8-13"
@@ -4229,21 +4229,21 @@
   {
    "capitulo": 21,
    "versiculo": 13,
-   "texto": "Davi trouxe de lá os ossos de Saul e os ossos de Jônatas, seu filho. Recolheram também os ossos dos que tinham sido executados.",
+   "texto": "Davi trouxe de lá os ossos dos dois, e recolheram também os ossos dos que tinham sido executados.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 14,
-   "texto": "Sepultaram os ossos de Saul e de Jônatas, seu filho, na terra de Benjamim, em Zela, no túmulo de Quis, pai de Saul, e fizeram tudo o que o rei tinha ordenado. Depois disso, Deus atendeu às súplicas pela terra.",
+   "texto": "Sepultaram os ossos de Saul e de seu filho Jônatas na terra de Benjamim, em Zela, no túmulo de Quis, pai de Saul, e fizeram tudo o que o rei tinha ordenado. Depois disso, Deus atendeu às súplicas pela terra.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 21,
    "versiculo": 15,
-   "texto": "Houve de novo guerra entre os filisteus e Israel. Davi desceu com os seus servos, lutaram contra os filisteus, e Davi ficou exausto.",
+   "texto": "Houve de novo guerra entre os filisteus e Israel. Davi desceu com os seus servos para lutar contra eles e ficou exausto.",
    "notas": [],
    "referencias": []
   },
@@ -4261,7 +4261,7 @@
   {
    "capitulo": 21,
    "versiculo": 17,
-   "texto": "Mas Abisai, filho de Zeruia, veio em socorro de Davi, feriu o filisteu e o matou. Então os homens de Davi lhe juraram: “O senhor nunca mais sairá conosco à batalha, para que não apague a lâmpada de Israel”.",
+   "texto": "Mas Abisai, filho de Zeruia, veio em socorro de Davi, feriu o filisteu e o matou. Então os homens do rei lhe juraram: “O senhor nunca mais sairá conosco à batalha, para que não apague a lâmpada de Israel”.",
    "notas": [],
    "referencias": []
   },
@@ -4284,7 +4284,7 @@
   {
    "capitulo": 21,
    "versiculo": 20,
-   "texto": "Houve de novo guerra em Gate. Havia ali um homem de grande estatura, com seis dedos em cada mão e seis dedos em cada pé, vinte e quatro ao todo. Ele também era descendente de Rafa.",
+   "texto": "Houve de novo guerra em Gate. Havia ali um homem de grande estatura, com seis dedos em cada mão e em cada pé, vinte e quatro ao todo. Ele também era descendente de Rafa.",
    "notas": [],
    "referencias": []
   },
@@ -4298,7 +4298,7 @@
   {
    "capitulo": 21,
    "versiculo": 22,
-   "texto": "Esses quatro eram descendentes de Rafa, em Gate, e caíram pela mão de Davi e pela mão dos seus servos.",
+   "texto": "Esses quatro eram descendentes de Rafa, em Gate, e caíram pela mão de Davi e dos seus servos.",
    "notas": [],
    "referencias": []
   },
@@ -4337,7 +4337,7 @@
   {
    "capitulo": 22,
    "versiculo": 5,
-   "texto": "Pois as ondas da morte me envolveram, as torrentes da destruição me apavoraram.",
+   "texto": "As ondas da morte me envolveram, as torrentes da destruição me apavoraram.",
    "notas": [
     "Hebr.: beliáal, a palavra usada para os “homens perversos”."
    ],
@@ -4390,7 +4390,7 @@
   {
    "capitulo": 22,
    "versiculo": 12,
-   "texto": "Pôs a escuridão ao seu redor, como tendas: massas de água, nuvens densas.",
+   "texto": "Pôs a escuridão ao seu redor, como tendas, massas de água, nuvens densas.",
    "notas": [],
    "referencias": []
   },
@@ -4427,14 +4427,14 @@
   {
    "capitulo": 22,
    "versiculo": 17,
-   "texto": "Do alto estendeu a mão e me pegou, me tirou das muitas águas.",
+   "texto": "Do alto estendeu a mão e me pegou, e me tirou das muitas águas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 18,
-   "texto": "Ele me livrou do meu inimigo poderoso, dos que me odiavam, porque eram mais fortes do que eu.",
+   "texto": "Livrou-me do meu inimigo poderoso e dos que me odiavam, porque eram mais fortes do que eu.",
    "notas": [],
    "referencias": []
   },
@@ -4448,21 +4448,21 @@
   {
    "capitulo": 22,
    "versiculo": 20,
-   "texto": "Ele me levou para um lugar espaçoso; me libertou, porque tem prazer em mim.",
+   "texto": "Ele me levou para um lugar espaçoso e me libertou, porque tem prazer em mim.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 21,
-   "texto": "O SENHOR me recompensou conforme a minha justiça, me retribuiu conforme a pureza das minhas mãos.",
+   "texto": "O SENHOR me recompensou conforme a minha justiça e me retribuiu conforme a pureza das minhas mãos,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 22,
-   "texto": "Pois guardei os caminhos do SENHOR e não abandonei com maldade o meu Deus.",
+   "texto": "pois guardei os caminhos do SENHOR e não abandonei com maldade o meu Deus.",
    "notas": [],
    "referencias": []
   },
@@ -4511,14 +4511,14 @@
   {
    "capitulo": 22,
    "versiculo": 29,
-   "texto": "Pois tu és a minha lâmpada, SENHOR; o SENHOR ilumina a minha escuridão.",
+   "texto": "Tu és a minha lâmpada, SENHOR; o SENHOR ilumina a minha escuridão.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 30,
-   "texto": "Sim, contigo eu corro contra uma tropa, com o meu Deus salto uma muralha.",
+   "texto": "Contigo eu corro contra uma tropa, com o meu Deus salto uma muralha.",
    "notas": [],
    "referencias": []
   },
@@ -4569,7 +4569,7 @@
   {
    "capitulo": 22,
    "versiculo": 37,
-   "texto": "Alargas debaixo de mim os meus passos, e os meus tornozelos não vacilam.",
+   "texto": "Alargas o caminho debaixo dos meus passos, e os meus tornozelos não vacilam.",
    "notas": [],
    "referencias": []
   },
@@ -4583,21 +4583,21 @@
   {
    "capitulo": 22,
    "versiculo": 39,
-   "texto": "Acabei com eles, os esmaguei, e não se levantaram; caíram debaixo dos meus pés.",
+   "texto": "Acabei com eles, esmaguei-os, e não se levantaram; caíram debaixo dos meus pés.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 40,
-   "texto": "Tu me vestiste de força para a batalha, dobraste debaixo de mim os que se levantaram contra mim.",
+   "texto": "Tu me vestiste de força para a batalha e dobraste debaixo de mim os que se levantaram contra mim.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 41,
-   "texto": "Fizeste os meus inimigos me darem as costas, e eu exterminei os que me odiavam.",
+   "texto": "Fizeste os meus inimigos virarem as costas para mim, e eu exterminei os que me odiavam.",
    "notas": [],
    "referencias": []
   },
@@ -4611,21 +4611,21 @@
   {
    "capitulo": 22,
    "versiculo": 43,
-   "texto": "Eu os moí como o pó da terra; como a lama das ruas, os triturei e pisei.",
+   "texto": "Eu os moí como o pó da terra, eu os triturei e pisei como a lama das ruas.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 44,
-   "texto": "Tu me libertaste das disputas do meu povo, me guardaste para ser cabeça de nações. Um povo que eu não conhecia me serve.",
+   "texto": "Tu me libertaste das disputas do meu povo e me guardaste para ser cabeça de nações. Um povo que eu não conhecia me serve.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 22,
    "versiculo": 45,
-   "texto": "Estrangeiros se curvam, fingidos, diante de mim; mal ouvem falar de mim, me obedecem.",
+   "texto": "Estrangeiros se curvam, fingidos, diante de mim; basta ouvirem falar de mim, e me obedecem.",
    "notas": [],
    "referencias": []
   },
@@ -4655,7 +4655,7 @@
   {
    "capitulo": 22,
    "versiculo": 49,
-   "texto": "que me tira do meio dos meus inimigos! Tu me ergues acima dos que se levantam contra mim, tu me livras do homem violento.",
+   "texto": "que me tira do meio dos meus inimigos! Tu me ergues acima dos que se levantam contra mim e me livras do homem violento.",
    "notas": [],
    "referencias": []
   },
@@ -4742,14 +4742,14 @@
   {
    "capitulo": 23,
    "versiculo": 9,
-   "texto": "Depois dele vinha Eleazar, filho de Dodô, filho de um aoíta. Era um dos três valentes que estavam com Davi quando insultaram os filisteus reunidos ali para a batalha. Os homens de Israel recuaram,",
+   "texto": "Depois dele vinha Eleazar, filho de Dodô, filho de um aoíta. Era um dos três valentes que estavam com Davi quando insultaram os filisteus reunidos para a batalha. Os homens de Israel recuaram,",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 23,
    "versiculo": 10,
-   "texto": "mas ele ficou firme e feriu os filisteus, até que a sua mão se cansou e ficou grudada na espada. O SENHOR deu uma grande vitória naquele dia. E o povo voltou para junto dele, mas só para despojar os mortos.",
+   "texto": "mas ele ficou firme e feriu os filisteus, até que a sua mão se cansou e ficou grudada na espada. O SENHOR deu uma grande vitória naquele dia. E o povo voltou para junto de Eleazar, mas só para despojar os mortos.",
    "notas": [],
    "referencias": []
   },
@@ -4765,7 +4765,7 @@
   {
    "capitulo": 23,
    "versiculo": 12,
-   "texto": "Mas ele tomou posição no meio daquele pedaço de campo, o defendeu e feriu os filisteus. E o SENHOR deu uma grande vitória.",
+   "texto": "Mas ele tomou posição no meio daquele campo, defendeu-o e feriu os filisteus. E o SENHOR deu uma grande vitória.",
    "notas": [],
    "referencias": []
   },
@@ -4779,28 +4779,28 @@
   {
    "capitulo": 23,
    "versiculo": 14,
-   "texto": "Davi estava então na fortaleza, e havia uma guarnição dos filisteus em Belém.",
+   "texto": "Davi estava então na fortaleza, e os filisteus tinham uma guarnição em Belém.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 23,
    "versiculo": 15,
-   "texto": "Davi teve um desejo e disse: “Quem me dera beber água do poço que está junto à porta de Belém!”.",
+   "texto": "Ele teve um desejo e disse: “Quem me dera beber água do poço que está junto à porta de Belém!”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 23,
    "versiculo": 16,
-   "texto": "Os três valentes atravessaram o acampamento dos filisteus, tiraram água do poço que está junto à porta de Belém e a levaram a Davi. Mas ele não quis bebê-la e a derramou para o SENHOR.",
+   "texto": "Os três valentes atravessaram o acampamento dos filisteus, tiraram água daquele poço e a levaram a Davi. Mas ele não quis bebê-la e a derramou para o SENHOR.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 23,
    "versiculo": 17,
-   "texto": "Ele disse: “Longe de mim, SENHOR, fazer isso! Não é este o sangue dos homens que foram lá arriscando a vida?”. E não quis bebê-la. Foi isso que fizeram os três valentes.",
+   "texto": "Ele disse: “Longe de mim, SENHOR, fazer isso! Não é este o sangue dos homens que foram lá arriscando a vida?” E não quis bebê-la. Foi isso que fizeram os três valentes.",
    "notas": [],
    "referencias": []
   },
@@ -4825,7 +4825,7 @@
   {
    "capitulo": 23,
    "versiculo": 20,
-   "texto": "Benaia, filho de Joiada, era filho de um homem de valor, de grandes feitos, de Cabzeel. Ele matou os dois Ariel de Moabe. Também desceu e matou um leão dentro de um poço, num dia de neve.",
+   "texto": "Benaia, filho de Joiada, era filho de um homem de valor, de grandes feitos, de Cabzeel. Ele matou os dois Ariel de Moabe. Também desceu a um poço, num dia de neve, e lá dentro matou um leão.",
    "notas": [
     "O sentido de Ariel aqui é incerto. A Septuaginta traz os dois filhos de Ariel; outros entendem dois heróis."
    ],
@@ -4834,7 +4834,7 @@
   {
    "capitulo": 23,
    "versiculo": 21,
-   "texto": "E matou um egípcio, homem de aparência imponente. O egípcio tinha uma lança na mão. Benaia desceu contra ele com uma vara, arrancou a lança da mão do egípcio e o matou com a própria lança dele.",
+   "texto": "E matou um egípcio, homem de aparência imponente, que tinha uma lança na mão. Benaia desceu contra ele com uma vara, arrancou-lhe a lança e com ela o matou.",
    "notas": [],
    "referencias": []
   },
@@ -4967,7 +4967,7 @@
   {
    "capitulo": 24,
    "versiculo": 1,
-   "texto": "A ira do SENHOR se acendeu de novo contra Israel, e ele incitou Davi contra eles: “Vá, conte Israel e Judá”.",
+   "texto": "A ira do SENHOR se acendeu de novo contra Israel, e ele incitou Davi contra o povo: “Vá, conte Israel e Judá”.",
    "notas": [],
    "referencias": [
     "1 Crônicas 21:1-27"
@@ -4976,21 +4976,21 @@
   {
    "capitulo": 24,
    "versiculo": 2,
-   "texto": "O rei disse a Joabe, o comandante do exército, que estava com ele: “Percorra todas as tribos de Israel, de Dã a Berseba, e façam o recenseamento do povo, para que eu saiba o número do povo”.",
+   "texto": "O rei disse a Joabe, o comandante do exército, que estava com ele: “Percorra todas as tribos de Israel, de Dã a Berseba, e façam o recenseamento do povo, para que eu saiba quantos são”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 24,
    "versiculo": 3,
-   "texto": "Joabe respondeu ao rei: “Que o SENHOR, seu Deus, multiplique o povo cem vezes mais, e que os olhos do rei, meu senhor, o vejam! Mas por que o rei, meu senhor, quer fazer isso?”.",
+   "texto": "Joabe lhe respondeu: “Que o SENHOR, seu Deus, multiplique o povo cem vezes mais, e que os olhos do rei, meu senhor, o vejam! Mas por que o rei, meu senhor, quer fazer isso?”",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 24,
    "versiculo": 4,
-   "texto": "Mas a palavra do rei prevaleceu contra Joabe e contra os comandantes do exército. Joabe e os comandantes do exército saíram da presença do rei para fazer o recenseamento do povo de Israel.",
+   "texto": "Mas a palavra do rei prevaleceu contra Joabe e contra os comandantes do exército. Eles saíram da presença do rei para fazer o recenseamento do povo de Israel.",
    "notas": [],
    "referencias": []
   },
@@ -5006,7 +5006,7 @@
   {
    "capitulo": 24,
    "versiculo": 6,
-   "texto": "Foram a Gileade e à terra de Tatim-Hodsi. Foram a Dã-Jaã e deram a volta até Sidom.",
+   "texto": "Foram a Gileade e à terra de Tatim-Hodsi, depois a Dã-Jaã, e deram a volta até Sidom.",
    "notas": [
     "Nome desconhecido. Parte da tradição grega traz à terra dos hititas, em Cades."
    ],
@@ -5015,7 +5015,7 @@
   {
    "capitulo": 24,
    "versiculo": 7,
-   "texto": "Foram à cidade fortificada de Tiro e a todas as cidades dos heveus e dos cananeus. E saíram para o Neguebe de Judá, em Berseba.",
+   "texto": "Passaram pela cidade fortificada de Tiro e por todas as cidades dos heveus e dos cananeus e saíram para o Neguebe de Judá, em Berseba.",
    "notas": [],
    "referencias": []
   },
@@ -5029,14 +5029,14 @@
   {
    "capitulo": 24,
    "versiculo": 9,
-   "texto": "Joabe deu ao rei o número do recenseamento do povo: em Israel havia oitocentos mil homens de valor, que puxavam da espada, e em Judá, quinhentos mil homens.",
+   "texto": "Joabe deu ao rei o resultado do recenseamento: em Israel havia oitocentos mil homens de valor, que puxavam da espada, e em Judá, quinhentos mil.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 24,
    "versiculo": 10,
-   "texto": "O coração de Davi o acusou depois que ele contou o povo. E Davi disse ao SENHOR: “Pequei muito no que fiz. Agora, SENHOR, por favor, tira a culpa deste teu servo, porque agi com muita tolice”.",
+   "texto": "Depois de contar o povo, Davi sentiu o coração acusá-lo e disse ao SENHOR: “Pequei muito no que fiz. Agora, SENHOR, por favor, tira a culpa deste teu servo, porque agi com muita tolice”.",
    "notas": [
     "Hebr.: bateu nele. A mesma expressão está em 1 Samuel 24:5."
    ],
@@ -5059,7 +5059,7 @@
   {
    "capitulo": 24,
    "versiculo": 13,
-   "texto": "Gade foi a Davi e lhe contou isso. Ele lhe perguntou: “Devem vir sobre o senhor sete anos de fome na sua terra? Ou três meses de fuga diante dos seus inimigos, enquanto eles o perseguem? Ou três dias de peste na sua terra? Agora, pense e veja que resposta devo levar a quem me enviou”.",
+   "texto": "Gade foi a Davi, contou-lhe isso e perguntou: “Devem vir sobre o senhor sete anos de fome na sua terra? Ou três meses de fuga diante dos seus inimigos, enquanto eles o perseguem? Ou três dias de peste na sua terra? Agora, pense e veja que resposta devo levar a quem me enviou”.",
    "notas": [
     "A Septuaginta e 1 Crônicas 21:12 trazem três anos."
    ],
@@ -5068,14 +5068,14 @@
   {
    "capitulo": 24,
    "versiculo": 14,
-   "texto": "Davi respondeu a Gade: “Estou em grande aflição. Vamos cair na mão do SENHOR, porque é grande a sua compaixão, mas que eu não caia na mão dos homens”.",
+   "texto": "Davi respondeu: “Estou em grande aflição. Vamos cair na mão do SENHOR, porque é grande a sua compaixão, mas que eu não caia na mão dos homens”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 24,
    "versiculo": 15,
-   "texto": "O SENHOR enviou a peste sobre Israel, desde a manhã até o tempo marcado, e morreram setenta mil homens do povo, de Dã a Berseba.",
+   "texto": "O SENHOR enviou a peste sobre Israel, desde a manhã até o tempo marcado, e de Dã a Berseba morreram setenta mil homens do povo.",
    "notas": [],
    "referencias": []
   },
@@ -5089,7 +5089,7 @@
   {
    "capitulo": 24,
    "versiculo": 17,
-   "texto": "Quando Davi viu o anjo que feria o povo, disse ao SENHOR: “Fui eu que pequei, fui eu que fiz o mal! Mas estas ovelhas, o que fizeram? Que a tua mão venha contra mim e contra a casa de meu pai!”.",
+   "texto": "Quando Davi viu o anjo que feria o povo, disse ao SENHOR: “Fui eu que pequei, fui eu que fiz o mal! Mas estas ovelhas, o que fizeram? Que a tua mão venha contra mim e contra a casa de meu pai!”",
    "notas": [
     "Um manuscrito do mar Morto traz fui eu, o pastor, que fiz o mal."
    ],
@@ -5112,35 +5112,35 @@
   {
    "capitulo": 24,
    "versiculo": 20,
-   "texto": "Araúna olhou e viu o rei e os seus servos vindo na sua direção. Saiu e se prostrou diante do rei com o rosto em terra.",
+   "texto": "Araúna olhou e viu o rei e os seus servos vindo na sua direção. Saiu, prostrou-se com o rosto em terra",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 24,
    "versiculo": 21,
-   "texto": "Araúna perguntou: “Por que o rei, meu senhor, vem a este seu servo?”. Davi respondeu: “Para comprar de você a eira e construir um altar ao SENHOR, para que a praga pare de atingir o povo”.",
+   "texto": "e perguntou: “Por que o rei, meu senhor, vem a este seu servo?” Davi respondeu: “Para comprar de você a eira e construir um altar ao SENHOR, para que a praga pare de atingir o povo”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 24,
    "versiculo": 22,
-   "texto": "Araúna disse a Davi: “Que o rei, meu senhor, tome e ofereça o que for bom aos seus olhos. Veja, aqui estão os bois para o holocausto, e as pranchas de debulhar e os arreios dos bois para a lenha.",
+   "texto": "Araúna disse: “Que o rei, meu senhor, tome e ofereça o que for bom aos seus olhos. Aqui estão os bois para o holocausto, e as pranchas de debulhar e os arreios dos bois para a lenha.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 24,
    "versiculo": 23,
-   "texto": "Tudo isso, ó rei, Araúna dá ao rei”. E Araúna disse ao rei: “Que o SENHOR, seu Deus, se agrade do rei”.",
+   "texto": "Tudo isso, ó rei, Araúna lhe dá”. E acrescentou: “Que o SENHOR, seu Deus, se agrade do rei”.",
    "notas": [],
    "referencias": []
   },
   {
    "capitulo": 24,
    "versiculo": 24,
-   "texto": "Mas o rei disse a Araúna: “Não! Vou comprar de você, pagando o preço. Não oferecerei ao SENHOR, meu Deus, holocaustos que não me custem nada”. E Davi comprou a eira e os bois por cinquenta siclos de prata.",
+   "texto": "Mas o rei lhe disse: “Não! Vou comprar de você, pagando o preço. Não oferecerei ao SENHOR, meu Deus, holocaustos que não me custem nada”. E Davi comprou a eira e os bois por cinquenta siclos de prata.",
    "notas": [
     "Pouco mais de meio quilo."
    ],
