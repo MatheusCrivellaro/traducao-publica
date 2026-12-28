@@ -68,7 +68,7 @@ LIVROS = {
 _ANTIGO = """
 genesis 01-GEN Gênesis Gen -
 exodo 02-EXO Êxodo Exod -
-levitico 03-LEV Levítico Lev -
+levitico 03-LEV Levítico Lev 0.1
 numeros 04-NUM Números Num -
 deuteronomio 05-DEU Deuteronômio Deut -
 josue 06-JOS Josué Josh -

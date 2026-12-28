@@ -10,10 +10,11 @@ O nome diz o principal: o texto é público. É de todos e não tem dono.
 
 ### Antigo Testamento
 
-Em andamento: 4 de 39 livros.
+Em andamento: 5 de 39 livros.
 
 | Livro | Versão | Capítulos | Decisões |
 |---|---|---|---|
+| **Levítico** | 0.1 | [1](texto/levitico/01.md) · [2](texto/levitico/02.md) · [3](texto/levitico/03.md) · [4](texto/levitico/04.md) · [5](texto/levitico/05.md) · [6](texto/levitico/06.md) · [7](texto/levitico/07.md) · [8](texto/levitico/08.md) · [9](texto/levitico/09.md) · [10](texto/levitico/10.md) · [11](texto/levitico/11.md) · [12](texto/levitico/12.md) · [13](texto/levitico/13.md) · [14](texto/levitico/14.md) · [15](texto/levitico/15.md) · [16](texto/levitico/16.md) · [17](texto/levitico/17.md) · [18](texto/levitico/18.md) · [19](texto/levitico/19.md) · [20](texto/levitico/20.md) · [21](texto/levitico/21.md) · [22](texto/levitico/22.md) · [23](texto/levitico/23.md) · [24](texto/levitico/24.md) · [25](texto/levitico/25.md) · [26](texto/levitico/26.md) · [27](texto/levitico/27.md) | [decisões](docs/levitico/decisoes.md) |
 | **Rute** | 0.1 | [1](texto/rute/01.md) · [2](texto/rute/02.md) · [3](texto/rute/03.md) · [4](texto/rute/04.md) | [decisões](docs/rute/decisoes.md) |
 | **Lamentações** | 0.1 | [1](texto/lamentacoes/01.md) · [2](texto/lamentacoes/02.md) · [3](texto/lamentacoes/03.md) · [4](texto/lamentacoes/04.md) · [5](texto/lamentacoes/05.md) | [decisões](docs/lamentacoes/decisoes.md) |
 | **Daniel** | 0.1 | [1](texto/daniel/01.md) · [2](texto/daniel/02.md) · [3](texto/daniel/03.md) · [4](texto/daniel/04.md) · [5](texto/daniel/05.md) · [6](texto/daniel/06.md) · [7](texto/daniel/07.md) · [8](texto/daniel/08.md) · [9](texto/daniel/09.md) · [10](texto/daniel/10.md) · [11](texto/daniel/11.md) · [12](texto/daniel/12.md) | [decisões](docs/daniel/decisoes.md) |
