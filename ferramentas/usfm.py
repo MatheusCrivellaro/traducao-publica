@@ -67,7 +67,7 @@ LIVROS = {
 # A ordem dá o número do livro: Gênesis 1 ... Malaquias 39.
 _ANTIGO = """
 genesis 01-GEN Gênesis Gen 0.3
-exodo 02-EXO Êxodo Exod 0.2
+exodo 02-EXO Êxodo Exod 0.3
 levitico 03-LEV Levítico Lev 0.2
 numeros 04-NUM Números Num 0.1
 deuteronomio 05-DEU Deuteronômio Deut 0.2
