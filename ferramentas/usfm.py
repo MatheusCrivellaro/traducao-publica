@@ -93,7 +93,7 @@ jeremias 24-JER Jeremias Jer -
 lamentacoes 25-LAM Lamentações Lam 0.1
 ezequiel 26-EZK Ezequiel Ezek -
 daniel 27-DAN Daniel Dan 0.1
-oseias 28-HOS Oseias Hos -
+oseias 28-HOS Oseias Hos 0.1
 joel 29-JOL Joel Joel -
 amos 30-AMO Amós Amos 0.1
 obadias 31-OBA Obadias Obad -

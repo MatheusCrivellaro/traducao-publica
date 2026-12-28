@@ -118,3 +118,4 @@ O método foi testado em livros de estilos e épocas diferentes. Jonas, Isaías 
 | **Amós** | Título no meio de uma fala de Deus: as aspas fecham antes e abrem depois só quando há nova fórmula. *Naham* de Deus é "se arrepender" em todos os livros |
 | **1 Crônicas** | Nome com grafia diferente em outro livro fica como está no hebraico daquele livro. Em genealogia, "Estes são" abre a lista e "Esses são" fecha |
 | **Cântico dos Cânticos** | Quando a voz muda no meio do versículo, o título de quem fala entra ali, sempre depois de ponto |
+| **Oseias** | Nota de "hebraico incerto" diz qual palavra é incerta ou dá a outra leitura |
