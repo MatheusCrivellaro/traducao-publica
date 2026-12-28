@@ -24,4 +24,4 @@ Esta tradução foi feita a partir do SBLGNT, com as exceções descritas em `do
 
 Citar não é obrigatório, mas ajuda o leitor a saber que texto está lendo:
 
-> Tradução Livre da Bíblia, Romanos (versão 0.5), 1 Coríntios (versão 0.2), 2 Coríntios (versão 0.1) e Gálatas (versão 0.1). CC0 1.0. https://github.com/MatheusCrivellaro/traducao-livre
+> Tradução Livre da Bíblia, Romanos (versão 0.5), 1 Coríntios (versão 0.2), 2 Coríntios (versão 0.1), Gálatas (versão 0.1), Efésios (versão 0.1) e Colossenses (versão 0.1). CC0 1.0. https://github.com/MatheusCrivellaro/traducao-livre

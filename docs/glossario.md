@@ -1,6 +1,6 @@
 # Glossário do Novo Testamento
 
-Vale para todos os livros. Cada **sentido** do grego tem uma tradução preferida, definida a partir do grego e dos domínios de Louw-Nida (L&N). "Também" mostra onde o contexto pede outra palavra, com o livro: **Rm** (Romanos), **1Co** e **2Co** (Coríntios), **Gl** (Gálatas).
+Vale para todos os livros. Cada **sentido** do grego tem uma tradução preferida, definida a partir do grego e dos domínios de Louw-Nida (L&N). "Também" mostra onde o contexto pede outra palavra, com o livro: **Rm** (Romanos), **1Co** e **2Co** (Coríntios), **Gl** (Gálatas), **Ef** (Efésios), **Cl** (Colossenses).
 
 Até aqui cobre os termos desses livros. As propostas para os próximos estão no [guia](guia-novo-testamento.md) e passam para cá quando forem usadas. Se um livro novo precisar de outra tradução, ela entra em "Também", com o motivo.
 
@@ -102,6 +102,11 @@ Até aqui cobre os termos desses livros. As propostas para os próximos estão n
 | παιδαγωγός | tutor | | Nota em Gl 3:24 |
 | διαθήκη | aliança | | Também "testamento". Nota em Gl 3:15 |
 | ἀσέλγεια, κῶμοι | devassidão, farras | | Listas de Rm 13:13, 2Co 12:21 e Gl 5:19-21 |
+| οἰκονομία | administração | realizar (Ef 1:10; 3:9) | |
+| πλήρωμα, πληρόω | plenitude, encher | cumprir | Liga Ef 1:23, 3:19 e 4:10 a Cl 1:19 e 2:9-10 |
+| σφραγίζω | selar | pôr o selo (2Co 1:22) | |
+| παλαιὸς, καινὸς ἄνθρωπος | velho homem, novo homem | | Rm 6:6; Ef 4:22-24; Cl 3:9-10 |
+| ὀφθαλμοδουλία | serviço para ser visto | | Ef 6:6; Cl 3:22 |
 | ἅρπαξ | assaltante | | "Ladrão" fica para κλέπτης |
 | ἰδιώτης | não iniciado | | Nota em 1Co 14:16 |
 
@@ -115,4 +120,6 @@ Até aqui cobre os termos desses livros. As propostas para os próximos estão n
 | καθὼς γέγραπται | como está escrito | |
 | ἀδελφοί | irmãos | |
 | περὶ δέ | Quanto a… | Abre cada assunto de 1 Coríntios |
+| ἐν τοῖς ἐπουρανίοις | nas regiões celestes | Cinco vezes em Efésios |
+| εἴ γε | se é que | O "se" do grego fica |
 | κατὰ ἄνθρωπον λέγω | falo em termos humanos | |

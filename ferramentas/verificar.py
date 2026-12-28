@@ -43,6 +43,9 @@ TERMOS["2corintios"] = {
 TERMOS["galatas"] = TERMOS_COMUNS
 TERMOS["efesios"] = TERMOS_COMUNS
 TERMOS["colossenses"] = TERMOS_COMUNS
+TERMOS["filipenses"] = TERMOS_COMUNS
+TERMOS["1tessalonicenses"] = TERMOS_COMUNS
+TERMOS["2tessalonicenses"] = TERMOS_COMUNS
 
 # Conectivo grego -> marcas possíveis em português. A ausência pode ser legítima
 # (dois-pontos, "é que", pergunta); o relatório só pede que se olhe.

@@ -106,7 +106,7 @@ Curtas e só destes tipos:
 1. **Análise** do grego: morfologia, sentidos, conectivos, foco.
 2. **Esboço literal** do bloco inteiro.
 3. **Redação** a partir do esboço, nível por nível. Duas conferências na hora, antes de fechar cada bloco:
-   - **Ligações.** Cada γάρ, οὖν, ἄρα, διό, ἀλλά e δέ de contraste aparece no português, ou a ausência é anotada com o motivo. A que mais se perde é ἀλλά: "mas", "pelo contrário", "em vez disso". Só pode faltar quando a frase já mostra o contraste ("não é isto; é aquilo").
+   - **Ligações.** Cada γάρ, οὖν, ἄρα, διό, ἀλλά e δέ de contraste aparece no português, ou a ausência é anotada com o motivo. A que mais se perde é ἀλλά: "mas", "pelo contrário", "em vez disso". Só pode faltar quando a frase já mostra o contraste ("não é isto; é aquilo"). E ἵνα é "para que": quando a frase longa é dividida, "isso é para que", não "assim", que muda finalidade em resultado.
    - **"Que palavra grega sustenta esta?"** Vale para *só*, *também*, *querer*, *conseguir*, *poder* e adjetivos. Sem resposta, a palavra sai.
 4. **Auditoria por programa:** `verificar.py --relatorio` aponta termos fora do glossário, conectivos sem marca, διά trocado, negação ou "todo" sem correspondência, "Pois" seguidos e frases longas. `repeticoes.py` mostra a mesma palavra grega com traduções diferentes; importam sobretudo os casos em versículos próximos. Cada alerta é decidido à mão.
 5. **Três revisões separadas**, por quem não redigiu e sem ver as conclusões uns dos outros:

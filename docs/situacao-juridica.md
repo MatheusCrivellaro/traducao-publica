@@ -26,6 +26,8 @@ A lei não fixa uma porcentagem proibida. O que decide é se uma tradução foi 
 | 1 Coríntios | 15,6% | 14,5% | 12,6% | 11,4% | 9,7% | 8,4% | 5,8% | 6,2% | 10,6% | 9,2% |
 | 2 Coríntios | 16,0% | 10,6% | 10,5% | 10,5% | 8,9% | 6,9% | 3,9% | 4,2% | 8,6% | 7,6% |
 | Gálatas | 20,3% | 17,5% | 17,1% | 14,1% | 12,8% | 10,9% | 5,6% | 5,2% | 12,6% | 15,5% |
+| Efésios | 20,2% | 18,3% | 15,4% | 13,1% | 12,4% | 11,8% | 5,7% | 4,4% | 12,3% | 16,2% |
+| Colossenses | 17,7% | 15,7% | 9,6% | 9,9% | 7,0% | 7,8% | 5,2% | 4,4% | 9,1% | 11,6% |
 
 Duas traduções do mesmo grego sempre coincidem em alguma medida. Pela mesma conta, as Bíblias publicadas também se parecem entre si em 1 Coríntios:
 
