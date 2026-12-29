@@ -1,7 +1,10 @@
 {
  "traducao": "Tradução Pública",
  "versao": "0.2",
- "licenca": "CC0 1.0",
+ "licenca": "CC BY 4.0",
+ "licenca_url": "https://creativecommons.org/licenses/by/4.0/deed.pt-br",
+ "credito": "Tradução Pública (TP), CC BY 4.0, https://github.com/MatheusCrivellaro/traducao-publica",
+ "uso_do_nome": "Se mudar o texto, indique a mudança e use outro nome.",
  "idioma": "pt-BR",
  "livro": "1 João",
  "titulo": "Primeira Carta de João",

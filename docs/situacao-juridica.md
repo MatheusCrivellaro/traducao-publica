@@ -8,7 +8,7 @@ Resumo do que pesquisamos. Não é parecer jurídico.
 | Usar o texto grego do SBLGNT | Permitido pela licença CC BY 4.0, com crédito |
 | Usar o texto hebraico (WLC) | Livre. Domínio público |
 | Parecer com outras traduções | Medido; não encontramos problema. Ver abaixo |
-| Usar, adaptar e vender este texto | Livre, pela CC0 |
+| Usar, adaptar e vender este texto | Permitido pela licença CC BY 4.0, com crédito |
 | Nome "Tradução Pública" (TP) | Não achamos outra Bíblia com esse nome na internet nem no GitHub. Falta buscar no INPI |
 
 ## Outras traduções
@@ -106,13 +106,17 @@ Duas traduções do mesmo grego sempre coincidem em alguma medida. Pela mesma co
 - **No Apocalipse acontece o mesmo**, por causa das fórmulas e listas repetidas. Ali a NVI tem 22% em comum com a NAA, a Almeida Século 21, 25% com a NAA, e a ARA, 52% com a NAA.
 - **O índice é um alarme, não uma prova.** Ele ajuda a achar o que rever.
 
-## Por que CC0
+## Licença do texto
 
-O objetivo é o uso livre por qualquer pessoa. O texto foi feito com ajuda de inteligência artificial, e por isso não é certo que exista direito autoral sobre ele. Uma licença com condições, como a CC BY, só obriga onde esse direito existe. A [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.pt-br) resolve: se houver direito, renunciamos a ele.
+O texto está sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br). Qualquer pessoa pode copiar, adaptar e vender, desde que dê o crédito, ponha o link da licença e indique se mudou algo.
 
-- Qualquer um pode copiar, alterar e vender, sem dar crédito.
-- A escolha não pode ser desfeita para quem já recebeu o texto.
-- A CC0 cobre só os direitos de quem fez esta tradução, não os de terceiros.
+- O texto foi feito com ajuda de inteligência artificial, e não é certo que exista direito autoral sobre ele. A licença vale onde esse direito existir.
+- A licença cobre só os direitos de quem fez esta tradução, não os de terceiros.
+- O que foi publicado até 29 de dezembro de 2026 saiu sob CC0 1.0 e continua disponível nesses termos.
+
+## Nome
+
+O nome **Tradução Pública** e a sigla **TP** identificam o texto publicado neste projeto. Se você mudar o texto, indique que mudou e use outro nome. A CC BY não dá direito de usar marcas. O nome ainda não está registrado no INPI.
 
 ## Materiais de terceiros
 
@@ -123,4 +127,4 @@ O objetivo é o uso livre por qualquer pessoa. O texto foi feito com ajuda de in
 | Dicionário das Sociedades Bíblicas Unidas | CC BY-SA 4.0 | Só consulta; citamos números de domínio |
 | Notas para tradutores da SIL e da unfoldingWord | CC BY-SA 4.0 | Só consulta, como lista de dúvidas; nada foi copiado |
 
-A CC0 **não** se aplica a esses materiais. Detalhes em [ATRIBUICOES.md](../ATRIBUICOES.md).
+A licença do nosso texto **não** se aplica a esses materiais. Detalhes em [ATRIBUICOES.md](../ATRIBUICOES.md).

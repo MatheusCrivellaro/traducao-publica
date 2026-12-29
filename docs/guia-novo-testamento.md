@@ -44,7 +44,7 @@ O [método](metodo.md) traz as regras completas. O essencial:
 - **Independência:** nenhuma outra tradução em português serve de base, modelo ou consulta de redação. Elas só entram na medição de semelhança, que não mostra o texto.
 - **Leitor:** adulto brasileiro, com ou sem formação religiosa, que pode estar só ouvindo.
 - **Linguagem de gênero tradicional:** "irmãos", masculino genérico.
-- **Licença:** CC0 para o nosso texto. O grego continua sob CC BY 4.0, com crédito.
+- **Licença:** CC BY 4.0 para o nosso texto. O grego tem a mesma licença, com crédito próprio.
 - **Fonte única:** edita-se só o arquivo em `usfm/`.
 
 ## 2. O que as cartas de Paulo ensinaram

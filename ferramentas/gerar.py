@@ -85,6 +85,11 @@ def markdown(livro, i):
     return "\n".join(linhas)
 
 
+LICENCA = {"licenca": "CC BY 4.0", "licenca_url": "https://creativecommons.org/licenses/by/4.0/deed.pt-br",
+           "credito": "Tradução Pública (TP), CC BY 4.0, https://github.com/MatheusCrivellaro/traducao-publica",
+           "uso_do_nome": "Se mudar o texto, indique a mudança e use outro nome."}
+
+
 def arquivos():
     for nome, dados_do_livro in LIVROS.items():
         livro = ler(dados_do_livro["usfm"])
@@ -92,15 +97,21 @@ def arquivos():
         livro["rotulo"] = "Referências" if "wlc" in dados_do_livro else "Citações do Antigo Testamento"
         for i, capitulo in enumerate(livro["capitulos"]):
             yield RAIZ / f"texto/{nome}/{capitulo['numero']:02}.md", markdown(livro, i)
-        dados = {"traducao": "Tradução Pública", "versao": dados_do_livro["versao"], "licenca": "CC0 1.0",
+        dados = {"traducao": "Tradução Pública", "versao": dados_do_livro["versao"], **LICENCA,
                  "idioma": "pt-BR", "livro": livro["curto"], "titulo": livro["titulo"],
                  "versiculos": versiculos(livro)}
         yield RAIZ / f"json/{nome}.json", json.dumps(dados, ensure_ascii=False, indent=1) + "\n"
 
 
 LEIA = """Tradução Pública (TP)
-A Bíblia em português do Brasil, em domínio público (CC0 1.0).
-Use, copie, altere, imprima ou venda. Não precisa pedir licença nem dar crédito.
+A Bíblia em português do Brasil, com licença Creative Commons Atribuição 4.0 (CC BY 4.0).
+Use, copie, adapte, imprima ou venda. Não precisa pedir licença, só dar o crédito:
+
+Tradução Pública (TP), CC BY 4.0, https://github.com/MatheusCrivellaro/traducao-publica
+
+O nome Tradução Pública e a sigla TP identificam o texto publicado neste projeto.
+Se você mudar o texto, indique que mudou e use outro nome.
+Licença: https://creativecommons.org/licenses/by/4.0/deed.pt-br
 
 {conteudo}
 
@@ -143,7 +154,7 @@ def pacotes():
         em_json.append((f"livros/{ordem:02}-{nome}.json", json.dumps(biblia[-1], ensure_ascii=False, indent=1) + "\n"))
         em_markdown.append((f"{ordem:02} {d['nome']}.md", livro_em_markdown(livro)))
         em_usfm.append((d["usfm"].name, d["usfm"].read_text("utf-8")))
-    tudo = {"traducao": "Tradução Pública", "sigla": "TP", "licenca": "CC0 1.0", "idioma": "pt-BR", "livros": biblia}
+    tudo = {"traducao": "Tradução Pública", "sigla": "TP", **LICENCA, "idioma": "pt-BR", "livros": biblia}
     for formato, arqs, conteudo in (
             ("json", [("biblia.json", json.dumps(tudo, ensure_ascii=False, separators=(",", ":")) + "\n"), *em_json],
              "biblia.json: os 66 livros num arquivo só.\nlivros/: os mesmos dados, um arquivo por livro."),
