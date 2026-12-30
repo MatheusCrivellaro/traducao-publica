@@ -1,6 +1,6 @@
 # Todos os livros
 
-A Tradução Pública inteira, capítulo por capítulo. Prefere um leitor com busca? Use o [aplicativo](https://claude.ai/artifact/1buCtwp8snwUML93HfFqKq).
+A Tradução Pública inteira, capítulo por capítulo. Prefere um leitor com busca? Use o [aplicativo](https://matheuscrivellaro.github.io/traducao-publica/).
 
 ## Antigo Testamento
 
