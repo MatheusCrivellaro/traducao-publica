@@ -1,4 +1,4 @@
-<p align="center"><a href="https://claude.ai/artifact/1buCtwp8snwUML93HfFqKq"><img src="docs/imagens/capa.jpg" alt="Tradução Pública: pintura a óleo em tons de azul, com o mar aberto em duas paredes de água, Moisés com a vara erguida e o povo caminhando para a luz" width="100%"></a></p>
+<p align="center"><a href="https://matheuscrivellaro.github.io/traducao-publica/"><img src="docs/imagens/capa.jpg" alt="Tradução Pública: pintura a óleo em tons de azul, com o mar aberto em duas paredes de água, Moisés com a vara erguida e o povo caminhando para a luz" width="100%"></a></p>
 
 <p align="center"><img src="identidade/logo/simbolo.svg" alt="Logo: um livro aberto e o sol, dentro de um azulejo azul" width="96"></p>
 
@@ -7,7 +7,7 @@
 <p align="center"><b>A Bíblia inteira em português do Brasil, traduzida do hebraico, do aramaico e do grego.<br>De graça, para qualquer uso.</b></p>
 
 <p align="center">
-<a href="https://claude.ai/artifact/1buCtwp8snwUML93HfFqKq"><b>Ler no aplicativo</b></a> &nbsp;·&nbsp;
+<a href="https://matheuscrivellaro.github.io/traducao-publica/"><b>Ler no aplicativo</b></a> &nbsp;·&nbsp;
 <a href="texto/README.md">Ler aqui no GitHub</a> &nbsp;·&nbsp;
 <a href="#para-quem-programa">Usar os dados</a> &nbsp;·&nbsp;
 <a href="docs/como-foi-feita.md">Como foi feita</a>
@@ -54,7 +54,7 @@ A Bíblia inteira, pronta para usar. Escolha o formato e clique:
 
 ## Leia no aplicativo
 
-<p align="center"><a href="https://claude.ai/artifact/1buCtwp8snwUML93HfFqKq"><img src="docs/imagens/aplicativo.jpg" alt="Três telas do aplicativo: o Salmo 23 com um versículo destacado, a página inicial à noite e a busca pela palavra esperança" width="100%"></a></p>
+<p align="center"><a href="https://matheuscrivellaro.github.io/traducao-publica/"><img src="docs/imagens/aplicativo.jpg" alt="Três telas do aplicativo: o Salmo 23 com um versículo destacado, a página inicial à noite e a busca pela palavra esperança" width="100%"></a></p>
 
 Abre no navegador, no celular ou no computador, sem instalar nada:
 
@@ -64,7 +64,7 @@ Abre no navegador, no celular ou no computador, sem instalar nada:
 - tamanho da letra, fundo claro, sépia ou escuro
 - volta ao capítulo em que você parou
 
-**[Abrir o aplicativo](https://claude.ai/artifact/1buCtwp8snwUML93HfFqKq)**
+**[Abrir o aplicativo](https://matheuscrivellaro.github.io/traducao-publica/)**
 
 ## Leia aqui
 
