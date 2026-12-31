@@ -60,7 +60,7 @@ h2{font-size:clamp(26px,3.4vw,36px)}
 .tres div{background:var(--wash);border-radius:30px 6px;padding:26px 26px 28px}.tres h3{font:700 23px/1.2 var(--ui);letter-spacing:-.015em;margin:0 0 10px;color:var(--blue)}.tres p{margin:0;font-size:18px;line-height:1.6}
 .acoes{display:flex;flex-wrap:wrap;gap:14px}.capa .btn.vaz{background:#0f236b8c;color:#fff}.capa .btn.vaz:hover{background:#0f236bd9}.pe .btn.vaz{background:transparent;color:#fff}.pe .btn.vaz:hover{background:#ffffff26}.btn.vaz:hover svg.i,.bx:hover svg.i{transform:translateY(3px)!important}
 #baixar h2{font-size:clamp(32px,3.8vw,48px)}#baixar>p{font-size:19px;margin:12px 0 26px;max-width:36em}
-.bxs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}@media(max-width:860px){.bx{padding-inline:18px!important}.bx b{font-size:30px!important}.bx span{font-size:16px!important;gap:8px!important}}@media(max-width:660px){.bxs{grid-template-columns:minmax(0,1fr)}}
+.bxs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}@media(max-width:860px){.bx{padding-inline:18px!important}.bx b{font-size:30px!important}.bx span{font-size:16px!important;gap:8px!important}}@media(max-width:660px){.bxs{grid-template-columns:minmax(0,1fr)}}
 .bx{display:flex;flex-direction:column;background:light-dark(#1d46b8,#1f3c9c);color:#fff;border-radius:34px 7px;padding:28px 26px 24px;text-decoration:none;transition:background .18s}.bx:hover{background:#17308a}
 .bx b{font:700 38px/1 var(--ui);letter-spacing:-.03em}.bx p{margin:12px 0 24px;font-size:18px;line-height:1.45;color:#e3ebff}
 .bx span{margin-top:auto;display:flex;align-items:center;justify-content:center;gap:12px;min-height:54px;border-radius:var(--fo);background:#fff;color:#17308a;font-weight:600;font-size:18px}.bx svg.i{width:21px;height:21px;transition:transform .18s}.bx small{display:block;text-align:center;font-size:15px;margin-top:10px;color:#e3ebff}
@@ -196,7 +196,8 @@ dialog[open]{display:flex;flex-direction:column}dialog::backdrop{background:#0b1
 <p>Com uma Bíblia assim ao alcance de todos, mais gente cria, o que se cria fica melhor e a Bíblia chega mais longe. O objetivo é este: ajudar mais pessoas a conhecer e a entender a Bíblia.</p></div></div>
 <dl class="usos"><div><dt>Para ler e estudar</dt><dd>O texto completo, com notas que mostram as dúvidas e as outras leituras possíveis.</dd></div><div><dt>Para igrejas e grupos</dt><dd>Imprima folhetos, estudos, slides e Bíblias inteiras, na quantidade que precisar.</dd></div><div><dt>Para quem ensina e escreve</dt><dd>Cite capítulos inteiros em livros, aulas, vídeos e podcasts.</dd></div><div><dt>Para quem programa</dt><dd>Aplicativos, sites, buscas, assistentes e pesquisas, com dados prontos em JSON e USFM.</dd></div></dl></section>
 <section class="w sec" id="baixar" style="padding-top:0"><h2>Baixar</h2><p>A Bíblia inteira em um arquivo, com notas e referências. Escolha o formato, baixe e use como quiser.</p>
-<div class="bxs"><a class="bx" href="https://raw.githubusercontent.com/MatheusCrivellaro/traducao-publica/main/baixar/traducao-publica-json.zip"><b>JSON</b><p>Para fazer site, aplicativo ou robô.</p><span>Baixar JSON<svg class="i" aria-hidden="true"><use href="#desce"/></svg></span><small>3,2 MB, arquivo zip</small></a>
+<div class="bxs"><a class="bx" href="https://raw.githubusercontent.com/MatheusCrivellaro/traducao-publica/main/baixar/traducao-publica.epub"><b>EPUB</b><p>Para ler no Kindle, no Kobo, no celular e em outros leitores de livro.</p><span>Baixar EPUB<svg class="i" aria-hidden="true"><use href="#desce"/></svg></span><small>2,4 MB, arquivo epub</small></a>
+<a class="bx" href="https://raw.githubusercontent.com/MatheusCrivellaro/traducao-publica/main/baixar/traducao-publica-json.zip"><b>JSON</b><p>Para fazer site, aplicativo ou robô.</p><span>Baixar JSON<svg class="i" aria-hidden="true"><use href="#desce"/></svg></span><small>3,2 MB, arquivo zip</small></a>
 <a class="bx" href="https://raw.githubusercontent.com/MatheusCrivellaro/traducao-publica/main/baixar/traducao-publica-markdown.zip"><b>Markdown</b><p>Para ler, copiar e editar como texto comum.</p><span>Baixar Markdown<svg class="i" aria-hidden="true"><use href="#desce"/></svg></span><small>1,6 MB, arquivo zip</small></a>
 <a class="bx" href="https://raw.githubusercontent.com/MatheusCrivellaro/traducao-publica/main/baixar/traducao-publica-usfm.zip"><b>USFM</b><p>Para o Paratext e outros programas de tradução.</p><span>Baixar USFM<svg class="i" aria-hidden="true"><use href="#desce"/></svg></span><small>1,6 MB, arquivo zip</small></a>
 </div>
@@ -220,7 +221,7 @@ dialog[open]{display:flex;flex-direction:column}dialog::backdrop{background:#0b1
 <div><dt>Método</dt><dd><a href="#metodo">Equivalência por necessidade</a>, entre a tradução formal e a dinâmica</dd></div>
 <div><dt>Nome de Deus</dt><dd>SENHOR, em maiúsculas, onde o hebraico traz o Nome (YHWH)</dd></div>
 <div><dt>Licença</dt><dd><a rel="license" href="https://creativecommons.org/licenses/by/4.0/deed.pt-br">Creative Commons Atribuição 4.0 (CC BY 4.0)</a></dd></div>
-<div><dt>Formatos</dt><dd>JSON, Markdown e USFM, também no <a href="https://github.com/MatheusCrivellaro/traducao-publica">GitHub</a></dd></div></dl></section>
+<div><dt>Formatos</dt><dd>EPUB, JSON, Markdown e USFM, também no <a href="https://github.com/MatheusCrivellaro/traducao-publica">GitHub</a></dd></div></dl></section>
 </main>
 <div class="faixa"></div>
 <footer class="pe sec"><div class="w par"><h2>Uso livre</h2><div><p>Você pode usar o texto inteiro ou em partes, também para fins comerciais, sem pedir licença. Basta este crédito:</p><p><b>Tradução Pública (TP), CC BY 4.0, github.com/<wbr>MatheusCrivellaro/<wbr>traducao-publica</b></p><p>O nome Tradução Pública e a sigla TP identificam o texto publicado aqui. Se você mudar o texto, indique que mudou e use outro nome.</p><div class="acoes"><a class="btn" href="#biblia">Abrir a Bíblia<svg class="i" aria-hidden="true"><use href="#seta"/></svg></a><a class="btn vaz" href="#baixar">Baixar<svg class="i" aria-hidden="true"><use href="#desce"/></svg></a></div></div></div></footer>
@@ -323,7 +324,7 @@ dialog[open]{display:flex;flex-direction:column}dialog::backdrop{background:#0b1
 <p>Os resultados de cada livro estão em uma <a href="https://github.com/MatheusCrivellaro/traducao-publica/blob/main/docs/situacao-juridica.md">tabela aberta no GitHub</a>.</p></section>
 
 <section id="m-dados"><h2>Os dados</h2>
-<p>O texto é editado em um só lugar, em USFM, o formato usado por tradutores da Bíblia no mundo todo. O JSON e o Markdown são gerados a partir dele, então os três dizem sempre a mesma coisa.</p>
+<p>O texto é editado em um só lugar, em USFM, o formato usado por tradutores da Bíblia no mundo todo. O JSON, o Markdown e o EPUB são gerados a partir dele, então todos dizem sempre a mesma coisa.</p>
 <p>No JSON, cada livro é um arquivo, e cada versículo é um objeto com o texto, as notas e as referências:</p>
 <pre tabindex="0" aria-label="Exemplo de versículo em JSON"><code>{
   "capitulo": 3,
