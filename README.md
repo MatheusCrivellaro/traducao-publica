@@ -31,9 +31,12 @@ A Bíblia inteira, pronta para usar. Escolha o formato e clique:
 
 | Baixar | Para quê |
 |---|---|
+| **[EPUB](https://raw.githubusercontent.com/MatheusCrivellaro/traducao-publica/main/baixar/traducao-publica.epub)** | ler no Kindle, no Kobo, no celular e em outros leitores de livro |
 | **[JSON](https://raw.githubusercontent.com/MatheusCrivellaro/traducao-publica/main/baixar/traducao-publica-json.zip)** | fazer site, aplicativo ou robô |
 | **[Markdown](https://raw.githubusercontent.com/MatheusCrivellaro/traducao-publica/main/baixar/traducao-publica-markdown.zip)** | ler, copiar e editar como texto comum |
 | **[USFM](https://raw.githubusercontent.com/MatheusCrivellaro/traducao-publica/main/baixar/traducao-publica-usfm.zip)** | abrir no Paratext e em outros programas de tradução |
+
+**No Kindle:** baixe o EPUB e envie pelo [Send to Kindle](https://www.amazon.com.br/sendtokindle), da Amazon. Ele chega com capa, índice de livros e capítulos e notas que abrem com um toque.
 
 ## Como é o texto
 

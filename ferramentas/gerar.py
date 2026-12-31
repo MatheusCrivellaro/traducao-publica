@@ -10,6 +10,7 @@ import re
 import sys
 import zipfile
 
+from epub import epub
 from usfm import LIVROS, RAIZ, ler, versiculos
 
 AVISO = "<!-- Gerado por ferramentas/gerar.py. Não edite: altere o arquivo USFM. -->"
@@ -161,6 +162,7 @@ def pacotes():
             ("markdown", em_markdown, "Um arquivo por livro, com títulos, poesia, notas e referências."),
             ("usfm", em_usfm, "Um arquivo por livro, no padrão usado por programas de tradução, como o Paratext.")):
         yield RAIZ / f"baixar/traducao-publica-{formato}.zip", pacote([("LEIA-ME.txt", LEIA.format(conteudo=conteudo)), *arqs])
+    yield RAIZ / "baixar/traducao-publica.epub", epub()
 
 
 def abre(dados):

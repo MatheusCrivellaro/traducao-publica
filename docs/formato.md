@@ -1,6 +1,6 @@
 # Formato dos arquivos
 
-**Fonte: USFM.** Markdown e JSON são gerados a partir dela.
+**Fonte: USFM.** Markdown, JSON e EPUB são gerados a partir dela.
 
 | Formato | Vantagens | Problemas para este projeto |
 |---|---|---|
@@ -15,7 +15,7 @@ Cada um fica com o que faz melhor:
 - `usfm/`: onde se traduz. **Único lugar a editar.**
 - `texto/`: Markdown, para ler
 - `json/`: para programar
-- `baixar/`: a Bíblia inteira em um `.zip` por formato, também gerado por `ferramentas/gerar.py`
+- `baixar/`: a Bíblia inteira em um `.zip` por formato e em EPUB, para leitores de livro como o Kindle. Tudo é gerado por `ferramentas/gerar.py`
 
 O guia de formatos do [eBible.org](https://ebible.org/usfx/Bible-encoding.htm) também recomenda USFM como a opção mais segura para projetos atuais. A conversão para USX, USJ e outros pode ser feita com ferramentas abertas, como o [usfm-grammar](https://pypi.org/project/usfm-grammar/).
 
