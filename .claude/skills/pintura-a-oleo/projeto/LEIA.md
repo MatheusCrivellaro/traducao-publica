@@ -21,4 +21,4 @@ Em `mar.py` e `mar_celular.py`, um último número muda o tamanho: `.3` serve de
 
 ## Origem
 
-O código foi escrito do zero para este projeto e está sob CC0. As ideias gerais vêm da pintura por camadas de Hertzmann (1998) e da leitura de skills abertas de pintura por código: [claude-painting-skill](https://github.com/bosphorify/claude-painting-skill), [oil-paint-agents](https://github.com/halfprice06/oil-paint-agents), [claude-drawing-skill](https://github.com/cloveric/claude-drawing-skill) e [code-painter](https://github.com/Kanji-Miyatani/code-painter).
+O código foi escrito do zero para este projeto e segue a licença dele (CC0). As ideias gerais vêm da pintura por camadas de Hertzmann (1998) e da leitura de skills abertas de pintura por código: [claude-painting-skill](https://github.com/bosphorify/claude-painting-skill), [oil-paint-agents](https://github.com/halfprice06/oil-paint-agents), [claude-drawing-skill](https://github.com/cloveric/claude-drawing-skill) e [code-painter](https://github.com/Kanji-Miyatani/code-painter).

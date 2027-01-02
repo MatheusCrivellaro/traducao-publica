@@ -17,7 +17,7 @@
 
 ## O que é
 
-Uma tradução nova da Bíblia, com os 66 livros, **livre para todos**. Leia, copie, imprima, adapte, ponha no seu aplicativo ou venda. Não precisa pedir licença, só dar o crédito.
+Uma tradução nova da Bíblia, com os 66 livros, que **é de todos e não tem dono**. Leia, copie, imprima, adapte, ponha no seu aplicativo ou venda. Não precisa pedir licença nem dar crédito.
 
 O texto busca duas coisas ao mesmo tempo: dizer o que o original diz e soar como português de hoje.
 
@@ -126,17 +126,11 @@ Cada versículo traz `capitulo`, `versiculo`, `texto`, `notas` e `referencias`. 
 
 ## Licença
 
-O texto está sob [Creative Commons Atribuição 4.0 (CC BY 4.0)](LICENSE). Você pode usar para qualquer fim, inclusive comercial, com este crédito:
-
-> Tradução Pública (TP), CC BY 4.0, https://github.com/MatheusCrivellaro/traducao-publica
-
-O nome **Tradução Pública** e a sigla **TP** identificam o texto publicado neste projeto. Se você mudar o texto, indique que mudou e use outro nome.
-
-Os scripts em `ferramentas/` são livres, sob [CC0](ferramentas/LICENSE). O texto grego em `fontes/sblgnt/` é de terceiros, também sob CC BY 4.0. O texto hebraico em `fontes/wlc/` é de domínio público. Veja os [créditos](ATRIBUICOES.md) e a [situação jurídica](docs/situacao-juridica.md).
+[CC0 1.0](LICENSE): uso livre, sem condições. Só o texto grego em `fontes/sblgnt/` é de terceiros e pede crédito (CC BY 4.0). O texto hebraico em `fontes/wlc/` é de domínio público. Veja os [créditos](ATRIBUICOES.md) e a [situação jurídica](docs/situacao-juridica.md).
 
 ## Ajudar
 
-Achou um erro ou uma frase estranha? Abra uma *issue* com a referência e a sugestão. Não copie trechos de traduções protegidas. Ao contribuir, você aceita publicar sua contribuição sob CC BY 4.0.
+Achou um erro ou uma frase estranha? Abra uma *issue* com a referência e a sugestão. Não copie trechos de traduções protegidas. Ao contribuir, você aceita publicar sua contribuição sob CC0.
 
 Para alterar o texto, edite **somente** o arquivo em `usfm/` e depois rode (basta Python 3.9 ou mais novo):
 

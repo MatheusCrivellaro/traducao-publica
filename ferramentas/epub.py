@@ -142,10 +142,9 @@ def montar():
 <p>A Bíblia inteira em português do Brasil, com os 66 livros, traduzida do hebraico, do aramaico e do grego com ajuda de inteligência artificial.</p>
 <p><b>Para se localizar.</b> O índice do leitor mostra todos os livros e capítulos. No começo de cada livro há também uma lista de capítulos para tocar.</p>
 <p><b>Notas.</b> O asterisco no texto abre uma nota, que mostra outra leitura possível, uma explicação ou uma passagem ligada. As notas de cada livro também ficam reunidas no fim dele.</p>
-<p><b>Uso livre.</b> Leia, copie, imprima, adapte ou venda. Não precisa pedir licença, só dar este crédito:</p>
-<p>Tradução Pública (TP), CC BY 4.0, <a href="{ENDERECO}">{ENDERECO.replace("https://", "")}</a></p>
-<p>O nome Tradução Pública e a sigla TP identificam o texto publicado neste projeto. Se você mudar o texto, indique que mudou e use outro nome.</p>
-<p>Licença: <a href="https://creativecommons.org/licenses/by/4.0/deed.pt-br">Creative Commons Atribuição 4.0</a></p>
+<p><b>Uso livre.</b> Leia, copie, imprima, adapte ou venda. Não precisa pedir licença nem dar crédito.</p>
+<p>Endereço do projeto: <a href="{ENDERECO}">{ENDERECO.replace("https://", "")}</a></p>
+<p>Licença: <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.pt-br">CC0 1.0, domínio público</a></p>
 <p>Achou um erro ou uma frase estranha? Avise em <a href="{ENDERECO}/issues">{ENDERECO.replace("https://", "")}/issues</a></p>""", "centro"))
 
     sumario = ['<h1 id="sumario">Sumário</h1>']
@@ -205,7 +204,7 @@ def montar():
 <dc:language>pt-BR</dc:language>
 <dc:creator>Tradução Pública</dc:creator>
 <dc:description>A Bíblia inteira em português do Brasil, traduzida do hebraico, do aramaico e do grego.</dc:description>
-<dc:rights>Tradução Pública (TP), CC BY 4.0, {ENDERECO}</dc:rights>
+<dc:rights>Tradução Pública (TP), CC0 1.0, domínio público, {ENDERECO}</dc:rights>
 <dc:source>{ENDERECO}</dc:source>
 <meta property="dcterms:modified">{MODIFICADO}</meta>
 <meta name="cover" content="imagem-da-capa"/>
